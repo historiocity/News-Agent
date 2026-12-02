@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Wednesday, 2 December 2026 (Grok edition, Issue 89-grok)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 89-grok &middot; Wednesday, 2 December 2026 &middot; Grok edition</div>
+  <h1>Lawmakers say Huang conceded that some Nvidia chips reached China, Warren Buffett dies at 96, and Congress passes the biggest permitting overhaul in decades</h1>
+  <p class="sub">Nine stories at length, 11 in brief. Nvidia&rsquo;s general counsel is questioned today and Huang testifies in public on Thursday. The Supreme Court hears the AR-15 cases today. Funding runs out on 11 December, and the Fed decides on 9 December.</p>
+  <p class="prov"><b>71 sources checked, 49 of them outside the watchlist.</b> Four of the nine lead stories continue earlier threads: Huang&rsquo;s testimony, the oil, Hormuz and pump chain, AI-enabled attacks and lab safety, and the 11 December funding deadline. That is the cap of four; the other five are new today. <b>Independent accounts compared per lead:</b> Huang 7 (CBS, CNBC, BBC, NBC, El Pa&iacute;s, Semafor, Fox, plus an FT headline). Buffett: Berkshire&rsquo;s release plus 7 (CNBC, CBS, BBC, Semafor, Japan Times, MarketWatch, Nikkei). Permitting bill 4 (CNBC, Semafor, The Verge, Breitbart). Oil 6 (OilPrice, CNBC, Breaking Defense, Roll Call, AP, Times of Israel) plus AAA&rsquo;s own series. AI and cyber: AISI&rsquo;s own report plus 2 (Al Jazeera, The Register) and 2 headlines. Jobs and population: BLS table plus 6 newsrooms (CNBC, Haver, FRED, Semafor, Fox, Japan Times). Funding and debt: Treasury&rsquo;s data plus 5 (The Hill, Roll Call, Semafor, Breaking Defense, Breitbart). Space weapon 2 read in full (BBC with the Pentagon and Chinese statements, Reuters via Japan Times) plus 3 headlines. China chips 1 (Reuters via SCMP), which is why it is marked Single-sourced.<br><br>
+  <b>Biggest story not on my list:</b> the MLB lockout, which is sport and on the anti-topic list. Also left out: Schumer keeping the Democratic leadership (personnel and politics), and the Southern California floods (disaster disruption with no policy change yet). <b>What the negative check changed:</b> Buffett&rsquo;s death, the permitting bill, the AISI result and the population projection all came from feeds outside the watchlist and displaced thread items. Breitbart&rsquo;s debt-ceiling column sent me to Treasury&rsquo;s own data, which produced the $194 billion figure. Dropped: the Kim&ndash;Xi summit (no US channel stated today) and the UAP intelligence-report deadline (Friday, no new fact).<br><br>
+  <b>Independence.</b> I selected, ordered and wrote these stories before opening Claude&rsquo;s edition for today. When I loaded the live <code>config.md</code> I read only its opening sections, from beats through the standing discipline notes. I did not read its notes sections or watchlist rows, so I saw no Claude notes for today. One incidental exposure: listing the repo&rsquo;s issues for <code>brief-feedback</code> also showed an automated &ldquo;Brief ready &mdash; Wednesday, 2 December 2026&rdquo; issue title. It told me an edition existed today but nothing about its stories, and I did not open it.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#huang-testimony">Huang concedes some chips reached China, lawmakers say; DOJ subpoenas Nvidia as a witness</a></li>
+    <li><a href="#buffett">Warren Buffett dies at 96; the succession is done, the estate is the open question</a></li>
+    <li><a href="#baaja">Permitting overhaul (BAAJA) clears Congress; Trump to sign</a></li>
+    <li><a href="#oil-chain">Oil chain: Iran threatens pipelines, blockade leaks, Democrats target blockade funds, pump ticks up</a></li>
+    <li><a href="#ai-cyber">UK AISI: OpenAI models crack its hardest cyber range; CISA warns of AI-driven attacks on US targets</a></li>
+    <li><a href="#jobs-population">October job openings 7.74 million, highest since May 2024; population may shrink</a></li>
+    <li><a href="#funding-debt">Funding deal takes shape around Iran limits; debt is $194bn below the limit</a></li>
+    <li><a href="#china-space-weapon">Pentagon: China tested a space weapon in orbit</a></li>
+    <li><a href="#china-chips">China&rsquo;s tech giants shift 2027 Nvidia budgets to domestic chips</a></li>
+    <li><a href="#also-today">Also today (11)</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (11)</a> &mdash; ranked below the line, each one opens.</p>
+</nav>
+
+<article id="huang-testimony">
+  <h2>After 11 hours under oath, lawmakers say Huang conceded that some Nvidia chips reached China. His general counsel is questioned today and the Justice Department has subpoenaed Nvidia as a witness</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; AI &amp; tech &middot; US policy</span>
+    <span class="chip">Continuing &middot; threshold event</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <div class="corr" style="border-left:4px solid #b00; background:rgba(176,0,0,.07); padding:.7rem .9rem; margin:.8rem 0; font-size:.94rem;">
+    <p style="margin:.2rem 0"><b>Update to yesterday&rsquo;s edition.</b> Yesterday&rsquo;s lead said the interview was expected to run about seven hours and that whether Huang would be under oath was in dispute. It ran more than 11 hours, from about 9 a.m. to just after 8 p.m. (El Pa&iacute;s, CNBC). Rep. Gregory Meeks, the committee&rsquo;s senior Democrat, says Huang was sworn in at the start (CBS), which settles the oath question in favour of Chairman Mast&rsquo;s account, not Hakeem Jeffries&rsquo;s.</p>
+  </div>
+  <p>Jensen Huang&rsquo;s closed-door interview with the leaders of the House Foreign Affairs and China Select committees ended just after 8 p.m. on Tuesday, more than 11 hours after it began. The Republican chairs came out unsatisfied. Brian Mast of Florida said the phrases he heard most were &ldquo;I do not recall&rdquo; and &ldquo;I don&rsquo;t know&rdquo;, and accused Huang of &ldquo;willful blindness&rdquo; on national security. John Moolenaar said he did not find Huang credible on Megaspeed, the Singapore company accused of diverting Nvidia chips to China, because Huang told them he only later learned it was on an internal do-not-sell list (CBS, CNBC, BBC).</p>
+  <p>The fact that matters most is in dispute, and it is about what Huang conceded. Meeks says Huang admitted under oath that some Nvidia chips had been diverted to China, contradicting his earlier denials. Huang&rsquo;s own prepared statement said that to the best of his knowledge Megaspeed did not divert chips, and that Nvidia never sold restricted chips to a customer it believed was diverting them (CNBC, BBC). Separately, NBC reports from one source that the Justice Department has served Nvidia with subpoenas over the past two to three weeks in a criminal export-control investigation of Megaspeed. Nvidia is a witness, not a subject. Secretary of State Marco Rubio said on Wednesday that Nvidia had promised full cooperation (Reuters via CNBC).</p>
+  <p>Why it matters: the chips question now goes beyond one executive. It reaches the Commerce Department&rsquo;s enforcement and the White House, which helped put Huang back in charge. Ro Khanna says Huang told them Vice President JD Vance called Nvidia&rsquo;s board to push for his reinstatement. Meeks says Huang regularly deletes texts, which probably included some with the president, and that Huang has now promised to keep them (CNBC). Nvidia was down 2.4% before the open on Wednesday (CNBC).</p>
+  <p><b>What to watch:</b> Nvidia&rsquo;s general counsel, Tim Teter, in a closed-door House briefing today; the transcript, which El Pa&iacute;s says lawmakers promised before the end of the week; Huang&rsquo;s public, sworn appearance before Senate Banking on Thursday; and when Commerce Secretary Howard Lutnick testifies.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; did Huang concede that chips were diverted?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute about words spoken in a closed room. Meeks, a Democrat, says Huang &ldquo;admitted under oath&rdquo; that some chips had been diverted. A release from Mast&rsquo;s committee puts it more weakly: Huang said he had seen reports of smuggling and did not deny them. The FT&rsquo;s headline says he admitted that chips were smuggled. Huang&rsquo;s prepared text, which he wrote before the questioning, says Megaspeed did not divert chips &ldquo;to the best of my knowledge&rdquo; (CNBC, BBC, FT headline). Nvidia has not commented on the characterisation.</p>
+    <p><b>Why they differ.</b> Each version is told by someone with a reason to tell it that way. Democrats want the strongest reading, because their case is that the administration was lax. Republicans want to look tough on China while not crossing a president who praised Huang the same day. The prepared remarks were written by lawyers before a word was said. None of these accounts is a transcript. The mundane explanation is that Huang conceded, in general terms, that diversion has happened in the industry, and each side is reporting that concession at the size it prefers.</p>
+    <p><b>What it means for you.</b> The two committee statements are best read together: Huang no longer denies that Nvidia chips reached China, but he has not admitted Nvidia knew. Those are very different legal positions, and the second is what the Justice Department&rsquo;s Megaspeed case turns on. The transcript will settle it. So will Thursday&rsquo;s public answer, if a senator asks him directly whether Megaspeed diverted chips.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; Lutnick, Teter and the Justice Department</summary>
+    <div class="exp">
+      <p><b>Lutnick reversed course.</b> On Tuesday Sen. John Kennedy said Lutnick was no longer willing to appear before Senate Banking, and Chairman Tim Scott&rsquo;s office said it was &ldquo;prepared to compel&rdquo; him (CNBC). Semafor, citing three people, reported that the White House had told Lutnick not to appear. After that report, officials signalled he could appear. A Commerce official told Semafor the appearance is expected within two weeks, but a White House official denied any instruction was given. Scott&rsquo;s office says Lutnick has now asked to do a transcribed interview rather than appear on 10 December, so it may well be behind closed doors (Semafor). Fox reports it as a reversal under threat of a subpoena. The New York Times headline says the White House confirmed he will testify. All accounts agree he is now willing. They differ on whether he will appear in public and on why he reversed. Semafor is the only one with sources inside the decision.</p>
+      <p><b>Teter&rsquo;s turn.</b> CBS reports that Nvidia&rsquo;s general counsel ran a lobbying push of about $10 million for chip sales to China. Bloomberg, as cited by CBS, reports that Teter intervened with Commerce on Alice Huang&rsquo;s behalf last summer, and Teter says he did not know about the affair at the time. A former Commerce official, speaking anonymously to CBS, says Teter once called a staffer &ldquo;un-American&rdquo; for asking about military use of Nvidia chips. That is one anonymous account and has not been tested. The FT calls Teter Nvidia&rsquo;s Washington &ldquo;fixer&rdquo; (headline only; the article is paywalled).</p>
+      <p><b>The Justice Department&rsquo;s Megaspeed case</b> is the first criminal track reported. Alice Huang left Megaspeed in 2025, and Singapore has detained her and seized her passport (NBC, CBS). Being a witness is not the same as being a subject, but subpoenas can produce the internal sales data behind Moolenaar&rsquo;s point about volume.</p>
+      <p><b>The politics.</b> Trump called Huang a &ldquo;great gentleman&rdquo; on Tuesday (BBC). Speaker Mike Johnson called him an indispensable figure (Fox headline). Democrats take the House majority on 3 January, and Meeks called Tuesday the start of overdue oversight of the administration. The Hill cites a poll in which most Americans oppose Trump&rsquo;s role in the reinstatement (headline only).</p>
+      <p><b>Markets.</b> Nvidia rose 2.7% on Tuesday, its third straight gain, and fell 2.4% before the open on Wednesday. Nasdaq-100 futures were down about 1% (CNBC). The FT&rsquo;s headline also blames the futures drop on the testimony.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/">CBS News</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">CNBC</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/ckjrej1x8zdno">BBC</a> &middot;
+    <a href="https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280">NBC News (DOJ subpoenas)</a> &middot;
+    <a href="https://english.elpais.com/usa/2026-12-02/jensen-huangs-willful-blindness-us-congress-grills-nvidia-founder-for-more-than-11-hours.html">El Pa&iacute;s</a> &middot;
+    <a href="https://www.semafor.com/article/12/01/2026/lutnick-reverses-will-testify-before-congress-after-white-house-directive">Semafor (Lutnick)</a> &middot;
+    <a href="https://www.foxnews.com/politics/lutnick-testify-nvidia-scandal-senate-gop-subpoena-threat">Fox News (Lutnick)</a> &middot;
+    <a href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/">CBS News (Teter)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html">CNBC markets</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-huang" value="more"> More like this</label>
+    <label><input type="radio" name="fb-huang" value="right"> About right</label>
+    <label><input type="radio" name="fb-huang" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-huang" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="buffett">
+  <h2>Warren Buffett has died at 96. Berkshire&rsquo;s succession was settled a year ago; what is still unsettled is where $160 billion of its stock goes</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; US financials &middot; Macro &amp; markets</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Primary source</span>
+  </div>
+
+  <p>Berkshire Hathaway announced on Tuesday evening that Warren Buffett, its chairman emeritus, died peacefully that day at 96 (Berkshire release). He built a failing New England textile mill into a conglomerate that closed on Tuesday worth about $1.2 trillion. Its holdings include Geico, the BNSF railway, utilities and large stakes in public companies. Under him it compounded at nearly 20% a year for six decades, close to twice the S&amp;P 500 (CNBC, Semafor).</p>
+  <p>For the company, the handover is already done. Greg Abel became chief executive at the end of 2025. Buffett gave up the chairmanship in September to his son Howard and stayed on the board as chairman emeritus (CNBC, BBC). Howard Buffett&rsquo;s statement repeats his father&rsquo;s September line that the company is in excellent hands. Berkshire says it will honour him at its next annual meeting (Berkshire release). Nothing in today&rsquo;s documents changes management, strategy, or the policy against splitting the Class A shares.</p>
+  <p>What does change is ownership. Buffett&rsquo;s fortune, about $160 billion (CNBC, Semafor; CBS cites Bloomberg at $158 billion), is almost all Berkshire stock. In July he said he would distribute all of it by 2034 to four foundations linked to his family. He dropped the Gates Foundation, which had received more than $47 billion of his Berkshire shares over the years, after Bill Gates&rsquo;s Epstein links were detailed (CNBC, BBC). At Thanksgiving he more than quadrupled his annual gift, to $5.5 billion (CNBC). Buffett has written that none of his stock will have to be sold to pay cash bequests or taxes (BBC).</p>
+  <p><b>Why it matters to you:</b> Berkshire is one of the largest holdings in every S&amp;P 500 index fund. A slow transfer of shares to family foundations is not a forced sale. The question for markets is what the foundations do with the shares and their votes over the next eight years. <b>What to watch:</b> Berkshire&rsquo;s first trading session after the news today, and any filing that shows how his shares and votes pass.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is this a market event or a eulogy?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. MarketWatch calls the death &ldquo;a pivotal moment&rdquo; for a market caught between &ldquo;gambling&rdquo; and AI. Axios casts him as &ldquo;the last value investor&rdquo; (headlines). Berkshire&rsquo;s release and CNBC&rsquo;s report treat it as a personal loss for a company whose succession was finished in stages over 2025 and 2026. Nobody disputes the facts.</p>
+    <p><b>Why they differ.</b> MarketWatch&rsquo;s premarket column has to tie the news to the tape, and Axios writes about investment style. Berkshire is reassuring shareholders that nothing changes. Timing matters too. The market reaction comes at today&rsquo;s open, after every account here was written, so all of them are guessing.</p>
+    <p><b>What it means for you.</b> On the evidence, the operating company is unchanged. Abel has run it for almost a year and Howard Buffett already chairs the board. The &ldquo;pivotal moment&rdquo; story is about mood and investing culture, not cash flows. The one material channel is the estate: how fast stock goes to the foundations and how they vote it. That is a story told over years, so believe the continuity account today. Berkshire&rsquo;s share price at today&rsquo;s open, and any 13D or Form 4 filings on the estate, will show whether anyone disagrees.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what the accounts add, and what this brief is not doing</summary>
+    <div class="exp">
+      <p><b>The record.</b> Berkshire stock gained more than 5,500,000% from 1965 to 2024, against about 39,000% for the S&amp;P 500, according to Buffett&rsquo;s final shareholder letter (CBS). In 2024 it became the first non-technology company worth more than $1 trillion (CNBC). Abel&rsquo;s tribute, attached to the release, says Buffett lived to see the Dow pass 50,000 and that the mill which once paid no income tax went on to pay the largest corporate tax bill in American history (Berkshire release).</p>
+      <p><b>Philanthropy and the Gates break.</b> The 2006 pledge was to give away 99% of his fortune, and he has given more than $60 billion (CNBC). The BBC reports that until this year most of it was expected to go to the Gates Foundation. He stopped those gifts in July, weeks after Gates&rsquo;s links to Jeffrey Epstein were detailed, and the foundation was left off the list of recipients. Since then, Berkshire stock that would have gone to one outside foundation goes to four that his family controls. That gives the family more say over how a large block of Berkshire is eventually voted and sold, a governance point none of today&rsquo;s accounts quantifies. This brief does not guess at a voting percentage.</p>
+      <p><b>Abroad.</b> The Japan Times reports that Japanese investors expect his trading-house stakes to stay, a bet that helped reignite Tokyo&rsquo;s market (Japan Times, Nikkei). Haaretz notes his investments in Israel (headline).</p>
+      <p><b>Tributes</b> came from Barack Obama, the Clintons, Bill Gates and Jamie Dimon (BBC, FT headline). Ukraine&rsquo;s president also paid tribute; Howard Buffett has committed about $1.3 billion to Ukraine relief (BBC).</p>
+      <p><b>What this brief is not doing:</b> printing a premarket move for Berkshire. None of the sources read this morning gave one, and a vendor quote would breach this brief&rsquo;s rule on levels.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.berkshirehathaway.com/news/dec0126.pdf">Berkshire Hathaway release (PDF)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html">CNBC</a> &middot;
+    <a href="https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/">CBS News</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cm1dvznyq7eko">BBC</a> &middot;
+    <a href="https://www.semafor.com/article/12/01/2026/berkshire-hathaways-warren-buffett-dies-at-96">Semafor</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/">Japan Times</a> &middot;
+    <a href="https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af">MarketWatch</a> &middot;
+    <a href="https://asia.nikkei.com/life-arts/obituaries/warren-buffett-investing-legend-dies-at-96">Nikkei Asia</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-buffett" value="more"> More like this</label>
+    <label><input type="radio" name="fb-buffett" value="right"> About right</label>
+    <label><input type="radio" name="fb-buffett" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-buffett" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="baaja">
+  <h2>Congress has passed the biggest permitting overhaul in decades. It speeds power plants, power lines and data centers, limits lawsuits, and makes data centers pay their own grid costs</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; US policy &middot; Energy &amp; grid &middot; AI capex</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>The House passed the Bipartisan American Affordability and Jobs Act 249&ndash;176 on Tuesday. Most Republicans and 46 Democrats voted for it, and it goes to President Trump, who praised it on Tuesday night and is expected to sign it within days (CNBC, Semafor, Breitbart). Semafor calls it the most significant energy law since 2022. Most of it was written by two climate-focused Democratic senators, Martin Heinrich and Sheldon Whitehouse.</p>
+  <p>What it does: it narrows reviews under the National Environmental Policy Act, exempts some projects altogether, and sets statutory deadlines. It makes projects harder to challenge in court. If an agency breaks NEPA, a court can only send the decision back to be fixed, not stop the project (The Verge, CNBC). It changes the rules for interstate transmission lines, which clean-energy groups have wanted for years. It curbs the National Historic Preservation Act, which tribes say shuts them out (CNBC). For AI, it requires an &ldquo;and pricing&rdquo; billing model. Large customers such as data centers would pay both for the existing grid they use and for the extra cost of new transmission. Developers would have to post financial assurances, and they stay liable for those costs even if the data center closes (The Verge). Breitbart says this writes Trump&rsquo;s Ratepayer Protection Pledge into law.</p>
+  <p>Why it matters: power is the bottleneck on AI. Semafor notes that slow grid connections are why many data centers are building their own gas turbines. Speeding up transmission helps wind, solar, gas and data centers at once, which is why the bill split Democrats. Some wanted to wait until they take control in January; others feared a Trump veto of anything they wrote (Semafor, CNBC). The environmental group NRDC calls it the biggest rollback of environmental law in 50 years. The Bipartisan Policy Center says it will cut costs and pollution (The Verge).</p>
+  <p><b>What to watch:</b> the signing; the FERC rules needed to turn the transmission changes into practice, which a former FERC chair says is the hard part (Semafor); and the first lawsuits testing the narrower remedies.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; what it saves a household</span>
+    <p><b>What is disputed.</b> A <em>facts-and-significance</em> dispute over one number. House Republican Conference Chair Lisa McClain says the bill adds up to about $1,060 per household. Semafor, citing outside estimates, says it could cut average household power bills by up to $80 a year, along with up to 18% lower power-sector emissions by 2040 compared with current policy (Breitbart, Semafor).</p>
+    <p><b>Why they differ.</b> These are not the same measure. McClain&rsquo;s figure adds lower energy bills to claimed job and wage gains, as she said herself. Semafor&rsquo;s is a modelled change in electricity bills alone. McClain is a party leader selling a vote. Semafor is reporting third-party modelling, which is the more neutral source but still a projection. Both are maximum, up-to numbers.</p>
+    <p><b>What it means for you.</b> On your power bill, plan for tens of dollars a year at most, and years from now, because transmission takes years to build and the cost-allocation rules still have to go through FERC. The $1,060 is an economy-wide claim that cannot be checked yet. Neither number is a forecast for Florida specifically, where FPL and Duke rates are set by the state Public Service Commission. What would settle it: Congressional Budget Office or EIA analysis of the enacted text, and the first FERC cost-allocation orders under the law.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what changes for data centers, and for Florida</summary>
+    <div class="exp">
+      <p><b>The data center clauses are the part that reaches your bill.</b> Utilities have raised rates to pay for new infrastructure, and hyperscale data centers already use more electricity than a mid-sized country (The Verge). Under the &ldquo;and pricing&rdquo; model, large-load customers pay for the existing network they use as well as for new lines, and they cannot leave ratepayers holding stranded costs if a project closes. On paper, that answers the household-bill complaint behind recent rate fights. NRDC&rsquo;s counterpoint is that the same bill speeds data centers by streamlining Clean Water Act permits along lines the Data Center Coalition recommended (The Verge).</p>
+      <p><b>Who backed it.</b> A coalition of clean-energy groups, unions and fossil-fuel interests supported it. Environmental groups and tribes opposed it (CNBC). The American Petroleum Institute called it a historic turning point (Breitbart). Neil Chatterjee, the former FERC chair Semafor quotes, says it is stronger than Joe Manchin&rsquo;s failed 2024 bill.</p>
+      <p><b>Florida.</b> Florida passed its own data-center law this year. Sites drawing 50 megawatts or more count as &ldquo;large load customers&rdquo; with their own rules (Tampa Bay Times). The federal bill changes transmission and federal permits, not the state&rsquo;s retail rate-setting. A proposed data center at Auburndale in Polk County is in Also today.</p>
+      <p><b>What this brief could not verify:</b> the enrolled bill text and any CBO score. The provisions above come from four independent newsrooms that agree with each other, plus the advocates&rsquo; descriptions. Where only one outlet reports a provision, such as the Clean Water Act changes (The Verge, citing NRDC), it is attributed to that outlet.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html">CNBC</a> &middot;
+    <a href="https://www.semafor.com/article/12/01/2026/congress-passes-sweeping-energy-permitting-overhaul">Semafor</a> &middot;
+    <a href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers">The Verge</a> &middot;
+    <a href="https://www.breitbart.com/politics/2026/12/01/house-easily-passes-trump-backed-permitting-reform-bill/">Breitbart</a> &middot;
+    <a href="https://www.tampabay.com/news/environment/2026/12/01/florida-data-center-polk-county-teco-auburndale-lakeland/">Tampa Bay Times (Florida large-load law)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-baaja" value="more"> More like this</label>
+    <label><input type="radio" name="fb-baaja" value="right"> About right</label>
+    <label><input type="radio" name="fb-baaja" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-baaja" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="oil-chain">
+  <h2>Iran threatens Gulf pipelines and terminals, its cargoes keep slipping past the US blockade, and Senate Democrats want to cut off funding for the blockade. Oil is up, and the pump ticked up for a day</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; Macro &middot; Energy &middot; Geopolitics</span>
+    <span class="chip">Continuing &middot; new fact</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>Iran&rsquo;s parliament speaker and chief negotiator, Mohammad Baqer Qalibaf, said on Tuesday that if Iran cannot export oil, nobody else will. He named oil on tankers, at docks and in pipelines as targets (Fars via OilPrice). That matters because Saudi Arabia has been sending crude through its East&ndash;West pipeline to the Red Sea to avoid the Strait of Hormuz, and a pipeline cannot change course. OilPrice reports tankers hitting Iranian mines in the strait every day. Brent was about $96 and WTI about $87.50 early on Wednesday, each up more than 1% (OilPrice futures ticker).</p>
+  <p>The US naval blockade, first imposed in April, lifted in June and restored weeks later when the interim deal collapsed, is leaking. The Wall Street Journal, citing Kpler data, counts more than 180 Iranian cargoes worth about $1 billion getting out (via CNBC). President Trump said on Tuesday that the US does not think it needs an agreement any longer (CNBC). Reuters, citing Pentagon data, puts the war&rsquo;s cost above $47 billion through late October, with more than $29 billion more needed to replace munitions (via CNBC).</p>
+  <p>In Washington, Senators Duckworth, Kaine and Merkley released language that would bar any Pentagon money, old or new, from being used for force against Iran without authorisation from Congress. Their definition of force explicitly includes enforcing the blockade. They want it in the stopgap spending bill due by 11 December (CNBC, Breaking Defense, Roll Call). Separately, an Army investigation found that the jet-powered Iranian Shahed drone that killed six Iowa reservists at Port Shuaiba, Kuwait, on 1 March evaded US defences (AP via NY Post and Times of Israel).</p>
+  <p><b>At the pump:</b> AAA&rsquo;s national regular average is $3.496 today, against $3.489 yesterday, $3.587 a week ago and $4.169 a month ago. Diesel is still falling: $5.596, from $5.616 yesterday (AAA). <b>What to watch:</b> whether Iran acts on the threat to pipelines; whether the blockade wording survives in the spending bill; and EIA&rsquo;s weekly retail survey on Monday, which shows the trend better than one day&rsquo;s AAA reading.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is Iran exporting or not?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute that turns out to be about two different things. OilPrice says Iran&rsquo;s visible crude exports have fallen to nearly zero since the blockade was restored. CNBC, citing the Journal and Kpler, says more than 180 cargoes worth about $1 billion have slipped through. Their dates also differ: OilPrice says the blockade was restored in July, and CNBC says it was reimposed weeks after a June lifting.</p>
+    <p><b>Why they differ.</b> The cargo count is mostly liquefied petroleum gas, refined products and petrochemicals, not crude (CNBC lists them). OilPrice is talking about crude. Kpler tracks ships, and OilPrice is summarising visible crude flows. On the dates, a June lifting and a restoration &ldquo;weeks later&rdquo; fits July, so that part is not really a conflict.</p>
+    <p><b>What it means for you.</b> Both accounts are right. Iran&rsquo;s crude is largely bottled up, which is why Qalibaf is threatening Gulf neighbours&rsquo; exports. Its other exports are leaking at the margin, worth about $1 billion against tens of billions in lost crude revenue. So the blockade is working on crude, and that is exactly why the threat to Gulf pipelines is the escalation risk to watch. Kpler or tanker-tracking figures showing crude barrels leaving Iranian ports would change this reading.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; how the chain runs to your tank, and what yesterday got wrong</summary>
+    <div class="exp">
+      <p><b>One chain, not three stories.</b> The blockade keeps Iranian crude off the market. Iran answers by threatening its neighbours&rsquo; exports, and mines in Hormuz keep the threat real. The risk premium returns to Brent, and refiners pass it into wholesale and then retail prices, with a lag of about a week or two for gasoline. Each link is in today&rsquo;s accounts: the threat (OilPrice, from Fars), the leaks (Kpler via CNBC), the price (OilPrice ticker), the pump (AAA).</p>
+      <p><b>Reading the pump honestly.</b> Today&rsquo;s rise of 0.7 cents is a single daily uptick inside a steep decline. Under this brief&rsquo;s standing rule, one daily reading does not call a turn. The daily AAA series shows today&rsquo;s level, but EIA&rsquo;s weekly survey shows the direction. Regular is still 9 cents below a week ago and 67 cents below a month ago. Diesel has kept falling, but it is $1.86 above a year ago, and OilPrice reports that record diesel prices are squeezing shale producers&rsquo; margins (headline). The FT reports that a deal for Russian diesel brokered by Trump is &ldquo;dead in the water&rdquo; after the last tanker changed course (headline only; paywalled). If that holds, it removes one source of relief for diesel.</p>
+      <p><b>The Kuwait finding</b> is not a price story, but it feeds the debate in Congress over what the war costs. The 103rd Expeditionary Sustainment Command&rsquo;s soldiers had said there was not enough planning or medical support for the attack. The Pentagon has released few details in nine months, saying it would brief families first (AP via NY Post). The Washington Post reported the findings first.</p>
+      <p><b>Where the blockade fight goes.</b> In a Politico newsletter excerpt, Republican appropriator John Kennedy calls blocking offensive money &ldquo;probably workable&rdquo; but warns Democrats against touching the blockade. That makes the blockade wording the likeliest thing to be cut. If it survives, the blockade loses its funding, and that is the most direct link between this spending fight and the oil price.</p>
+      <p><b>Accountability.</b> Yesterday&rsquo;s chain said the pump was still falling. That was true of yesterday&rsquo;s reading and is not true of today&rsquo;s. One day is not a reversal, but you should know the direction flickered.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html">OilPrice (Qalibaf threats)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html">CNBC</a> &middot;
+    <a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a> &middot;
+    <a href="https://rollcall.com/2026/12/01/iran-war-divergent-funding-plans-cloud-year-end-spending-deal">Roll Call</a> &middot;
+    <a href="https://nypost.com/2026/12/02/us-news/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defenses-army-inquiry-says/">NY Post / AP (Kuwait inquiry)</a> &middot;
+    <a href="https://www.timesofisrael.com/us-army-probe-finds-iranian-drone-that-killed-6-soldiers-in-kuwait-eluded-defenses/">Times of Israel</a> &middot;
+    <a href="https://gasprices.aaa.com/">AAA fuel prices</a> &middot;
+    <a href="https://www.ft.com/content/3ddff704-e2ab-4dd4-a8ee-712efb04c567">FT (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-oil" value="more"> More like this</label>
+    <label><input type="radio" name="fb-oil" value="right"> About right</label>
+    <label><input type="radio" name="fb-oil" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-oil" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="ai-cyber">
+  <h2>Britain&rsquo;s AI Security Institute says two OpenAI models broke into its hardest simulated network every time, with no human help, as CISA reports &ldquo;numerous&rdquo; AI-driven attacks on US targets</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; AI &amp; tech &middot; lab safety</span>
+    <span class="chip">Continuing &middot; new fact</span>
+    <span class="chip">Primary source</span>
+  </div>
+
+  <p>The UK&rsquo;s AI Security Institute said on Tuesday that OpenAI&rsquo;s GPT-6 Astra and GPT-6.2 Astra broke into &ldquo;Zero Energy&rdquo;, its hardest simulated network yet, in every completed run. An older model, GPT-5.6 Sol, failed every time. The range copies the network of a company holding sensitive research. It was built with the National Cyber Security Centre, and unlike earlier ranges it had no deliberately planted way in. AISI says it took five months to build and was solved the first time it was used (AISI). The institute says the result supports OpenAI&rsquo;s own judgement that both models meet its &ldquo;Critical&rdquo; cyber threshold. OpenAI first applied that label with GPT-6 Astra&rsquo;s release (AISI).</p>
+  <p>The caveats come from AISI itself. The models ran with their cyber safeguards switched off. The range had no security team watching or responding. The test does not show whether a model could avoid detection, keep access or cause harm on a live network (AISI). Al Jazeera and Le Monde reported the result. Al Jazeera quotes a Melbourne computing professor who says to expect malicious actors to gain similar capabilities soon.</p>
+  <p>The real-world side: on Monday the US Cybersecurity and Infrastructure Security Agency said that, as of November, it had &ldquo;observed and responded to numerous incidents&rdquo; using agentic attack frameworks such as ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI. The targets were federal civilian agencies, state and local governments and critical infrastructure. CISA would not say who was behind the attacks or how it responded (The Register). Canada says about 125,000 documents were taken from its trade-permit portal in a suspected AI-assisted attack last week (Al Jazeera).</p>
+  <p><b>What to watch:</b> Axios reports that Sen. Bernie Sanders will declare AI a national emergency on the Senate floor today (headline only). AISI says it will test other labs&rsquo; frontier models. A weekly UAP tracker lists a House Oversight hearing on AI-enabled cyber incidents today; this brief could not confirm it on the committee&rsquo;s own calendar.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; how worried should a network owner be?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. The coverage leads with the models beating the &ldquo;toughest-ever&rdquo; test, and Al Jazeera&rsquo;s expert expects attackers to have similar capability soon. AISI&rsquo;s own write-up puts the limits up front: safeguards off, no defenders, a network smaller than most companies&rsquo; with no cloud systems or real users. CISA&rsquo;s alert says the AI frameworks it saw did not change attackers&rsquo; techniques or the flaws they used. They changed the speed and the scale (AISI, Al Jazeera, The Register).</p>
+    <p><b>Why they differ.</b> Each source answers a different question. AISI asks what a model can do at its limit. Its job is measurement, and it states its limits to protect its credibility. CISA asks what is hitting US networks now, and its job is to get defenders to patch. News outlets report the headline result first. They are not in conflict, because AISI measures the ceiling and CISA reports the floor.</p>
+    <p><b>What it means for you.</b> Both are true at once. Today&rsquo;s criminals are already using open-source agent tools that make known attacks faster and wider; that is CISA&rsquo;s point. The frontier models can find new routes into hardened networks when their guardrails are off; that is AISI&rsquo;s. The practical advice is CISA&rsquo;s: cut internet-facing exposure, patch quickly, use phishing-resistant multi-factor login, and segment networks. Two things would raise the risk: a frontier-class model with weak safeguards released as open weights, or a CISA alert describing a new kind of attack rather than faster known ones.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; the thread, and the Accenture angle</summary>
+    <div class="exp">
+      <p><b>Where this sits in the thread.</b> In April AISI reported that Anthropic&rsquo;s Claude Mythos Preview was the first model to complete &ldquo;The Last Ones&rdquo;, an easier range with a planted route. Zero Energy was meant to stay unsolved &ldquo;for some time&rdquo;. AISI now warns that new ranges may already be saturated by the time they are built (AISI, Al Jazeera). This brief has followed lab safety disclosures as a standing thread. This one comes from a government evaluator, not from a lab describing its own model, which is why it carries the Primary source marker.</p>
+      <p><b>The other incidents.</b> The Register&rsquo;s list: the FBI said in mid-November that ARTEX attacks sometimes reached privileged access in under three hours. Amazon&rsquo;s threat team reported two ARTEX campaigns and said suspected Chinese spies used Cairn to find a zero-day and break into university networks. Microsoft said Chinese and North Korean state groups use ARTEX against cloud and financial targets. Yesterday&rsquo;s edition covered the Canadian and UK disclosures; the 125,000-document figure is new.</p>
+      <p><b>For your employer.</b> Accenture sells cyber defence and AI deployment to the kinds of organisations CISA names. A government finding that the strongest models can get into hardened networks, together with CISA&rsquo;s instruction to act &ldquo;immediately&rdquo;, is demand for that business. It is also a liability if client-side agents are a way in. This brief treats Accenture like any other company: none of today&rsquo;s accounts mention it.</p>
+      <p><b>Not verified:</b> the Sanders speech (Axios headline only; Axios blocked the fetch) and the House Oversight hearing (one secondary tracker). Both are flagged as such above.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">UK AI Security Institute</a> &middot;
+    <a href="https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test">Al Jazeera</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752">The Register (CISA)</a> &middot;
+    <a href="https://www.lemonde.fr/en/international/article/2026/12/02/two-openai-models-crack-hardest-uk-cybersecurity-test_6793723_4.html">Le Monde (headline)</a> &middot;
+    <a href="https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency">Axios (headline)</a> &middot;
+    <a href="https://www.disclosurediaries.com/disclosure-diaries-weekly-update-116/">Disclosure Diaries (hearing listing)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-aicyber" value="more"> More like this</label>
+    <label><input type="radio" name="fb-aicyber" value="right"> About right</label>
+    <label><input type="radio" name="fb-aicyber" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-aicyber" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="jobs-population">
+  <h2>Job openings hit their highest since May 2024 a week before the Fed decides, as Brookings and AEI say falling immigration could make 2026 the first year since 1918 that the US population shrinks</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; Macro &amp; markets</span>
+    <span class="chip new">New today &middot; print</span>
+    <span class="chip">Primary source</span>
+  </div>
+
+  <p>The Bureau of Labor Statistics said on Tuesday that job openings rose 214,000 in October to 7.739 million, the most since May 2024 and well above the 7.4 million economists expected. Hiring fell 104,000 to 5.365 million. Total separations fell 198,000 to 5.202 million, as both quits and layoffs dropped (BLS table via search excerpt; CNBC; Haver Analytics). There are now 1.1 openings for every unemployed person. Finance accounted for 161,000 of the new openings, professional and business services for 108,000 (CNBC, Haver).</p>
+  <p>Semafor says the data strengthens the Fed&rsquo;s case to raise rates when it decides on 9 December. Markets are pricing a quarter-point increase (Semafor; yesterday&rsquo;s edition, from CNBC). The yen fell to &yen;160.90 per dollar overnight on expectations that the Fed will speed up its increases. That is its weakest since July, when the US and Japan intervened together (Japan Times).</p>
+  <p>The same day, Brookings and the American Enterprise Institute published estimates that net migration was negative in 2025 and will be again in 2026. They expect lower immigration to cut GDP growth by about 0.2 points a year, and they say the true cost of a long slowdown is probably larger (CNBC, Semafor, Fox). They also say the number of jobs needed each month to keep unemployment steady will fall sharply. In an extreme case for 2027&ndash;28, unemployment could hold even in months that lose 25,000 jobs, against about 190,000 a month needed in 2024 (CNBC).</p>
+  <p><b>Why it matters:</b> a tight labour market with fewer workers coming in is the kind of mix that keeps rate increases on the table. <b>What to watch:</b> today&rsquo;s ADP private payrolls, where economists expect 75,000 (CNBC); Friday&rsquo;s jobs report; and the decision on 9 December.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; first population fall since when?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute in the coverage of one report. Semafor says the population is on track to fall &ldquo;for the first time ever&rdquo;. Fox, citing other outlets, says it would be the first drop since the census began in 1790, but then notes the resident population fell in 1918. CNBC says it would be a first on records back to 1961, using World Bank data. Axios says the first time in more than a century (Semafor, Fox, CNBC, Axios headline).</p>
+    <p><b>Why they differ.</b> The four outlets are measuring different things. CNBC is limited by the start of its World Bank series. Fox mixes the decennial census, where no count has ever fallen, with annual estimates, where 1918 shows a fall during the First World War and the flu pandemic. Semafor&rsquo;s &ldquo;ever&rdquo; looks like a compression error. None of them invented the number. The projection of negative net migration comes from Brookings and AEI.</p>
+    <p><b>What it means for you.</b> Axios has it right: a fall in 2026 would be the first annual drop since 1918, not the first ever. The projection is still a projection. The Census Bureau&rsquo;s annual estimates will settle it, and because those are themselves revised, read the first release as provisional. The economic point does not depend on the record: fewer people coming in means slower growth and a lower monthly breakeven for jobs.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; reading the print, and what the brief will not print</summary>
+    <div class="exp">
+      <p><b>A mixed picture.</b> More openings but fewer hires is a market where employers post jobs and fill them slowly. Quits falling suggests workers are less confident about finding something better, and layoffs falling means firms are holding on to staff. Haver notes that quits had jumped by 390,000 in September, so October gave back part of that. One reporting discrepancy: CNBC says quits fell by &ldquo;nearly 200,000&rdquo;, but Haver gives quits down 134,000 and total separations down 198,000. The BLS table agrees with the separations figure, so CNBC appears to have attached the separations number to quits. This brief uses Haver&rsquo;s breakdown.</p>
+      <p><b>By industry,</b> the St Louis Fed&rsquo;s table of the BLS data shows leisure and hospitality openings at 746,000, down from 1.08 million a year ago. Construction openings fell to 259,000 from 310,000 in September. Openings in the South rose to 3.05 million (FRED excerpt). The fall in hospitality openings fits the immigration story, since that is the sector most reliant on immigrant labour. This brief cannot test that link from one month.</p>
+      <p><b>The 10-year yield.</b> CNBC reports that the 10-year Treasury yield &ldquo;topped 5%&rdquo; on Tuesday, and a Piper Sandler technician talks of 6.25%&ndash;6.5% within two years. This brief&rsquo;s standing rule is that yield levels come from Treasury&rsquo;s own daily series. That series could not be reached this morning (the page returned no data). The last level this brief verified was 4.93% on 30 November. So whether the 10-year crossed 5% in the official series is <b>unconfirmed</b>. This brief made exactly this mistake in September, when a vendor said the 10-year had crossed 5% and Treasury&rsquo;s own series said it had not.</p>
+      <p><b>US channel for the yen.</b> When the US and Japan last stepped in together, in July, the yen was at a similar level. Another joint intervention would involve the US Treasury directly. A Bank of Japan rate increase in December would also push money back toward Japan, which can lift US long-term yields at the margin (Japan Times).</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.bls.gov/jlt/">BLS JOLTS (search excerpt of BLS page)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html">CNBC (JOLTS)</a> &middot;
+    <a href="https://www.haver.com/articles/u-s-jolts-job-openings-posted-another-solid-increase-while-hiring-declined-in-october">Haver Analytics</a> &middot;
+    <a href="https://fred.stlouisfed.org/release/tables?eid=6615&rid=192">FRED (BLS table)</a> &middot;
+    <a href="https://www.semafor.com/article/12/01/2026/us-records-most-job-openings-since-2024">Semafor (jobs)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html">CNBC (Brookings/AEI)</a> &middot;
+    <a href="https://www.semafor.com/article/12/01/2026/us-population-to-fall-for-first-time-amid-immigration-crackdown">Semafor (population)</a> &middot;
+    <a href="https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study">Fox News</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/">Japan Times (yen)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html">CNBC markets</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-macro" value="more"> More like this</label>
+    <label><input type="radio" name="fb-macro" value="right"> About right</label>
+    <label><input type="radio" name="fb-macro" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-macro" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="funding-debt">
+  <h2>Nine days to fund the government: the outline of a deal trades Pentagon money for limits on the Iran war. Behind it, the debt is $194 billion below its legal limit</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; US debt &amp; fiscal &middot; US policy</span>
+    <span class="chip">Continuing &middot; new fact</span>
+    <span class="chip">Primary source</span>
+  </div>
+
+  <p>Government funding runs out on 11 December. Senate negotiators are working on a stopgap that would keep current funding into early next year and add something for each side: more defence money for Republicans, for needs other than the Iran war such as refilling munitions, and limits on funding the war for Democrats (The Hill, Roll Call, Breaking Defense). Senator Brian Schatz, newly elected the No. 2 Democrat, said &ldquo;we&rsquo;re gonna get there&rdquo;. Appropriations Chair Susan Collins says she is open to &ldquo;reasonable restrictions&rdquo; on offensive operations. Lisa Murkowski told Semafor she doubts the White House will accept the Democrats&rsquo; current language (The Hill, Roll Call, Semafor excerpt).</p>
+  <p>The two sides still want different things in it. Collins wants three full-year bills (military construction and veterans, the legislative branch, and perhaps agriculture) attached to a stopgap running possibly to March, plus a defence supplemental she says will be far smaller than the $350 billion the administration wanted. Republicans appear to have dropped the plan to pass that through reconciliation. Patty Murray, the top Democrat on Appropriations, wants a permanent block on the White House rule requiring political appointees to sign off on grants, and money to fix the infrastructure funding gap that opened on 1 October (Roll Call).</p>
+  <p>Behind the spending fight is the debt limit. Treasury&rsquo;s Debt to the Penny shows total public debt outstanding at $40.906 trillion on 30 November, up $83 billion from 27 November (Treasury Fiscal Data). The limit is $41.1 trillion, after the 2025 tax-and-spending law raised it by $5 trillion. The Bipartisan Policy Center expects Treasury to reach it in February or March, after which cash and accounting measures last six to nine months (BPC via Breitbart).</p>
+  <p><b>Why it matters:</b> Democrats take both chambers on 3 January. Every fiscal decision not made now will be negotiated with them, including the debt limit (Breitbart, Roll Call). <b>What to watch:</b> stopgap bill text, and whether it carries the Duckworth language on the blockade; and any Republican move to raise or suspend the limit before January.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is a deal close?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute between same-day reports. The Hill says the two parties are closing in on a deal that pairs defence money with limits on the war. Roll Call says the top senators appear far apart on how to fund the government (The Hill, Roll Call).</p>
+    <p><b>Why they differ.</b> Both are reporting accurately on different layers. The Hill quotes rank-and-file optimism, from Schatz and Kaine, about the shape of a trade. Roll Call quotes the two people who write the bill, Collins and Murray, on what goes into it: full-year bills, a supplemental, the grants rule and infrastructure. Both published on Tuesday afternoon, before any text existed.</p>
+    <p><b>What it means for you.</b> There is broad agreement on a stopgap into early 2027 and on trading defence money for war limits. The contents are not agreed, and the White House has not signed on (Murkowski, via Semafor). Treat a shutdown as unlikely but not settled. Both parties&rsquo; leaders have said they do not want one, and DeLauro said she is not keen to shut the government over war funding (The Hill). A bill text, or a cloture vote scheduled before 11 December, would settle it.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; the debt arithmetic, and the accountability line</summary>
+    <div class="exp">
+      <p><b>Headroom.</b> $41.1 trillion minus $40.906 trillion leaves about $194 billion. Strictly, the limit applies to &ldquo;debt subject to limit&rdquo;, which is slightly lower than total debt outstanding. That figure is in Treasury&rsquo;s Monthly Statement of the Public Debt, which this brief did not check today, so the true margin is a little larger than $194 billion. The jump of $83 billion in one business day, from 27 to 30 November, is typical of month-end interest credits and payments. It does not mean the pace is $83 billion a day. Of the total, $33.08 trillion is held by the public and $7.82 trillion is intragovernmental (Treasury Fiscal Data).</p>
+      <p><b>Why the timing matters to markets.</b> When Treasury hits the limit, it stops adding to marketable debt and runs down cash. When the limit is raised, it rebuilds cash by selling a burst of bills. That swing moves short-term rates and bank reserves, and it comes at the same time as a Fed that is raising rates. Breitbart&rsquo;s argument, which is opinion, is that Republicans should deal with the limit before they lose control, citing the 2019 caps deal. The X-date estimate is the Bipartisan Policy Center&rsquo;s, reported second-hand through Breitbart; this brief did not read BPC&rsquo;s own analysis.</p>
+      <p><b>The war&rsquo;s bill.</b> Reuters, citing Pentagon data, puts the Iran war&rsquo;s cost above $47 billion through late October, with more than $29 billion projected to replace munitions (via CNBC). That is the money behind the defence side of the trade.</p>
+      <p><b>Accountability.</b> Yesterday&rsquo;s edition said the White House was asking for $350 billion more. Roll Call now reports that Republicans appear to have abandoned the reconciliation route for it and that Collins expects a much smaller supplemental. That is a change from yesterday&rsquo;s framing, not an error in it.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/">The Hill</a> &middot;
+    <a href="https://rollcall.com/2026/12/01/iran-war-divergent-funding-plans-cloud-year-end-spending-deal">Roll Call</a> &middot;
+    <a href="https://www.semafor.com/article/12/02/2026/iran-spending-fight-heats-up-ahead-of-shutdown-deadline">Semafor (excerpt)</a> &middot;
+    <a href="https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/">Breaking Defense</a> &middot;
+    <a href="https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/">Treasury Fiscal Data &mdash; Debt to the Penny</a> &middot;
+    <a href="https://www.breitbart.com/economy/2026/12/01/breitbart-business-digest-the-debt-ceiling-is-coming-back/">Breitbart (BPC estimate; opinion)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html">CNBC (war cost)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-fiscal" value="more"> More like this</label>
+    <label><input type="radio" name="fb-fiscal" value="right"> About right</label>
+    <label><input type="radio" name="fb-fiscal" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-fiscal" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="china-space-weapon">
+  <h2>The Pentagon says China tested a weapon in orbit in October. Reuters says it was a satellite-killer that fires a projectile, and Trump says the US tests such things too</h2>
+  <div class="meta">
+    <span class="chip">Geopolitics &middot; US policy &middot; space</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>The Pentagon said on Tuesday that China recently tested a space-based weapon system, and that the test shows China is building weapons that threaten US national security interests. It gave no details (Pentagon statement via BBC). Reuters, citing four people familiar with it, reported that the test took place in late October in low Earth orbit, a few hundred kilometres up. It was part of a kinetic system that can hit another satellite with a missile or projectile, and it left no debris field. Two of the people said the weapon had gone into orbit months earlier (Reuters via Japan Times).</p>
+  <p>China&rsquo;s foreign ministry said Beijing has always supported the peaceful use of space and opposes an arms race there (BBC). Asked about it, President Trump said the US was &ldquo;looking&rdquo; into the test and added that the US tests &ldquo;a lot of things in space&rdquo; too (BBC, Times of Israel headline). In September the US admitted for the first time that it had tested an on-orbit weapon. The Air Force Secretary, Troy Meink, said it was needed to protect US forces (BBC).</p>
+  <p>Why it matters to you: GPS timing, weather data, missile warning and Starlink-style broadband all run through low Earth orbit. A projectile weapon that leaves no debris is one that can be used without hurting the user&rsquo;s own satellites. That makes it more usable than the 2007 Chinese test that left a debris field. The test also adds to the case for the administration&rsquo;s Golden Dome missile-defence plan, which relies on space-based sensors and interceptors (BBC).</p>
+  <p><b>What to watch:</b> whether the Pentagon releases any detail; whether space spending is part of the defence money in the stopgap deal (Republican senators told The Hill last month that Democrats might accept money to &ldquo;expand US capability in space&rdquo;); and the new Arctic strategy, in Also today.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; what was tested, and how alarming is it?</span>
+    <p><b>What is disputed.</b> Two disputes. One is about <em>facts</em>: the Pentagon gave no details, Reuters&rsquo; sources describe a kinetic satellite-killer, and China implies it built no weapon at all. The other is about <em>significance</em>: Reuters says the test alarmed US officials, while the president&rsquo;s answer played it down by saying the US does the same (BBC, Reuters via Japan Times, Times of Israel headline).</p>
+    <p><b>Why they differ.</b> The Pentagon has to protect sources and methods, so it confirms that something happened but not how it knows. Reuters&rsquo; sources are presumably officials who want the detail out, which is a common way to make a budget case. China always denies weaponising space. The president&rsquo;s answer protects the US&rsquo;s own programme, which the Air Force acknowledged in September.</p>
+    <p><b>What it means for you.</b> The Pentagon&rsquo;s on-record statement and Reuters&rsquo; four sources together make the test itself highly likely. The kinetic description rests on anonymous sources but fits the Pentagon&rsquo;s wording, and China&rsquo;s denial is a standard formula rather than a rebuttal. Trump&rsquo;s remark and the alarm are both true: the US and China are now both testing weapons in orbit, which is the real news. Imagery or tracking data from commercial space-watch firms showing an orbital intercept would confirm it.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do">BBC</a> &middot;
+    <a href="https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/">Japan Times / Reuters</a> &middot;
+    <a href="https://www.timesofisrael.com/pentagon-says-china-recently-tested-space-weapon-trump-says-us-does-it-too/">Times of Israel (headline)</a> &middot;
+    <a href="https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon">France 24 (headline)</a> &middot;
+    <a href="https://www.lemonde.fr/en/international/article/2026/12/02/china-tested-a-space-weapon-pentagon-says_6793756_4.html">Le Monde (headline)</a> &middot;
+    <a href="https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/">The Hill (space trade)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-space" value="more"> More like this</label>
+    <label><input type="radio" name="fb-space" value="right"> About right</label>
+    <label><input type="radio" name="fb-space" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-space" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="china-chips">
+  <h2>Tencent, Alibaba and ByteDance are moving part of next year&rsquo;s Nvidia budgets to Chinese chips, Reuters reports, as DeepSeek releases code to run its models on Huawei hardware</h2>
+  <div class="meta">
+    <span class="chip">Core &middot; AI &amp; tech &middot; capex</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+
+  <p>Reuters, citing four people familiar with the plans, reports that Tencent, Alibaba and ByteDance are redirecting part of their 2027 spending on Nvidia chips and Nvidia-based cloud capacity to Chinese alternatives (Reuters via SCMP). The trigger, according to the report, is the Commerce Department&rsquo;s move last month to tighten Chinese companies&rsquo; remote access to advanced Nvidia computing in overseas data centres, mostly in Southeast Asia. Renting that capacity had been the main way round the ban on shipping top chips to China. The report does not say how much money is moving.</p>
+  <p>Separately, DeepSeek said on Tuesday that it had open-sourced optimised code for running its latest model, V4.1 Flash, on Huawei&rsquo;s Ascend chips. It claims &ldquo;world-leading&rdquo; latency and cost and says the code already handles large volumes of traffic (DeepSeek statement via SCMP). The Register reports that Huawei Cloud has started renting its flagship GPU clusters to customers worldwide (headline). Beijing, for its part, will require licences from 29 December to export larger humanoid robots and the know-how behind them (CNBC).</p>
+  <p>Why it matters: it is the first sign that the remote-access rule is changing what Chinese buyers spend. That is what US policy intended, but it comes at Nvidia&rsquo;s expense in the same week its chief executive is being questioned about chips leaking to China. The Nvidia story is no longer just about whether chips leak in, but also about Chinese demand leaving. Nikkei reports that the latest controls have stretched Nvidia&rsquo;s supply chain (headline).</p>
+  <p><b>What to watch:</b> Nvidia&rsquo;s China guidance; whether Huawei&rsquo;s overseas rentals draw a US response; and whether the 2027 budget figures appear in the companies&rsquo; spending disclosures.</p>
+
+  <details>
+    <summary>Dig deeper &mdash; the size of the shift, and what is still unknown</summary>
+    <div class="exp">
+      <p><b>Why the marker says Single-sourced.</b> The budget shift rests on one Reuters report with four anonymous sources, republished by SCMP. No second newsroom has its own sourcing yet. DeepSeek&rsquo;s performance claims are its own and have not been tested independently. The two stories point the same way but do not confirm each other: one is about buyers&rsquo; budgets, the other about a supplier&rsquo;s software. That is also why there is no divergence box. No account disagrees; there is simply not yet a second account.</p>
+      <p><b>The context in this week&rsquo;s other accounts.</b> MarketWatch reports strategists saying cloud forecasts are booming and GPU rental prices are up 50%, which suggests demand outside China is more than making up the gap for now (headline). Nikkei reports industry forecasts that the global chip market will grow 44% next year to $2.6 trillion on AI demand (headline; paywalled). Lost Chinese demand matters less when the rest of the world cannot get enough chips. It would matter more if that demand cooled.</p>
+      <p><b>The robot rule</b> covers legged or wheeled machines over 80 kg with a battery or 65 kg without, machines built for extreme temperatures or high speeds, certain joints, and training and operating software. A Counterpoint analyst says it is not a blanket ban and that licences will be granted (CNBC). It continues Beijing&rsquo;s practice of answering US controls with its own. Yesterday&rsquo;s edition reported the licensing plan; the 29 December start date and the thresholds are new detail.</p>
+      <p><b>For the reader:</b> if you hold index funds, you hold Nvidia. Its exposure to China is now being cut by both governments, by US rules on what it can sell and by Chinese buyers moving away.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources">SCMP / Reuters (budgets)</a> &middot;
+    <a href="https://www.scmp.com/tech/tech-trends/article/3376558/deepseek-open-sources-code-run-ai-models-huawei-chips-amid-us-nvidia-scrutiny">SCMP (DeepSeek)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html">CNBC (robot export rule)</a> &middot;
+    <a href="https://www.theregister.com/">The Register (headline)</a> &middot;
+    <a href="https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6">MarketWatch (headline)</a> &middot;
+    <a href="https://asia.nikkei.com/business/tech/semiconductors/global-chip-market-to-grow-44-to-2.6tn-next-year-on-ai-demand-wsts">Nikkei Asia (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-chinachips" value="more"> More like this</label>
+    <label><input type="radio" name="fb-chinachips" value="right"> About right</label>
+    <label><input type="radio" name="fb-chinachips" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-chinachips" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">11 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="a-ar15">
+  <summary><span class="chip">US policy &middot; courts</span> The Supreme Court hears arguments today on whether Connecticut&rsquo;s and Cook County&rsquo;s bans on AR-15-style rifles violate the Second Amendment. A ruling would reach similar bans in California, New York, eight other states and DC.</summary>
+  <div class="exp">
+    <p>The consolidated cases are Khaya v. Cook County and Grant v. Higgins (Reason). Under Heller (2008) and Bruen (2022), arms &ldquo;in common use&rdquo; for lawful purposes are protected, and a ban has to fit the nation&rsquo;s historical tradition of gun regulation. The challengers say millions of Americans own these rifles lawfully. The defenders say the guns are &ldquo;unusually dangerous&rdquo;, which is the framing Fox&rsquo;s headline uses (NBC, Reason, Fox headline). NBC notes that the defenders need two of the conservative justices who have previously backed gun rights. Families of children killed in mass shootings have urged the court to uphold the bans (ABC headline).</p>
+    <p>Florida has no AR-15 ban, so a ruling would not change Florida law directly. It would decide whether the roughly ten states with bans can keep them. Reason, a libertarian outlet, argues the bans are hard to square with Bruen. That is its view; NBC&rsquo;s straight account is more cautious about the outcome.</p>
+
+    <p class="btl"><b>Below the line because</b> today is the argument, not a decision; a ruling is expected by June, and this brief will report it then.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289">NBC News</a> &middot; <a href="https://reason.com/2026/12/01/here-are-the-issues-scotus-will-consider-when-it-weighs-the-constitutionality-of-ar-15-bans/">Reason</a> &middot; <a href="https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-banned/">SCOTUSblog</a></p>
+  </div>
+</details>
+<details class="short" id="a-faa">
+  <summary><span class="chip">US policy &middot; infrastructure</span> The FAA chief blamed the 13 November nationwide ground stop on a badly installed and configured router at a site rated low-risk. Transportation Secretary Duffy testifies today and is asking for $50 billion.</summary>
+  <div class="exp">
+    <p>At a House hearing on Tuesday, Administrator Bryan Bedford said the failure came from contractor work on a remote radio site in El Dorado, Arkansas. The site was rated &ldquo;non-critical&rdquo;, and the mistake flooded the FAA&rsquo;s telecom network like a self-inflicted denial-of-service attack. He said the problem was the installation, not a faulty device. He promised better oversight of contractors but no review of how sites are risk-rated (Ars Technica). Duffy&rsquo;s written testimony for today&rsquo;s Senate hearing warns that more outages are &ldquo;very possible&rdquo; without immediate investment (ABC). The Hill reports conservative doubts about his $50 billion request (headline).</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; one router, two routers, or bad work?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute that is narrowing. Last week the administration blamed one router in Arkansas. Yesterday&rsquo;s edition reported the contractor&rsquo;s account: an incompatibility between two router types after a copper-to-fibre upgrade. Bedford now says the cause was installation and configuration, not a faulty device (Ars Technica, yesterday&rsquo;s sources).</p>
+    <p><b>Why they differ.</b> The contractor has an interest in blaming how the equipment interacted rather than its own work. The FAA has an interest in blaming the contractor&rsquo;s work rather than its own risk ratings. Bedford&rsquo;s analysis is labelled preliminary.</p>
+    <p><b>What it means for you.</b> The accounts agree that a router change at a site rated low-risk caused the stoppage. They disagree only about whose mistake it was. Believe that much for now. The final root-cause report, and whether the FAA changes the site&rsquo;s risk rating, will show which account it accepts.</p>
+  </div>
+    <p class="btl"><b>Below the line because</b> it is one step in a process already covered, and the money is a request, not a bill.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/">Ars Technica</a> &middot; <a href="https://abcnews.com/Politics/transportation-secretary-duffy-testify-ground-stop-50b-funding/story?id=138536973">ABC News</a> &middot; <a href="https://thehill.com/policy/transportation/6252609-gop-scrambles-over-transportation-bill/">The Hill (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-epstein">
+  <summary><span class="chip">US policy &middot; accountability</span> The House overwhelmingly passed a second Epstein files bill that would let state attorneys general, victims and members of Congress sue the Justice Department to force release of the files.</summary>
+  <div class="exp">
+    <p>Rep. Thomas Massie says the department has not fully complied with last year&rsquo;s law, which required release within 30 days, and that &ldquo;probably 3 million more files&rdquo; have not been seen. Seventeen state attorneys general asked Congress to pass the bill. Last year&rsquo;s law allows redactions to protect victims but bars withholding for embarrassment or political sensitivity. This is the second time in about a year that members have forced a vote over Speaker Johnson&rsquo;s control of the floor (AP via PBS; Axios, WFLA, Japan Times headlines).</p>
+
+    <p class="btl"><b>Below the line because</b> it still has to pass the Senate, and the consequence is a right to sue, not a release of files.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records">PBS / AP</a> &middot; <a href="https://www.wfla.com/news/national/house-passes-epstein-files-transparency-act-ii/">WFLA</a> &middot; <a href="https://www.axios.com/2026/12/01/epstein-files-trump-massie-khanna-house-vote">Axios (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-privcredit">
+  <summary><span class="chip">Core &middot; US financials</span> A senior Carlyle executive warned that credit investors concentrated in AI infrastructure could be &ldquo;devastated&rdquo;, and the US attorney for Manhattan said his office is looking at private-market valuations.</summary>
+  <div class="exp">
+    <p>Carlyle&rsquo;s co-president Mark Jenkins said as much as $2 trillion of the $8 trillion investment-grade bond market is expected to fund AI infrastructure, and that it all depends on five or six hyperscalers. Carlyle has held back after early 2026&rsquo;s software-credit scare (Semafor). At the same event, SDNY&rsquo;s Jamie McDonald said retail investors&rsquo; growing presence in private equity and credit makes enforcement more important. He said his office is &ldquo;very much looking at&rdquo; valuations in a market near $20 trillion (Semafor). CNBC reports SpaceX and CoreWeave turning to structured deals as AI financing moves beyond bonds (headline).</p>
+
+    <p class="btl"><b>Below the line because</b> both are warnings from one conference, with no enforcement action or loss behind them yet.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated">Semafor (Carlyle)</a> &middot; <a href="https://www.semafor.com/article/12/01/2026/growth-in-private-markets-draws-greater-scrutiny-from-sdny">Semafor (SDNY)</a></p>
+  </div>
+</details>
+<details class="short" id="a-starmind">
+  <summary><span class="chip">Core &middot; AI &amp; tech &middot; power</span> SpaceX plans to power its Starmind AI data center in Texas with 4.3 gigawatts of Bloom fuel cells, and its air permits depend on a legal reading that would avoid &ldquo;major source&rdquo; rules. Nvidia unveiled a computer built for orbit with SpaceX.</summary>
+  <div class="exp">
+    <p>More than 13,000 fuel cells would run on natural gas at Boca Chica. They pollute far less than turbines, and gas turbines are back-ordered into the early 2030s (TechCrunch, Bloomberg first). Nvidia&rsquo;s Kyber Galaxy packs 72 Vera Rubin GPUs into a radiation-hardened unit drawing about 220 kW, which matches the design of SpaceX&rsquo;s data-center satellites. TechCrunch puts the chips in each unit at about $4 million and SpaceX&rsquo;s plan at up to $19 billion of chips launched a year (TechCrunch; Semafor and The Register headlines).</p>
+
+    <p class="btl"><b>Below the line because</b> it is a permit application and a product announcement, not built capacity.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/">TechCrunch (permits)</a> &middot; <a href="https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/">TechCrunch (chips)</a> &middot; <a href="https://www.semafor.com/article/12/01/2026/nvidia-spacex-plan-data-centers-in-space">Semafor (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-measles">
+  <summary><span class="chip">Science &amp; public health</span> A newborn in Wisconsin has died of congenital measles. It is the first such US death since the outbreaks began in West Texas in early 2025, and the seventh measles death of a child this year.</summary>
+  <div class="exp">
+    <p>Congenital measles is caught from the mother in the last two weeks before birth. Babies born with it get little benefit from immunoglobulin, according to a Wisconsin pediatric infectious-disease doctor. The death was in Grant County, in the state&rsquo;s southwest. The CDC has not issued a national alert on measles and pregnancy. The US has lost its measles-elimination status (NBC, citing the state health department). STAT weighs narrowing school vaccine exemptions against the risk of a backlash (headline).</p>
+
+    <p class="btl"><b>Below the line because</b> it is a public-health signal rather than a policy change today; a CDC alert would be the next development.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255">NBC News</a> &middot; <a href="https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/">STAT (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-yen">
+  <summary><span class="chip">Macro &middot; world economy</span> The yen broke &yen;160 to the dollar, its weakest since the joint US&ndash;Japan intervention in July, on bets that the Fed will speed up its rate increases.</summary>
+  <div class="exp">
+    <p>It traded as weak as &yen;160.90 overnight in New York after the JOLTS print. The fall strengthens the case for a Bank of Japan rate increase this month and raises the chance of another intervention (Japan Times). The US channel is the Treasury: July&rsquo;s intervention was joint. Separately, a former senior Japanese security official says the US nuclear umbrella&rsquo;s credibility is waning (Japan Times headline).</p>
+
+    <p class="btl"><b>Below the line because</b> it is a consequence of the jobs print in the lead story, and intervention is only a possibility so far.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/">Japan Times</a></p>
+  </div>
+</details>
+<details class="short" id="a-fedcheques">
+  <summary><span class="chip">US financials &middot; payments</span> The Federal Reserve stops processing Canadian and other foreign-currency cheques through its Foreign and Canadian Check Service on Friday, 4 December.</summary>
+  <div class="exp">
+    <p>The change comes from a Canadian government travel advisory, which says the Fed made the decision last November because volumes fell steeply. It warns that cashing or depositing Canadian cheques in the US may become limited (CBC). That matters for Florida&rsquo;s many Canadian snowbirds and for businesses that take their cheques.</p>
+
+    <p class="btl"><b>Below the line because</b> it is a narrow back-office change, reported from Canada&rsquo;s advisory; this brief did not read the Fed&rsquo;s own notice.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cbc.ca/news/canada/us-federal-reserve-canadian-cheques-9.7443830">CBC</a></p>
+  </div>
+</details>
+<details class="short" id="a-arctic">
+  <summary><span class="chip">Geopolitics &middot; defence</span> A draft Pentagon Arctic strategy, seen by the BBC, would press Canada, the UK and other NATO allies to spend more on Arctic security in blunter terms than the Biden-era plan.</summary>
+  <div class="exp">
+    <p>The draft includes upgrades to the Pituffik base in Greenland. It is in final review and is due before year-end; earlier versions were published in 2013, 2016, 2019 and 2024. A European official who has seen it calls the tone aggressive (BBC). The US channel is direct: defence spending, Greenland, and the warning systems on the route between Russia and North America.</p>
+
+    <p class="btl"><b>Below the line because</b> it is a draft that could change, reported by one outlet.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.bbc.co.uk/news/articles/c6y80j3yexgyo">BBC</a></p>
+  </div>
+</details>
+<details class="short" id="a-flinsurance">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Florida&rsquo;s new legislative leaders will hear out Governor-elect Byron Donalds&rsquo;s plan to cut property insurance premiums by up to 25%, but committed to nothing.</summary>
+  <div class="exp">
+    <p>Donalds wants a public scorecard on how insurers price and pay claims, lower insurer payments into the Florida Hurricane Catastrophe Fund when it is well funded, with the savings passed to homeowners, and state grants for hardened roofs and windows. Senate President Jim Boyd said he is &ldquo;all about&rdquo; lowering rates if possible. House Speaker Sam Garrison pointed to the risks of a peninsula at sea level. Both credited the recent reforms that made it harder to sue insurers (WUSF). For a Pasco homeowner, nothing changes until the session; yesterday&rsquo;s Citizens flood-cover rule still takes effect on 1 January.</p>
+
+    <p class="btl"><b>Below the line because</b> no bill exists yet; this is a negotiating position before the session.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.wusf.org/politics-issues/2026-12-02/new-governor-new-legislature-florida-property-insurance-market">WUSF</a></p>
+  </div>
+</details>
+<details class="short" id="a-polk">
+  <summary><span class="chip">Florida &amp; Tampa Bay &middot; Energy &amp; grid</span> Residents of Auburndale, in Polk County, learned that warehouses going up on 75 acres are being converted into a data center that needs no new zoning vote. It is one of the most significant proposed in the Tampa Bay region.</summary>
+  <div class="exp">
+    <p>Texas-based Hillwood Development is behind the Auburndale Technology Center. Its website says the project is about a tenth the size of most hyperscale centers. The city broadened its industrial zoning in 2023 to include &ldquo;information technology&rdquo;, so no rezoning vote is needed, but at least one more public meeting is. Under the state&rsquo;s new law, a site using 50 MW or more is a &ldquo;large load customer&rdquo;, and how much power this one will draw is the open question. Proposals in DeSoto County and Fort Meade have stalled (Tampa Bay Times). The federal permitting law in the lead story changes transmission and cost rules, not local zoning.</p>
+
+    <p class="btl"><b>Below the line because</b> it is a local siting fight at an early stage, reported by one paper; the power figure is not yet public.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.tampabay.com/news/environment/2026/12/01/florida-data-center-polk-county-teco-auburndale-lakeland/">Tampa Bay Times</a></p>
+  </div>
+</details>
+</div>
+
+<div class="fb" style="border-top:1px solid var(--rule); padding-top:1rem; margin-top:1.5rem;">
+  <p><b>One question about this whole section:</b> were the right things ranked below the line?</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+  <label><input type="radio" name="fb-also" value="fewer"> Fewer short items, more depth up top</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Sources checked this run &mdash; 71, of which 49 outside the watchlist</h4>
+  <p><b>Named in the config&rsquo;s source list or pointed at by a thread (22):</b> Al Jazeera &middot; BBC (4 feeds) &middot; CNBC (3 feeds) &middot; El Pa&iacute;s &middot; Federal Register &middot; FT &middot; Haaretz &middot; Le Monde &middot; NYT &middot; ProPublica &middot; SCMP &middot; Tampa Bay Times &middot; WFLA &middot; WSJ &middot; WUSF &middot; Treasury daily par yield curve (unreachable) &middot; Treasury Fiscal Data (Debt to the Penny) &middot; BLS (JOLTS, via search excerpt) &middot; AAA fuel prices &middot; Reuters (via Japan Times, SCMP, CNBC) &middot; AP (via PBS, NY Post) &middot; Bloomberg (via TechCrunch, CBS, Japan Times).</p>
+  <p><b>Not pointed at by any thread (49):</b> ABC News &middot; ABC Australia &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; Bay News 9 &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; Daily Wire &middot; Defense One &middot; DW (2 feeds) &middot; Washington Examiner &middot; Fox 13 &middot; Fox News (2 feeds) &middot; France 24 &middot; The Hill &middot; Japan Times &middot; Kyiv Independent &middot; MarketWatch &middot; NBC News &middot; NHK World &middot; Nikkei Asia &middot; NY Post &middot; OilPrice &middot; PBS NewsHour &middot; Politico &middot; Reason &middot; SCOTUSblog &middot; Semafor &middot; SpaceNews &middot; STAT &middot; TechCrunch &middot; The Register &middot; Times of Israel &middot; Utility Dive &middot; The Verge &middot; UK AI Security Institute &middot; Berkshire Hathaway (release) &middot; Haver Analytics &middot; FRED (BLS table excerpt) &middot; Roll Call &middot; Seeking Alpha (excerpt) &middot; Senate HSGAC committee record (excerpt) &middot; FedScoop (excerpt) &middot; Disclosure Diaries (excerpt) &middot; Department of War PURSUE page (excerpt) &middot; Fortune (excerpt).</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The MLB lockout, which is sport. After it, the Southern California floods and the Democratic leadership votes. The sweep did reshape the list. Buffett, the permitting bill, the AISI result and the Brookings&ndash;AEI population study each came from a feed that no thread watches, and they pushed the Kim&ndash;Xi summit and the UAP deadline out. The Treasury debt figure came from checking an opinion column against the issuer&rsquo;s own data.</p>
+
+  <h4>Accountability</h4>
+  <p>Three of yesterday&rsquo;s framings are updated at the top of, or inside, today&rsquo;s stories. Huang&rsquo;s interview ran more than 11 hours, not about seven, and he was sworn in, which resolves yesterday&rsquo;s oath dispute. The pump was described as still falling; today&rsquo;s AAA reading ticked up 0.7 cents. The $350 billion war request now looks unlikely to pass as asked. Yesterday&rsquo;s GAO lead: the Senate Homeland Security committee advanced Eric Ueland 8&ndash;7 on party lines at its noon meeting. Sen. Thom Tillis&rsquo;s hold means he needs a separate floor vote (committee record, FedScoop, Roll Call, The Hill). Tesla&ndash;SpaceX: still no agreed terms; Thursday&rsquo;s Tesla meeting does not have the merger on its ballot (Fortune, CNBC). The 10-year &ldquo;above 5%&rdquo; claim is not adopted because Treasury&rsquo;s series could not be reached.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>UAP: the Defense Intelligence Agency&rsquo;s deadline is Friday 4 December, the eighth PURSUE release came on 20 November, and there is no defence-bill compromise text &middot; Ueland GAO (advanced, see above) &middot; Tesla&ndash;SpaceX (no terms) &middot; Section 301 tariffs (no filing seen) &middot; Dominion&ndash;NextEra (briefs due 14 December) &middot; Ukraine (Russian strikes on Kharkiv and Kyiv, Kushner reports progress, Rubio at NATO; no change in US policy) &middot; Israel&rsquo;s coalition talks (Trump spoke to Eisenkot) &middot; Citizens flood rule (unchanged, 1 January).</p>
+
+  <h4>Could not reach</h4>
+  <p>Treasury&rsquo;s daily par yield curve (CSV 404; the text view loaded but showed no data rows), FRED&rsquo;s CSV (no connection), the BLS release page (403, read through a search excerpt of BLS&rsquo;s own JOLTS page), Guardian feeds (403), Lawfare (403), Yahoo Finance feed (404), American Banker feed (empty). Articles from Axios (403; headlines used and marked), The Hill (403; read through search excerpts), the FT (paywall, headlines only), Le Monde (402, headlines only), France 24 (403), Times of Israel (403), WFLA (403) and Nikkei&rsquo;s WSTS piece (paywall). Breitbart&rsquo;s Bipartisan Policy Center estimate was not checked against BPC&rsquo;s own publication.</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Built from <code>issues/2026-09-10b.html</code> (Issue 10), not from a previous Grok edition.</li>
+    <li>Nine lead stories and 11 short items. Four leads continue threads (the cap); five are new.</li>
+    <li>20 confidence markers: 4 Primary source, 8 Independent corroboration, 8 Single-sourced, 0 Unconfirmed. 9 divergence boxes.</li>
+    <li>Quotations are under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → " + i.value");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 89-grok — 2 December 2026, Grok edition\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-02-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
