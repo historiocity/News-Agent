@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Thursday, 3 December 2026 (Grok edition, Issue 90-grok)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 90-grok &middot; Thursday, 3 December 2026 &middot; Grok edition</div>
+  <h1>The NSA says AI-found weaknesses threaten encryption and bitcoin falls 12%, Huang testifies in public, and the 10-year holds above 5%</h1>
+  <p class="sub">Eight stories at length, 11 in brief. Huang is before Senate Banking at 10 a.m. ET; Trump signs the permitting law this afternoon. The Fed decides on 9 December, and funding runs out on 11 December. A correction on the 10-year yield sits at the top of its lead.</p>
+  <p class="prov"><b>72 sources checked, 50 of them outside the watchlist.</b> Four of the eight lead stories continue earlier threads: Huang, the 10-year yield (a correction), the Hormuz–oil–pump chain and the AR-15 case. That is the cap of four. The other four are new today: the NSA encryption warning, the ICE training report, the ultraprocessed-food definition and Amendment 3’s first city budgets. The permitting signing was demoted to Also today to stay within the cap. <b>Independent accounts compared per lead:</b> Encryption 6 (CNBC, Defense One, The Register, The Verge with the full joint statement, NBC, CBC), plus Anthropic’s statement as quoted. Huang 6 (NBC, BBC twice, ABC, CBS, CNBC), plus Semafor and Fox headlines. 10-year: 2 market series (Cboe via Yahoo, CNBC); Treasury’s own series unreachable. Hormuz 5 (CNBC with Tasnim, IRNA and the NYT; CBS; OilPrice with Kpler and Vortexa; Al Jazeera; AAA’s series). AR-15 4 read (SCOTUSblog, Reason, PBS, Breitbart), plus CBS and BBC headlines. ICE 1 read (CBS), with two other outlets’ pages failing; that is why it is marked Single-sourced. Ultraprocessed food 3 (CNBC, AP via PBS and CBS counted once, DW). Amendment 3: 2 read (Fox 13, WUSF), plus WFLA and Tampa Bay Times headlines.<br><br>
+  <b>Biggest story not on my list:</b> the New Jersey shooting that killed a police officer and two children. It is a crime story with no policy change yet. Also left out: the Fort Hood gunman’s firing-squad execution set for Saturday, and Norway’s parliament ousting the Nobel committee chair, which has no US channel. <b>What the negative check changed:</b> the Federal Register sweep turned up today’s formal Section 301 notices, which no outlet in my feeds had covered. A second market-data series settled the 10-year question that had stayed open since Monday. The ICE, ultraprocessed-food and Amendment 3 stories came from feeds no thread watches, and they pushed the China space-weapon story and the Epstein bill down to short items.<br><br>
+  <b>Independence.</b> I selected, ordered and wrote these stories before opening Claude’s edition for today. I used our own 2 December copy of the watchlist. In today’s live <code>config.md</code> I listed only the section headings. That showed a heading for Claude’s 3 December operational notes, which I did not read. One incidental exposure: listing the repo’s <code>issues/</code> folder showed that <code>2026-12-03.html</code> exists. It said nothing about its stories.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#pq-crypto">NSA warns AI math threatens encryption; tech giants back urgent switch; bitcoin −12%</a></li>
+    <li><a href="#huang">Huang’s public Senate testimony: a firmer denial, a softer one, and a contradicting lawyer</a></li>
+    <li><a href="#tenyear">10-year Treasury closes above 5% two days running (correction)</a></li>
+    <li><a href="#hormuz">Hormuz: Iran’s infrastructure threat, worst fighting since summer, disputed flows, falling Brent</a></li>
+    <li><a href="#ar15">AR-15 argument: Barrett skeptical of both sides; bans may fall, regulation may survive</a></li>
+    <li><a href="#ice-training">DHS watchdog: ICE cut officer training ~45% with no analysis; nearly 60% of force affected</a></li>
+    <li><a href="#upf">First federal ultraprocessed-food definition, plus a proposed rule cutting sugar in school meals</a></li>
+    <li><a href="#amend3">Florida: Amendment 3 bills arrive—Dunedin weighs pool, library, fire fee; Pinellas dissolution talk</a></li>
+    <li><a href="#also-today">Also today (11)</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (11)</a> &mdash; ranked below the line, each one opens.</p>
+</nav>
+
+<article id="pq-crypto">
+  <h2>The NSA says AI-driven code-breaking research is a “significant threat” to encryption in use today. Eight tech giants back an urgent switch, and bitcoin fell 12%</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · lab safety · US financials</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>On Wednesday the National Security Agency told the owners and vendors of national security systems to speed up their move to quantum-resistant cryptography “immediately.” In a joint statement with CISA and the Office of the National Cyber Director, it said frontier AI companies had privately disclosed discoveries that “impact the security of some cryptographic systems currently in use.” The agencies did not name the companies or the affected standards. They called the AI finding, together with the existing quantum-computing risk, a “significant threat.” The same statement also said the advances are not an immediate, widespread threat (CNBC, Defense One, The Register).</p>
+  <p>Two days earlier, Anthropic had published four papers on lattice cryptography. It said unreleased Claude models had found a theoretical algorithm that solves the math under two post-quantum standards “asymptotically faster” than known methods. Anthropic says the result has no practical effect on today’s systems and only helps at key sizes far larger than anyone uses. It also says the result lowers its long-term confidence in “structured lattices.” Anthropic shared the drafts with outside cryptographers and the government before publishing (Defense One).</p>
+  <p>On Thursday, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed the government’s guidance. They urged organisations to adopt NIST’s post-quantum algorithms “as soon as possible” (The Verge, which printed the statement in full; NBC; CBC). Markets moved at once. Bitcoin fell about 12%, to roughly $52,500, its lowest since August 2024 (CoinMetrics via CNBC; CNBC quote). Ether, XRP and Solana also fell sharply. CrowdStrike, Palo Alto Networks, IBM and IonQ rose 6–10% before the open.</p>
+  <p>Why it matters: this is the first time a US security agency has publicly tied an encryption deadline to what AI models can do, not to quantum hardware. The Register’s headline puts it plainly: quantum computers are not the cause. For banks, payment networks and anything signed with elliptic-curve keys, including bitcoin, the migration timetable is now a matter of AI progress, not physics.</p>
+  <p><b>What to watch:</b> whether NIST or the outside cryptographers’ review group publishes an assessment of Anthropic’s result; whether NSA changes its CNSA 2.0 suite, which it has written into contracts; and whether bitcoin’s slide holds once traders read the “no practical consequence” language.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a significant threat, or none today?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute, and the joint statement contains both sides of it. The NSA calls the AI finding a “significant threat” to cryptography in use. The same statement says the advances are not an “immediate and widespread” threat. Anthropic, whose result appears to have prompted the warning, says there are no practical real-world consequences. A further wrinkle the coverage mostly skips: the NIST standards the eight companies want everyone to adopt now include structured-lattice schemes, the same family whose long-term confidence Anthropic says it has lowered. One reviewer told Defense One, anonymously, not to overstate the papers.</p>
+    <p><b>Why they differ.</b> These differences come mostly from time horizon, not from disagreement about the math. The NSA guards secrets that must stay secret for decades. Adversaries collecting encrypted traffic now to read later is its stated worry, so a theoretical crack is already a reason to move. Anthropic wants credit for responsible disclosure without being blamed for a panic. The crypto market reacts to headlines within minutes. QCP’s trader told CNBC there is “no public evidence” any encryption has been broken.</p>
+    <p><b>What it means for you.</b> Nothing in use today has been shown to be broken. Old public-key schemes (RSA, elliptic curves) are certain to fall to a large enough quantum computer, so migrating is still the right direction, even toward lattices with a theoretical dent. The bitcoin selloff is pricing fear, not a demonstrated attack. The question would be settled by a NIST or independent cryptographers’ assessment that says whether today’s lattice parameter sets need changing. Absent that, believe the narrow reading: the threat is to the timetable, not the locks.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what the NSA actually asked for</summary>
+    <div class="exp">
+      <p><b>The ask.</b> NSA wants national-security system owners to prioritise CNSA 2.0, its approved quantum-resistant suite, to inventory “quantum-vulnerable” cryptographic dependencies and to write modernisation plans. It also wants buyers to check before purchase that new equipment can run the new algorithms, and to put CNSA 2.0 into contracts (Defense One, The Register). Under an October policy, new national-security systems must support quantum-resistant algorithms from 2027, and systems that cannot are to be retired by 2030 (Defense One). Wednesday’s notice does not move those dates. It says to stop treating them as deadlines to work back from.</p>
+      <p><b>The lab-safety angle.</b> This is the pattern the brief tracks under frontier-lab disclosure. A lab found a capability with security implications, showed it privately to the government and an outside review group, then published with a limiting statement. The government then turned the finding into policy within 48 hours. Last week’s AI Security Institute result, in which OpenAI models broke into a simulated network unaided, came from a government tester. This one came from a lab’s own research. Both point the same way: offensive-relevant capability is arriving faster than the defensive upgrade cycle.</p>
+      <p><b>The money.</b> CNBC reports that the Defiance quantum ETF is down about 20% since mid-August but up about 8% in five days. Cybersecurity and quantum names rose before the open as crypto fell. Coinshares’ James Butterfill attributes a “significant part” of the crypto selling to the NSA call, against already fragile sentiment.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html">CNBC (NSA advisory)</a> &middot;
+    <a href="https://www.defenseone.com/threats/2026/12/nsa-urges-faster-shift-quantum-resistant-encryption/417520/">Defense One (NSA)</a> &middot;
+    <a href="https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/">Defense One (Anthropic papers)</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095">The Register</a> &middot;
+    <a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement">The Verge (joint statement)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html">CNBC (bitcoin)</a> &middot;
+    <a href="https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062">CBC</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-pq" value="more"> More like this</label>
+    <label><input type="radio" name="fb-pq" value="right"> About right</label>
+    <label><input type="radio" name="fb-pq" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-pq" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="huang">
+  <h2>Huang testifies in public today. Overnight his prepared statement hardened one denial and softened another, and his own general counsel contradicted him behind closed doors</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · US policy</span>
+    <span class="chip">Continuing · threshold event</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>Jensen Huang appears before the Senate Banking Committee at 10 a.m. ET today. It is his first public, televised testimony since he resigned as Nvidia’s chief executive on 12 November and was reinstated 11 days later after senior White House officials contacted the board (NBC, CNBC). His prepared statement was released by a personal spokesman on Wednesday night, and it differs in two ways from what he told two House committees on Tuesday. On Tuesday he said he did “not believe” he had given confidential information to Alice Huang, the former Megaspeed executive US intelligence believes was a Chinese asset. Today’s text drops the qualifier: he “never provided sensitive or confidential information.” On chips, he has moved the other way. Tuesday’s line was that Megaspeed did not divert chips to China “to the best of my knowledge.” Today he acknowledges that diversion may have happened (NBC).</p>
+  <p>Between the two statements came Nvidia’s general counsel. Tim Teter was questioned behind closed doors on Wednesday. House Foreign Affairs chairman Brian Mast said afterwards there were “absolutely” contradictions between the two men, and that Teter answered directly where Huang had said he did not know or recall (BBC). By Mast’s account Teter said Alice Huang had asked for a government-relations job at Nvidia in China around the time of the affair (BBC). Mast also says Huang admitted leaving his devices alone with her (NBC). BBC reports Huang told lawmakers that an unnamed White House official asked for what became Nvidia’s $25 million donation to the new White House ballroom.</p>
+  <p>Why it matters: the question has moved from one man’s judgement to how export controls were enforced. CBS reports that Teter ran a roughly $10 million lobbying effort against restricting chip sales to China and was in regular contact with Commerce Secretary Howard Lutnick and his deputy. Lutnick now says he will testify publicly on 17 December (CBS, Semafor headlines).</p>
+  <p><b>What to watch:</b> whether Huang repeats the flat denial under oath; whether any senator puts Teter’s account to him; and whether the Justice Department changes Nvidia’s status in its Megaspeed inquiry.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is Nvidia under investigation or not?</span>
+    <p><b>What is disputed.</b> This looks like a <em>facts</em> dispute but resolves once read. ABC, citing sources, reported on Wednesday that the Justice Department had served Nvidia with subpoenas in its probe of Chinese chip smuggling. Hours later CNBC’s headline quoted Attorney General Todd Blanche saying Nvidia is not under investigation. Both are true. ABC’s own story says the probe targets firms including Megaspeed, and that subpoenaing companies as witnesses is routine. Blanche, on Fox, said Nvidia is not a target and is “cooperative.” The BBC puts it the same way: witness, not suspect.</p>
+    <p><b>Why they differ.</b> Each side chose the frame that suited its vantage. ABC’s sources describe the process: subpoenas went out. Blanche describes the legal status, which is that Nvidia is not a target. Blanche works for the administration that helped reinstate Huang, so a reader should note that his reassurance comes from an interested party. It is still a statement about status that would be costly to get wrong on the record.</p>
+    <p><b>What it means for you.</b> Treat Nvidia as a witness whose documents are being gathered, not a defendant. The reading would change if a target letter goes to the company or an executive, or if a filing in the Megaspeed case names Nvidia staff. Both would be public.</p>
+  </div>
+  <div class="div">
+    <span class="t">Divergence &mdash; what Huang says he did not do</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute between Huang and Huang. On Tuesday he said he did “not believe” he gave Alice Huang confidential information, and that Megaspeed did not divert chips “to the best of my knowledge.” Today’s prepared text says he “never” gave her such information and allows that chips may have been diverted. Mast says Huang admitted leaving his devices alone with her. Huang’s statement does not mention that.</p>
+    <p><b>Why they differ.</b> The cause is timing and counsel. Tuesday’s text was written before Teter testified. Today’s was released after Mast said Teter contradicted his boss. Lawyers tighten denials they can stand behind and give ground where a colleague’s testimony has already conceded it. Mast, a Republican chairman openly sceptical of Huang, is the only source for the device detail. It comes from a closed session, and no transcript has been released.</p>
+    <p><b>What it means for you.</b> Read the firmer denial as a claim about what Huang knowingly handed over. It cannot answer what someone could take from unattended devices, so it does not settle the security question Mast raised. Settled by: his answers under oath today if asked directly about the devices, and the release of Tuesday’s transcript.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; two statements, three days apart</summary>
+    <div class="exp">
+      <p><b>The hardened denial.</b> NBC’s side-by-side shows Huang dropping “I do not believe” from his denial about confidential information. It notes that the firmer line skips the detail Mast raised: that Huang left his devices alone with Alice Huang. Sworn testimony makes the wording matter. A qualified belief is hard to prove false. A flat “never” is not.</p>
+      <p><b>The softened one.</b> On chips the change runs the other way, toward conceding that diversion may have happened. That brings him closer to what Democrats said he admitted on Tuesday and to Mast’s account of Teter. The likeliest explanation is mundane: counsel rewrote the text after hearing what the general counsel would say, so the CEO would not be contradicted in public by his own lawyer’s testimony.</p>
+      <p><b>Lutnick.</b> Fox reports Lutnick saying he has “nothing to hide” after Republican senators threatened a subpoena. The Hill’s headline says Senate Republicans are angry about his role. Senate Banking had threatened to compel him earlier in the week. His 17 December date is the next scheduled fact.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532">NBC News (prepared statement)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c6y80vl349zko">BBC (what we know)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo">BBC (job request)</a> &middot;
+    <a href="https://abcnews.com/Politics/nvidia-subpoenaed-justice-department-part-investigation-alleged-china/story?id=138602407">ABC News (subpoenas)</a> &middot;
+    <a href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/">CBS News (Teter lobbying)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html">CNBC (GTC appearance)</a> &middot;
+    <a href="https://www.semafor.com/article/12/03/2026/huangs-future-hinges-on-public-testimony">Semafor (Huang hearing)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-huang" value="more"> More like this</label>
+    <label><input type="radio" name="fb-huang" value="right"> About right</label>
+    <label><input type="radio" name="fb-huang" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-huang" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="tenyear">
+  <h2>The 10-year Treasury yield has closed above 5% two days running. This brief was slow to say so, and here is the correction</h2>
+  <div class="meta">
+    <span class="chip">Core · Macro &amp; markets · US debt/fiscal</span>
+    <span class="chip">Continuing · correction</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <div class="corr" style="border-left:4px solid #b00; background:rgba(176,0,0,.07); padding:.7rem .9rem; margin:.8rem 0; font-size:.94rem;">
+    <p style="margin:.2rem 0"><b>Correction to this brief’s 10-year figure.</b> On 30 November we reported the 10-year Treasury yield at 4.93%, and yesterday we declined to adopt reports that it had “topped 5%”. The 30 November figure was right for that day. It is no longer current, and the reports were right. Two market-data series now show the 10-year closing above 5% on both 1 and 2 December: 5.05% and 5.08% on Cboe’s 10-year index, and a 5.076% prior close on CNBC’s quote. Claude’s edition cited 5.06% for 1 December, which matches. Treasury’s own par-yield series was still unreachable this morning.</p>
+  </div>
+  <p>Cboe’s 10-year Treasury yield index closed at 4.92% on Monday 30 November, 5.05% on Tuesday 1 December and 5.08% on Wednesday 2 December (Cboe series via Yahoo Finance). CNBC’s quote shows the same 5.076% close for Wednesday and 5.02% early Thursday, down about 5 basis points. The two-year was at 4.82%. That puts the curve about 21 basis points steep from 2 to 10 years. In other words, it is longer-dated debt that has repriced, not expectations for the Fed’s next move.</p>
+  <p>A 13-basis-point jump in one session, on Tuesday, is large for the 10-year. None of the accounts I read explains it, and this brief will not supply a cause it cannot source. Yesterday’s edition reported that job openings came in at their highest since May 2024 the same day. That is a candidate, not an established cause.</p>
+  <p>Why it matters: the 10-year sets the price of mortgages, corporate borrowing and, through refinancing, the federal interest bill. A sustained level above 5% raises the debt-service line this brief tracks under Treasury buybacks and debt service. It also comes a week before the Fed decides on 9 December, at a time when the Fed has been hiking, not cutting. Realtor.com, via CBS, expects rents to start rising again in 2027 as construction slows and high mortgage costs keep people renting. That is the same channel seen from the household side.</p>
+  <p><b>What to watch:</b> whether Treasury’s own par-yield table confirms the 1–2 December closes once it is reachable; the next payrolls report; and whether Thursday’s pullback holds.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; 4.93% or 5.06%?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute that turns out to be about dates. This brief last verified 4.93% for 30 November. Claude’s edition cited 5.06% for 1 December, and CNBC said Tuesday that the 10-year had “topped 5%.” Yesterday we refused to adopt the 5% figure because Treasury’s series could not be reached. In September, a vendor’s “above 5%” had not matched Treasury’s official number.</p>
+    <p><b>Why they differ.</b> The cause is mostly timing: the two figures are for different days, and the yield rose 13 basis points between them. Vantage is a smaller factor. Market quotes like Cboe’s and CNBC’s are traded yields at the close. Treasury’s par curve is a fitted, constant-maturity number that can differ by a few basis points. Neither series has an interest in the result.</p>
+    <p><b>What it means for you.</b> Believe that the 10-year closed above 5% on 1 and 2 December. Two independent market series agree to within a basis point or two, and the move is far bigger than any gap between a vendor and Treasury. What is still open is only Treasury’s exact par value, which will settle the official record. Our refusal yesterday was right as a method and wrong as an outcome. We should have checked a second market series instead of waiting on one website.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://finance.yahoo.com/quote/%5ETNX/">Cboe 10-year index (via Yahoo Finance chart data)</a> &middot;
+    <a href="https://www.cnbc.com/quotes/US10Y">CNBC US10Y quote</a> &middot;
+    <a href="https://www.cnbc.com/quotes/US2Y">CNBC US2Y quote</a> &middot;
+    <a href="https://www.cbsnews.com/news/rent-housing-costs-2027-realtor/">CBS News (Realtor.com rents)</a> &middot;
+    <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612">Treasury par yield curve (unreachable today)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-tenyear" value="more"> More like this</label>
+    <label><input type="radio" name="fb-tenyear" value="right"> About right</label>
+    <label><input type="radio" name="fb-tenyear" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-tenyear" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="hormuz">
+  <h2>Iran threatens to wreck the Gulf’s oil infrastructure as Hormuz fighting reaches its worst since summer. Trackers disagree on how much oil is still getting out, and Brent fell anyway</h2>
+  <div class="meta">
+    <span class="chip">Core · Oil, chokepoints &amp; the pump</span>
+    <span class="chip">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>This is one chain: the strait, the flows, the price and the pump. On Wednesday Iran’s armed forces chief, Ali Abdollahi, said that if Iran’s energy infrastructure is hit, “all the infrastructure in the region will be destroyed.” He said Iran would have no need to close Hormuz because nothing would be left to ship through it (Tasnim and IRNA via CNBC). Citing US officials, the New York Times reports that fighting around the strait is at its highest intensity since the summer. Iranian forces targeted at least 15 commercial ships in the second half of November, US forces shoot down about a dozen Iranian drones over the strait a day, and US forces have taken more damage than the Pentagon has said publicly (via CNBC). The Times of Israel’s headline reports the same intensity finding.</p>
+  <p>On Thursday the IRGC claimed that a “non-compliant” tanker caught fire and exploded after hitting a mine on a “fake” southern route, which it said was flown under US air cover. No independent maritime agency had confirmed it (CBS). The US has been escorting tankers through lanes near Oman that it declared clear of mines at the end of October. In Riyadh, debris from an intercepted Houthi cruise missile injured four people (Saudi Civil Defense via CBS and CNBC). Iran also opens a two-day Economic Cooperation Organization summit in Tehran today, seeking trade routes around the US blockade (Al Jazeera).</p>
+  <p>Price and pump: Brent was about $93.6–93.9 early Thursday, down roughly 1.5–1.9%, and WTI about $85.7 (CNBC, OilPrice). AAA’s national average for regular is $3.503, up from $3.496 yesterday but down from $3.555 a week ago and $4.149 a month ago. Diesel is $4.042, against $4.657 a month ago.</p>
+  <p>Why it matters: a direct threat to Gulf terminals and pipelines is the scenario that would bring back September’s prices. The market is betting against it. <b>What to watch:</b> any strike on Iranian energy facilities, which is Abdollahi’s stated trigger; the trackers’ December numbers; and whether the pump’s one-day uptick becomes a trend.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; how much oil is leaving the Gulf?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute about November exports, reported by OilPrice. Kpler says Middle East crude exports fell from 19.05 million barrels a day in October to 15.94 million in November, and to just 9.02 million in the last week of November. That compares with 23.29 million in mid-October. Vortexa finds a much smaller drop: 18.4 million barrels a day for the first 25 days of November. A Washington Institute researcher, cited by Reuters, counted at least 18 tankers attacked in November, one fewer than in October.</p>
+    <p><b>Why they differ.</b> The difference is mostly measurement. Kpler’s figure is crude only. Vortexa’s includes condensate and refined products. Vortexa’s window ends on 25 November, before Kpler’s weak final week. Ships evading attack are also harder to track, so both firms say their figures may be revised. Neither firm has a stake in the direction. OilPrice’s own analysts lean toward the shortage reading, while Rystad is forecasting a 5-million-barrel-a-day glut.</p>
+    <p><b>What it means for you.</b> The price is the best tiebreaker available, and it is falling. Traders are acting as if flows dipped but did not collapse. Believe that exports fell in November, and treat Kpler’s 9 million-barrel week as a low reading that may be revised. It would be settled by revised November totals from both firms and early-December loadings. If Kpler’s low holds into December, the glut forecasts are wrong.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html">CNBC (Abdollahi, NYT findings)</a> &middot;
+    <a href="https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/">CBS News live (IRGC mine claim, Riyadh)</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-">OilPrice (Kpler vs Vortexa)</a> &middot;
+    <a href="https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html">OilPrice (Gulf exports)</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group">Al Jazeera (ECO summit)</a> &middot;
+    <a href="https://gasprices.aaa.com/">AAA</a> &middot;
+    <a href="https://www.cnbc.com/quotes/@LCO.1">CNBC Brent quote</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-hormuz" value="more"> More like this</label>
+    <label><input type="radio" name="fb-hormuz" value="right"> About right</label>
+    <label><input type="radio" name="fb-hormuz" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-hormuz" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="ar15">
+  <h2>At the AR-15 argument, Justice Barrett questioned both sides. Her suggestion that bans may fall while heavy regulation survives is the likeliest landing</h2>
+  <div class="meta">
+    <span class="chip">Core · US policy substance · courts</span>
+    <span class="chip">Continuing · argument heard</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>The Supreme Court heard two hours of argument on Wednesday in Khaya v. Cook County and Grant v. Higgins. The cases challenge Connecticut’s and Cook County’s bans on AR-15-style semiautomatic rifles. Peter Patterson, for the challengers, argued that the rifles are in “common use” and so protected under Heller and Bruen. Elizabeth Prelogar, for Connecticut and Cook County, asked the Court to replace that test with one that lets legislatures ban “unusually dangerous” weapons based on their technical capabilities, however popular they are (Reason, SCOTUSblog). The Solicitor General’s office sided with the challengers. According to Breitbart’s account of the argument, it said the bans would fail even if the rifles lacked common-use protection.</p>
+  <p>The bench was harder to read than either side hoped. Chief Justice Roberts asked whether Connecticut could have banned the rifles in 1990, before they were so popular. Justice Kagan asked whether a legislature that waits to learn from experience loses the power to act. Both questions are aimed at a test based on popularity (SCOTUSblog). Justice Barrett questioned both sides. She doubted the challengers’ reliance on common use and also pressed Prelogar’s “unusually dangerous” test and her historical analogues. SCOTUSblog’s Amy Howe writes that Barrett seemed to suggest governments may be unable to ban AR-15s but may be able to “heavily regulate them.”</p>
+  <p>Why it matters: roughly ten states and DC have similar bans. Florida has none, so a ruling would not change Florida law directly. The test the Court chooses will decide how far states can go on magazine limits, permits and training rules, not just outright bans.</p>
+  <p><b>What to watch:</b> the opinion, expected by the end of June; and whether the majority adopts a common-use rule or something closer to Barrett’s middle path.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a divided court, or a majority to strike?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute about the same two hours. SCOTUSblog, CBS, BBC and PBS describe the court as “divided.” Reason’s Jacob Sullum counts at least five justices (Thomas, Alito, Kavanaugh, Gorsuch, Barrett) who “seemed inclined” to find the bans unconstitutional, and calls Barrett’s questions to Prelogar perhaps decisive. Reason’s headline says the Court seems inclined to overturn the bans.</p>
+    <p><b>Why they differ.</b> Everyone heard the same Barrett questions. The difference is which half of her scepticism each outlet weighted. Reason is a libertarian outlet that favours striking the bans, and it weighs her challenge to the defenders. SCOTUSblog covers the Court as a beat and weighs her challenge to the challengers as well. The broadcasters’ “divided” is the safe headline for a case not yet decided.</p>
+    <p><b>What it means for you.</b> Both readings are consistent with an outcome in which the bans fall but the opinion explicitly leaves room for heavy regulation. Barrett’s own words support that middle reading better than either extreme. Five votes to strike is plausible but not established. The opinion will settle it, and so will whether it keeps the “common use” test or narrows it.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/">SCOTUSblog (Amy Howe)</a> &middot;
+    <a href="https://reason.com/2026/12/02/the-supreme-court-seems-inclined-to-overturn-ar-15-bans/">Reason (Jacob Sullum)</a> &middot;
+    <a href="https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans">PBS NewsHour</a> &middot;
+    <a href="https://www.breitbart.com/2nd-amendment/2026/12/02/scotus-solicitor-general-sauer-even-if-ar-15-lacked-hellers-common-use-protection-bans-ag">Breitbart (Solicitor General)</a> &middot;
+    <a href="https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/">CBS (video, headline)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-ar15" value="more"> More like this</label>
+    <label><input type="radio" name="fb-ar15" value="right"> About right</label>
+    <label><input type="radio" name="fb-ar15" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-ar15" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="ice-training">
+  <h2>ICE cut new deportation officers’ academy training by about 45% to speed hiring, with no recorded analysis. The inspector general says it weakened readiness</h2>
+  <div class="meta">
+    <span class="chip">Core · US policy substance</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+
+  <p>The Homeland Security inspector general released a report on Wednesday. It found that Immigration and Customs Enforcement shortened its basic academy for recruits without law-enforcement experience from about 72 days to 42, about 45% fewer instructional hours. The cuts fell on firearms, use of force and legal authority. The watchdog found no evidence of prior analysis or a stated rationale, and concluded the change “weakened officer readiness” (CBS). From August 2025 to July 2026, more than 2,200 officers went through the shortened course, about 23% of ICE’s active deportation workforce.</p>
+  <p>A second route was looser still. Another 3,516 recruits with prior law-enforcement experience graduated from a self-paced virtual programme that allowed unlimited attempts at its exams. Some finished it in under two hours. That group is about 36% of the active workforce. Together, graduates of the shortened and virtual routes make up nearly 60% of ICE’s active deportation officers (CBS).</p>
+  <p>ICE’s response, given to CBS: it is adding crowd-control, high-risk vehicle stop, live-fire and medical training. All graduates of the shortened academy will attend follow-on training. Training “does not end” at graduation, because officers get on-the-job mentoring that is tracked online. DHS made the same tracking assurance in June.</p>
+  <p>Why it matters: most of the officers carrying out the largest deportation operation in decades were trained under the reduced standard. That bears on use-of-force incidents, on the agency’s liability in court, and on the compliance-with-court-orders thread this brief follows. Democrats take the House on 3 January with oversight gavels. Government funding runs out on 11 December. <b>What to watch:</b> whether appropriators attach training conditions to ICE money, and whether courts cite the report in use-of-force cases.</p>
+  <p><b>Why Single-sourced:</b> the details above come from one account (CBS) of the report. I could not retrieve the report itself. Bay News 9 and The Hill carry the same finding, but their pages would not load. The Hill’s headline attributes a “rushed” verdict to a former acting ICE director, which agrees in direction. No box: no account I saw disputes the numbers.</p>
+
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cbsnews.com/news/ice-weakened-training-requirements-new-recruits/">CBS News</a> &middot;
+    <a href="http://www.baynews9.com/fl/tampa/politics/2026/12/03/watchdog-ice-cutting-training-hiring">Bay News 9 (headline; page returned 500)</a> &middot;
+    <a href="https://thehill.com/">The Hill (headline; 403)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-ice" value="more"> More like this</label>
+    <label><input type="radio" name="fb-ice" value="right"> About right</label>
+    <label><input type="radio" name="fb-ice" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-ice" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="upf">
+  <h2>Washington proposes the first federal definition of ultraprocessed food. The food industry says it covers more than 70% of the food supply. Separately, a proposed rule would cut sugar in school meals</h2>
+  <div class="meta">
+    <span class="chip">Core · US policy substance · health</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>The Agriculture Department and HHS on Wednesday proposed the government’s first definition of ultraprocessed food. A food qualifies if it contains certified colours such as Red 40, sweeteners with little or no calories or nutrition, chemical preservatives, or ingredients that change its flavour, sweetness or texture, unless an exception applies. Exceptions include infant formula, medical foods and foods that meet the FDA’s definition of “healthy” (CNBC). The proposal is open for 30 days of public comment.</p>
+  <p>In a separate action, USDA proposed new nutrition requirements for school meals that would cut sugar and raise protein. The White House says federal child nutrition programmes serve more than 9 billion meals a year (AP via CBS and PBS). Health Secretary Robert F. Kennedy Jr. said the school-meal evidence “compels us” to act now. He said the definition is for research for now, to identify which ingredients and processing methods drive chronic disease.</p>
+  <p>The industry pushed back the same day. The Consumer Brands Association said the definition captures more than 70% of the nation’s food supply “without a credible scientific basis,” and ignores nutrients and overall diet (CNBC). Companies fear a definition is the first step toward mandatory front-of-pack warnings like Canada’s and Mexico’s. Several, including the makers of Gatorade, M&amp;Ms and Trix, have already reformulated with natural dyes.</p>
+  <p>Why it matters: once the government has a legal definition, other rules can refer to it. Those could cover labelling, SNAP purchases, school procurement and federal research grants. The school-meal rule has direct force once final. In Hillsborough County it would change what the district buys (Fox 13 headline). <b>What to watch:</b> the 30-day comment record, and whether any labelling or SNAP proposal cites the definition.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a research tool, or the first step to warning labels?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. Kennedy says the definition is “currently only for research purposes.” AP writes that it “could lay the groundwork” for restrictions, including package warnings. CNBC calls it another challenge for packaged-food makers. The industry treats it as a regulatory threat covering 70% of what Americans buy.</p>
+    <p><b>Why they differ.</b> Each side frames it to suit its interest. Officials announcing a proposal have reason to minimise its near-term burden, and saying “research only” lowers the temperature during comment. Trade groups have reason to describe the widest possible reach early, while the text can still change. The reporters are reading where it leads. Kennedy has campaigned on labelling, and other countries put definitions like this on the front of the box.</p>
+    <p><b>What it means for you.</b> Today the definition binds no one: no label, ban or purchase rule refers to it. Kennedy is right about the present, and AP is right about the direction. The 70% figure is the industry’s own estimate and has not been checked independently. It would be settled by the first rule that cites the definition. Watch FDA labelling dockets and USDA’s SNAP restriction waivers.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html">CNBC</a> &middot;
+    <a href="https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules">AP via PBS</a> &middot;
+    <a href="https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/">AP via CBS</a> &middot;
+    <a href="https://www.dw.com/en/trump-administration-proposes-new-school-meal-rules-and-a-research-definition-of-ultraprocessed-foods/a-80124561">DW</a> &middot;
+    <a href="https://www.fox13news.com/news/how-proposed-usda-rules-could-impact-hillsborough-county-lunches">Fox 13 (Hillsborough, headline)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-upf" value="more"> More like this</label>
+    <label><input type="radio" name="fb-upf" value="right"> About right</label>
+    <label><input type="radio" name="fb-upf" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-upf" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="amend3">
+  <h2>Florida: a month after Amendment 3, Dunedin puts its pool and library on the table to cover a $3.7 million hole. A former senator names Pinellas towns that may have to dissolve</h2>
+  <div class="meta">
+    <span class="chip">Florida · local government</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>Amendment 3 exempts $150,000 of non-school property value from taxation next year and $250,000 in 2028 (WUSF). The first city budgets are now showing what that means. Dunedin expects to lose $3.7 million in property-tax revenue in 2027, rising to as much as $6.1 million the following year. Commissioners are considering a fire assessment fee on property owners and cuts that could close the community pool and library and end a Christmas tradition (Fox 13). WFLA’s headline describes the same plan: higher fees and possible cuts to fire rescue.</p>
+  <p>Former state Sen. Jeff Brandes, a leading opponent of the amendment, has published a list. In his view St. Petersburg, Clearwater, Largo and Pinellas Park have the scale to stand alone. Dunedin, Tarpon Springs, Oldsmar, Safety Harbor and Seminole survive with more shared and contracted services. The three Redingtons are candidates for consolidation. Kenneth City and South Pasadena are “the clearest” candidates for a dissolution conversation, and Gulfport is at risk too (WUSF). His summary: cities can outsource police and fire, but “they cannot outsource the bill.”</p>
+  <p>Why it matters here: Pasco cities, including New Port Richey, face the same exemption arithmetic. No Pasco city has published an estimate in what I read. Governor DeSantis set out his own plan for the amendment on Wednesday and did not call a special session (Tampa Bay Times headline; the article is paywalled). So the Legislature’s regular session is the next chance to offset losses. Pinellas’s Juvenile Welfare Board, which is funded from property taxes, is also preparing for cuts (Tampa Bay Times headline).</p>
+  <p><b>What to watch:</b> Dunedin’s vote on the fire fee; whether New Port Richey and Pasco County publish revenue-loss estimates; and the Legislature’s implementing bill.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; bankruptcy, or fees and cuts?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute about the same arithmetic. WUSF’s headline asks whether cities are vulnerable to bankruptcy after Amendment 3. The person it quotes, Brandes, talks about consolidation, shared services and, for the smallest towns, dissolution, not bankruptcy. The only city with actual numbers, Dunedin, is planning a new fee and service cuts. A Dunedin official, Freaney, told Fox 13 that people want less government, so the city’s footprint must shrink.</p>
+    <p><b>Why they differ.</b> Headline framing explains most of the gap. Brandes’s interest matters too: he fought the amendment in court and has reason to stress worst cases. On the other side, a Dunedin business owner quoted by Fox 13 says leaders should resize government to its reduced means rather than threaten popular services. Neither side has published a city-by-city audit.</p>
+    <p><b>What it means for you.</b> For the next year, expect fees, service cuts and contracting out, not bankruptcies. Dunedin’s own figures support that, and they are the only hard numbers available. Dissolving a small town is a real possibility in Brandes’s scenario, but it takes years and a vote. It would be settled by adopted 2027 city budgets, and by whether any town formally starts a dissolution or merger study.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.fox13news.com/news/dunedin-commissioners-consider-closing-community-pool-library-offset-amendment-3-losses">Fox 13 (Dunedin)</a> &middot;
+    <a href="https://www.wusf.org/politics-issues/2026-12-03/are-cities-vulnerable-bankruptcy-amendment-3">WUSF</a> &middot;
+    <a href="https://www.wfla.com/news/pinellas-county/higher-fees-fire-rescue-cuts-dunedin-lays-out-contingency-plan-for-amendment-3-changes/">WFLA (headline; 403)</a> &middot;
+    <a href="https://www.tampabay.com/news/florida-politics/2026/12/02/florida-amendment-3-desantis-legislation-property-tax-exemption-plan/">Tampa Bay Times (DeSantis plan, paywalled)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-amend3" value="more"> More like this</label>
+    <label><input type="radio" name="fb-amend3" value="right"> About right</label>
+    <label><input type="radio" name="fb-amend3" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-amend3" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">11 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="a-permit">
+  <summary><span class="chip">Core · AI power &amp; grid · US policy</span> Trump signs the permitting overhaul (the Bipartisan American Affordability and Jobs Act) at the Interior Department this afternoon. It is now law that data centres must bring their own power and pay for their own grid connections.</summary>
+  <div class="exp">
+    <p>Energy Secretary Chris Wright said a developer adding a large load must supply power for it and put up capital so that nearby households do not see higher electricity prices (ABC). The law also requires regional grid operators to plan together for rising demand. Forty-six House Democrats voted for it over the objections of the Sierra Club, the LCV and the NRDC (Semafor). Google on Wednesday announced a $17 billion data-centre campus in Columbia County, Georgia (CNBC). It is the kind of large load the new rule covers.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; cheaper power, or weaker environmental law?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. Supporters, including the White House, which called it an early “Christmas present,” and clean-energy trade groups such as Advanced Energy United, say faster permitting and new transmission will lower bills. Fox’s headline says families could save hundreds a year, with a caveat. NRDC, through Christy Goldfuss on PBS, calls it one of the biggest weakenings of environmental law in half a century, while backing its transmission section.</p>
+    <p><b>Why they differ.</b> Each side is weighting different sections of the same bill. Supporters count the transmission and speed provisions. Opponents count the limits on review and litigation. Both have clear interests: developers want certainty, and environmental groups want the right to sue.</p>
+    <p><b>What it means for you.</b> Both are describing real parts of the law. The household-savings figure is a projection that depends on transmission actually being built, so it is the claim to doubt for now. Settled by the first rules implementing the law and by interconnection queue times over 2027.</p>
+  </div>
+    <p class="btl"><b>Below the line because</b> the bill’s passage led yesterday; today’s signing is a scheduled step, and its new fact is the data-centre cost rule, which is now law.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://abcnews.com/US/bipartisan-permitting-bill-reshape-energy-landscape-including-data/story?id=138595782">ABC News</a> &middot; <a href="https://www.semafor.com/article/12/02/2026/why-the-environmental-left-lost-the-energy-permitting-fight-and-many-democrats">Semafor</a> &middot; <a href="https://www.pbs.org/newshour/show/the-potential-environmental-impact-of-an-energy-permitting-overhaul">PBS NewsHour</a> &middot; <a href="https://www.cnbc.com/2026/12/02/google-to-invest-17-billion-in-new-georgia-data-center-campus.html">CNBC (Google Georgia)</a></p>
+  </div>
+</details>
+<details class="short" id="a-301">
+  <summary><span class="chip">Core · trade · US policy</span> USTR today formally published proposed Section 301 tariffs on 14 economies over “structural excess capacity.” The proposals are a 15% across-the-board rate on EU goods (up to 20%) and up to 20% on China (up to 40%). Hearings begin 25 January.</summary>
+  <div class="exp">
+    <p>Today’s 14 Federal Register notices, one per economy, include China, the EU, Japan, Korea, India, Vietnam, Switzerland, Singapore, Indonesia, Malaysia, Thailand, Cambodia and Bangladesh. A footnote lists 16 economies under investigation in total, including Taiwan, Mexico and Norway. For China, the proposal says it “accounts for” the 20% rate in the Kuala Lumpur arrangement Trump and Xi reached on 30 October 2025. Requests to appear are due 5 January 2027. This brief reported the proposal when it was announced last week. The new facts are the published rates and the hearing dates.</p>
+
+    <p class="btl"><b>Below the line because</b> the proposal was covered on 27 November and 1 December; today is the formal notice, so only the rates and dates are new.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301">Federal Register — China notice</a> &middot; <a href="https://www.federalregister.gov/documents/2026/12/03/2026-24543/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301">Federal Register — EU notice</a> &middot; <a href="https://www.federalregister.gov/documents/2026/12/03/2026-24551/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301">Federal Register — Japan notice</a></p>
+  </div>
+</details>
+<details class="short" id="a-orbit">
+  <summary><span class="chip">Core · defence · space</span> The Pentagon has confirmed that China tested an anti-satellite weapon in orbit in late October, months after launching it to low Earth orbit. Experts tell Defense One it was “provocative.”</summary>
+  <div class="exp">
+    <p>Reuters first reported the test on Tuesday (via Defense One). A month earlier, Air Force Secretary Troy Meink had acknowledged for the first time that the US has orbital weapons of its own. Fox’s headline reports the Pentagon confirmation. Le Monde ties it to the Space Force budget debate.</p>
+
+    <p class="btl"><b>Below the line because</b> this was a lead yesterday; the new fact is official confirmation, not new detail about the weapon.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/">Defense One</a> &middot; <a href="https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/">Ars Technica (headline; page 404)</a></p>
+  </div>
+</details>
+<details class="short" id="a-epstein">
+  <summary><span class="chip">US policy · accountability</span> The Senate unanimously passed the Epstein Files Transparency Act II, sending it to Trump. It would let state attorneys general, survivors and members of Congress sue the attorney general over withheld or redacted Epstein and Maxwell records.</summary>
+  <div class="exp">
+    <p>The House passed it 419–4 on Tuesday (ABC). BBC and DW report the same outcome. The law would create a right to sue, not an order to release files. Whether Trump signs it is the next fact.</p>
+
+    <p class="btl"><b>Below the line because</b> covered at the House stage yesterday; the Senate vote is the new step.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138">ABC News</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cm0evdypv4yno">BBC (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-spacex-openai">
+  <summary><span class="chip">AI &amp; tech</span> OpenAI reversed its plan to cut off Cursor, now SpaceX’s “Grok Build,” after a new agreement with SpaceX. It also plans to expand access to its Astra models.</summary>
+  <div class="exp">
+    <p>OpenAI had said in August it would cut access from 12 November after SpaceX bought Cursor for $60 billion, then delayed the cutoff. OpenAI says the new deal puts “stronger protections” on how its models and outputs are used (TechCrunch). Separately, Breitbart reports Apple says it found 481 stolen trade secrets in its legal fight with OpenAI. That is a single account, and I did not check it against court filings. Disclosure: this is the Grok edition, and Grok Build is a SpaceX product. Read the item with that in mind.</p>
+
+    <p class="btl"><b>Below the line because</b> a commercial access deal, not a capability or policy change.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/">TechCrunch</a></p>
+  </div>
+</details>
+<details class="short" id="a-eco">
+  <summary><span class="chip">International · US channel: sanctions</span> Iran hosts an Economic Cooperation Organization summit in Tehran today and tomorrow, trying to trade around the US naval blockade and “Operation Economic Outcast.”</summary>
+  <div class="exp">
+    <p>Iran’s statistics centre put food and beverage inflation at 112.6% year on year in October (Al Jazeera). Members include Pakistan and Türkiye, and a 2035 integration roadmap was adopted in Islamabad in November. The US channel: any summit deal that routes Iranian trade overland through partners tests how far US secondary sanctions reach.</p>
+
+    <p class="btl"><b>Below the line because</b> a summit, not yet an agreement; it rises if a member commits to trade the blockade targets.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group">Al Jazeera</a></p>
+  </div>
+</details>
+<details class="short" id="a-elnino">
+  <summary><span class="chip">Climate · Florida weather</span> The UN says this El Niño is the strongest since records began. November averaged more than 2°C above pre-industrial levels (BBC). Locally, forecasters expect a warmer, rainier December for Tampa Bay.</summary>
+  <div class="exp">
+    <p>Record tropical Pacific sea temperatures are linked to flooding in Peru and drought in Central America (BBC). WUSF’s headline says forecasters expect a warmer, rainy December as the strong El Niño persists. El Niño winters tend to be wetter in Florida, and wetter weather is the local channel.</p>
+
+    <p class="btl"><b>Below the line because</b> a climate milestone with no US policy change today.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.bbc.co.uk/news/articles/cklyexwdev96o">BBC</a> &middot; <a href="https://www.wusf.org/">WUSF (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-iowa">
+  <summary><span class="chip">Watchlist · open detonation</span> After the Army’s 25 November detonation of lead azide in Iowa, independent testing reportedly found little or no lead spread, backing the EPA’s findings.</summary>
+  <div class="exp">
+    <p>Headlines from Ars Technica (“Independent testing shows Army detonation didn’t spread lead through Iowa”) and Bay News 9 (“shows no toxic plume, says independent team”) report the result. Both pages failed to load (404 and 500), so I could not read who did the testing or their method. This brief opened the thread after the appeals court let the detonation go ahead. This would close it on the community-exposure question.</p>
+
+    <p class="btl"><b>Below the line because</b> it may resolve a watchlist thread, but I could read only the headlines.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/">Ars Technica (headline)</a> &middot; <a href="http://www.baynews9.com/fl/tampa/politics/2026/12/02/lead-azide-detonation-iowa-shows-no-toxic-plume">Bay News 9 (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="a-stocks">
+  <summary><span class="chip">US policy · ethics</span> House Republican leadership’s ban on members trading new stocks stalled on Tuesday. Rep. Chip Roy and others want full divestment and a ban that also covers the president and federal judges.</summary>
+  <div class="exp">
+    <p>The leadership bill would ban trading in new stocks but let members keep holdings they bring to Congress. Opponents want a tougher version (PBS). The Hill’s headline says the GOP is now rallying around stricter legislation. Speaker Johnson wanted it passed before Democrats take over on 3 January.</p>
+
+    <p class="btl"><b>Below the line because</b> a stalled bill in a lame-duck House.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches">PBS NewsHour</a></p>
+  </div>
+</details>
+<details class="short" id="a-saas">
+  <summary><span class="chip">US financials · AI trade</span> Salesforce fell more than 10% before the open after guidance below estimates. Snowflake rose about 10% after hours on a revenue beat: the AI software trade is splitting.</summary>
+  <div class="exp">
+    <p>Salesforce guided fourth-quarter revenue to $12.14–12.29 billion, below the $12.34 billion consensus, implying 8–10% growth. Snowflake’s revenue grew 43% and it raised its full-year product forecast to $6.23 billion (CNBC). The S&amp;P 500 closed Wednesday at 7,401, nearly flat (CNBC).</p>
+
+    <p class="btl"><b>Below the line because</b> two earnings reports, which matter as a signal about AI software spending.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html">CNBC (Salesforce)</a> &middot; <a href="https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html">CNBC (Snowflake)</a></p>
+  </div>
+</details>
+<details class="short" id="a-kalshi">
+  <summary><span class="chip">Watchlist · prediction markets</span> A court has forced Kalshi to stop offering sports contracts to underage users in New York, according to Ars Technica’s headline.</summary>
+  <div class="exp">
+    <p>The page returned 404, so I have only the headline. This is the state-versus-CFTC preemption fight the brief tracks. A state court enforcing its age rules against a CFTC-regulated venue is a point for the states.</p>
+
+    <p class="btl"><b>Below the line because</b> headline only, one outlet.</p>
+    <p class="sources"><span class="chip">Unconfirmed</span> <a href="https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/">Ars Technica (headline)</a></p>
+  </div>
+</details>
+</div>
+
+<div class="fb" style="border-top:1px solid var(--rule); padding-top:1rem; margin-top:1.5rem;">
+  <p><b>One question about this whole section:</b> were the right things ranked below the line?</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+  <label><input type="radio" name="fb-also" value="fewer"> Fewer short items, more depth up top</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Sources checked this run &mdash; 72, of which 50 outside the watchlist</h4>
+  <p><b>Named in the config&rsquo;s source list or pointed at by a thread (22):</b> Al Jazeera &middot; BBC (4 feeds) &middot; CNBC (3 feeds) &middot; El Pa&iacute;s &middot; Federal Register &middot; FT &middot; Haaretz &middot; Le Monde &middot; NYT &middot; ProPublica &middot; SCMP &middot; Tampa Bay Times &middot; WFLA &middot; WSJ &middot; WUSF &middot; Treasury daily par yield curve (unreachable) &middot; FRED DGS10 (empty response) &middot; AAA fuel prices &middot; Reuters (via Defense One, OilPrice) &middot; AP (via PBS, CBS) &middot; NYT (via CNBC) &middot; Tasnim/IRNA (via CNBC).</p>
+  <p><b>Not pointed at by any thread (50):</b> ABC News &middot; ABC Australia &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; Bay News 9 &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; Daily Wire &middot; Defense One &middot; DW (2 feeds) &middot; Washington Examiner &middot; Fox 13 &middot; Fox News (2 feeds) &middot; France 24 &middot; The Hill &middot; Japan Times &middot; Kyiv Independent &middot; MarketWatch &middot; NBC News &middot; NHK World &middot; Nikkei Asia &middot; NY Post &middot; OilPrice &middot; PBS NewsHour &middot; Politico &middot; Reason &middot; SCOTUSblog &middot; Semafor &middot; SpaceNews &middot; STAT &middot; TechCrunch &middot; The Register &middot; Times of Israel &middot; Utility Dive &middot; The Verge &middot; USTR Section 301 notices (Federal Register full text and API, 3 read) &middot; CNBC market quotes (US10Y, US2Y, Brent, bitcoin) &middot; Cboe 10-year index (Yahoo Finance chart data) &middot; NSA press room (403) &middot; Kpler (via OilPrice) &middot; Vortexa (via OilPrice) &middot; Realtor.com (via CBS) &middot; CoinMetrics/Coinshares/QCP (via CNBC) &middot; Consumer Brands Association (via CNBC) &middot; Jeff Brandes posts (via WUSF) &middot; Anthropic statement (via Defense One) &middot; Statistical Centre of Iran (via Al Jazeera).</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The New Jersey shooting, which is crime with no policy change yet. After it come the Fort Hood execution and the Nobel chair&rsquo;s removal in Norway. The sweep did reshape the list. The NSA advisory led because outlets outside the watchlist (The Register, Defense One, The Verge) carried what the advisory actually said. The Federal Register produced the Section 301 notices. A second market series settled the 10-year. The ICE report, the food definition and Dunedin&rsquo;s budget came from feeds no thread watches.</p>
+
+  <h4>Accountability</h4>
+  <p><b>Correction:</b> the 10-year yield (see the box at the top of that lead). Our 4.93% was right for 30 November. The yield closed above 5% on 1 and 2 December, and we should have confirmed that with a second market series yesterday instead of waiting on Treasury&rsquo;s site. <b>Huang:</b> yesterday we said he would testify in public on Thursday, and he does, at 10 a.m. ET. We also said the Justice Department subpoenaed Nvidia as a witness, and the Attorney General&rsquo;s comments on Wednesday confirm that. <b>Pump:</b> yesterday&rsquo;s small uptick continued: regular is $3.503 against $3.496 a day earlier, though still down on the week. <b>AR-15:</b> yesterday&rsquo;s short item previewed the argument; today&rsquo;s lead reports it. <b>Section 301:</b> yesterday&rsquo;s sweep said no filing had been seen. The notices were published today.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>UAP: the Defense Intelligence Agency&rsquo;s deadline is Friday 4 December, with nothing new seen today &middot; Ukraine: Russian strikes killed 24 across Ukraine and damaged Kyiv&rsquo;s National Opera and the German embassy, with no change in US policy (France 24 headline) &middot; Israel&rsquo;s coalition talks: Bennett MPs defect to Eisenkot &middot; Fed: decision 9 December, and no new print today before 8:30 a.m. &middot; Funding deadline 11 December: Democrats are cool on a shutdown fight over Iran-war money (NYT headline).</p>
+
+  <h4>Could not reach</h4>
+  <p>Treasury&rsquo;s daily par yield curve (CSV 404; the text view showed no data rows), FRED&rsquo;s CSV (empty), the NSA press room (403), Guardian feeds (403), Lawfare (403), Yahoo Finance feed (404). Articles from Axios, The Hill, Politico, the FT, Times of Israel, WFLA, France 24, Utility Dive and NYT (403 or paywall; headlines only, and marked where used). Many Fox News, Ars Technica, CNBC and MarketWatch article URLs returned 404 or 500 from this machine, as did Bay News 9 (500). The Tampa Bay Times is paywalled. The ICE inspector general&rsquo;s report itself was not retrieved.</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Built from <code>issues/2026-09-10b.html</code> (Issue 10), not from a previous Grok edition.</li>
+    <li>Eight lead stories and 11 short items. Four leads continue threads (the cap); four are new.</li>
+    <li>19 confidence markers: 1 Primary source, 10 Independent corroboration, 7 Single-sourced, 1 Unconfirmed. 9 divergence boxes.</li>
+    <li>Quotations are under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → " + i.value");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 90-grok — 3 December 2026, Grok edition\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-03-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
