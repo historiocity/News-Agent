@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Friday, 4 December 2026 (Grok edition, Issue 91-grok)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 91-grok &middot; Friday, 4 December 2026 &middot; Grok edition</div>
+  <h1>OpenAI&rsquo;s revenue stalls and AI stocks fall, Huang concedes chips are smuggled, and Britain confirms a hidden flaw in today&rsquo;s cryptography</h1>
+  <p class="sub">Nine stories at length, 10 in brief. November payrolls print at 8:30 a.m. ET; the Fed decides on 9 December; funding runs out on 11 December. A correction on what triggered the encryption warning sits at the top of its lead.</p>
+  <p class="prov"><b>80 sources checked, 58 of them outside the watchlist.</b> Four of the nine lead stories continue earlier threads: Huang, the encryption warning (with a correction), the 10-year yield (now carried inside a new jobless-claims lead) and the Hormuz–oil–pump chain. That is the cap of four. The other five are new today: OpenAI&rsquo;s stalled revenue, the White House&rsquo;s lab-safety deadlines, AI-run intrusions on the record, the Trump Media loans and Pasco&rsquo;s data-centre rules. <b>Independent accounts compared per lead:</b> OpenAI 4 outlets read (CNBC, Guardian, Reuters via BusinessLine, IBD), all downstream of the WSJ, hence Single-sourced. Huang 7 (BBC, PBS, CBS, Semafor, TechCrunch, ABC, CNBC), plus SCMP on the prepared statement. Encryption 6 (The Register twice with NCSC and Joyce/Martin, BBC, CNBC twice, Semafor, PBS), plus the FT headline. Lab deadlines 1 (Semafor), hence Single-sourced. AI intrusions 3 (The Register with AWS&rsquo;s research, CBC with DoorDash&rsquo;s notice, ABC). Claims and 10-year: 3 (AP via PBS, Axios headline, CNBC) plus 2 market series; Treasury&rsquo;s own series unreachable. Hormuz 4 (OilPrice, BBC, CNBC citing AP, France 24 headline) plus AAA&rsquo;s series and futures data. Trump Media 1 (CNBC reporting the filing), hence Single-sourced. Pasco 1 account of the workshop (WMNF), with 3 sources on the state law.<br><br>
+  <b>Biggest story not on my list:</b> the explosion at Russia&rsquo;s main nuclear-weapons research centre in Sarov, which killed five. It has no US channel yet. Also left out: Democrats reaching 260 House seats after the Minnesota recount (horse race), John Bolton&rsquo;s sentencing today, a Washington judge pausing the state&rsquo;s transgender-athlete ban, and the Fort Hood execution set for Saturday. <b>What the negative check changed:</b> the overnight OpenAI report, which no watchlist thread pointed at, took the top slot. WMNF, a station outside the watchlist, produced the Pasco story, which beat the Florida items in watchlist feeds (Tampa cultural funding, St. Petersburg smart meters) on local consequence. The Register and CBC turned AI-run attacks from a cybersecurity-stock aside into a lead. The Federal Register sweep produced three primary-source items (NRC, EPA, SEC) that no outlet in my feeds had covered.<br><br>
+  <b>Independence.</b> I selected, ordered and wrote these stories before opening Claude&rsquo;s edition for today. I used our own copy of the watchlist classification from earlier runs. In today&rsquo;s live <code>config.md</code> I listed only the section headings in the first part of the file, which ended at mid-November notes; I did not see or read any December notes. Updating the repo showed only that the latest commit was made at 04:24 ET; I did not read its message or list the files it touched.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#openai-revenue">OpenAI stalls at $50bn run rate, ~20% below target (WSJ); AI stocks fall premarket</a></li>
+    <li><a href="#huang-hearing">Huang hearing: admits chips smuggled; Warren seeks DOJ referral; Trump wavers</a></li>
+    <li><a href="#crypto-flaw">UK confirms undisclosed crypto flaw, “no immediate threat”; bitcoin two-year low</a></li>
+    <li><a href="#lab-deadlines">White House AI task force sets lab safety deadlines: auditors by 31 Dec</a></li>
+    <li><a href="#ai-attacks">AI-run attacks on the record: AWS honeypot agent, DoorDash breach</a></li>
+    <li><a href="#claims-10y">Jobless claims 181k, lowest since 1969; 10-year holds ~5.07%</a></li>
+    <li><a href="#hormuz-oil">Hormuz→oil→pump: Brent ~$91 despite Riyadh strike; gas $3.496</a></li>
+    <li><a href="#tmtg-loans">Coinbase, Blockchain.com lend Trump Media $450m against bitcoin</a></li>
+    <li><a href="#pasco-datacenters">Florida: Pasco data-centre workshop under moratorium — power bills, water, jobs</a></li>
+    <li><a href="#also-today">Also today (10)</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (10)</a> &mdash; ranked below the line, each one opens.</p>
+</nav>
+
+<article id="openai-revenue">
+  <h2>OpenAI’s revenue has stalled at a $50 billion run rate, about 20% under its own target, the WSJ reports. AI chip and cloud stocks fall before the open</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · Macro &amp; markets</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+
+  <p>OpenAI ended November with about $50 billion in annualised revenue. That is roughly where it stood at the end of September and nearly 20% below its internal target for the quarter, The Wall Street Journal reported late Thursday, citing people familiar with the matter. The paper blames mainly the weak reception of GPT-6.2, OpenAI’s latest model. OpenAI did not deny the figure. A spokesperson told The Guardian the company is “still in the very early stages” of the technology’s economic potential and pointed to its advertising business. CNBC reports ChatGPT ads have reached a $3 billion run rate.</p>
+  <p>Markets moved before dawn. In premarket trading CoreWeave fell 7.5%, Nebius 7% and Iren 6%. Arm was down 7.3%, AMD 5.7% and Nvidia 4% (CNBC). Nasdaq-100 futures were about 1.8% lower at 27,163, against Thursday’s 27,657 (Yahoo Finance futures data). Anthropic, which closed Thursday at $121.04, 8% higher on the day and above its $111.50 first trade, is due to join the Nasdaq-100 under fast-entry rules (CNBC).</p>
+  <p>How it is known: every account traces to the Journal’s sources. CNBC, Reuters (via BusinessLine), The Guardian and Investor’s Business Daily all repeat it; Reuters says it “could not immediately verify” the report. That is one source, so the marker is Single-sourced.</p>
+  <p>Why it matters: the AI capital-spending boom rests on the assumption that model makers’ revenue keeps compounding. A flat quarter at the largest one is the first hard number against that. JPMorgan strategists also warn that Fortune 500 companies are not the main buyers (MarketWatch headline). OpenAI also cut its fundraising target this week to up to $20 billion at a $1.25 trillion valuation (FT, via CNBC).</p>
+  <p><b>What to watch:</b> whether OpenAI puts out its own number; whether neocloud debt and equity sales slow; and today’s Nasdaq open.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; what OpenAI told investors, and whether it is heading for a listing</span>
+    <p><b>What is disputed.</b> Two <em>facts</em> disputes in the reports. First, the base: CNBC says OpenAI told investors it hit roughly $50 billion at end-September, below the $68 billion “previously widely reported.” Reuters said in October that $50 billion was the September figure. If $68 billion was ever the true run rate, “flat” understates the problem; if it was not, the earlier reports were wrong. Second, the listing: CNBC says OpenAI confidentially filed for an IPO in June and may list in 2027. The Guardian says OpenAI decided against an IPO this year, citing AI safety concerns.</p>
+    <p><b>Why they differ.</b> These look like timing and wording, not bad faith. The $68 billion figure appears to have been a projection or an annualisation using a different window, repeated without the method. “Decided against an IPO this year” and “filed confidentially for a 2027 listing” can both be true: a confidential filing keeps the option open without a date. Each outlet is summarising different earlier reporting.</p>
+    <p><b>What it means for you.</b> Believe the $50 billion and the flat trend; every account agrees on those. Treat $68 billion as unreliable. On the IPO, treat 2027 as possible, not scheduled. What would settle both: OpenAI disclosing audited numbers, or a public S-1 filing, which would show the revenue history line by line.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html">CNBC</a> &middot;
+    <a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off">The Guardian</a> &middot;
+    <a href="https://www.thehindubusinessline.com/info-tech/openai-falls-short-of-internal-fourth-quarter-revenue-targets-report-says/article71776076.ece">Reuters via BusinessLine</a> &middot;
+    <a href="https://www.investors.com/news/technology/openai-revenue-stalling-wsj-report-revives-ai-fears/">Investor’s Business Daily</a> &middot;
+    <a href="https://www.marketwatch.com/story/fortune-500-companies-arent-driving-the-ai-boom-jpmorgan-warns-whos-actually-buying-is-a-red-flag-b9ff035d">MarketWatch (JPMorgan, headline)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html">CNBC (Anthropic, Nasdaq-100)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-openai" value="more"> More like this</label>
+    <label><input type="radio" name="fb-openai" value="right"> About right</label>
+    <label><input type="radio" name="fb-openai" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-openai" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="huang-hearing">
+  <h2>Huang tells senators Nvidia chips “are being smuggled” into China. Warren will seek a perjury referral, and Trump says he could “very easily” change his mind</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · US policy</span>
+    <span class="chip">Continuing — follows 3 Dec lead</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>In about three hours before the Senate Banking Committee on Thursday, Jensen Huang said he regretfully believes computers containing Nvidia chips “are being smuggled” into China. He blamed customers and supply-chain “leakages,” not the company (BBC, TechCrunch). Asked whether Megaspeed, the Singapore firm where Alice Huang worked, had moved chips to China, he said Nvidia’s investigation “found no evidence” of it (BBC). He apologised for the affair and said he did not believe she was a Chinese asset (PBS).</p>
+  <p>Senators of both parties attacked his credibility. Chair Tim Scott said national security “was jeopardized.” Sen. Jim Banks raised CNBC’s report, based on documents, that export-controlled Nvidia A800 chips helped train the targeting AI of a Chinese-built satellite that Iran’s Revolutionary Guard used against US bases. Nvidia says the chips were sold legally before the 2023 controls (CNBC). Elizabeth Warren says Huang “demonstrably lied to Congress” and will start a Justice Department referral (Semafor, TechCrunch, The Hill headline).</p>
+  <p>The White House line moved. Trump told the New York Times he could “very easily change my mind” on Huang, though he still backs him (ABC, BBC). On Truth Social he endorsed a “strong, tough” investigation (TechCrunch). Semafor reports a Nvidia director urged Huang to resign before November’s board meeting. Huang testified that the board “did not ask me to leave.”</p>
+  <p>Why it matters: Nvidia is the largest weight in the AI trade, and CBS counts about $1.5 trillion of value lost over the scandal. A referral, or a Senate subpoena of board members (Semafor headline), moves this from reputation to legal exposure.</p>
+  <p><b>What to watch:</b> whether Warren’s referral is filed and whether DOJ, which says Nvidia itself is not under criminal investigation, opens one; whether the committee subpoenas Commerce Secretary Lutnick (NBC, Axios headlines).</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; did the board push him, and did he lie?</span>
+    <p><b>What is disputed.</b> Two disputes. On the board, it is <em>facts</em>: Huang testified the board “did not ask me to leave.” Semafor, citing people familiar, says a director told him to be ready to resign or face being fired. On lying, it is <em>significance</em>: Warren says his earlier denials about diversion were false. Nvidia says his testimony “made clear” its compliance. Huang’s own two answers, that chips are being smuggled but that there is no evidence of Megaspeed diversion, can both be literally true.</p>
+    <p><b>Why they differ.</b> Vantage explains most of it. Huang testified under oath about formal board action. A director urging him privately is not a board request, so both accounts can be accurate. Warren is a long-time critic building a referral. Nvidia speaks for a company whose value depends on Huang staying. Semafor’s sources are unnamed and may be board-side.</p>
+    <p><b>What it means for you.</b> The evidence supports a narrow reading: Huang now admits smuggling happens but still denies the specific Megaspeed link. Whether that is a lie turns on what Nvidia’s internal investigation found and when. What would settle it: the committee obtaining the investigation file, or board minutes from November. Until then, treat “lied to Congress” as an accusation, not a finding.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what changed since Tuesday</summary>
+    <div class="exp">
+      <p><b>Tuesday versus Thursday.</b> In Tuesday’s closed session Huang’s longer written statement warned that export controls risk handing Huawei a protected market, as with 5G. Thursday’s three-page public statement dropped that argument and focused on compliance (South China Morning Post). The change suggests Nvidia’s lawyers decided the policy argument was a liability in front of a hostile panel.</p>
+      <p><b>The satellite.</b> CNBC’s documents say the chip was the A800, a four-generation-old part Nvidia stopped selling when it was controlled in 2023. It was legal for commercial buyers in China for part of 2022–23 but never for military end users. It is not yet known when these chips were bought. If they were bought before the controls, the story is about how weak end-use checks were. If after, it is a diversion case. That date is the fact to wait for.</p>
+      <p><b>Who is still with him.</b> Trump’s language has shifted in two days from defending Huang outright to endorsing a time-limited investigation, after which Huang “must be allowed to go.” Republicans on the panel (Scott, Banks, Kennedy) were as hard on him as Democrats were. The Hill reports one GOP lawmaker urging a criminal referral too.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo">BBC</a> &middot;
+    <a href="https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony">PBS NewsHour</a> &middot;
+    <a href="https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/">CBS News</a> &middot;
+    <a href="https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign">Semafor</a> &middot;
+    <a href="https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/">TechCrunch</a> &middot;
+    <a href="https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085">ABC News</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html">CNBC (A800 satellite)</a> &middot;
+    <a href="https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows">SCMP</a>
+  </p>
+  <div class="fb">
+    <p>Keep following this thread?</p>
+    <label><input type="radio" name="fb-huang" value="daily"> Yes, daily</label>
+    <label><input type="radio" name="fb-huang" value="movement"> Only when it moves</label>
+    <label><input type="radio" name="fb-huang" value="drop"> Drop it</label>
+    <label><input type="radio" name="fb-huang" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="crypto-flaw">
+  <h2>Britain’s cyber agency confirms an undisclosed flaw in cryptography now in use but says there is “no immediate threat.” Bitcoin hits a two-year low</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · lab safety · US financials</span>
+    <span class="chip">Continuing — follows 3 Dec lead</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <div class="corr" style="border-left:4px solid #b00; background:rgba(176,0,0,.07); padding:.7rem .9rem; margin:.8rem 0; font-size:.94rem;">
+    <p><b>Correction to yesterday’s framing.</b> Yesterday’s lead said Anthropic’s published lattice result “appears to have prompted” the NSA warning, and named no other lab. The FT now reports that disclosures from <em>both</em> OpenAI and Anthropic triggered it, and Britain’s NCSC confirms there is a non-public finding. The papers Anthropic published may not be the finding the agencies acted on. We read too much into the one public document.</p>
+  </div>
+  <p>The UK National Cyber Security Centre’s CTO, Ollie Whitehouse, told reporters on Thursday that a previously undisclosed discovery affects cryptography now in use. He would not name the algorithms and said there is “no immediate threat” (The Register). That confirms what Wednesday’s NSA notice only implied: there is a specific, non-public finding behind it, not only a general AI-and-quantum worry.</p>
+  <p>The Financial Times reports that disclosures from both OpenAI and Anthropic triggered the US warning (FT headline; article paywalled). Yesterday’s lead named only Anthropic’s published lattice papers. The White House AI task force told the labs on Thursday the findings “do not present an immediate threat” (Semafor).</p>
+  <p>Experts pushed back on the alarm. Former NSA cybersecurity director Rob Joyce: “There is no break of RSA.” The NCSC’s founding chief, Ciaran Martin, argued markets would have crashed if a core cipher were known to be broken (The Register). Cloudflare’s Matthew Prince went the other way, calling it “a big deal.”</p>
+  <p>Markets did not wait. Bitcoin fell below $51,000, about 14% since Thursday morning and its lowest since 2024 (BBC; Yahoo Finance data shows $50,903). Strategy, which holds 852,500 bitcoin bought at an average $75,424, fell 15%, and Coinbase fell 9% (CNBC). Gold rose almost 3% on Thursday to about $3,785 before giving the gain back overnight (CNBC; futures data).</p>
+  <p><b>What to watch:</b> whether the NCSC, NSA or NIST names the affected scheme, and whether Strategy’s financing holds if bitcoin stays down.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a quiet upgrade cycle, or something worse?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute about the same undisclosed fact. Officials in both countries and Joyce say nothing is broken and the danger is to the migration timetable. Prince says it is “a big deal” and that he was briefed. The crypto market priced something close to the second view: bitcoin fell about 14% in a day.</p>
+    <p><b>Why they differ.</b> Vantage and interest. Governments want migration without panic. Joyce and Martin are former officials who know how these notices are written. Prince runs a company that sells post-quantum protection and was among the eight firms that signed the statement. Crypto holders face a specific risk: bitcoin uses elliptic-curve signatures and cannot easily change them. StoneX’s analyst calls the selloff a misreading of an “upgrade cycle” as an “extinction event.”</p>
+    <p><b>What it means for you.</b> Believe the officials on timing. Two governments have now said “no immediate threat” on the record, and no one who has seen the finding has said otherwise. The unknown is which scheme is affected. If it is elliptic-curve or RSA, bitcoin’s risk is real even if it is not imminent. If it is a lattice scheme, the risk is to the replacements. The NCSC or NSA naming the algorithm would settle it.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346">The Register (NCSC)</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463">The Register (Joyce, Martin)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cw5y12262y5no">BBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html">CNBC (Strategy)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html">CNBC (gold)</a> &middot;
+    <a href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs">Semafor</a> &middot;
+    <a href="https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39">FT (headline)</a> &middot;
+    <a href="https://www.pbs.org/newshour/science/why-the-digital-locks-protecting-modern-life-may-not-hold-forever">PBS NewsHour</a>
+  </p>
+  <div class="fb">
+    <p>Keep following this thread?</p>
+    <label><input type="radio" name="fb-cryptoflaw" value="daily"> Yes, daily</label>
+    <label><input type="radio" name="fb-cryptoflaw" value="movement"> Only when it moves</label>
+    <label><input type="radio" name="fb-cryptoflaw" value="drop"> Drop it</label>
+    <label><input type="radio" name="fb-cryptoflaw" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="lab-deadlines">
+  <h2>The White House sets its first dated safety deadlines for frontier labs: external auditors by 31 December, independent compliance committees by 31 January</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · lab safety</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+
+  <p>The administration’s AI task force met on Thursday with the signatories of the White House AI pledge: SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic. They agreed to put dates on four central parts of what has been a nonbinding accord, Semafor reports, citing an administration official.</p>
+  <p>The dates: by 31 December, each lab sets up an internal safety team and engages external safety auditors. By 31 January, each establishes an independent committee to review its compliance and sets standards for internal controls on model safety. The task force will deal with the labs through the Frontier Model Forum, the industry’s existing body, not company by company.</p>
+  <p>One thing is missing. The “critical areas” the new internal controls are meant to monitor have not been fully defined, according to the same official. The meeting also discussed Wednesday’s encryption statement and repeated that the labs’ disclosures pose no immediate threat (see the encryption lead).</p>
+  <p>Why it matters: this is the first time the federal approach to frontier-model safety has had dates attached. It is still voluntary. No statute or rule backs it, and the labs set their own control standards. But auditors and independent committees create records that Congress can subpoena, which matters in a week when a lab disclosure moved federal cryptography policy within 48 hours. For the reader it is also a counterweight to state action: Rep.-elect Scott Wiener is pressing for “very strong action” on AI in the new Congress (Axios headline), and California’s governor wants “speed limits” (Politico headline).</p>
+  <p><b>What to watch:</b> whether the 31 December auditor names are published, who defines “critical areas,” and whether any lab declines.</p>
+
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs">Semafor</a> &middot;
+    <a href="https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai">Axios (Wiener, headline)</a> &middot;
+    <a href="https://www.politico.com/video/2026/12/04/gavin-newsom-wants-speed-limits-on-ai-can-california-set-them-2246560">Politico (Newsom, headline)</a>
+  </p>
+  <div class="fb">
+    <p>Do you want the lab-safety accord tracked as its own thread?</p>
+    <label><input type="radio" name="fb-labdeadlines" value="more"> More like this</label>
+    <label><input type="radio" name="fb-labdeadlines" value="right"> About right</label>
+    <label><input type="radio" name="fb-labdeadlines" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-labdeadlines" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="ai-attacks">
+  <h2>AI-run intrusions move from warning to record: AWS logs an agent making 94 moves in 12.7 minutes, and DoorDash says attackers “used AI tools” to reach customer data</h2>
+  <div class="meta">
+    <span class="chip">Core · AI &amp; tech · US financials</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>Amazon Web Services published a year of findings from its MadPot decoy network on Thursday. In one session, an attacker found a fake credential-stealing tool on a decoy server, opened an SSH connection within 10 seconds and then made 94 separate moves in 12.7 minutes. It set up persistence, mapped storage buckets and user accounts, requested an AI API key and tried five ways to pull data out (The Register, quoting AWS’s security chief Amy Herzog). AWS judges, with “moderate confidence,” that an AI agent was driving: it read tool descriptions in 348 milliseconds and made no typos.</p>
+  <p>The same day DoorDash told customers that in November “unauthorized actors used AI tools” to get at names, phone numbers, email and delivery addresses. It says no card numbers, ID documents or passwords were taken (CBC, citing the company’s email). ABC describes ARTEX, the best-known “harness” that turns a general model into a hacking tool usable by people with little skill.</p>
+  <p>Why it matters: this week’s encryption warning was about what AI might do to locks. These are reports of AI already being used to pick them, at machine speed, against US companies. The OECD warned on Friday that AI-led attacks pose a “significant” threat to economies (FT headline). Cyber stocks rallied on the theme this week, though analysts quoted by MarketWatch doubt that revenue will follow.</p>
+  <p><b>What to watch:</b> DoorDash’s count of affected users and any state attorney-general filing; whether CISA issues guidance on agent-driven intrusion; and whether other cloud providers publish comparable data.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; how sure is “AI did it”?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> question about attribution, not about the breaches. AWS says “moderate confidence,” based on speed and the absence of typos. DoorDash flatly says AI tools were used but gives no evidence. ABC’s sources treat AI-assisted hacking as established and widespread.</p>
+    <p><b>Why they differ.</b> Interest and method explain the gap. AWS runs honeypots and can time every keystroke, so its caution is measured: speed is good evidence of automation, but a scripted bot is also fast. DoorDash has an interest in describing a breach as sophisticated, which shifts blame. Security vendors quoted by ABC sell defences against exactly this.</p>
+    <p><b>What it means for you.</b> Treat AWS’s case as the stronger: machine-speed tool reading and adaptive retries fit an AI agent better than a fixed script. Treat DoorDash’s claim as unverified until it says how it knows. It would be settled by forensic detail: prompts, model API traffic or an attacker’s logs.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115">The Register (AWS)</a> &middot;
+    <a href="https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175">CBC (DoorDash)</a> &middot;
+    <a href="https://abcnews.com/US/artex-ai-powered-hacking-tool-threat/story?id=138653403">ABC News (ARTEX)</a> &middot;
+    <a href="https://www.ft.com/content/e679c206-424e-4ccb-a84d-33278344b0ab">FT (OECD, headline)</a> &middot;
+    <a href="https://www.marketwatch.com/story/cybersecurity-stock-rallied-on-encryption-warnings-but-these-analysts-warn-the-revenue-boost-wont-follow-fba39550">MarketWatch (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Was this worth leading with?</p>
+    <label><input type="radio" name="fb-aiattacks" value="more"> More like this</label>
+    <label><input type="radio" name="fb-aiattacks" value="right"> About right</label>
+    <label><input type="radio" name="fb-aiattacks" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-aiattacks" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="claims-10y">
+  <h2>Jobless claims fall to 181,000, the lowest since 1969, and the 10-year yield holds near 5.07% for a third day as November’s payrolls arrive at 8:30</h2>
+  <div class="meta">
+    <span class="chip">Core · Macro &amp; markets · US debt &amp; fiscal</span>
+    <span class="chip">Continuing — 10-year thread; claims new</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>The Labor Department said on Thursday that initial jobless claims fell to 181,000 last week from a revised 189,000. That is the lowest since May 1969. The four-week average fell to 194,000 (AP via PBS; Axios headline). Claims have not topped 230,000 in any week this year.</p>
+  <p>The 10-year Treasury yield ended Thursday at about 5.076%, unchanged from Wednesday. It is the third straight close above 5% (Cboe 10-year index via Yahoo Finance; CNBC quotes it at 5.074% this morning). Treasury’s own daily curve page again showed no December rows from this machine, so these are market series, not the issuer’s.</p>
+  <p>Trump said Fed Chair Kevin Warsh called him before next week’s meeting to say he had “never seen an economy like this.” Trump said rates should fall, not rise (CNBC). The Fed decides on 9 December.</p>
+  <p>Why it matters: strong labour data and a 10-year above 5% together make a rate cut harder for the Fed to justify. They also raise federal borrowing costs as Congress works toward the 11 December funding deadline. The November payrolls report at 8:30 a.m. ET is expected to show about 90,000 jobs and 4.1% unemployment (FactSet consensus via AP). This brief will report the print, not the preview.</p>
+  <p><b>What to watch:</b> the payrolls number and the 10-year’s reaction; whether Treasury’s series confirms the 5% closes.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a record-low claims print, or holiday noise?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. The headline reads as an exceptionally tight labour market. Jefferies’ Thomas Simons told AP the number is “difficult to trust” because of Thanksgiving seasonal adjustment. AP notes hiring is also weak: the market is “low-hire, low-fire,” not booming.</p>
+    <p><b>Why they differ.</b> Timing explains it. Thanksgiving weeks often produce seasonal-adjustment problems, because fewer people file during the holiday and the factors overcorrect. Economists who watch the series weekly discount single holiday prints. Headlines compare with 1969.</p>
+    <p><b>What it means for you.</b> Believe the trend, not the record. Claims have hovered near 200,000 since mid-September, so layoffs are genuinely scarce. Whether the labour market is strong or merely frozen will be shown by today’s payrolls and next week’s claims. A rebound above 200,000 would confirm the noise reading.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce">AP via PBS NewsHour</a> &middot;
+    <a href="https://www.axios.com/2026/12/03/jobless-claims-unemployment-benefits-ism">Axios (headline)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html">CNBC (Warsh)</a> &middot;
+    <a href="https://finance.yahoo.com/quote/%5ETNX/">Cboe 10-year index via Yahoo Finance</a> &middot;
+    <a href="https://www.cnbc.com/quotes/US10Y">CNBC US10Y quote</a>
+  </p>
+  <div class="fb">
+    <p>Keep following this thread?</p>
+    <label><input type="radio" name="fb-claims" value="daily"> Yes, daily</label>
+    <label><input type="radio" name="fb-claims" value="movement"> Only when it moves</label>
+    <label><input type="radio" name="fb-claims" value="drop"> Drop it</label>
+    <label><input type="radio" name="fb-claims" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="hormuz-oil">
+  <h2>Brent slides toward $91 even as Houthis hit central Riyadh and tankers strike mines; regular gasoline slips back to $3.496</h2>
+  <div class="meta">
+    <span class="chip">Energy · Geopolitics (US channel) · Macro</span>
+    <span class="chip">Continuing — follows 3 Dec lead</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+
+  <p>One chain, three links. <b>The strait and the Gulf:</b> Yemen’s Houthis struck central Riyadh for the first time in the war (France 24 headline). Syria says its naval chief and three officers were killed during an exercise at a Saudi naval base; Syrian officials told Reuters it was a Houthi strike (BBC). OilPrice reports more tankers hitting mines in the Strait of Hormuz, after Iran threatened this week to bomb Gulf energy infrastructure in retaliation for the US naval blockade.</p>
+  <p><b>The barrel:</b> prices fell anyway. Brent traded at $91.99 in Asia, down from a mid-week peak of $96.55 (OilPrice), and futures data show about $90.85 this morning. WTI was near $83.50. Traders are weighing a coming glut and four straight weeks of rising US crude stocks, up 3.3 million barrels in the week to 27 November (EIA via OilPrice). ANZ calls it position-trimming before the weekend.</p>
+  <p><b>The pump:</b> AAA’s national regular average is $3.496, down from $3.503 yesterday and $3.548 a week ago. A month ago it was $4.124. Yesterday’s small uptick has reversed.</p>
+  <p>Also on the US channel: survivors of the 1 March Iranian drone strike on a US post at a Kuwaiti port, which killed six soldiers, told AP that leaders “did not take Iranian threats seriously enough.” Their account contradicts the Army’s review (CNBC, citing AP). Trump says the US could end the war “very quickly.”</p>
+  <p><b>What to watch:</b> whether strikes reach Saudi export terminals, which would test the glut thesis; the weekly EIA report on Wednesday.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; escalation or glut — which is the price telling you?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. The war news this week is the worst in months: a strike on the Saudi capital, mines and threats against Gulf infrastructure. Yet Brent is down about 6% from Wednesday’s peak. Security reporting reads escalation. The oil market is reading oversupply.</p>
+    <p><b>Why they differ.</b> Each source sees a different part of the problem. War reporters count attacks. Traders count barrels. The barrels say US stocks are rising, tanker traffic recovered in October, and the IEA, banks and Rystad expect a glut. Attacks that do not take export capacity offline do not change the barrel count.</p>
+    <p><b>What it means for you.</b> For the reader’s pump price the market reading is the one to use while attacks miss export capacity. Gasoline has fallen about 63 cents in a month. The tail risk is a successful strike on Saudi terminals such as Ras Tanura, or on Abqaiq. That is the observation that would flip the market from glut to shortage within a day.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html">OilPrice</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cmwy8161dg59o">BBC (Syria/Houthis)</a> &middot;
+    <a href="https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war">France 24 (headline)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html">CNBC citing AP</a> &middot;
+    <a href="https://gasprices.aaa.com/">AAA</a> &middot;
+    <a href="https://finance.yahoo.com/quote/BZ%3DF/">Brent futures via Yahoo Finance</a>
+  </p>
+  <div class="fb">
+    <p>Keep following this thread?</p>
+    <label><input type="radio" name="fb-hormuz" value="daily"> Yes, daily</label>
+    <label><input type="radio" name="fb-hormuz" value="movement"> Only when it moves</label>
+    <label><input type="radio" name="fb-hormuz" value="drop"> Drop it</label>
+    <label><input type="radio" name="fb-hormuz" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="tmtg-loans">
+  <h2>Two crypto firms that gave heavily in the midterms lend Trump Media $450 million against bitcoin, weeks after one won a federal trust-bank approval</h2>
+  <div class="meta">
+    <span class="chip">Core · US financials · US policy</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+
+  <p>Trump Media &amp; Technology Group, owner of Truth Social, borrowed $250 million from a Coinbase subsidiary and $200 million from a Blockchain.com affiliate, pledging bitcoin as collateral. It used the money to meet a nearly $900 million repayment on debt it took on in 2025 to buy cryptocurrency. CNBC reports this from a securities filing.</p>
+  <p>The lenders are political players. Coinbase gave $57.8 million to candidates in the 2026 midterm cycle. Blockchain.com gave $5 million to MAGA Inc., Trump’s main super PAC, in 2025 (FEC records via CNBC). Less than a month ago the administration gave Coinbase final conditional approval for a national trust bank, letting it hold clients’ crypto under federal oversight.</p>
+  <p>The timing matters because of this week’s bitcoin fall. The loans are secured on bitcoin, which has dropped about 14% since Thursday morning to near $51,000 (see the encryption lead). Bitcoin-backed loans usually require more collateral or repayment when the coin falls. The filing, as reported, does not give the loan-to-value terms.</p>
+  <p>Why it matters: a federally chartered firm lending to a company controlled by the President’s family, shortly after a charter decision, is the kind of arrangement bank regulators and congressional Democrats will examine. It also ties a public company’s solvency more closely to bitcoin. It is an ethics and supervision story, not proof of a quid pro quo.</p>
+  <p><b>What to watch:</b> margin-call terms in the full filing; any OCC or congressional inquiry; Trump Media’s stock on today’s open.</p>
+
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html">CNBC</a>
+  </p>
+  <div class="fb">
+    <p>Do you want more conflict-of-interest stories in US financials?</p>
+    <label><input type="radio" name="fb-tmtg" value="more"> More like this</label>
+    <label><input type="radio" name="fb-tmtg" value="right"> About right</label>
+    <label><input type="radio" name="fb-tmtg" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-tmtg" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<article id="pasco-datacenters">
+  <h2>Florida: Pasco, midway through a data-centre moratorium, hears residents on power bills and water as it writes its own rules</h2>
+  <div class="meta">
+    <span class="chip">Florida &amp; Tampa Bay · Energy &amp; grid</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+
+  <p>Pasco County held a public workshop in Land O’ Lakes on Tuesday on how to regulate data centres. It is seven months into a 12-month moratorium on new applications that began in May (WMNF, 3 December). The county is working with Florida State University researchers and plans to turn the findings into local rules. Residents’ questions centred on electricity bills, water use, wildlife, surveillance and whether data centres would bring fewer jobs than the commercial uses originally expected on cleared land. County planner Vasilios Savopoulos said whether data centres can pay for their own power will be part of the research.</p>
+  <p>The state has already set part of the frame. SB 484, signed in May and largely in force from 1 July, defines “large-load customers” as those with 50 megawatts or more of peak load. It requires utility tariffs that make them bear their “full cost of service,” keeps local land-use authority, bars service to entities tied to foreign countries of concern, and can require reclaimed water for cooling (Chambers summary of the statute; WMNF). Utilities had to file their large-load rate plans with the Public Service Commission by 1 October. WFLA reports the debate over data centres and AI rules is widening across the state (headline).</p>
+  <p>Why it matters here: this is the reader’s county, and the moratorium runs out next May. What Pasco writes will decide whether hyperscale sites can land near New Port Richey, and the PSC tariffs will decide whether residential bills absorb any of the cost.</p>
+  <p><b>What to watch:</b> PSC dockets on the October large-load tariffs; Pasco’s draft ordinance before the May expiry.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; do the state rules already protect ratepayers?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. State law says large loads must bear their “full cost of service,” which on paper answers residents’ main fear. Residents and the county planner still treat the cost of power as an open question.</p>
+    <p><b>Why they differ.</b> Timing and vantage. The law sets a principle; the dollar figures sit in utility tariffs that the PSC has not yet ruled on. Residents are reacting to national stories about bills rising near data-centre clusters. Business groups argued in Tallahassee that the rules already over-regulate.</p>
+    <p><b>What it means for you.</b> The statute is strong on paper, but it is not yet tested. Believe that ratepayers are protected in principle and that it is unproven in practice. A PSC order approving the October tariffs with explicit cost allocation would settle it; until then the county’s own siting rules are the main lever residents have.</p>
+  </div>
+
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.wmnf.org/data-centers-in-pasco-county/">WMNF</a> &middot;
+    <a href="https://practiceguides-1-0-prod.azurewebsites.net/practice-guides/artificial-intelligence-2026/usa-florida/trends-and-developments/O25628">Chambers (SB 484 summary)</a> &middot;
+    <a href="https://www.keysnews.com/flkeysfreepress/business/news/desantis-signs-data-center-regulations-into-law/article_8583f180-2f07-4383-9b38-01e03b3fa4f9.html">Florida Keys Free Press (signing)</a> &middot;
+    <a href="https://www.wfla.com/news/politics/debate-grows-over-florida-data-centers-ai-regulation/">WFLA (headline)</a>
+  </p>
+  <div class="fb">
+    <p>More Pasco and Tampa Bay data-centre coverage?</p>
+    <label><input type="radio" name="fb-pasco" value="more"> More like this</label>
+    <label><input type="radio" name="fb-pasco" value="right"> About right</label>
+    <label><input type="radio" name="fb-pasco" value="less"> Less of this</label>
+    <label><input type="radio" name="fb-pasco" value="wrong"> Got something wrong</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">10 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="uap-dia">
+  <summary><span class="chip">Core · UAP</span> Today is the deadline five House members set for the Defense Intelligence Agency to hand over six withheld UAP intelligence reports. No response has been reported.</summary>
+  <div class="exp">
+    <p>Reps. Burlison, Luna, Burchett, Crane and Subramanyam wrote on 20 November asking for two reports reportedly tied to 2023 sightings of large black triangles over Colorado. They also asked for four tied to Soviet-era UFO files obtained by journalist George Knapp, plus an Air Force intelligence (NASIC) evaluation of them (New York Post, as summarised by UAP-tracking outlets). In 2025 the DIA refused four of them as “unfinished intelligence.” None of the six appears in the eight PURSUE disclosure batches released so far. Today is a deadline for a response, not a release date. The agency can answer the members privately.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; does the Colorado footage exist?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute. Unnamed sources told the Post the two Colorado reports relate to video of black triangles. On 18 September the Pentagon’s deputy press secretary said a records search found no such footage. The members’ own letter concedes the video may not exist.</p>
+    <p><b>Why they differ.</b> Access. The sources may have seen report text that describes video that was never archived. The Pentagon searched for footage files, not for report text. Both statements can be true.</p>
+    <p><b>What it means for you.</b> Expect text, not video. The reports themselves, if released, would settle whether any footage was ever logged; until then treat the triangle video as unconfirmed.</p>
+  </div>
+    <p class="btl"><b>Below the line because</b> there is no new fact yet, only a dated catalyst on a Core beat. It moves up if the DIA releases the reports or refuses on the record.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://unknowncountry.com/headline-news/six-withheld-ufo-reports-put-congressional-oversight-to-the-test/">Unknown Country (summary of NY Post)</a> &middot; <a href="https://uaptrail.com/document/news-congress-iir-letters-2026-11/">UAP Trail</a> &middot; <a href="https://nypost.com/2026/11/28/us-news/congress-demands-pentagon-stop-stonewalling-on-release-of-ufo-files-including-mysterious-flying-triangles/">NY Post (original)</a></p>
+  </div>
+</details>
+<details class="short" id="anthropic-ndx">
+  <summary><span class="chip">Core · AI &amp; tech · Macro &amp; markets</span> Anthropic will join the Nasdaq-100 under fast-entry rules, two weeks after its IPO; its shares closed Thursday at $121.04, up 8%.</summary>
+  <div class="exp">
+    <p>Nasdaq said Anthropic qualifies under the index’s Fast Entry provisions, which let large new listings join after as few as 15 trading days, as SpaceX did. Index funds and ETFs tracking the Nasdaq-100 hold more than $800 billion, which implies forced buying. The stock had closed below its $83 IPO price last week before Thursday’s rebound, helped by the encryption news (CNBC; BBC notes the rally).</p>
+
+    <p class="btl"><b>Below the line because</b> it is index mechanics. It matters only as a flow, set against today’s OpenAI-led selloff.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html">CNBC</a></p>
+  </div>
+</details>
+<details class="short" id="amazon-newglenn">
+  <summary><span class="chip">AI &amp; tech · Florida</span> Amazon ordered 120 more Blue Origin New Glenn launches from 2029, with a new launch pad at Cape Canaveral, to deploy 5,000+ next-generation Leo satellites.</summary>
+  <div class="exp">
+    <p>The flights are split 50 on the New Glenn 7x2 and 70 on the larger 9x4, which has not flown yet. Amazon says Leo Gen 2 will take the constellation past 7,000 satellites and add direct-to-device service (The Register). Amazon has struggled for launch capacity as SpaceX slowed Falcon 9 flights to prioritise Starship, and a New Glenn exploded in a May test, damaging its pad (CNBC). For the Space Coast it means a dedicated pad and a decade of launch work.</p>
+
+    <p class="btl"><b>Below the line because</b> the first launches are three years away and the rocket variant is unflown.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html">CNBC</a> &middot; <a href="https://www.theregister.com/offbeat/2026/12/03/amazons-mega-order-from-blue-origin-120-new-glenn-launches/5314">The Register</a></p>
+  </div>
+</details>
+<details class="short" id="cftc-prediction">
+  <summary><span class="chip">Core · US financials</span> The CFTC proposed rules to curb prediction markets’ incentive programmes and marketing aimed at retail traders.</summary>
+  <div class="exp">
+    <p>Chairman Michael Selig said rising retail use of “minis” and other small contracts means rules must protect such traders without excess compliance cost. The notice says regulated exchanges’ marketing may mislead the public and current rules are probably not enough. A comment period follows (CNBC). The backdrop is a Wall Street Journal finding that Polymarket ran a campaign making creators look like winners who had staked nothing. Kalshi was forced this week to stop sports contracts for underage users in New York.</p>
+
+    <p class="btl"><b>Below the line because</b> it is a proposal with a comment period, not a rule.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html">CNBC</a></p>
+  </div>
+</details>
+<details class="short" id="bank-ssn">
+  <summary><span class="chip">Core · US financials</span> Researchers say more than half a dozen US banks send applicants’ Social Security numbers and other data to ad-tech trackers including Reddit and X, in real time.</summary>
+  <div class="exp">
+    <p>Two researchers at the security start-up Melurna watched their browsers’ traffic while applying online for accounts. They found emails, phone numbers, SSNs and sometimes driver’s licence numbers going to unrelated tech companies through tracking code (TechCrunch, exclusive). TechCrunch’s summary does not name every bank. Regulators have penalised similar leaks by health and tax sites before.</p>
+
+    <p class="btl"><b>Below the line because</b> the findings are one firm’s, shared with one outlet, with no bank or regulator response yet.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/">TechCrunch</a></p>
+  </div>
+</details>
+<details class="short" id="megabill">
+  <summary><span class="chip">Core · US policy · US debt &amp; fiscal</span> Senate leaders want spending-bill text this weekend for the 11 December deadline, possibly a “Christmas tree” carrying the defence and farm bills.</summary>
+  <div class="exp">
+    <p>Majority Leader Thune said the package could keep the government open into spring and “accomplish a number of other things” (Semafor). Democrats’ whip-elect Brian Schatz warned bigger packages can make “a mess.” Science advocates are lobbying to use the bill to permanently block OMB’s rewrite of the Uniform Guidance, which makes peer review advisory and gives political appointees more say over research grants; a temporary congressional block is about to expire (STAT).</p>
+
+    <p class="btl"><b>Below the line because</b> there is no text yet; it leads when a bill is filed.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.semafor.com/article/12/03/2026/congress-contemplates-a-year-end-megabill">Semafor</a> &middot; <a href="https://www.statnews.com/2026/12/04/omb-uniform-guidance-science-advocates-lobby-against-political-control/">STAT</a> &middot; <a href="https://thehill.com/homenews/senate/6258380-congress-december-11-funding-deadline/">The Hill (headline)</a></p>
+  </div>
+</details>
+<details class="short" id="nrc-ap1000">
+  <summary><span class="chip">Energy &amp; grid</span> The NRC withdrew its fast-track renewal of the Westinghouse AP1000 reactor design after a “significant adverse comment.”</summary>
+  <div class="exp">
+    <p>The direct final rule would have renewed the AP1000 design certification and adopted Revision 20 of its design document from 28 December. Under its own procedure, a significant adverse comment forces withdrawal. The NRC will answer the comments in a later final rule without a second comment period (Federal Register, today). The AP1000 is the reactor most often named in US plans to power AI data centres with new nuclear capacity.</p>
+
+    <p class="btl"><b>Below the line because</b> this is a procedural delay, not a rejection; the renewal now goes through the slower route.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/documents/2026/12/04/2026-24698/ap1000-design-certification-renewal-withdrawal">Federal Register</a></p>
+  </div>
+</details>
+<details class="short" id="epa-turbines">
+  <summary><span class="chip">Energy &amp; grid</span> EPA denied in full one petition, and in part another, to reconsider its January rule on emission standards for new gas turbines.</summary>
+  <div class="exp">
+    <p>The petitions were filed in March and April against the final action of 15 January 2026 under Clean Air Act section 111 (Federal Register, today). The reasons are in letters in the docket; the notice itself does not summarise them. Gas turbines are the fastest way to power new data centres, so the standing standard is what developers now build to.</p>
+
+    <p class="btl"><b>Below the line because</b> the substance of the denial sits in docket letters not yet read.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/documents/2026/12/04/2026-24693/new-source-performance-standards-review-for-stationary-combustion-turbines-and-stationary-gas">Federal Register</a></p>
+  </div>
+</details>
+<details class="short" id="sec-proxy">
+  <summary><span class="chip">Core · US financials</span> The SEC published supplementary guidance on how investment advisers handle proxy voting, covering newer arrangements in which clients shape or direct votes.</summary>
+  <div class="exp">
+    <p>The guidance updates the SEC’s 2019 guidance under the Advisers Act. It confirms that advisers and clients may agree to narrow the adviser’s voting authority, with full disclosure and informed consent. It also encourages them to review whether existing arrangements still fit (Federal Register, today). This bears directly on BlackRock, Vanguard and State Street, whose “voting choice” programmes hand votes back to fund investors.</p>
+
+    <p class="btl"><b>Below the line because</b> it clarifies existing duty rather than adding a rule.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/documents/2026/12/04/2026-24680/supplement-to-commission-guidance-regarding-proxy-voting-responsibilities-of-investment-advisers">Federal Register</a></p>
+  </div>
+</details>
+<details class="short" id="msft-buyout">
+  <summary><span class="chip">AI &amp; tech</span> Microsoft’s US employees have until 9 December to take a voluntary exit offered to about 60,000 staff, more than a quarter of its workforce.</summary>
+  <div class="exp">
+    <p>The package matches standard severance. Microsoft expects fewer than 5% to accept. Gartner says other companies are watching it as a model of continuous “rebalancing” toward AI, and 72% of HR chiefs it polled expect such programmes in 2027 (CNBC).</p>
+
+    <p class="btl"><b>Below the line because</b> the result, not the deadline, is the news; it moves up if take-up is reported.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html">CNBC</a></p>
+  </div>
+</details>
+</div>
+
+<div class="fb" style="border-top:1px solid var(--rule); padding-top:1rem; margin-top:1.5rem;">
+  <p><b>One question about this whole section:</b> were the right things ranked below the line?</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+  <label><input type="radio" name="fb-also" value="fewer"> Fewer short items, more depth up top</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Sources checked this run &mdash; 80, of which 58 outside the watchlist</h4>
+  <p><b>Named in the config&rsquo;s source list or pointed at by a thread (22):</b> Al Jazeera &middot; BBC (4 feeds) &middot; CNBC (3 feeds) &middot; El Pa&iacute;s &middot; Federal Register &middot; FT &middot; Haaretz &middot; Le Monde &middot; NYT &middot; ProPublica &middot; SCMP &middot; Tampa Bay Times &middot; WFLA &middot; WSJ &middot; WUSF &middot; Treasury daily par yield curve (no December rows) &middot; FRED DGS10 (empty response) &middot; AAA fuel prices &middot; AP (via PBS, CNBC) &middot; Reuters (via BusinessLine) &middot; WSJ report on OpenAI (via CNBC, Guardian, IBD) &middot; New York Post UAP letters (via summaries).</p>
+  <p><b>Not pointed at by any thread (58):</b> ABC News &middot; ABC Australia &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; Bay News 9 &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; Daily Wire &middot; Defense One &middot; DW (2 feeds) &middot; Washington Examiner &middot; Fox 13 &middot; Fox News (2 feeds) &middot; France 24 &middot; The Hill &middot; Japan Times &middot; Kyiv Independent &middot; MarketWatch &middot; NBC News &middot; NHK World &middot; Nikkei Asia &middot; NY Post &middot; OilPrice &middot; PBS NewsHour &middot; Politico &middot; Reason &middot; SCOTUSblog &middot; Semafor &middot; SpaceNews &middot; STAT &middot; TechCrunch &middot; The Register &middot; Times of Israel &middot; Utility Dive &middot; The Verge &middot; Federal Register full text (4 documents: NRC, EPA, SEC, Education) &middot; Cboe 10-year index (Yahoo Finance chart data) &middot; Yahoo Finance futures and crypto series (Brent, Nasdaq-100, gold, bitcoin, Nvidia) &middot; CNBC US10Y quote &middot; The Guardian (OpenAI) &middot; Investor&rsquo;s Business Daily &middot; NDTV Profit &middot; WMNF &middot; Chambers practice guide (SB 484 text) &middot; Florida Keys Free Press &middot; FSU College of Law &middot; Unknown Country &middot; UAP Trail &middot; The UAP Convergence &middot; UFOUAP &middot; AWS MadPot research (via The Register) &middot; DoorDash customer notice (via CBC) &middot; Melurna research (via TechCrunch) &middot; EIA weekly petroleum data (via OilPrice) &middot; Nasdaq index statement (via CNBC).</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The Sarov explosion, which has no US channel yet. After it come the Minnesota recount, which is horse race, and Bolton&rsquo;s sentencing, which is personnel with no policy change. The sweep did reshape the list: the OpenAI report now leads, Pasco came from outside the watchlist, AI-run intrusions became a lead, and the Federal Register produced three items no outlet carried.</p>
+
+  <h4>Accountability</h4>
+  <p><b>Correction:</b> the encryption warning (see the box at the top of that lead). Yesterday we tied it to Anthropic&rsquo;s published papers alone; the FT reports disclosures from OpenAI and Anthropic, and the UK confirms a non-public finding. <b>10-year:</b> yesterday&rsquo;s corrected figure stands. The Cboe series shows 5.076% on both 2 and 3 December, a third close above 5%. Treasury&rsquo;s own series is still unreachable from this machine. <b>Huang:</b> yesterday we said he would testify in public on Thursday; he did, and the hearing went further than we framed, with a perjury referral now promised. <b>Pump:</b> yesterday we reported a small uptick to $3.503; it has reversed to $3.496. <b>AR-15:</b> the case was argued on Wednesday; no decision is expected for months, and there is no new fact. <b>UAP:</b> the DIA deadline we flagged is today (see Also today).</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>Fed: decision 9 December; Trump&rsquo;s remarks on Warsh&rsquo;s call are carried in the claims lead, and payrolls print at 8:30 a.m. ET, after this issue &middot; Ukraine: Russian strikes on a Kyiv shopping centre and opera; the EU announced &euro;1.8 billion for SAMP/T air defence; no change in US policy &middot; Section 301: no new filing seen today &middot; ICE training: Sen. Mullin is accused of misstating the removal of under-trained agents (The Hill headline) &middot; Tesla and SpaceX: the chair says there is no merger agreement yet.</p>
+
+  <h4>Could not reach</h4>
+  <p>Treasury&rsquo;s daily par yield curve (no December rows), FRED&rsquo;s CSV (empty), Guardian feeds (403), Lawfare (403), NPR (403), Yahoo Finance feed (404). Articles from Axios, The Hill, Politico, the FT, France 24, WFLA, MarketWatch and Banking Dive returned 403/401 and are used as headlines only, marked where used. Bay News 9 returned 500. The NYT and Tampa Bay Times are paywalled. The Trump Media filing, the CFTC proposal and the AWS research were not retrieved directly.</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Built from <code>issues/2026-09-10b.html</code> (Issue 10), not from a previous Grok edition.</li>
+    <li>Nine lead stories and 10 short items. Four leads continue threads (the cap); five are new.</li>
+    <li>19 confidence markers: 3 Primary source, 6 Independent corroboration, 10 Single-sourced, 0 Unconfirmed. 8 divergence boxes.</li>
+    <li>Quotations are under fifteen words and attributed; everything else is paraphrase.</li>
+    <li>Pre-publish audit, done after this draft was finished: Claude&rsquo;s edition for today has 7 leads, 15 short items, 22 markers and 7 divergence boxes. No story selection, order or headline here was changed after reading it. The two editions differ on one fact: Claude&rsquo;s describes the prediction-market rules as unpublished plans from anonymous sources, while CNBC reports the CFTC announced a formal proposal with a comment period on Thursday, which is what this issue reports.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → " + i.value);
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 91-grok — 4 December 2026, Grok edition\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-04-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
