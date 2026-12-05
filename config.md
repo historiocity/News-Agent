@@ -1804,6 +1804,77 @@ the footer, raise the source floor to 15) has had no reply. **Nothing removed.**
 
 **iea.org 403 for the twenty-first consecutive day; bls.gov for the twentieth. These are now the two longest-running refusals in this file's history and neither has been explained.**
 
+## Operational notes — 5 December 2026
+
+**gasprices.aaa.com returned 403, twice.** First refusal in this file's history; it
+has answered every other morning. The pump-price line was omitted rather than
+estimated. If it persists it is a third standing outage alongside iea.org (22nd
+day) and bls.gov (21st) and a replacement retail-fuel source is needed.
+
+**bls.gov refused on the morning after BLS published the November employment
+situation.** The 21-day refusal now has a measurable cost: the jobs figures in
+issue 92 are reported through three news organisations rather than at source.
+
+**Four built URLs, four 404s — the same error, again.** The feed addresses for
+stripes.com, nature.com, nvidianews.nvidia.com and kwtx.com were constructed from
+patterns rather than read off the sites. stripes.com's front page answers, so the
+feed has simply moved. **Read the link, never build it.** This is the third
+recorded instance in a fortnight.
+
+**Three hosts returned no connection at all (curl code 000), which is different
+from a refusal:** mehrnews.com, fred.stlouisfed.org, feeds.24.com. A 403 is the
+publisher; a 000 may be this environment. Record them separately. Consequence:
+Iran's own agency could not be read, so the Mehr claim in issue 92 is quoted as
+carried by Reuters via arabnews.com.
+
+**202-with-empty-body is a new failure mode:** courtlistener.com/opinion/ and
+epa.gov/newsreleases/search/rss both return 202 and zero bytes. A working address
+that returns nothing. Do not record these as successes.
+
+**Feeds that work and an article page that does not — record the split.**
+scmp.com and dawn.com serve feeds (200) and return 403 on article pages;
+marketwatch.com serves its feed and returns 401 on articles (paywall, not a block);
+sec.gov serves its press feed and returns 403 on EDGAR browse, which is why
+Nvidia's own filing could not be read. theguardian.com: ninth consecutive day of
+feed-yes, article-no.
+
+**New working feeds, all verified 200 this morning** — these are the ones that
+closed the half-outside-the-watchlist requirement: `tribune.com.pk/feed/home`;
+`thenews.com.pk/rss/1/1`; `straitstimes.com/news/business/rss.xml`;
+`businesstimes.com.sg/rss/top-stories`; `digitimes.com/rss/daily.xml`;
+`taipeitimes.com/xml/index.rss`; `theregister.com/headlines.atom`;
+`al-monitor.com/rss`; `abc.net.au/news/feed/51120/rss.xml`;
+`breakingdefense.com/feed/`; `news.ufl.edu/feed/`; `dawn.com/feeds/home`;
+`ft.com/rss/home`; `marketwatch.com/rss/topstories`; and the Gannett/Arc pattern
+`<host>/arc/outboundfeeds/rss/category/<cat>/` for armytimes.com,
+militarytimes.com and defensenews.com.
+
+**The provenance rule bites, and the fix is more sources, not softer counting.**
+A 46-host gather gave 36 standing feeds and only 10 story-led, which fails
+half-outside. Three further sweeps took it to 74 and 38. **Compute the two numbers
+from the fetch log immediately before writing the header, and if the ratio fails,
+go and read more — do not redefine the denominator.**
+
+**EIA weekly series did not update:** week of 27 November still the latest (WTI
+$82.78, NYH ULSD $3.807), release 2 December, **next release 9 December**. The
+crack stands at $77.11 where it was computed on 3 December. Reported as an absence
+rather than repeated as news.
+
+**chart_yield.py: the collision guard fired and the documented idiom cleared it.**
+`--mark 2026-12-03` collided the final-session label with the series high; passing
+`--mark <the series maximum's date>` empties `picks` and leaves only the high
+label. Standing rule holds: **never label the final session**, and remove a
+colliding label rather than nudge it.
+
+**render_check.js expects `id="send-feedback"` on the footer button.** A button
+without that id reports `feedbackButton=false`. Match the previous issue's markup
+and script rather than inventing a new control.
+
+**federalregister.gov**: API fine (112 documents for 4 December); its own
+full-text endpoint still serves a CAPTCHA. Four rules were read through
+**govinfo.gov** at `content/pkg/FR-YYYY-MM-DD/html/<docnum>.htm`.
+
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -2161,3 +2232,9 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | The 260-seat House | active | **4 Dec, new thread.** **A recount in MINNESOTA'S 1ST DISTRICT delivered the 260th Democratic seat on 3 Dec. Next House: 260–175, with two LOUISIANA RUNOFFS on 12 DECEMBER that Republicans are favoured to win. Senate 56–44.** **260 seats is the most EITHER party has held since the 1990 election — more than the 258 after 1992 and the 257 after 2008, the two majorities usually invoked as large.** **THE CONSTITUTIONAL LIMIT: without 290 in the House and 60 in the Senate, a large majority and a narrow one have identical power against a veto, which is none. What changes is everything that does not need a signature — appropriations leverage, OVERSIGHT CAPACITY, the ability to lose members and still pass, and committee resources.** **COMPOSITION CAUTION: a 260-seat caucus necessarily includes dozens of members in districts that voted the other way at presidential level; a caucus that large is LESS disciplined, not more.** **Wakes on:** **the 12 December runoffs; and the COMMITTEE RATIOS AND STAFFING BUDGETS agreed at organisation — decided before any bill is filed, almost never reported, and the thing that determines whether an investigation has staff behind it.** | 2026-12-04 |
 | AI-attributed breaches | active | **4 Dec, new thread. THREE IN SIX DAYS from three unrelated organisations — no longer a phrasing quirk.** **(1) 30 Nov: the College Board said hackers "likely used AI" to access student accounts. (2) 1 Dec: the Canadian government said it detected a suspected AI-assisted cyberattack. (3) 4 Dec: DOORDASH said attackers used "AI tools" to reach customer data — HOME ADDRESSES AND CONTACT DETAILS — across the US, Canada, Australia and New Zealand; discovered in NOVEMBER, access shut down, systems patched.** **"AI-assisted" remains unspecified in ALL THREE and covers three non-equivalent things: a model helped write the scripts (changes nothing); models defeat the challenges that throttle automated attempts (changes the economics of credential stuffing substantially); an agent conducted the intrusion end to end (genuinely new).** **INCENTIVES FAVOUR THE AMBIGUITY ON EVERY SIDE: for a breached company, a novel capability is the most sympathetic framing; for vendors it sells product; and forensics genuinely often cannot tell, because what an attacker used to WRITE a script is not visible IN the script.** **THE DOORDASH DATA IS THE PART THAT MATTERS: a verified name, home address, phone and order history — where people live and when they are there. Not resettable, unlike a password. The company does not say HOW LONG the access existed before November, which is the figure that determines how much was taken and the one breach notices most often omit.** **Wakes on:** **a single technical write-up from ANY of the three — until one appears, treat "AI-assisted" in a breach notice as telling you about the communications strategy, not the attack**; a fourth instance. | 2026-12-04 |
 | Prediction markets and the gambling boundary | active | **4 Dec. THE PREEMPTION QUESTION MAY BE ANSWERED BY A CONSUMER RULE.** **The administration is preparing consumer-protection regulations for prediction markets modelled on SPORTSBOOK rules, per three sources familiar with the plans: the FIRST-EVER federal marketing restrictions on these companies, and limits on the incentive programmes used to get traders to spend more.** **WHY IT MATTERS BEYOND CONSUMERS: Kalshi and Polymarket operate nationally, over state gaming regulators' objections, on the basis that an event contract is a DERIVATIVE, not a bet. Writing them sportsbook-style marketing and inducement rules concedes in the regulatory DESIGN what the administration and the companies deny in LANGUAGE.** **THE STRUCTURAL CAUSE: a federal regulator that allowed sports event contracts nationwide now owns the consumer harm and has NO derivatives rulebook about advertising to retail punters or deposit bonuses — institutional futures markets never needed one. The only developed rulebook is the gambling one.** Most of their volume is sport. **CAUTIONS: three anonymous sources, no text, no docket, no date; and "sportsbook-style" is the sources' characterisation — advertising and inducement limits are the MILD end, affordability checks and deposit limits the hard end.** **Wakes on:** **publication as a rule with a comment period; and WHETHER ANY STATE BRIEF QUOTES IT — that is the moment a consumer measure becomes a jurisdictional one.** | 2026-12-04 |
+| Nvidia controls and the 10-Q | active | **5 Dec, new thread.** **Nvidia told the SEC it has MATERIAL WEAKNESSES in internal control over financial reporting; its own past effectiveness assessments AND PwC's opinion on them "can no longer be relied upon"; the 10-Q will be late and filed inside the five-day extension; past results NOT restated.** **Stated cause is people, not systems: senior management "failed to set an appropriate tone at the top", relationships went unreported, information never reached the finance executives who decide disclosure, and SPEAK UP HOTLINE reports were never escalated.** **Also disclosed: a review of "certain shipments of controlled products in TAIWAN".** **THE SPLIT TO WATCH: a disclosure-controls story has a remediation path the company controls; an export-control story ends with an agency deciding. The filing volunteers both.** **Wakes on:** **the 10-Q itself, due inside five days — clean restated assessment vs qualified, late again, or Taiwan review still open**; the 10 DEC House Intelligence classified session; any SEC statement (there has been none). | 2026-12-05 |
+| Reko Diq and copper sovereign risk | active | **5 Dec, new thread.** **Vehicle bomb then assault on the Reko Diq camp in CHAGAI, Balochistan, 4 Dec night: 5 killed, 14 wounded, 3 FOREIGN NATIONALS and 20 LOCAL WORKERS taken; 3 attackers killed; clearance operation still running 5 Dec. BALOCHISTAN LIBERATION FRONT claimed it, naming Australian and South African citizens; DFAT and the South African High Commission each confirmed two nationals.** **BARRICK owns 50% of one of the world's largest undeveloped copper-gold deposits.** **WHY IT IS NOT ONLY A SECURITY STORY: Pakistan's minerals pitch underwrites its relationship with an administration that has put mineral acquisition at the centre of foreign policy, and the asset's value depends on a foreign operator believing it can staff a remote site.** **THE TELL IS OPERATIONAL, NOT POLITICAL: watch whether Barrick suspends work or evacuates expatriate staff — a company disclosure about site operations is the measurement that risk has been repriced.** | 2026-12-05 |
+| Florida Amendment 3 and the hospital districts | active | **5 Dec, new thread.** **Amendment 3 (passed 3 Nov) raises the homestead exemption $50k→$150k in 2027 and →$250k in 2028, makes post-1-Jan arrivals wait FIVE YEARS, and lowers the non-homestead assessment cap.** **Florida has 28 PUBLIC HOSPITAL/HEALTHCARE TAXING DISTRICTS; 11 depend on property tax for the largest share of budget, 13 more for some.** **Worked example: Indian River County Hospital District, ~$25m/yr, 96% ad valorem, losing ~$2.2m in 2027 and ~$4m in 2028 — funding primary care, mental health, dental, maternity and labour/delivery, substance-use treatment.** **THE IMPLEMENTING LEGISLATION DOES NOT EXIST YET, so no district can size its own loss. DeSantis has backed away from signing it before leaving office 5 Jan.** **Wakes on:** **a special session or an implementing bill; and the TAMPA BAY districts' own numbers, not yet read.** | 2026-12-05 |
+| Florida SB 1134 and heritage programmes | active | **5 Dec, new thread.** **SB 1134 bars cities and counties from funding, promoting or taking official action related to DEI, and from promoting programming designed with reference to race, colour, sex, ethnicity, gender identity or sexual orientation. Signed April (Senate 25–11, House 77–37); EFFECTIVE 1 JANUARY.** **DUNEDIN'S city attorney is examining whether the city can keep its HIGHLAND GAMES (since 1967), its sister-city tie to Stirling (1964), and its NAME, FLAG AND SEAL — the city was named in the 1880s after the Scottish Gaelic for Edinburgh.** **HER ARGUMENT: the games are open to all regardless of ancestry; recognising a city's history differs from promoting an ethnic group; AND THE STATUTE REFERENCES ETHNICITY BUT NOT NATIONAL ORIGIN.** **Her caveat is the thread: "Will it stop someone from suing the city? No."** **THE GENERAL POINT: a statute drafted against one category is being read by municipal lawyers against heritage, and the cost lands as legal uncertainty on things nobody drafting it had in mind.** **Wakes on:** **1 January; any suit or any city that drops a programme pre-emptively.** | 2026-12-05 |
+| EPA's Florida water criteria and the monitoring gap | active | **5 Dec, new thread; closes the 4 Dec unread item.** **EPA finalised federal human health criteria for 68 POLLUTANTS in Florida, in every case MORE STRINGENT than Florida's existing criteria. Effective 4 JANUARY 2027; docket EPA-HQ-OW-2023-0378; $242m present value / $16.9m a year at 7%, 2024$.** **Inputs: 2.4 L/day drinking water, 80 kg body weight, 22 g/day fish and shellfish, times pollutant-specific bioaccumulation factors.** **FIVE OF THE PROPOSED 73 WERE DROPPED — carbon tetrachloride, chloroform, dichlorobromomethane, PCBs, tetrachloroethylene — because those criteria were relevant only to waters where the SEMINOLE and MICCOSUKEE tribes have statutory subsistence fishing rights.** **AGAINST THAT: a UF Water Institute analysis (Fernandez et al., Communications Earth & Environment, NSF-funded) finds FEWER THAN 1% of the nation's 24 MILLION RIVER SEGMENTS have ever been sampled for nutrients, sampling is DOWN ~40% SINCE 2010, and it clusters at midday in summer in populated areas. Small rivers — least monitored — vary most. Florida is the BEST-monitored state.** **A criterion is enforced through a permit and a permit through a measurement; where there is no measurement there is no violation to find.** **Wakes on:** **monitoring expansion before 4 Jan; a separate action restoring the five for tribal subsistence waters.** | 2026-12-05 |
+| Hormuz: two accounts of the same water | active | **5 Dec.** **F-16 down near Hormuz 4 Dec; pilot ejected and was rescued by a SARONIC CORSAIR drone boat — second such rescue since February. IRAN HAS GIVEN TWO INCOMPATIBLE ACCOUNTS: Mehr says its 15 KHORDAD SAM shot it down; Iran's top military command, via Press TV hours later, says it was AMERICAN FRIENDLY FIRE from "a major operational error and misidentification by CENTCOM's command center".** **CENTCOM asserts only "emergency ejection near the coast of Oman", cause under investigation; Trump: "Could have been hit, or it could have been some kind of a problem with the plane itself. But maybe it was hit."** **A claimant offering two mutually exclusive accounts has shown at least one statement is not evidence-led — that is information about the claimant.** **SEPARATELY AND ALSO CONTRADICTORY: CENTCOM says it destroyed a SECOND Iranian mine-laying drone (after 29 Nov) and that transit lanes "remain clear of sea mines", citing 4,000+ vessels and 2bn+ barrels escorted; Iran claims THREE MORE TANKERS have hit mines. IRGC navy claims it CAPTURED a US unmanned vessel overnight, and that a non-compliant tanker exploded east of the strait during a ship-to-ship transfer: "If Iran's oil is not exported, no country's oil will be exported."** **PRECEDENT FOR ESCALATION: June's Apache downing in the same waters drew a wave of US strikes.** **Wakes on:** **a CENTCOM mishap finding rather than a political statement.** | 2026-12-05 |
