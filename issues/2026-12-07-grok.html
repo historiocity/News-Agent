@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Monday, 7 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+  .corr { background:var(--box); border-left:3px solid var(--accent); padding:.6rem .9rem; margin:.4rem 0 1rem; font-size:.94rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 94-grok &middot; Monday, 7 December 2026 &middot; Grok edition</div>
+  <h1>The NSA weighs clearances for AI code-breaking as Chrome sets a March deadline, tanker strikes reach Fujairah, a cyberattack stops LG’s battery plants, and $300 million in TikTok settlement money is traced to Trump’s arch</h1>
+  <p class="sub">8 stories at length, 11 in brief. Every story carries one confidence marker; boxed callouts mark where independent accounts disagree.</p>
+  <p class="prov"><b>54 sources checked, 49 of them outside the watchlist.</b> Gathered in this order: a 65-feed sweep of wires, foreign, trade and regional outlets plus the Federal Register (61 feeds answered, 54 distinct outlets), then article pages for every candidate, then the negative check, then thread sources (WUSF, Tampa Bay Times, Bay News 9, Semafor, Oilprice), and last the previous Grok edition, read for accountability only. 4 lead stories are new today. 4 continue threads from previous editions (AI and encryption, Hormuz/oil, AI-era intrusions, Florida Amendment 3), the cap being four. Nvidia, 23-hour trading and the funding deadline continue threads too, so they were held to Also today. <b>Negative check:</b> weekend US coverage was led by Schumer’s retirement, Eisenkot’s coalition, the NYC subway killing and Nvidia. Search beyond the front pages found three stories no US front page led with: the Pentagon’s planned waivers to the Chinese-minerals ban (Bloomberg via Japan Times), Chrome’s P-256 cutoff (Ars Technica) and the state “fair share” Medicaid fees (CBS). All three reshaped the leads: the waivers and the fees became leads 5 and 7, and the Chrome date became the hard fact in lead 1, displacing Schumer and Eisenkot to Also today. <b>No corrections</b> to recent Grok editions were needed; see Accountability. No primary documents were read directly this morning, which is why no story carries a Primary source marker.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#nsa-crypto-rules">The NSA weighs security clearances for AI code-breaking research, Google has paused its own, and Chrome sets 15 March 2027 to stop trusting the most common certificate key</a></li>
+    <li><a href="#hormuz-fujairah">The US disables a seventh blockade-runner as tanker attacks spread outside Hormuz to Fujairah, the bypass port Gulf exports have leaned on since August</a></li>
+    <li><a href="#breach-wave">A cyberattack halts LG Energy Solution’s battery plants worldwide, including in the US, while a Bain-backed IPO is pulled and South Africa’s port operator declares force majeure</a></li>
+    <li><a href="#tiktok-settlement">The administration steered $300 million from TikTok’s children’s-privacy settlement into a Park Service account that funds Trump’s arch and ballroom, the NYT reports</a></li>
+    <li><a href="#minerals-waivers">Weeks before the 1 January ban on Chinese critical minerals in US weapons, the Pentagon is telling contractors it will grant waivers in urgent cases</a></li>
+    <li><a href="#retatrutide">Lilly says retatrutide beat its own Zepbound head-to-head on weight loss in a late-stage trial, and plans to file with the FDA in the first quarter of 2027</a></li>
+    <li><a href="#medicaid-fair-share">With federal Medicaid cuts coming, states revive “fair share” fees on big employers whose workers are on Medicaid. California’s governor-elect is the newest backer</a></li>
+    <li><a href="#fl-amendment3">Florida: DeSantis drops his special session on Amendment 3, so the rules wait for March and Governor Donalds while Pasco, Dunedin and St. Petersburg cut now</a></li>
+    <li><a href="#also-today">Also today (11)</a></li>
+  </ol>
+</nav>
+
+<article id="nsa-crypto-rules">
+  <h2>The NSA weighs security clearances for AI code-breaking research, Google has paused its own, and Chrome sets 15 March 2027 to stop trusting the most common certificate key</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">Continuing: AI and encryption</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Reuters reported on Sunday, citing two people familiar with the matter, that the National Security Agency is weighing sweeping limits on AI-powered cryptography research at AI companies. The options include requiring US security clearances for people doing sensitive cryptography work, limiting commercial users’ ability to probe algorithms, and giving the NSA first look at any significant code-breaking finding (Reuters via CNBC and Japan Times). The same sources say Google effectively halted its own AI cryptography research in November and Anthropic has held such work since October, both at the NSA’s request. Reuters could not establish whether the proposals would be formal rules, or which agency would enforce them.</p>
+  <p>Sam Altman, on an a16z podcast released Sunday, said oversight of this work is a call “the government correctly has decided they get to make” (BBC). He also said he knows of no impending immediate crisis.</p>
+  <p>The first hard deadline came from industry, not Washington. Ars Technica reports that Chrome will stop trusting certificate-authority keys using ECDSA P-256 on 15 March 2027, showing a full-page warning on sites still chained to them. Ars puts the share of new TLS certificates signed directly by P-256 issuing CAs in November at 27.5 percent.</p>
+  <p>Bitcoin, whose signatures also rest on elliptic curves, traded at $48,040 early Monday after touching about $40,900 on Saturday (CNBC).</p>
+  <p><b>Why it matters here:</b> a clearance rule would be the tightest US control on cryptography since the 1990s export fights, as Reuters notes. Chrome’s date decides when banks, brokers and merchants must re-key their websites.</p>
+  <p><b>What to watch:</b> a formal NSA or Commerce document, and whether other browsers match Chrome’s date.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Do the lab findings reach the post-quantum standards?</span>
+    <p><b>Substance: a significance dispute.</b> The OpenAI–Anthropic statement on Saturday, carried in this brief yesterday, said the flaws do not affect NIST’s post-quantum standards. Defense One reports that four Anthropic papers on lattice cryptography describe a theoretical algorithm that attacks problems under two of those standards faster than known methods. Anthropic is quoted as saying this lowers its “long-term confidence in structured lattices.”</p>
+    <p><b>Cause.</b> Different questions and probably different dates. The joint statement answers whether anything deployed is at risk today. The papers ask how much margin the new standards hold over decades. Defense One dates the release to a “Monday evening” without giving the date, so the two may not even describe the same moment.</p>
+    <p><b>What it means.</b> Both are consistent: no practical attack now, a weaker long-run case for lattice schemes. For a reader, that means migration planning should stay flexible (“crypto-agility”) rather than treat any one standard as final. A NIST statement on ML-KEM or ML-DSA, or an outside replication of the algorithm, would settle how much weight to give the papers.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (3 independent accounts compared: Reuters (two republications counted once), BBC, Ars Technica; Defense One for the box):
+    <a href="https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html">Reuters via CNBC</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/07/tech/us-nsa-restrictions-ai-cryptography/">Reuters via Japan Times</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c60mdjxzvrero">BBC (Altman)</a> &middot;
+    <a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica (Chrome)</a> &middot;
+    <a href="https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/">Defense One</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html">CNBC (bitcoin)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-nsa-crypto-rules" value="more"> More of this</label>
+    <label><input type="radio" name="fb-nsa-crypto-rules" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="hormuz-fujairah">
+  <h2>The US disables a seventh blockade-runner as tanker attacks spread outside Hormuz to Fujairah, the bypass port Gulf exports have leaned on since August</h2>
+  <div class="meta">
+    <span class="chip">Oil &amp; chokepoints</span>
+    <span class="chip new">Continuing: Hormuz and oil</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>US Central Command said on Sunday it disabled the Angola-flagged LPG tanker Fogas in the Gulf of Oman after it left an Iranian port and ignored repeated orders. No crew were hurt (CNBC). Al Jazeera reports the ship was hit in its engine room by a military aircraft. Since July, CENTCOM says, US forces have redirected 166 commercial vessels and disabled seven. It also claims the blockade has kept more than $35 billion of Iranian crude off the market this year.</p>
+  <p>The attacks are moving. India’s shipping minister said an Indian-flagged crude tanker was struck by an unidentified projectile on Saturday off the UAE coast, and Oilprice places it near Fujairah. That port sits outside the strait and has become the main outlet for the shuttle shipments and ship-to-ship transfers that brought Gulf crude exports back near pre-war levels on some days. Bloomberg, cited by Oilprice, counts 156 reports of vessel damage in the Gulf since the war began.</p>
+  <p>CENTCOM also said its preliminary finding is that the F-16 lost on 4 December was hit by another US aircraft. The pilot was recovered by an unmanned surface vessel (CBS, BBC). Iran’s foreign minister said Tehran could reopen the strait within two days if its demands are met (CNBC).</p>
+  <p><b>Why it matters here:</b> the chain is Fujairah throughput, then Brent, then US pump prices. Brent was about $92–93 Monday morning, with WTI near $84 (Oilprice).</p>
+  <p><b>What to watch:</b> Fujairah loadings and insurance notices, and any US reply to Araghchi.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Is the export recovery holding?</span>
+    <p><b>Substance: a significance dispute.</b> Oilprice’s market report says traders still expect Gulf exports to keep rebounding, which is why crude only edged up. Its companion analysis argues that the attacks near Fujairah threaten to unravel exactly that recovery.</p>
+    <p><b>Cause.</b> Timing and vantage. Price reports reflect positions built over weeks of rising shuttle volumes. The analysis is reacting to strikes in the last few days at the one port the workaround depends on. Iran’s claims of daily mine hits are unverified, and traders discount them.</p>
+    <p><b>What it means.</b> Prices show the market has not repriced the risk to Fujairah. One verified hit there is not a pattern. Treat the recovery as intact but fragile. Two or more confirmed strikes on loaded tankers at Fujairah, or a jump in war-risk premiums there, would show the analysts were right.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (4 independent accounts compared: CNBC (with AP and CENTCOM material), Al Jazeera, CBS, BBC; Oilprice for prices and the box):
+    <a href="https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html">CNBC</a> &middot;
+    <a href="https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman">Al Jazeera</a> &middot;
+    <a href="https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/">CBS News</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cje39dnq1lplo">BBC</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Higher-as-Fresh-Tanker-Attacks-Rattle-Markets.html">Oilprice (market)</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html">Oilprice (analysis)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-hormuz-fujairah" value="more"> More of this</label>
+    <label><input type="radio" name="fb-hormuz-fujairah" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="breach-wave">
+  <h2>A cyberattack halts LG Energy Solution’s battery plants worldwide, including in the US, while a Bain-backed IPO is pulled and South Africa’s port operator declares force majeure</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">Continuing: AI-era intrusions</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>LG Energy Solution, which supplies Tesla and General Motors, said it detected an attack early on Sunday and shut its global network as a precaution, stopping production at its factories in South Korea, the US, Canada, China, Indonesia and Poland (Japan Times, Al Jazeera). Its IT provider LG CNS said attackers hit cloud-based PC systems used by several LG affiliates (Reuters via Oilprice). By Monday, seven of 15 facilities had restarted, and LG’s shares fell as much as 5.5 percent in Seoul before paring losses. A Samsung Securities analyst estimates about $33 million in lost revenue per idle day from energy-storage batteries alone.</p>
+  <p>In Tokyo, WHI Holdings cancelled what would have been Japan’s largest IPO of the year, a ¥105 billion ($652 million) listing backed by Bain Capital and Singapore’s GIC. It cited a November intrusion that took more than 2,000 files of personal data (CNBC, Al Jazeera, Japan Times). In South Africa, state operator Transnet declared force majeure after malware on its Navis terminal system disrupted five container terminals (BBC). Canada’s Interac disclosed a contained breach on 23 November and said the attacker used “AI-assisted methods” (CBC).</p>
+  <p><b>Why it matters here:</b> LG supplies US EV and grid-storage battery lines, so a plant stoppage hits US manufacturing directly. The WHI cancellation shows breaches now changing deal timetables, not just leaking data.</p>
+  <p><b>What to watch:</b> LG’s full restart and any US plant impact, and whether any of the four attacks is attributed.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Is this an “AI wave”?</span>
+    <p><b>Substance: a facts dispute about cause.</b> Al Jazeera and Japan Times frame the LG attack as part of a wave of AI-led breaches. Of the four incidents, only Interac says AI was used. LG, WHI and Transnet have named no method or attacker. Accounts also differ on LG’s restart: Al Jazeera says plants restarted Monday, while Japan Times reports seven of 15.</p>
+    <p><b>Cause.</b> Timing for the restart: the reports were written hours apart during a phased reopening. For the framing, the AI story is the context editors already had. Companies under attack rarely disclose methods in the first 48 hours.</p>
+    <p><b>What it means.</b> The breaches are well documented. The AI link is documented for one of the four. Read the cluster as evidence of how costly intrusions have become, not as proof that AI drove them. Forensic disclosure from LG or WHI, or a government attribution, would settle it.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (4 independent accounts compared: Japan Times, Al Jazeera, Reuters (via Oilprice and CNBC, counted once), BBC; CBC for Interac):
+    <a href="https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/">Japan Times (LG)</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know">Al Jazeera (LG)</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html">Reuters via Oilprice</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html">CNBC (WHI)</a> &middot;
+    <a href="https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack">Al Jazeera (WHI)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go">BBC (Transnet)</a> &middot;
+    <a href="https://www.cbc.ca/news/canada/interac-data-security-9.7450260">CBC (Interac)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-breach-wave" value="more"> More of this</label>
+    <label><input type="radio" name="fb-breach-wave" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="tiktok-settlement">
+  <h2>The administration steered $300 million from TikTok’s children’s-privacy settlement into a Park Service account that funds Trump’s arch and ballroom, the NYT reports</h2>
+  <div class="meta">
+    <span class="chip">US policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>The New York Times reported on Sunday that the $300 million TikTok and ByteDance paid up front under an August settlement went to a National Park Service donations account. That account can fund President Trump’s Washington projects, including a proposed White House ballroom and a triumphal arch. The Times also says payments from other legal settlements were directed to the projects without public disclosure (as summarised by CNBC; The Verge and The Hill headlines match).</p>
+  <p>The settlement resolved a Justice Department suit over children’s privacy violations for up to $400 million. A further $100 million depends on a court vacating an older consent decree. A Justice Department spokesperson told the Times that TikTok agreed during negotiations to send the first payment to the Park Service account. An Interior Department spokesperson told CNBC the department is committed to being a responsible steward of the funds it manages, without addressing the transfer directly. TikTok and the White House did not respond.</p>
+  <p>The report lands days after Democratic lawmakers, in a letter dated Friday, asked the administration to explain $345 million deposited in a Park Service donations account in September (CNBC). The arch is already in court: a second federal judge blocked the project last week, Bay News 9 reported, after critics argued it needs congressional approval.</p>
+  <p><b>Why it matters here:</b> civil penalties normally go to the Treasury, where Congress controls their use. Routing them elsewhere is a way to spend without appropriations.</p>
+  <p><b>What to watch:</b> the administration’s reply to the Democrats’ letter, and whether appropriators write a restriction into this week’s funding bill.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Where did the settlement say the money would go?</span>
+    <p><b>Substance: a facts dispute.</b> The Justice Department spokesperson says TikTok agreed to pay the Park Service account. CNBC notes the publicly filed settlement says only that the payment would be wired to the Treasurer of the United States.</p>
+    <p><b>Cause.</b> Access. The spokesperson describes side understandings from the negotiations. The filing is the only document the public can read. Both could be accurate if the money reached the Treasury first and was then moved, but no one has shown that path.</p>
+    <p><b>What it means.</b> The filed text is the stronger evidence of what the court approved, so the burden sits with the administration to show the authority for the transfer. A Treasury or Interior accounting of the deposit, or a GAO opinion, would settle it.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (1 original report (NYT) with three follows; Interior’s on-record statement to CNBC is the only independent addition, so Single-sourced):
+    <a href="https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html">CNBC (summarising NYT, with Interior statement)</a> &middot;
+    <a href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover">The Verge</a> &middot;
+    <a href="https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/">The Hill (headline; page 403)</a> &middot;
+    <a href="https://www.nytimes.com/">New York Times (original; paywalled, headline only)</a> &middot;
+    <a href="http://www.baynews9.com/fl/tampa/politics/2026/12/04/second-judge-blocks-trump-s-proposed-arch-project">Bay News 9 (arch ruling)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-tiktok-settlement" value="more"> More of this</label>
+    <label><input type="radio" name="fb-tiktok-settlement" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="minerals-waivers">
+  <h2>Weeks before the 1 January ban on Chinese critical minerals in US weapons, the Pentagon is telling contractors it will grant waivers in urgent cases</h2>
+  <div class="meta">
+    <span class="chip">US policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>Bloomberg, republished by the Japan Times, reports that Pentagon officials have told major defence contractors that waivers to the ban on Chinese critical minerals will be available after tighter White House restrictions take effect on 1 January. The report cites people familiar with the matter who asked not to be named.</p>
+  <p>The reason is supply. According to the report, suppliers have warned the Pentagon that they cannot deliver missiles, ammunition and engines needed for the Iran war, among other programmes, using only domestic and allied material. The waivers would be limited to urgent cases, the people said. The report does not say how many requests are expected, which minerals or programmes are involved, or who would approve them.</p>
+  <p>This sits awkwardly beside the rest of the week’s defence news. The administration is pressing Congress for a far larger defence budget built around munitions, and a GAO report described by Defense One last month found the military lacks an overall plan to rebuild stockpiles. A ban that cannot be met without exemptions shows how thin non-Chinese supply still is for critical minerals.</p>
+  <p><b>Why it matters here:</b> the waiver is where industrial policy meets the war budget. Waivers keep production lines running, but they also tell contractors the deadline is soft, which weakens the incentive to pay more for allied supply.</p>
+  <p><b>What to watch:</b> any published waiver criteria from the Pentagon’s acquisition office, and whether the year-end defence bill writes reporting requirements on them. No second outlet had matched the report by Monday morning, and the Pentagon has not commented.</p>
+  <p class="sources"><b>Sources</b> (1 account (Bloomberg, republished); no independent confirmation found, so Single-sourced):
+    <a href="https://www.japantimes.co.jp/news/2026/12/07/world/us-chinese-critical-minerals-waiver/">Bloomberg via Japan Times</a> &middot;
+    <a href="https://www.defenseone.com/threats/2026/11/military-lacks-munitions-plan/417390/">Defense One (GAO munitions report, context)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-minerals-waivers" value="more"> More of this</label>
+    <label><input type="radio" name="fb-minerals-waivers" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="retatrutide">
+  <h2>Lilly says retatrutide beat its own Zepbound head-to-head on weight loss in a late-stage trial, and plans to file with the FDA in the first quarter of 2027</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip new">New</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>Eli Lilly said on Monday that retatrutide, an injection that mimics three gut and metabolic hormones, produced more weight loss than Zepbound in a direct late-stage comparison (CNBC). Zepbound is currently regarded as the most effective obesity drug on the market. Lilly says it is the first medicine to beat it head-to-head. Lilly plans to seek FDA approval for obesity in the first quarter of 2027.</p>
+  <p>CNBC’s account does not give the full trial numbers in the portion read here, so none are reported. A Lilly executive called the drug potentially “another major advance in obesity care,” while noting that many patients still need options beyond current medicines. The data add to earlier trials in which retatrutide produced the largest weight loss yet seen in the incretin drug class.</p>
+  <p>The business point is succession. A drug that beats Zepbound directly gives Lilly the evidence doctors and insurers will ask for before switching patients, and a product to carry its obesity franchise well into the next decade, as CNBC notes.</p>
+  <p><b>Why it matters here:</b> GLP-1 spending is now large enough to move employer health premiums and federal drug budgets. A drug that outperforms the current leader will shape what insurers and employers are asked to cover next.</p>
+  <p><b>What to watch:</b> the full results, especially side effects and dropout rates, which decide insurer coverage; Lilly’s pricing signal; and the FDA filing date. Company-run trials announced by press release deserve caution until the data are presented or published in full. This account rests on one outlet’s report of Lilly’s statement; the release itself was not read.</p>
+  <p class="sources"><b>Sources</b> (1 account of the company’s announcement; Lilly’s release not reached, so Single-sourced):
+    <a href="https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html">CNBC</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-retatrutide" value="more"> More of this</label>
+    <label><input type="radio" name="fb-retatrutide" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="medicaid-fair-share">
+  <h2>With federal Medicaid cuts coming, states revive “fair share” fees on big employers whose workers are on Medicaid. California’s governor-elect is the newest backer</h2>
+  <div class="meta">
+    <span class="chip">US policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>California may join states trying to charge large companies for employees enrolled in Medicaid, CBS News reports. Governor-elect Xavier Becerra, sworn in on 4 January, campaigned on fees for large businesses with workers on the program and repeated the pledge after the election.</p>
+  <p>The model already exists. New Jersey enacted a law this year that charges companies with 50 or more employees up to $725 a year for each worker or dependent on Medicaid. Similar bills failed in Colorado, Connecticut, New Mexico and Washington state, but sponsors expect to bring some back next year. A Colorado sponsor says she is talking to lawmakers in other states about a coordinated push.</p>
+  <p>The driver is the federal budget law. The One Big Beautiful Bill Act is expected to reduce Medicaid spending by more than $900 billion over ten years. California health officials project the state could lose up to $30 billion a year. Advocates told CBS that repeal is unlikely in the next two years even with a Democratic Congress, given the President’s veto. On 13 November, CMS gave states an optional six-month delay in enforcing the law’s new work-reporting requirement.</p>
+  <p><b>Why it matters here:</b> this is how federal cuts get passed to employers state by state, which matters for large firms with low-wage workforces and for anyone weighing where those jobs land.</p>
+  <p><b>What to watch:</b> California’s January budget, and whether business groups sue New Jersey.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Does a “fair share” fee cost jobs?</span>
+    <p><b>Substance: a significance dispute.</b> Backers, including the UC Berkeley Labor Center, argue that big employers without affordable coverage push health costs onto taxpayers. Business groups argue that the fees would cost workers jobs and coverage, and they have beaten earlier versions in court on legal grounds.</p>
+    <p><b>Cause.</b> Interest, plainly. Each side is describing the same cost from the side that would pay it. The legal record so far favours business, which has won earlier challenges.</p>
+    <p><b>What it means.</b> There is no outcome evidence yet, since New Jersey’s law is months old. Believe neither prediction. New Jersey’s first year of enrolment and employment data, and any legal challenge to it, will settle both the economics and the legality.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (1 account (CBS News), which itself quotes both sides; no second independent report, so Single-sourced):
+    <a href="https://www.cbsnews.com/news/medicaid-california-businesses-fair-share/">CBS News</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-medicaid-fair-share" value="more"> More of this</label>
+    <label><input type="radio" name="fb-medicaid-fair-share" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="fl-amendment3">
+  <h2>Florida: DeSantis drops his special session on Amendment 3, so the rules wait for March and Governor Donalds while Pasco, Dunedin and St. Petersburg cut now</h2>
+  <div class="meta">
+    <span class="chip">Florida &amp; Tampa Bay</span>
+    <span class="chip new">Continuing: Amendment 3</span>
+    <span class="chip new">Local</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Governor DeSantis had asked for a special session to write the rules for Florida’s new homestead property-tax exemption before he leaves office in January. Senate President Jim Boyd and House Speaker Sam Garrison said they would rather wait for the regular session in March, when Governor-elect Byron Donalds will be in office. A day later DeSantis said he would not call one and trusted leaders to finish the job (WUSF). A UCF political scientist told WUSF that it is a rare retreat for a governor who has used special sessions throughout his tenure.</p>
+  <p>Local governments are not waiting. The Tampa Bay Times puts the statewide revenue loss at $4.9 billion and Hillsborough County’s at more than $341 million next year. As this brief reported yesterday, Pasco has put park work on hold: replacement of two artificial-turf fields at Wesley Chapel District Park, and of an air-conditioning system, is on hold while commissioners weigh the hit (Tampa Bay Times). Dunedin is weighing $3 million in cuts to pools, libraries, events and fire rescue. St. Petersburg’s mayor-elect has frozen hiring, also reported yesterday, with city revenue projected to fall about $33 million in 2027 and $54 million in 2028 (Bay News 9).</p>
+  <p><b>Why it matters here:</b> in New Port Richey, the exemption’s value to homeowners and the cuts to county services are being decided in different rooms, months apart.</p>
+  <p><b>What to watch:</b> the House and Senate implementing bills filed for March, and Pasco’s budget workshops.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Urgency or patience?</span>
+    <p><b>Substance: a significance dispute.</b> DeSantis argued that voters had spoken and lawmakers should move quickly. Boyd says rushing risks getting the details wrong. Meanwhile cities are cutting before they know the rules.</p>
+    <p><b>Cause.</b> Vantage and timing. A term-limited governor wants the cut in place under his name. Legislative leaders will serve under his successor. Cities must adopt budgets on a calendar the Legislature does not control.</p>
+    <p><b>What it means.</b> The delay adds uncertainty to local budgets but does not change the exemption voters approved. Cities are cutting against worst-case estimates. The March implementing bill will settle how much of those cuts were necessary.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (3 independent accounts compared: WUSF, Tampa Bay Times (paywalled; headline and dek only), Bay News 9 (summaries)):
+    <a href="https://www.wusf.org/politics-issues/2026-12-06/desantis-lighter-touch-with-lawmakers-on-property-tax-rules-signals-a-shift-in-tallahassee">WUSF</a> &middot;
+    <a href="https://www.tampabay.com/news/florida-politics/elections/2026/12/06/florida-amendment-3-tampa-st-petersburg-hillsborough-pinellas-pasco/">Tampa Bay Times ($4.9B; dek only)</a> &middot;
+    <a href="https://www.tampabay.com/news/pasco/2026/12/05/wesley-chapel-land-o-lakes-parks-amendment-3-property-tax-budget/">Tampa Bay Times (Pasco parks; dek only)</a> &middot;
+    <a href="http://www.baynews9.com/fl/tampa/news/2026/12/04/dunedin-weighs-3-million-in-cuts-ahead-of-expected-amendment-3-impacts">Bay News 9 (Dunedin)</a> &middot;
+    <a href="http://www.baynews9.com/fl/tampa/news/2026/12/04/st--pete-mayor-elect-crist-announces-hiring-freeze--cites-amendment-3">Bay News 9 (St. Petersburg)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-fl-amendment3" value="more"> More of this</label>
+    <label><input type="radio" name="fb-fl-amendment3" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">11 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="a-23hour">
+  <summary><span class="chip">US financials</span> Nasdaq and NYSE Arca opened 23-hour, five-day trading on Sunday night. Nvidia was the most-traded stock in the first Asian session and fell as much as 3.7 percent.</summary>
+  <div class="exp">
+    <p>The new overnight session runs from 9 p.m. to 4 a.m. ET, with an hour’s maintenance pause from 8 p.m. (CNBC). The BBC says five US exchanges now offer near-round-the-clock trading. Japan Times reports that Nvidia, Micron, Sandisk and Anthropic were the most active names by value in Asia and all four fell. Nvidia was down about 4 percent before the US open after Friday’s delayed quarterly filing (BBC). Morgan Stanley’s Michael Cyprys framed it as markets catching up with on-demand consumers (CNBC). This brief carried an unverified FT headline about the plan yesterday. Today it is confirmed by four outlets.</p>
+    <div class="div">
+      <span class="t">Divergence &mdash; Busy start or quiet start?</span>
+      <p><b>Substance: a significance dispute.</b> Nikkei Asia headlines a “quiet start” in Japan. Japan Times leads on tech stocks dominating trading.</p>
+      <p><b>Cause.</b> Both are true. Total volume was modest, and what volume there was clustered in AI names.</p>
+      <p><b>What it means.</b> Overnight liquidity is thin, so prices there can overstate moves. Watch whether overnight volume holds after launch week.</p>
+    </div>
+    <p class="btl"><b>Below the line because</b> the format change matters more over months than on day one, and yesterday’s brief already flagged it.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html">CNBC</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cm7025epy6n3o">BBC</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/">Japan Times</a> &middot;
+    <a href="https://asia.nikkei.com/business/markets/23-hour-us-stock-trading-gets-off-to-quiet-start-in-japan">Nikkei Asia (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-nvidia-doj">
+  <summary><span class="chip">AI &amp; tech</span> Attorney General Blanche says prosecutors have no evidence Nvidia or Jensen Huang committed a crime, as CBS reports that the FBI is examining Alice Huang under foreign-agent law.</summary>
+  <div class="exp">
+    <p>Blanche said on Sunday that export-control investigations into other companies and individuals continue, and that he did not “even know that she is a spy” (CNBC). CBS, citing people familiar with the matter, says the FBI is examining whether Alice Huang, the former Megaspeed executive, violated the Foreign Agents Registration Act or a related statute. She has not been charged. CIA Director Ratcliffe said on Saturday that US intelligence had tracked her and China’s efforts to obtain restricted Nvidia chips (CNBC). The incoming House Foreign Affairs chair has vowed to keep investigating (ABC headline).</p>
+    <div class="div">
+      <span class="t">Divergence &mdash; No evidence, or an open case?</span>
+      <p><b>Substance: a significance dispute.</b> Blanche’s “no evidence” is about Nvidia and its CEO. The FBI inquiry, per CBS, is about Alice Huang.</p>
+      <p><b>Cause.</b> The headlines blur two targets. The Attorney General has a reason to calm markets, and CBS’s sources are describing a separate track.</p>
+      <p><b>What it means.</b> Both can hold. Nvidia’s legal risk is lower than last week’s rhetoric implied, but the counter-intelligence thread is live. A charging decision on Alice Huang would settle it.</p>
+    </div>
+    <p class="btl"><b>Below the line because</b> Nvidia has led recent issues. Today’s facts move the legal picture but not the company’s operations.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html">CNBC (citing CBS)</a> &middot;
+    <a href="https://www.cbsnews.com/">CBS News (original; page not reached)</a> &middot;
+    <a href="https://abcnews.go.com/">ABC News (headlines)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-funding">
+  <summary><span class="chip">US debt &amp; fiscal</span> Government funding runs out Friday. Semafor reports leaders weighing a year-end megabill tied to the defence authorisation, which the Freedom Caucus says it will block.</summary>
+  <div class="exp">
+    <p>Some lawmakers want to bundle funding with the annual defence bill and the farm bill. The House Freedom Caucus opposes grouping them and can block the procedural vote, unless leaders pass the bill under suspension of the rules, which needs two-thirds. A hemp-products ban takes effect Friday unless delayed, and industry groups have asked for that in a letter seen by Semafor. Some Democrats still want limits on the Iran war attached (Semafor). The Hill’s live coverage also flags the deadline.</p>
+    <p class="btl"><b>Below the line because</b> the vote, not the manoeuvring, is the event. This brief carried the defence-money fight yesterday.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.semafor.com/article/12/07/2026/congress-faces-crunch-time-for-government-funding">Semafor</a> &middot;
+    <a href="https://thehill.com/">The Hill (live blog headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-polymarket">
+  <summary><span class="chip">US policy</span> A US Army Special Forces soldier is charged with using classified information about Maduro’s ouster to make $400,000 on Polymarket, the New York Times reports.</summary>
+  <div class="exp">
+    <p>Federal prosecutors say the soldier bet on the outcome of the operation that removed Nicolás Maduro and profited by about $400,000 (NYT summary). The charging papers were not read for this item.</p>
+    <p class="btl"><b>Below the line because</b> one outlet, paywalled; the case matters for prediction-market rules but the documents were not reached.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.nytimes.com/2026/12/07/nyregion/maduro-polymarket-bets-soldier.html">New York Times (summary only)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-launch-regs">
+  <summary><span class="chip">US policy</span> Axios reports the government plans to cut more rocket-launch regulation, aiming for 10,000 federally licensed launches a year by 2035.</summary>
+  <div class="exp">
+    <p>According to Axios, the move is meant to speed up launches for new and existing companies, as the military and space industry face a looming rocket shortage. Axios also says the President has set an interim target of 1,000 federally supported launches. The article page returned 403, so only the summary was read. No rule text or FAA notice was found in this morning’s Federal Register sweep.</p>
+    <p class="btl"><b>Below the line because</b> exclusive, summary only, no document yet.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.axios.com/2026/12/07/rocket-launches-federal-regulations-cut">Axios (summary; page 403)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-blue-origin">
+  <summary><span class="chip">US financials</span> Blue Origin closed its first outside funding round, more than $10 billion at a valuation of about $140 billion, led by Coatue and Jeff Bezos.</summary>
+  <div class="exp">
+    <p>OpenAI, Nvidia, Amazon, JPMorgan, Goldman Sachs and Fidelity took part, CNBC reports, citing the company. Bezos has historically funded Blue Origin by selling Amazon stock. The company competes with SpaceX for launch contracts. Separately, Elon Musk says SpaceX shares could reach Trump Accounts within a week (CNBC).</p>
+    <p class="btl"><b>Below the line because</b> a capital-markets milestone without a policy consequence today.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html">CNBC</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-accenture">
+  <summary><span class="chip">US financials</span> The FT reports that Accenture has fired its Americas chief over a relationship with an employee.</summary>
+  <div class="exp">
+    <p>Only the FT headline was read. The article is paywalled, so the executive’s name, the timing and Accenture’s statement are not given here. It is included because it concerns the reader’s employer, and is held to the same standard as any other company: unconfirmed until a second account or a company statement is read.</p>
+    <p class="btl"><b>Below the line because</b> headline only, one outlet, personnel.</p>
+    <p class="sources"><span class="chip">Unconfirmed</span> <a href="https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490">Financial Times (headline only)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-bank-ssn">
+  <summary><span class="chip">US financials</span> A report carried by WFLA says eight US banks leaked customers’ Social Security numbers to Reddit and X.</summary>
+  <div class="exp">
+    <p>The headline ran on WFLA, but the article page returned 403. The underlying report, the banks named and how the numbers leaked were not read. It is listed so the reader knows to look, not as an established fact.</p>
+    <p class="btl"><b>Below the line because</b> no article body read; mechanism and banks unknown.</p>
+    <p class="sources"><span class="chip">Unconfirmed</span> <a href="https://www.wfla.com/news/national/eight-us-banks-leaked-social-security-numbers-to-reddit-and-x-report/">WFLA (headline; page 403)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-schumer">
+  <summary><span class="chip">US policy</span> Chuck Schumer will not seek re-election in 2028, days after winning a leadership vote. Fox reports he is eyeing filibuster changes.</summary>
+  <div class="exp">
+    <p>Schumer, 76, announced it on X and at a news conference near Ground Zero on Sunday, saying it was time to “pass the baton” (ABC). BBC, CBS and Politico agree on the facts. Fox reports he is weighing changes to the filibuster that Republicans declined to make. That would be the policy consequence, if it happens, and it is not yet confirmed.</p>
+    <p class="btl"><b>Below the line because</b> personnel news; the filibuster angle is the only policy thread, and it is unconfirmed.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://abcnews.go.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138701440">ABC News</a> &middot;
+    <a href="https://www.bbc.co.uk/news/">BBC</a> &middot;
+    <a href="https://www.foxnews.com/politics">Fox News (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-eisenkot">
+  <summary><span class="chip">Geopolitics</span> Gadi Eisenkot told Israel’s president he has formed a government to replace Netanyahu. It faces a Knesset vote, probably not before Thursday.</summary>
+  <div class="exp">
+    <p>France 24 describes it as a minority government, and Israel’s Arab party leaders have pledged to help it oust Netanyahu (Haaretz). Haaretz says a swearing-in is not expected before Thursday. Netanyahu has accused Eisenkot of treason for proposing a minority government (France 24 headline). The US channel: Schumer called it a real opportunity to reset strained US–Israel ties (Times of Israel), and a new government would own the Gaza, Lebanon and Iran files the US is working.</p>
+    <p class="btl"><b>Below the line because</b> foreign politics until the vote passes.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.bbc.co.uk/news/">BBC</a> &middot;
+    <a href="https://www.haaretz.com/">Haaretz (headlines)</a> &middot;
+    <a href="https://www.timesofisrael.com/">Times of Israel (headlines)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-scotus-parents">
+  <summary><span class="chip">US policy</span> The Supreme Court hears argument today on whether Washington parents can sue over the state’s law on shelters and transgender runaway teens.</summary>
+  <div class="exp">
+    <p>The issue is standing. Parents who oppose gender-transition treatment challenge Washington’s 2023 changes to when shelters must notify parents. The 9th Circuit said they lacked standing (CBS). A reversal would only let the suit proceed, but it would signal how open the Court is to parental-rights challenges to state laws.</p>
+    <p class="btl"><b>Below the line because</b> argument day, not a ruling.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cbsnews.com/news/parental-rights-dispute-supreme-court-washington-transgender-teen/">CBS News</a></p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb">
+  <p>Also today, overall:</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Provenance: accounts compared per lead</h4>
+  <ul>
+<li><a href="#nsa-crypto-rules">Lead 1</a>: Independent corroboration; 3 independent accounts compared: Reuters (two republications counted once), BBC, Ars Technica; Defense One for the box. <i>Continuing.</i></li>
+<li><a href="#hormuz-fujairah">Lead 2</a>: Independent corroboration; 4 independent accounts compared: CNBC (with AP and CENTCOM material), Al Jazeera, CBS, BBC; Oilprice for prices and the box. <i>Continuing.</i></li>
+<li><a href="#breach-wave">Lead 3</a>: Independent corroboration; 4 independent accounts compared: Japan Times, Al Jazeera, Reuters (via Oilprice and CNBC, counted once), BBC; CBC for Interac. <i>Continuing.</i></li>
+<li><a href="#tiktok-settlement">Lead 4</a>: Single-sourced; 1 original report (NYT) with three follows; Interior’s on-record statement to CNBC is the only independent addition, so Single-sourced.</li>
+<li><a href="#minerals-waivers">Lead 5</a>: Single-sourced; 1 account (Bloomberg, republished); no independent confirmation found, so Single-sourced.</li>
+<li><a href="#retatrutide">Lead 6</a>: Single-sourced; 1 account of the company’s announcement; Lilly’s release not reached, so Single-sourced.</li>
+<li><a href="#medicaid-fair-share">Lead 7</a>: Single-sourced; 1 account (CBS News), which itself quotes both sides; no second independent report, so Single-sourced.</li>
+<li><a href="#fl-amendment3">Lead 8</a>: Independent corroboration; 3 independent accounts compared: WUSF, Tampa Bay Times (paywalled; headline and dek only), Bay News 9 (summaries). <i>Continuing.</i></li>
+  </ul>
+
+  <h4>Sources checked this run &mdash; 54, of which 49 outside the watchlist</h4>
+  <p><b>Pointed at by a thread (5):</b> WUSF (Amendment 3) &middot; Tampa Bay Times (Amendment 3, Pasco; paywalled, deks only) &middot; Bay News 9 (Amendment 3) &middot; Semafor (funding deadline) &middot; Oilprice (Hormuz/oil).</p>
+  <p><b>Not pointed at by any thread (49):</b> ABC News &middot; ABC Australia &middot; Al Jazeera &middot; American Banker (feed empty) &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; BBC (top, world, US, business) &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; CNBC (markets, finance, tech) &middot; Daily Wire &middot; Defense One &middot; DW &middot; El Pa&iacute;s &middot; Washington Examiner &middot; Federal Register public inspection &middot; Fox 13 &middot; Fox News (latest, politics) &middot; France 24 &middot; Financial Times (headlines) &middot; Haaretz &middot; The Hill &middot; Japan Times (incl. Bloomberg and Reuters republications) &middot; Kyiv Independent &middot; Le Monde &middot; MarketWatch &middot; NBC News &middot; NHK &middot; Nikkei Asia &middot; New York Post &middot; New York Times (headlines) &middot; PBS/AP &middot; Politico &middot; ProPublica &middot; Reason &middot; SCMP &middot; SCOTUSblog &middot; SpaceNews (feed empty) &middot; STAT &middot; TechCrunch &middot; The Register &middot; Times of Israel &middot; Utility Dive &middot; The Verge &middot; WFLA &middot; WSJ/MarketWatch (headlines).</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> Schumer’s retirement, the most-covered US story of the weekend, runs in Also today: it is personnel, and its one policy thread (the filibuster) is unconfirmed. Eisenkot’s coalition is foreign politics until the Knesset votes. The NYC subway killing and the Arkansas tornadoes are anti-topics. Trump’s call for a “giant” rate cut ahead of this week’s Fed meeting is left out by rule: Fed prints and decisions only. China’s orbital interceptor test was carried yesterday and nothing new was found. The Russian nuclear research centre blast (DW) and the El Ni&ntilde;o cost estimate had no US channel established or no new verifiable fact.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>UAP disclosure implementation (nothing new in any feed) &middot; Fed (no print or decision today; meeting this week) &middot; 10-year yield (no new print read) &middot; space-based weapons (no new fact since yesterday) &middot; SpaceX and Trump Accounts (Musk remark only, folded into the Blue Origin item).</p>
+
+  <h4>Accountability</h4>
+  <p><b>No corrections.</b> <b>Held up:</b> yesterday’s lead reported that US officials were investigating the F-16 loss as possible friendly fire. CENTCOM’s preliminary finding now confirms incorrect targeting by another US aircraft (lead 2). Yesterday’s Also today carried an unverified FT headline about all-night trading, and four outlets now confirm the launch (Also today). <b>Qualified:</b> yesterday’s encryption lead reported the labs’ statement that the flaws do not affect NIST’s post-quantum standards. That remains their claim. Defense One’s account of Anthropic’s lattice papers adds a long-run caveat, which is boxed in lead 1 rather than treated as a correction. <b>Open:</b> attribution for the breach wave remains unestablished (lead 3).</p>
+
+  <h4>Could not reach</h4>
+  <p>Axios, The Hill, Times of Israel, WFLA and Fox News article pages (403; summaries or headlines only, labelled) &middot; FT, NYT, WSJ and Nikkei article pages (paywalled or nav-only; headlines only) &middot; Tampa Bay Times bodies (paywall; deks only) &middot; CBS’s original Alice Huang report (read via CNBC) &middot; Lilly’s release, CENTCOM’s posts and the NSA proposals (read as quoted) &middot; Guardian, NPR and Lawfare feeds (403) &middot; Yahoo Finance feed (404).</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Grok edition for Monday, 7 December 2026, built on the Issue 10 (2026-09-10b) layout.</li>
+    <li>8 lead stories, 11 short items; 4 new, 4 continuing (cap 4). Florida: lead 8 on local merit.</li>
+    <li>Written independently. The same-day Claude edition was not opened, listed or fetched before this edition's selection, headlines and copy were frozen. The live config was compared only on its first 102 lines (beats, altitude bar, local section, anti-topics and settled preferences, unchanged from the 6 December copy). Its section headings were listed only through the 12 November notes, and no dated note was read. Git was pulled quietly, and no log or index line was viewed before the freeze.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → __" + i.value + "__");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on __Issue No. 94-grok — 7 December 2026__\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-07-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
