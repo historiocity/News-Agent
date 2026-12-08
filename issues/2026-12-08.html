@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 95 &middot; Tuesday, 8 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+.corr{
+  border:1px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:0 0 16px;border-radius:8px
+}
+.corr p{font-size:15.5px;margin:0}
+.corr b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 95</p>
+  <h1>The Brief &mdash; Tuesday, 8 December 2026</h1>
+  <p class="dateline">No. 95 &middot; ten leads, thirteen below the line, three from Florida</p>
+  <p class="standfirst">The Defence Secretary has drafted the order that would stop American support for Ukraine and start pulling troops out of Europe if the money runs out on Friday &mdash; and the statute Congress wrote to prevent exactly that is tied to a fiscal year that ended in September. China sold 40 per cent more to the United States last month than a year earlier, tariffs and all. Federal regulators declined to delay tomorrow's power auction for thirteen states and set the deadline for arguing about it eight days after it starts. And the government finalised a nondisclosure form for its own employees, having taken the word &ldquo;agreement&rdquo; off it after three thousand people objected.</p>
+  <p class="prov"><b>Provenance.</b> 42 sources checked, 25 of them outside the watchlist; 34 answered. The standing morning set went first &mdash; CNN Lite, the BBC's world and business feeds, Al Jazeera, the Guardian, the South China Morning Post, Deutsche Welle, Le Monde, Handelsblatt, the CBC, the Jerusalem Post, the Financial Times, Treasury's daily curve, the Federal Register's documents and public-inspection APIs, the EIA weekly series, flrules.org, Fox 13's Pasco feed, WUSF and the National Hurricane Center. Outside it: China's own customs service, the Surface Transportation Board, the Federal Reserve's meeting calendar, the House Select Committee on China, Utility Dive, FreightWaves, Yonhap, Wikipedia's current-events portal, the Supreme Court's order list and EDGAR's submissions API. Four search sweeps surfaced a further set read only as result summaries, named below. Of the ten leads, <b>six are new subjects and four are continuations</b>. <b>Negative check</b> &mdash; asked what the biggest story of the day is that no thread in this file points at, the answer was the <a href="#s-upns">Union Pacific&ndash;Norfolk Southern merger</a>, whose environmental review and 18 December acceptance decision this brief has never once covered, found in a correction notice. Found and declined: the Belgian prisoner who escaped by swapping clothes with her daughter; the Northern Cypriot result, which has no US channel; Tokyo's wettest year since 1875; and the resumed search for MH370. <b>Owed and still refused:</b> text.npr.org for the second day; sec.gov's document archive for the fifth; railwayage.com and stripes.com, both new. <b>Declared interest:</b> one of today's leads concerns export controls on the chips that train the model writing this file, and <a href="#nvidia">another</a> concerns the company that sells them.</p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#europe">The order is drafted. The law against it was written on money that is gone</a></li>
+    <li><a href="#china">China sold 40 per cent more to America last month than a year before</a></li>
+    <li><a href="#pjm">The auction starts tomorrow. The argument about it closes on the 17th</a></li>
+    <li><a href="#opm">The government took the word &ldquo;agreement&rdquo; off its nondisclosure agreement</a></li>
+    <li><a href="#nvidia">The lawyer answered what the chief executive could not recall</a></li>
+    <li><a href="#polysilicon">A 15 per cent tariff landed on Friday. The door marked zero opened this morning</a></li>
+    <li><a href="#kratom">The DEA banned a concentration rather than a plant</a></li>
+    <li><a href="#arms">The State Department will now aim to approve arms exports</a></li>
+    <li><a href="#crimes">Twice in one order list, a justice asked who may write a federal crime</a></li>
+    <li><a href="#riyadh">A drone reached a Riyadh landmark; nine died in Yemen the next morning</a></li>
+    <li><a href="#also">Also today (13)</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (3)</a></li>
+  </ol>
+</nav>
+
+<article id="europe">
+  <h2>The order is drafted. The law written to stop it rests on money that ran out in September</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+  <div class="corr">
+    <b class="lbl">Correction to this brief's own adjudication</b>
+    <p>Yesterday this file told you to <a href="2026-12-07.html#shutdown">&ldquo;discount the troop half, credit the aid half&rdquo;</a> of the President's shutdown threat, and gave as one reason a statutory floor of 76,000 troops in Europe that it admitted it had never read. It has now been read. Section 1249 of the FY2026 defence authorisation does impose that floor &mdash; but it imposes it on <i>money appropriated for fiscal year 2026</i>, and fiscal 2026 ended on 30 September. On the text, the guardrail this brief leaned on may no longer reach the funds the Pentagon is spending. The aid half of yesterday's call stands; the troop half was too confident.</p>
+  </div>
+  <p>Defence Secretary Pete Hegseth has drafted a directive that would suspend &ldquo;all activities in support of Ukraine&rdquo; by US European Command and every other component of the Defence Department, and would order European Command to &ldquo;begin redeployment&rdquo; of some of the troops it holds, if federal funding lapses after Friday 11 December. The draft gives insufficient funding as the reason. It names no number of troops and no countries. The Wall Street Journal reported it first; Reuters says it has seen the memo.</p>
+  <p>The Pentagon's own inspector general counted about 78,000 service members assigned to European Command as of 30 September, down from roughly 90,000 two years earlier. The statutory floor is 76,000. So the drawdown the draft contemplates would begin about two thousand people above a line Congress drew last December &mdash; and this brief has now read the line.</p>
+  <p>Section 1249 of Public Law 119-60, signed 18 December 2025, bars obligating or spending money to cut European Command below 76,000 for more than 45 days, to hand back any land or facility held there on 1 June 2025, to move out any piece of equipment worth more than $500,000, or to give up the European commander's second job as NATO's Supreme Allied Commander. Each needs two separate certifications &mdash; from the commander and from the Secretary, &ldquo;each, independently&rdquo; &mdash; that the step serves the national interest and follows consultation with <i>all</i> NATO allies, plus an unclassified impact assessment, and then a 60-day wait.</p>
+  <p>That is a serious obstacle, and it has a hole in it. The prohibition attaches only to amounts &ldquo;authorized to be appropriated by this Act or otherwise made available for fiscal year 2026.&rdquo; The FY2027 authorisation has not been enacted: the House passed its version in July, the Senate never reached the floor, and no conference text has appeared.</p>
+  <div class="div">
+    <b class="lbl">Divergence: does the floor still bind?</b>
+    <p><b>What is in dispute</b> is not a fact but a statutory reading, and it matters because it decides whether Friday's threat is bluster. Some accounts describe the 76,000 floor as a live constraint; at least one reads it as spent with fiscal 2026. Both are reading the same section, and the section contains both readings.</p>
+    <p><b>Why they land where they do.</b> Subsection (e) sunsets the limitation on 31 December 2027, which only makes sense if Congress expected it to bite past fiscal 2026 &mdash; and it would, for multi-year money. Military construction and procurement appropriations stay available for two to five years, so FY2026 dollars in those accounts exist today and the land, facility and equipment prohibitions still reach them. But troop levels are paid from military personnel and operation-and-maintenance accounts, which are one-year money. The FY2026 tranche of those lapsed on 30 September. Nothing is being obligated from them to move anybody.</p>
+    <p><b>What it means for you.</b> The likeliest reading is that paragraph (1) &mdash; the 76,000 floor itself &mdash; is the weakest of the four today, and paragraphs (2) and (3) are the strongest. That is close to the opposite of how the floor has been reported. What would settle it: a certification actually arriving at the armed services committees, which must be unclassified and so will be visible; or an FY2027 authorisation carrying the provision forward, which would reset the clock on all four. Until then, treat the troop threat as legally less constrained than this brief said yesterday, and still expensive, slow and reversible in practice.</p>
+  </div>
+  <p>Note what a lapse does and does not do. It removes money; it creates no authority. Moving tens of thousands of people costs more than leaving them where they are, which is why the aid suspension is the credible half: stopping intelligence sharing, munitions transfers and logistics requires no appropriation at all. Watch for the certification, not the memo.</p>
+  <details>
+    <summary>Dig deeper &mdash; what the four prohibitions actually cover, and why one of them is about NATO command rather than troops</summary>
+    <p>Section 1249 is titled &ldquo;Oversight of United States Military Posture in Europe,&rdquo; and its four paragraphs are not variations on one idea. Paragraph (1) is the troop floor: no money to reduce the total permanently stationed in or deployed to the European Command area of responsibility below 76,000 for longer than 45 days. The 45-day window is doing real work &mdash; a rotational gap, an exercise, a unit in transit can all push the number down briefly without triggering anything.</p>
+    <p>Paragraph (2) is about real estate: no money to divest, consolidate or return to a host country any parcel of land or facility under European Command jurisdiction as of 1 June 2025. Paragraph (3) is about kit: no money to divest, redeploy, withdraw or permanently move out of the theatre any Defence Department equipment or physical property with an initial purchase value above $500,000 and positioned there on that same date. Those two are why a drawdown is harder than it looks. Troops can fly home; the prepositioned stocks, the vehicle parks, the ammunition and the bases they came from cannot follow them without crossing paragraphs (2) and (3), and those are exactly the accounts where multi-year FY2026 money still sits.</p>
+    <p>Paragraph (4) is not about posture at all. It bars spending to relinquish the role of the European Command commander as NATO's Supreme Allied Commander Europe &mdash; the dual-hat arrangement that has put an American officer in charge of allied military command since 1951. Congress wrote it into an appropriations limitation because that is the lever it had. The certification machinery for paragraph (4) is heavier than for the others: the Secretary must coordinate an independent risk assessment with the Chairman of the Joint Chiefs and a further independent assessment with the commander of Strategic Command, the latter because the allied command relationship touches nuclear planning.</p>
+    <p>The form requirements are the part most worth watching, because they are the early-warning system. The certification must be submitted unclassified. The assessment must be submitted unclassified with a classified annex permitted. And subsection (d)(3) says any assessment &ldquo;shall be submitted to the congressional defense committees without modification or alteration&rdquo; &mdash; a clause that exists because somebody expected the analysis to be edited on the way up. If the administration intends to use the statutory route rather than argue the statute no longer applies, the first visible sign will be an unclassified certification landing on Capitol Hill, followed by a 60-day clock. Nothing of the sort has appeared.</p>
+    <p>One further asymmetry decides how much of this is theatre. A funding lapse does not authorise anything; it withdraws the ability to incur new obligations. Redeploying units requires airlift, fuel, contracts and allowances &mdash; all new obligations. Suspending intelligence sharing, halting munitions shipments and standing down logistics support requires only an order to stop. During a lapse, the destructive option is the cheap one and the dramatic option is the expensive one. That is the shape of the risk, and it has not changed since yesterday; only this brief's confidence about the legal fence around it has.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ60/html/PLAW-119publ60.htm">P.L. 119-60 &sect;1249, read at govinfo</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo">BBC</a> &middot; <a href="https://rss.dw.com/rdf/rss-en-all">Deutsche Welle</a> &middot; <a href="https://www.ft.com/rss/home">Financial Times</a> &middot; <a href="https://www.lemonde.fr/rss/une.xml">Le Monde</a> &middot; FY2027 NDAA status via <a href="https://www.congress.gov/crs-product/IN12704">CRS IN12704</a> and <a href="https://www.stripes.com/theaters/europe/2026-11-15/us-troop-levels-europe-eucom-nato-23470991.html">Stars and Stripes</a> (search summary; stripes.com itself refused). The draft directive has not been published and was not read here.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This brief revised its own call from yesterday. Was that worth the space?</p>
+      <label><input type="radio" name="q_europe_1" value="yes"> Yes, keep doing it</label>
+      <label><input type="radio" name="q_europe_1" value="shorter"> Yes but shorter</label>
+      <label><input type="radio" name="q_europe_1" value="no"> No, just fix it quietly</label></div>
+    <div class="q"><p>Reading statutes at source instead of trusting reporting about them:</p>
+      <label><input type="radio" name="q_europe_2" value="more"> More of this</label>
+      <label><input type="radio" name="q_europe_2" value="right"> Balance is right</label>
+      <label><input type="radio" name="q_europe_2" value="less"> Too much detail</label></div>
+    <div class="q"><p>If the money lapses on Friday, how should this be covered?</p>
+      <label><input type="radio" name="q_europe_3" value="daily"> Daily until resolved</label>
+      <label><input type="radio" name="q_europe_3" value="moves"> Only on real movement</label>
+      <label><input type="radio" name="q_europe_3" value="second"> Second edition if it breaks</label></div>
+  </fieldset>
+</article>
+
+<article id="china">
+  <h2>China sold 40 per cent more to America last month than it did a year before</h2>
+  <p class="meta"><span class="beat">Macro &amp; markets</span><span>Independent corroboration</span><span>New subject</span></p>
+  <p>China's customs administration published November trade this morning. Exports rose 30.2 per cent from a year earlier to $429.73bn. Imports rose 41.8 per cent. The monthly surplus came in around $117.5bn, and the surplus for January to November reached $1.16 trillion &mdash; a record for the eleven months, and on course to pass last year's full-year $1.19 trillion.</p>
+  <p>The number that matters for an American reader is the bilateral one. Exports to the United States rose 40.2 per cent year on year, to $47.4bn. That is the fourth year of a tariff regime built specifically to reduce it.</p>
+  <p>Two mechanical cautions before anyone concludes tariffs do not work. First, the base: November 2025 was the trough of the tariff shock, when shipments to the United States had collapsed, so a 40 per cent rise is measured from a very low floor and does not mean volumes are back to 2024 levels. Second, these are dollar values, not quantities, in a year when input prices and freight rates both rose; one economist at Capital Economics reads the import surge as mostly price rather than demand, and the same logic cuts into the export figure.</p>
+  <p>What survives those cautions is still substantial. Semiconductor exports are up 112 per cent over the first eleven months and vehicle shipments up 52 per cent, both on customs data, and neither is a base effect of one month. Export growth did decelerate from October's 35.2 per cent. The November surplus with the European Union was $34.8bn, which is why the Dutch technology industry spent this morning asking Brussels for a joint response to American export rules rather than a bilateral one.</p>
+  <div class="div">
+    <b class="lbl">Divergence: is this demand or is it price?</b>
+    <p><b>The point in dispute</b> is a question of significance rather than fact. Nobody disputes the customs figures. The disagreement is whether a 30 per cent export rise and a 42 per cent import rise describe an economy accelerating or a price level rising, and the two accounts imply opposite things about next year.</p>
+    <p><b>Why each lands where it does.</b> The surplus-is-booming reading comes from outlets reporting the release against forecasts, where the beat is the story and the forecast was for less. The price reading comes from analysts who separate value from volume as a matter of routine and who are looking at an import number that rose faster than exports in a year of commodity and freight inflation. Neither is motivated; they are answering different questions. Timing matters too: Bloomberg's forecast was $120.7bn and the print was below it, so the same release reads as a miss to a trader and as a record to a headline writer.</p>
+    <p><b>What it means for you, and what would settle it.</b> The evidence supports treating the surplus as real and the growth rates as inflated by base and price. Volume series settle this, and they exist: China's customs publishes quantity data alongside value, and the trade indices that separate the two are released with a lag. Until those are out, use the levels &mdash; $1.16 trillion in eleven months, $47.4bn to the United States in one &mdash; and discount the percentages.</p>
+  </div>
+  <p>Watch for the December print, which closes the record, and for whether the quantity indices confirm the value growth.</p>
+  <details>
+    <summary>Dig deeper &mdash; why a bilateral deficit is a poor instrument, and what the semiconductor line is doing in these numbers</summary>
+    <p>A bilateral trade balance measures where goods were last substantially transformed, not where the value in them was created, and it has been an unreliable guide to anything for most of the period in which it has been the centre of American trade politics. A Chinese-assembled device containing Korean memory, Taiwanese logic, Japanese optics and American design shows up in these figures at its full export value as a Chinese export. Tariff policy aimed at the bilateral number therefore acts on the assembly step, which is the cheapest and most mobile part of the chain, and that is what the last four years have demonstrated: the number fell when assembly moved to Vietnam and Mexico, and it rises again when it moves back or when the re-routing is priced in.</p>
+    <p>The semiconductor figure is the one worth isolating. Exports of semiconductors are up 112 per cent across eleven months, which is a far larger move than the headline and cannot be a base effect on that timescale. Two things are inside it. One is genuine capacity: China's mature-node capacity has been expanding for several years at a pace that was always going to show up in export data eventually, and mature nodes are what goes into cars, appliances, industrial controls and the power electronics in a data centre. The other is re-export. The Financial Times reported this morning that Chinese smugglers are rerouting advanced AI chips through Europe, which is a flow in the other direction &mdash; chips going to China &mdash; but it is the same infrastructure of intermediaries, and customs categories do not distinguish well between a part made in Shenzhen and a part that passed through it.</p>
+    <p>The vehicle number, up 52 per cent, is the one with the most direct American consequence, and the consequence is not in the United States. Chinese vehicles are effectively excluded from the American market and a bipartisan bicameral agreement to formalise that ban was announced by the House Select Committee on China last week. The 52 per cent is therefore landing in Europe, Latin America, South-East Asia and the Gulf &mdash; markets where American and European manufacturers compete. That is why Audi's decision this week to green-light a US plant and the German industry's complaint about lagging competitiveness are the same story as this one, and why the EU surplus figure of $34.8bn is politically hotter in Brussels than the $47.4bn is in Washington.</p>
+    <p>One final caution on the import side. Imports rising 41.8 per cent is being read in some places as Chinese domestic demand recovering, which would be good news for everyone selling into China. The price explanation is more mundane and better supported: China is a large importer of energy, metals and agricultural commodities, all of which were more expensive in November 2026 than in November 2025, and the import bill is a value. A demand recovery would also show up in retail sales and in import volumes of consumer goods specifically. Neither has been published for November yet.</p>
+  </details>
+  <p class="sources">Sources: <a href="http://english.customs.gov.cn/statics/report/monthly.html">China customs (GACC) monthly bulletin index</a> (the November tables had not appeared in the English bulletin when read, so the figures here come from reporting of the release, not from the primary tables) &middot; <a href="https://www.scmp.com/economy/china-economy">South China Morning Post</a> &middot; <a href="https://www.ft.com/rss/home">Financial Times</a> &middot; AP via <a href="http://www.goskagit.com/news/ap_business/china-s-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/article_e92a42d7-1fcb-503b-be68-37f36bb69efb.html">syndication</a> &middot; <a href="https://www.nst.com.my/business/economy/2026/12/1594742/china-cusp-record-trade-surplus-latest-data-top-forecasts">New Straits Times</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Monthly Chinese trade data, treated through the US channel:</p>
+      <label><input type="radio" name="q_china_1" value="follow"> Follow it monthly</label>
+      <label><input type="radio" name="q_china_1" value="big"> Only on a big move</label>
+      <label><input type="radio" name="q_china_1" value="drop"> Not interested</label></div>
+    <div class="q"><p>The brief spent four paragraphs discounting its own headline number. Useful?</p>
+      <label><input type="radio" name="q_china_2" value="yes"> Yes &mdash; do it every time</label>
+      <label><input type="radio" name="q_china_2" value="brief"> Yes, but one line is enough</label>
+      <label><input type="radio" name="q_china_2" value="no"> No, just give the number</label></div>
+  </fieldset>
+</article>
+
+<article id="pjm">
+  <h2>The power auction for thirteen states starts tomorrow. The deadline for arguing about it is the 17th</h2>
+  <p class="meta"><span class="beat">Energy &amp; grid</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>Consumer advocates for five states filed an emergency complaint at the Federal Energy Regulatory Commission on 27 November asking it to postpone PJM Interconnection's capacity auction for the 2029&ndash;30 delivery year, which opens tomorrow, until data-centre load is taken out of PJM's demand forecast. They asked FERC to shorten the response time to 7 December and rule by 8 December. PJM asked for the opposite &mdash; three extra weeks, to 8 January.</p>
+  <p>This morning's Federal Register carries the answer. FERC denied both motions. The advocates' request for a shortened comment period is denied; PJM's request for an extension is denied; answers, interventions and comments are due at 5pm Eastern on Thursday 17 December. The auction is not postponed, and the record on whether it should have been will not even be complete until eight days after it begins.</p>
+  <p>The money is not small. Ohio's Consumers' Counsel estimates the auction could add $5bn to $10bn in data-centre-driven capacity costs, on top of $29.4bn from the four previous auctions. PJM's capacity charges flow to households in thirteen states and the District of Columbia through state-regulated distribution rates, usually with a lag of a year or more, which is why a December auction becomes a 2028 or 2029 bill.</p>
+  <p>PJM's own independent market monitor sided with the advocates on the substance and recommended stripping forecast data-centre load out of the base auction and handling it through a separate backstop. PJM's board declined to seek a delay, and its chair says the grid operator has no authority to postpone the auction unilaterally &mdash; which is formally true and is also why the request went to FERC rather than to PJM.</p>
+  <div class="div">
+    <b class="lbl">Divergence: five advocates or eight, and did FERC &ldquo;allow&rdquo; the auction?</b>
+    <p><b>Two points in dispute, both factual and both resolvable.</b> On the first: reporting describes the complaint variously as filed by five state advocates and by eight advocacy offices. FERC's own docket caption, published today, names five &mdash; the Ohio Consumers' Counsel, the Maryland Office of People's Counsel, the Pennsylvania Office of Consumer Advocate, the Delaware Division of the Public Advocate and the Illinois Citizens Utility Board &mdash; with no &ldquo;et al.&rdquo; The likeliest explanation is mundane: a caption lists the named complainants, while a press release counts every signatory and supporter. Use five for the complaint; the larger number may be accurate for the coalition.</p>
+    <p><b>On the second, the framing matters more than the count.</b> FERC did not approve the auction, bless the forecast, or rule on the complaint. It declined to decide quickly. The practical effect is identical to permission &mdash; the auction runs &mdash; but the legal effect is not, because the complaint stays live and a remedy after the fact is still available, including the price collar the advocates asked FERC to preserve.</p>
+    <p><b>What it means for you, and what would settle it.</b> Expect the auction to clear, expect the result in the days after, and expect the fight to move to whether FERC can unwind a cleared auction. Watch the 17 December filings, and then watch for any FERC order that touches the collar. If FERC later finds the forecast was wrong, the question becomes whether $5bn to $10bn can be clawed back from a market that has already cleared &mdash; and the honest answer is that it very rarely is.</p>
+  </div>
+  <p>Two threads in this file predicted the cost-allocation fight and named the wrong docket for it. This is the docket.</p>
+  <details>
+    <summary>Dig deeper &mdash; what a Base Residual Auction buys, and why a forecast error is expensive in only one direction</summary>
+    <p>PJM runs the largest wholesale electricity market in the United States, covering all or part of thirteen states from Illinois to New Jersey and down to North Carolina, plus the District of Columbia. Its Base Residual Auction does not buy electricity. It buys a commitment: generators and demand-response providers promise to be available three years hence, and in exchange they receive a capacity payment whether or not they ever run. The auction opening tomorrow is for the year beginning June 2029.</p>
+    <p>The quantity PJM buys is set by its own load forecast plus a reserve margin. That is where data centres enter. A data centre under development files an interconnection request, and PJM's forecast incorporates expected large loads. If the forecast is too high, PJM buys more capacity than the system needs, the auction clears at a higher price because more supply must be induced, and every customer in the footprint pays that higher price &mdash; including the households whose advocates filed the complaint. If the forecast is too low and the data centres do arrive, the system is short and PJM buys the shortfall later, at whatever it then costs.</p>
+    <p>The asymmetry is the whole argument. Over-forecasting produces a certain, immediate, spread-out cost paid by everyone. Under-forecasting produces an uncertain, deferred cost paid partly by the loads that showed up. The market monitor's proposal &mdash; take speculative data-centre load out of the base auction and give those loads a separate backstop mechanism &mdash; is an attempt to put the cost of a wrong forecast on the party making the request. PJM's counter-argument is that uncertainty about how many data centres will materialise in three years is not a reason to stop running the market, because uncertainty is what a three-year-forward market is for.</p>
+    <p>What makes this worth a lead rather than a docket entry is that the same mechanism is now visible in half a dozen places at once and nobody is coordinating it. The Texas Public Utility Commission approved a $500m El Paso Electric gas plant to serve a Meta data centre last week. PPL's Kentucky utilities disclosed a 19 per cent cost increase on a gas-fired project. FERC's show-cause orders to all six market operators on large-load interconnection, docket RM26-4, remain open and left cost allocation unresolved &mdash; which is the gap this complaint is trying to fill from below, through a state-advocate complaint rather than a national rulemaking.</p>
+    <p>One honest limit on all of the above: the complaint itself was not read here. FERC's eLibrary was not reached this morning and the notice published today summarises the filings rather than reproducing them. The $5bn to $10bn estimate and the $29.4bn cumulative figure come from reporting of the Ohio filing, not from the filing. The procedural history &mdash; the dates, the denials, the 17 December deadline &mdash; is from the Commission's own notice and is solid.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24850.htm">FERC notice, Docket EL27-21-000, 91 FR 80176 (8 December 2026), read at govinfo</a> &middot; <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">Federal Register documents API for 8 December</a> &middot; <a href="https://www.utilitydive.com/news/ratepayer-advocates-pjm-market-monitor-capacity-auction/875165/">Utility Dive</a> &middot; <a href="https://marylandmatters.org/2026/12/02/maryland-opc-ferc-filing-delay-pjm-auction/">Maryland Matters</a> &middot; <a href="https://www.utilitydive.com/feeds/news/">Utility Dive news feed</a>, for the Texas and Kentucky comparisons.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This is the &ldquo;AI capex becomes a household bill&rdquo; beat. Should it be a standing thread?</p>
+      <label><input type="radio" name="q_pjm_1" value="yes"> Yes, track the docket</label>
+      <label><input type="radio" name="q_pjm_1" value="results"> Only when auction results land</label>
+      <label><input type="radio" name="q_pjm_1" value="no"> Too far from me</label></div>
+    <div class="q"><p>Underreported finds pulled out of the Federal Register:</p>
+      <label><input type="radio" name="q_pjm_2" value="more"> More</label>
+      <label><input type="radio" name="q_pjm_2" value="right"> Balance is right</label>
+      <label><input type="radio" name="q_pjm_2" value="less"> Fewer</label></div>
+    <div class="q"><p>Should this brief publish a second edition if the auction clears high?</p>
+      <label><input type="radio" name="q_pjm_3" value="yes"> Yes</label>
+      <label><input type="radio" name="q_pjm_3" value="no"> No, wait for the next issue</label></div>
+  </fieldset>
+</article>
+
+<article id="opm">
+  <h2>The government took the word &ldquo;agreement&rdquo; off its nondisclosure agreement</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>The Office of Personnel Management finalised a government-wide nondisclosure form for federal employees this morning, twenty-five Federal Register pages of it, effective today. In May it was called a Nondisclosure Agreement. It is now Optional Form 250, &ldquo;Acknowledgment and Certification of Nondisclosure Obligations,&rdquo; and OPM says explicitly that it &ldquo;does not create any new classification authority, withholding authority, or restriction on protected disclosures.&rdquo;</p>
+  <p>That change was bought by the comment process. OPM published the draft on 27 May and received 3,015 unique comments &mdash; from individuals, serving and former federal employees, members of Congress, unions, lawyers, nonprofits and a coalition of eighteen state attorneys general. The public docket shows 31,816 received and 29,776 posted; OPM says the rest were duplicates. It then rewrote the document section by section and published the comments alongside the changes they produced, which is unusual for a form that OPM says is not even subject to the Paperwork Reduction Act.</p>
+  <p>Four changes matter. The document was restyled from a binding contract to a certification. &ldquo;Confidential Government Information&rdquo; became &ldquo;Protected Government Information&rdquo; and acquired a knowledge standard, after commenters argued the original was unconstitutionally vague. A Defend Trade Secrets Act immunity notice and a Speak Out Act reference were added. And the internal contradiction on refusal &mdash; signing described as voluntary while refusal was said to risk removal and debarment &mdash; was resolved.</p>
+  <p>Resolved, not removed. Signature is now framed as a condition of access to protected information or to the systems holding it. Where that access is essential to the job, refusing may lead to denial of access, reassignment, discipline, a suitability action or another employment action &mdash; after whatever procedure law, regulation or a collective-bargaining agreement requires. The signature page still warns that refusal or breach may result in removal, debarment or criminal penalties where law allows, citing 18 U.S.C. 2071. The form goes into the employee's official personnel file.</p>
+  <div class="div">
+    <b class="lbl">Divergence: is an &ldquo;optional&rdquo; form optional?</b>
+    <p><b>The dispute is about significance.</b> OPM's position is that the form restates obligations that already exist and creates nothing; several commenters' position is that a document is coercive in its effects regardless of its legal character. Both are correct about different things.</p>
+    <p><b>Why they differ.</b> OPM is describing legal operation, and on that it has the better of it: the certification cites existing authorities and the final text disclaims new restrictions. Commenters are describing behaviour, and comment 29767 made the sharper version &mdash; that disclaimers preserving First Amendment and whistleblower rights &ldquo;would make no practical difference, because most Federal employees are not lawyers, will remember the threatened penalties rather than the caveats.&rdquo; Neither side is being disingenuous; they are measuring a form against different tests.</p>
+    <p><b>What it means and what would settle it.</b> The word &ldquo;optional&rdquo; describes the agencies, not the employees: agencies may choose to use Form 250, and OPM &ldquo;encourages&rdquo; it. Once an agency adopts it, an employee who needs system access is choosing between signing and a reassignment. The question that settles the chilling-effect argument is empirical and answerable: whether the number of whistleblower disclosures to the Office of Special Counsel and agency inspectors general falls over the next year. Watch that count, not the text.</p>
+  </div>
+  <p>The authority chain runs back to Executive Order 14210 of 11 February 2025, which directed OPM to revise its suitability rules to address refusal to certify nondisclosure compliance, and to the Suitability and Fitness final rule of 30 June 2026. The form is the last piece of that sequence, not the first.</p>
+  <details>
+    <summary>Dig deeper &mdash; the definition fight, and why the Supreme Court is cited in a personnel form</summary>
+    <p>The most consequential paragraph in the whole notice is the definition. OPM defines Protected Government Information as non-public information obtained, created, accessed or used by reason of federal employment that the employee &ldquo;knows or reasonably should know&rdquo; is protected from unauthorised disclosure &ldquo;by statute, Executive order, regulation, Government-wide policy, agency policy or designation issued consistent with law, contract, protective order, or privilege.&rdquo;</p>
+    <p>The knowledge standard is the concession, and it is a real one: it converts a strict-liability definition into one requiring awareness, which matters enormously for an employee who discusses something unclassified at a conference. But the list of sources of protection still ends with &ldquo;agency policy or designation,&rdquo; and that is the part commenters could not dislodge. It means an agency can expand what is covered by adopting a policy, without rulemaking and without the employee re-signing anything. Comment 29767 objected that the draft incorporated government-wide policy &ldquo;without limiting that phrase to policies in effect when the document is signed, thereby permitting future policies to expand its scope.&rdquo; The final definition narrows the scope by adding knowledge; it does not freeze it in time.</p>
+    <p>The attorneys general made the most technical argument and partly won it. They invoked <i>Lockhart v. United States</i>, 577 U.S. 347 (2016), on the rule of the last antecedent: in the draft, the qualifying clause &ldquo;should not be disclosed under applicable law, Federal regulation, or government-wide policy&rdquo; followed a list, and on the ordinary canon it would modify only the last item in that list &mdash; leaving &ldquo;internal agency operations&rdquo; and &ldquo;personnel matters&rdquo; covered with no legal basis for withholding them at all. They also noted that &ldquo;should not&rdquo; reads as advice rather than obligation, and that &ldquo;government-wide policy&rdquo; identified no issuer or location, so that information &ldquo;could be rendered confidential simply by adopting a policy against disclosure.&rdquo; Another commenter pointed out the definition swept in staffing levels, workloads and case-assignment practices &mdash; conditions of employment that employees and their unions have a statutory right to discuss under the federal labour-relations statute.</p>
+    <p>OPM's justification section cites the Supreme Court as precedent for the practice, noting that the Court itself instituted nondisclosure agreements for its staff after a disclosure, and arguing that &ldquo;clear, documented, up-front acknowledgment of these obligations before a violation occurs serves the preventive purpose that discipline and prosecution after the fact cannot.&rdquo; That is a coherent argument and it is the strongest thing in the document. The counter-argument, which OPM does not really answer, is that prevention and chilling are the same mechanism viewed from two sides: a form works by making people hesitate, and the hesitation does not distinguish between a leak and a protected disclosure.</p>
+    <p>Three mechanical details worth keeping. First, OPM states the form is not a &ldquo;collection of information&rdquo; under 5 CFR 1320.3(c)(4) because it is collected from current employees acting within the scope of their employment &mdash; which is why there was no legal obligation to take comments at all, and OPM says it took them voluntarily. Second, the Privacy Act statement was rewritten to cover maintenance in the official personnel folder under a NARA-approved schedule, after a commenter pointed out that keeping a record of an employee's <i>refusal</i> to sign, and using it in suitability determinations, was not described in the governing system-of-records notice. Third, OPM expects re-execution on a change of agency or a break in service, but not on every position change within an agency, and says execution is a condition of access administered by the gaining agency rather than a condition of eligibility for transfer or reinstatement.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24894.htm">OPM notice and response to comments, 91 FR 80212 (8 December 2026), read in full at govinfo</a> &middot; draft at 91 FR 31478 (27 May 2026) &middot; Executive Order 14210, 90 FR 9669 &middot; Suitability and Fitness final rule, 91 FR 39361.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Civil-service and federal-workforce rules as a recurring subject:</p>
+      <label><input type="radio" name="q_opm_1" value="thread"> Make it a thread</label>
+      <label><input type="radio" name="q_opm_1" value="big"> Only when something big lands</label>
+      <label><input type="radio" name="q_opm_1" value="no"> Not for me</label></div>
+    <div class="q"><p>Quoting public comments at length to show what changed a rule:</p>
+      <label><input type="radio" name="q_opm_2" value="more"> More of this</label>
+      <label><input type="radio" name="q_opm_2" value="right"> About right</label>
+      <label><input type="radio" name="q_opm_2" value="less"> Too much</label></div>
+  </fieldset>
+</article>
+
+<article id="nvidia">
+  <h2>The lawyer answered what the chief executive could not recall</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+  <p>The chairmen of the House Select Committee on China and the House Foreign Affairs Committee released the full transcript of their 2 December interview with Nvidia general counsel Tim Teter yesterday, three days after releasing chief executive Jensen Huang's. Both were taken under oath. They do not match.</p>
+  <p>Teter said he learned of Huang's relationship with Alice Huang &mdash; then an executive at Megaspeed, the Singapore buyer now suspected of diverting advanced Nvidia chips into China, and herself suspected of passing intelligence to the Chinese government &mdash; at roughly the moment the public did, from a news article. &ldquo;I was driving to a meeting on the Friday of whenever that article came out,&rdquo; he said, and Huang acknowledged it to him then. Asked how he felt, Teter said: &ldquo;Not good.&rdquo;</p>
+  <p>On security practice the divergence is concrete rather than atmospheric. Teter described Nvidia's China-travel training as &ldquo;basic&rdquo; and centred on loaner devices; he said he took a loaner and a different phone on his own last trip six years ago, and that engineers &ldquo;bring loaners, and they do things like that.&rdquo; Huang acknowledged taking his personal devices to China, and was brought to concede he had left them unmonitored in Alice Huang's presence. Teter, asked whether that surprised him: &ldquo;Maybe a little.&rdquo; Then: &ldquo;I don't know what Jensen was thinking about that.&rdquo;</p>
+  <p>The chairmen's own framing goes further than the wire coverage, and names two things worth watching. They say the interview covered Nvidia engaging with the US government in response to Alice Huang's request for information about Singapore's investigation into Megaspeed, and Nvidia helping Chinese companies including Alibaba negotiate the security conditions attached to H200 chips. Their release also refers to &ldquo;NVIDIA's secret agreement with the Chinese Communist Party to acquire Mellanox&rdquo; &mdash; a reference to the conditions China's competition regulator attached to that 2020 deal.</p>
+  <div class="div">
+    <b class="lbl">Divergence: two sworn accounts of the same company</b>
+    <p><b>This is a factual dispute, not a framing one, and it is the story.</b> Two officers of the same company, under oath, nine days apart, gave accounts of Nvidia's export-compliance practice that cannot both be complete. The specific conflict is whether the chief executive's conduct was consistent with the company's own security training, and the general counsel's answer is that he does not know what the chief executive was thinking.</p>
+    <p><b>Why they differ.</b> The mundane explanation is the right one to reach for first and it is probably sufficient: a general counsel asked about process describes the process, and a chief executive asked about his own conduct describes what he remembers. Huang said &ldquo;I don't recall&rdquo; or &ldquo;I don't know&rdquo; more than 250 times across his interview, and the committees counted 138 &ldquo;do not recall&rdquo; remarks. That is not necessarily evasion; it is also what a 253-page transcribed interview about four years of transactions produces. But it means the two records diverge most where the questions were most specific, which is the opposite of what honest forgetting usually looks like.</p>
+    <p><b>What it means for you.</b> This is now an export-control story rather than a scandal. The committee chairmen's stated conclusion is &ldquo;a clear need for further investigation as well as stronger export controls,&rdquo; and the second half of that is the part with consequences for anyone who owns semiconductors. What would settle the factual dispute: the documents behind the chip sales, which neither transcript contains, and which a subpoena rather than a voluntary interview would produce.</p>
+  </div>
+  <p>Markets are pricing something severe. Nvidia closed Monday at $130.87, down 5.72 per cent, against a 52-week high of $243.37 &mdash; a 46 per cent fall from the high, a $3.16 trillion market capitalisation, and 14 times trailing earnings. EDGAR confirms the company filed a Form NT 10-Q on 4 December, the Rule 12b-25 notification that grants five extra calendar days for a quarterly report. On that arithmetic the filing is due this week. As of this morning, no 10-Q has been filed.</p>
+  <p class="sources">Sources: <a href="https://selectcommitteeontheccp.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview">Select Committee on the CCP, release of the Teter transcript</a> &mdash; the transcript PDF itself was fetched and is a scanned image that will not parse, so the quotations here are from reporting of it, not from the document &middot; <a href="https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo">BBC</a> &middot; <a href="https://lite.cnn.com/2026/12/07/politics/jensen-huang-testimony-nvidia-lawyer">CNN</a> &middot; <a href="https://www.scmp.com/rss/91/feed">South China Morning Post</a> &middot; <a href="https://data.sec.gov/submissions/CIK0001045810.json">EDGAR submissions API</a> for the NT 10-Q &middot; <a href="https://stockanalysis.com/stocks/nvda/">price and multiple</a>, a vendor page used for a close and a range, not for a figure to the basis point.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Cadence on the Nvidia investigation:</p>
+      <label><input type="radio" name="q_nvidia_1" value="daily"> Every development</label>
+      <label><input type="radio" name="q_nvidia_1" value="moves"> Only on new documents or filings</label>
+      <label><input type="radio" name="q_nvidia_1" value="less"> Less of it</label></div>
+    <div class="q"><p>This brief declares an interest when it covers chip export controls. Enough?</p>
+      <label><input type="radio" name="q_nvidia_2" value="yes"> Yes, a line is enough</label>
+      <label><input type="radio" name="q_nvidia_2" value="more"> Want it inside the story</label>
+      <label><input type="radio" name="q_nvidia_2" value="skip"> Don't cover it at all</label></div>
+  </fieldset>
+</article>
+
+<article id="polysilicon">
+  <h2>A 15 per cent tariff landed on Friday. The door marked zero opened this morning</h2>
+  <p class="meta"><span class="beat">US debt, trade &amp; fiscal</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+  <p>Section 232 duties on polysilicon and its derivatives took effect on 4 December: a 15 per cent ad valorem tariff on ingots and listed derivatives, plus a minimum import price programme, under Proclamation 11052 of 6 August. This morning the Commerce Department's Bureau of Industry and Security published the escape hatch. Companies may apply, from today, for a company-specific onshoring agreement. An approved applicant gets a <i>zero</i> per cent duty rate on imports of its covered products.</p>
+  <p>Yesterday's issue <a href="2026-12-07.html#s-polysilicon">named this notice as the thing to watch</a> and said it was the part with the lobbying in it. It is.</p>
+  <p>The terms are discretionary end to end. The Secretary &ldquo;may&rdquo; enter agreements with companies whose onshoring plans he approves, weighing construction start dates, whether milestones are &ldquo;commercially reasonable,&rdquo; projected output, and &mdash; the revealing criterion &mdash; &ldquo;how the benefits of the reduced tariff rate will be allocated amongst the applicants.&rdquo; Relief may be retroactive to a construction start date. It may vary depending on whether the imports use American polysilicon. It covers production equipment as well as the tariffed product itself. And there is one hard date buried in the application form: milestones must include &ldquo;a commitment that construction will occur before January 20, 2029&rdquo; &mdash; the end of the presidential term.</p>
+  <p>Three further details tell you what kind of programme this is. Applications for projects able to make both solar-grade and semiconductor-grade polysilicon get priority review, which aligns the tariff with AI capex rather than with solar. There is &ldquo;no time limit for the Secretary's decisions.&rdquo; And nothing in the notice requires publication of an approved agreement, its terms, or the volumes admitted duty-free &mdash; the information goes to Customs, not to the register. Compliance is enforced by semiannual progress reports, generally certified by an independent third-party auditor, with retroactive rescission and collection of back duties where the government assesses fraud.</p>
+  <div class="div">
+    <b class="lbl">Divergence: is this industrial policy or is it a tariff with exits?</b>
+    <p><b>The dispute is about significance</b> and it runs through every Section 232 programme of the last two years. One reading: a tariff that can be negotiated to zero in exchange for a verified domestic investment is industrial policy with a price attached, and the conditionality is the point. The other: a tariff whose relief is granted case by case, by one official, with no deadline and no publication, is a tariff that prices access to the Secretary.</p>
+    <p><b>Why both readings are available from the same document.</b> The notice contains the machinery of both. The milestone commitments, the third-party audits, the retroactive clawback and the domestic-purchasing commitments are a serious enforcement design &mdash; nobody writes an independent-auditor requirement into a giveaway. But the absence of a decision deadline, the absence of any publication requirement, and the explicit instruction that applicants may argue &ldquo;that any of the requirements outlined above are not appropriate for its particular situation&rdquo; are the marks of a negotiation, not a programme.</p>
+    <p><b>What it means for you, and what would settle it.</b> Treat the 15 per cent as the list price and expect the large integrated producers to pay something closer to nothing. For a reader, the channel is the price of solar modules and, through the priority given to dual-grade projects, the cost of wafer substrate for chips. What would settle which reading is right: whether the first agreement becomes public, and how. If it is announced by the company rather than by Commerce, that answers it.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what polysilicon is for, and why this file had the schedule wrong for four months</summary>
+    <p>Polysilicon is purified silicon, and it sits at the base of two separate industries that both matter here. Solar-grade polysilicon is melted and pulled into ingots, sliced into wafers, and made into cells and modules. Semiconductor-grade polysilicon &mdash; purer by orders of magnitude, measured in nines &mdash; becomes the substrate on which logic and memory are built. The same plants can sometimes make both, which is precisely the configuration the notice gives priority review to. That one line tells you the tariff is not really about solar panels: it is about having a domestic base of the input for both, with the chip half weighted higher.</p>
+    <p>Proclamation 11052 created seven new chapter-99 tariff headings in August. Monday's notice, covered here yesterday, disclosed three defects in them and fixed all three retroactively to 12:01am on 4 December, three days before publication. Two of the seven heading numbers were already in use by a July proclamation on quartz surface products. Two article descriptions carried typographical errors. And there was no rule for goods caught both by the polysilicon duties and by the Section 301 duties imposed in July &mdash; so importers had been clearing entries for four months against a schedule with colliding codes and no anti-stacking rule. The fix excludes polysilicon-proclamation goods from the Section 301 duties, which is worth money per entry and is retroactive.</p>
+    <p>Put the two notices together and the sequence reads oddly. The duties became effective on 4 December under a schedule the agency itself described as defective, the corrections were published on 7 December backdated to the 4th, and the mechanism for escaping the duties entirely opened on the 8th. An importer who paid the stacked rate in October has a refund question that neither notice answers; Customs guidance on entries made under the colliding codes has still not appeared.</p>
+    <p>The application itself is worth reading for what it asks, because the questions reveal the model. Section 1 wants ultimate beneficial ownership, including the country of any holder of 25 per cent or more of equity, votes or board seats &mdash; a screen for Chinese ownership, which is the point of the whole proclamation given that China holds the great majority of world polysilicon capacity. Section 3 wants projected capital expenditure, whether the project qualifies for federal tax incentives and the projected value of those incentives, and an account of the applicant's engagement with local authorities &ldquo;including economic incentives and permitting.&rdquo; That last request means Commerce is pricing the tariff relief against the state and local subsidy the company has already secured. Section 4 wants importer-of-record numbers, ten-digit tariff classifications, foreign manufacturer names and addresses and Customs manufacturer identification codes &mdash; the operational detail needed for Customs to administer a company-specific zero rate at entry summary.</p>
+    <p>One genuine unknown. The notice does not say how many applicants there might be, and the answer is probably very few: there are only a handful of firms worldwide capable of building semiconductor-grade capacity, and perhaps two or three with existing American footprints. A programme with three participants and no publication requirement is not a tariff schedule. It is three contracts.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24863.htm">BIS notice, Docket 261201-0007, 91 FR 80146 (8 December 2026), read in full at govinfo</a> &middot; Proclamation 11052, 91 FR 51975 &middot; prior BIS correction notice 2026-24712, covered <a href="2026-12-07.html#s-polysilicon">yesterday</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Section 232 tariff mechanics, programme by programme:</p>
+      <label><input type="radio" name="q_poly_1" value="follow"> Keep following them</label>
+      <label><input type="radio" name="q_poly_1" value="effects"> Only the price effects</label>
+      <label><input type="radio" name="q_poly_1" value="less"> Less</label></div>
+    <div class="q"><p>Should the brief chase the first approved onshoring agreement?</p>
+      <label><input type="radio" name="q_poly_2" value="yes"> Yes, name the terms when they appear</label>
+      <label><input type="radio" name="q_poly_2" value="no"> Not worth the effort</label></div>
+  </fieldset>
+</article>
+
+<article id="kratom">
+  <h2>The DEA banned a concentration rather than a plant</h2>
+  <p class="meta"><span class="beat">Science &amp; public health</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The Drug Enforcement Administration has issued a temporary order placing 7-hydroxymitragynine and mitragynine pseudoindoxyl into Schedule I of the Controlled Substances Act &mdash; but only above a threshold. The order was filed for public inspection yesterday and takes effect on publication, running until 9 December 2028.</p>
+  <p>The threshold is the whole design. A product is Schedule I if either substance alone, or both combined, exceeds 1 milligram per gram in solids, encapsulated material or other solid forms, or 1 milligram per millilitre in liquids &mdash; or, alternatively, if the mass of mitragynine divided by the mass of the concentrated compounds is less than 100. In plain terms: raw kratom leaf, in which 7-hydroxymitragynine occurs naturally at trace levels, stays legal under federal law. The concentrated tablets, gummies and shots sold in petrol stations and vape shops do not.</p>
+  <p>The DEA is careful about what it is not claiming. Neither it nor the Department of Health and Human Services has found the substances safe below the threshold; the finding is only that placing them above it is necessary to avoid an imminent hazard to public safety. The threshold is HHS's, recommended by the Assistant Secretary for Health on 8 October.</p>
+  <p>The harm data come from poison centres, where reporting codes for 7-hydroxymitragynine were only created between February and May 2025. Annual case counts went from 593 in 2025 to 901 in the first half of 2026 alone. Among people reporting exposure to the compound by itself, about 39 per cent had serious health problems, about 64 per cent were evaluated at a healthcare facility and about 21 per cent required inpatient admission &mdash; seizures, loss of consciousness, tachycardia and respiratory difficulty among them. HHS's review records users citing an opioid-like high, and notes the appeal of &ldquo;candy-like&rdquo; tablets.</p>
+  <p>The sequence matters. The DEA noticed an intent to schedule in July, withdrew that notice today because HHS changed its recommended threshold in October, and is acting on a fresh notice of 14 October. It separately withdrew an earlier placement of mitragynine pseudoindoxyl and placed two synthetic compounds, MGM-15 and MGM-16, into Schedule I outright.</p>
+  <p>What to watch: whether products are reformulated to sit just under 1 mg/g, which the ratio test is designed to catch and which the industry will test; and whether the state patchwork the DEA cites &mdash; it relies on the American Kratom Association's own legality tracker for it &mdash; now collapses into the federal line or diverges from it.</p>
+  <p class="sources">Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/624/914.txt">DEA temporary scheduling order, Docket DEA-1570, full text from the Federal Register public-inspection endpoint</a> &middot; <a href="https://www.federalregister.gov/public-inspection/raw_text/202/624/913.txt">withdrawal of the 6 July notice of intent, Docket DEA-1570W</a> &middot; earlier notice at 91 FR 40917. The documents are on public inspection and not yet in a published issue, so govinfo does not carry them.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Drug scheduling and consumer-product bans:</p>
+      <label><input type="radio" name="q_kratom_1" value="thread"> Worth a thread</label>
+      <label><input type="radio" name="q_kratom_1" value="once"> This once was enough</label>
+      <label><input type="radio" name="q_kratom_1" value="no"> Not for me</label></div>
+    <div class="q"><p>Was this placed at the right level in the issue?</p>
+      <label><input type="radio" name="q_kratom_1b" value="higher"> Should have led higher</label>
+      <label><input type="radio" name="q_kratom_1b" value="right"> About right</label>
+      <label><input type="radio" name="q_kratom_1b" value="lower"> Belonged below the line</label></div>
+  </fieldset>
+</article>
+
+<article id="arms">
+  <h2>The State Department will now aim to approve arms exports</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>A State Department notice effective today changes the default on American arms export licensing. The Directorate of Defense Trade Controls &ldquo;will aim to approve license applications unless the application has administrative deficiencies that must be corrected or meets one or more of the criteria in ITAR &sect;120.18.&rdquo; It will also aim to decide within 50 days rather than the 60 directed by a 2008 presidential directive.</p>
+  <p>Two sentences, and the second is the smaller one. A target of 50 days is an efficiency measure. A stated presumption of approval is a policy about what the licensing system is for, and the notice says so directly: &ldquo;The U.S. export process must support, not hinder, American industrial strength.&rdquo; Reviews will prioritise the American industrial base, &ldquo;evaluate the reality of the system that is being reviewed,&rdquo; and support exporting widely available commercial technology while protecting what gives the United States a critical military or intelligence advantage.</p>
+  <p>The limits are not nothing. ITAR &sect;120.18 is a nine-paragraph list of grounds for denial that includes anything required by statute, anything the Department deems contrary to world peace, national security or foreign policy &ldquo;or is otherwise advisable,&rdquo; an applicant under criminal indictment or convicted, debarment, sanctions, and an unfavourable end-use monitoring finding. That first discretionary ground is broad enough to swallow the presumption whenever the Department wants it to. Six national security exceptions to the timeline survive, including the one that does most of the work: congressional notification under sections 36(c) and (d) of the Arms Export Control Act, which attaches above dollar thresholds that vary by country and article.</p>
+  <p>The authority is Executive Orders 14268 and 14383 &mdash; &ldquo;Reforming Foreign Defense Sales to Improve Speed and Accountability&rdquo; and &ldquo;Establishing an America First Arms Transfer Strategy.&rdquo; Applications remain subject to case-by-case review under the Conventional Arms Transfer Policy, which the notice does not amend.</p>
+  <p>Read it against yesterday's lead. SIPRI reported on 7 December that the hundred largest arms producers took a record $766bn in 2025, that the American share fell to a record low 46 per cent, and that Europe's twenty-seven companies grew 13 per cent with all twenty-seven growing. A notice that moves the licensing default toward approval is a response to losing share, and the mechanism it uses is speed. What to watch: whether approval volumes rise and whether any denial published under &sect;120.18(1) shows the discretionary ground still being used.</p>
+  <p class="sources">Sources: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24867.htm">State Department Public Notice 13107, 91 FR 80275 (8 December 2026), read in full at govinfo</a> &middot; Executive Orders 14268 and 14383 &middot; NSPD-56 timeline history at 73 FR 20357 &middot; <a href="2026-12-07.html#sipri">SIPRI's Top 100, covered yesterday</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Arms-transfer policy and the defence industrial base:</p>
+      <label><input type="radio" name="q_arms_1" value="thread"> Follow it as a thread</label>
+      <label><input type="radio" name="q_arms_1" value="numbers"> Only the annual numbers</label>
+      <label><input type="radio" name="q_arms_1" value="no"> Skip it</label></div>
+    <div class="q"><p>An underreported find like this, pulled from a routine notice:</p>
+      <label><input type="radio" name="q_arms_2" value="more"> Want more of these</label>
+      <label><input type="radio" name="q_arms_2" value="right"> Balance is right</label>
+      <label><input type="radio" name="q_arms_2" value="less"> Prefer the headline stories</label></div>
+  </fieldset>
+</article>
+
+<article id="crimes">
+  <h2>Twice in one order list, a justice asked who may write a federal crime</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>The Supreme Court's order list of Monday 7 December granted no cases and denied hundreds, which is why nobody covered it. Justice Gorsuch wrote separately twice, in unrelated denials, about one question: how far federal criminal power reaches, and who may extend it.</p>
+  <p>In <i>Pheasant v. United States</i>, No. 25-6911, he dissented from the denial. Gregory Pheasant was riding a dirt bike at night outside Reno, on Bureau of Land Management ground known as Moon Rocks, and was indicted federally. The surviving charge is riding without a lighted taillight. No Act of Congress makes that a crime. The government assembles it from three pieces: the Federal Land Policy and Management Act, which tells the Interior Secretary to &ldquo;manage&rdquo; BLM land under principles of multiple use; a provision authorising regulations &ldquo;necessary&rdquo; to that mandate and punishing a knowing and willful violation with up to a year in prison; and a regulation forbidding off-road vehicles at night without taillights. The district court dismissed the indictment on nondelegation grounds, finding no intelligible principle by which to judge whether the taillight rule fell inside Congress's mandate. The Ninth Circuit reinstated it.</p>
+  <p>Gorsuch's point is narrow and hard to answer: Congress has already provided for this. The Assimilative Crimes Act makes state criminal law enforceable in federal enclaves where no federal criminal law covers the conduct, and Nevada regulates off-road vehicles. &ldquo;So BLM can still enforce plenty of laws against bikers like Mr. Pheasant,&rdquo; and if those are insufficient it &ldquo;can at any time propose further ones and ask Congress to adopt them.&rdquo;</p>
+  <p>In <i>Brown v. United States</i>, No. 25-1342, he wrote a statement respecting the denial and did not question it. Alabama charged Derick Brown with murder in 2019 and sought the death penalty; federal authorities halted the state case to try their own kidnapping charge first. The offence happened entirely within Alabama with no movement across state lines. The federal hook is a 2006 amendment making it enough to &ldquo;use&rdquo; an instrumentality of interstate commerce in furtherance of the offence &mdash; and the instrumentality was a Toyota Sequoia. The government says an automobile always qualifies. Gorsuch notes a split between the Tenth and Eleventh Circuits and wants more lower-court thinking before the Court resolves it. Quoting an amicus brief, he observes that on the government's reading Congress could set speed limits on private roads and &ldquo;dictate when and how residential streets must be plowed.&rdquo;</p>
+  <p>The test to watch is a cert grant on the automobile question, which Gorsuch has effectively advertised, and whether any circuit takes up his invitation on criminal delegations.</p>
+  <details>
+    <summary>Dig deeper &mdash; what else was on the list, and why cert denials are where this kind of argument lives</summary>
+    <p>The same order list did ordinary and consequential work that will be reported only in trade press. In <i>Apple Inc. v. Epic Games</i>, No. 25-1311, the Court granted the Solicitor General's motions to participate in oral argument as amicus and for divided argument &mdash; so the United States will argue in the app-store case, which is a meaningful signal about the government's view of platform conduct. Cert was denied in <i>Intel Corp. v. Squires</i>, No. 26-73, with Justices Sotomayor and Kavanaugh noting they would have granted; in <i>Tesla, Inc. v. Granite Vehicle Ventures</i>; in <i>Daniel Defense, LLC v. Lowy</i>, leaving a suit against a gun manufacturer alive; and in <i>Mead Johnson v. Greear</i>, with Justice Alito recused. Three summary dispositions vacated and remanded criminal judgments in light of <i>Hunter v. United States</i>, 608 U.S. 713 (2026).</p>
+    <p>The Court also imposed filing bars on two prisoner-petitioners under Rule 39.8, directing the Clerk to refuse further non-criminal petitions unless the docketing fee is paid. Justice Jackson dissented from one of them: &ldquo;I respectfully dissent from the order barring this incarcerated petitioner from filing future in forma pauperis petitions in noncriminal matters.&rdquo; That is a recurring dissent of hers and worth noting for anyone tracking access-to-courts questions.</p>
+    <p>Why does this argument appear in denials rather than decisions? Because the nondelegation of criminal lawmaking is a question with an enormous answer and almost no good vehicle. If the Court held that Congress may not authorise an agency to define a crime, a very large share of federal regulatory enforcement &mdash; environmental, financial, food safety, land management, fisheries, aviation &mdash; would need rewriting by Congress, which is why the Court has declined to take the step for ninety years. A dirt bike taillight is an unusually clean vehicle precisely because it is trivial: nobody's safety turns on the outcome, the delegation chain is only three links long, and a district judge had already found no intelligible principle in it. Gorsuch's argument is that this made it a small step the Court could have taken at low cost. The Court's implicit answer, in denying cert without comment, is that there are no small steps here.</p>
+    <p>The <i>Brown</i> question is the more likely of the two to be decided, and the more consequential for ordinary criminal practice. The phrase &ldquo;instrumentality of interstate commerce&rdquo; is, as Gorsuch puts it, &ldquo;a term of art with a heavily encrusted meaning,&rdquo; and the canon that Congress adopts the settled meaning of a borrowed term is well established. If an automobile used wholly within one state for non-commercial purposes qualifies per se, then the 2006 amendment federalises essentially every kidnapping, and by extension the same logic reaches any offence statute Congress has hooked to the same phrase. The practical consequence in <i>Brown</i> is not abstract: Alabama has been waiting since 2019 to try a capital case that federal prosecutors took first.</p>
+    <p>One procedural note on sourcing. The order list is published only as a PDF. It extracted here on the first attempt using the repository's own parser, which is unusual &mdash; most government PDFs in this environment do not &mdash; and the separate writings came through complete. The underlying briefs and the Ninth Circuit opinion were not read.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://www.supremecourt.gov/orders/courtorders/120726zor_3ebh.pdf">Supreme Court order list, 610 U.S., 7 December 2026 (PDF)</a>, parsed locally &middot; 43 U.S.C. 1732&ndash;1733 and 43 CFR 8341.1(f)(5) as quoted in the dissent &middot; 18 U.S.C. 1201(a)(1) as quoted in the statement.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Supreme Court order lists, read for the separate writings:</p>
+      <label><input type="radio" name="q_crimes_1" value="weekly"> Check them every sitting</label>
+      <label><input type="radio" name="q_crimes_1" value="notable"> Only when something notable is in them</label>
+      <label><input type="radio" name="q_crimes_1" value="no"> Opinions only</label></div>
+    <div class="q"><p>Was a cert denial worth a lead slot?</p>
+      <label><input type="radio" name="q_crimes_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_crimes_2" value="short"> Should have been a short item</label>
+      <label><input type="radio" name="q_crimes_2" value="no"> No</label></div>
+  </fieldset>
+</article>
+
+<article id="riyadh">
+  <h2>A drone reached a Riyadh landmark. Nine people died in Yemen the next morning</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span>Independent corroboration</span><span>Follow-up</span></p>
+  <p>Houthi forces struck the Al Faisaliah Tower in central Riyadh with a drone on Sunday &mdash; a 267-metre landmark holding offices, a hotel and a shopping mall, owned by the King Faisal Foundation. Saudi civil defence reported limited damage and no injuries. The same day the Saudi-led coalition said a power plant on Farasan Island, in the Red Sea off Jazan, had also been hit; again no injuries. A further explosion was heard over Riyadh on Monday night, which authorities attributed to an intercepted missile.</p>
+  <p>Houthi media said Saudi Arabia answered on Monday with a wave of strikes: a dawn raid on a market in Sana'a that killed two restaurant workers, and attacks in Taiz, Dhale and Ibb that killed seven more. Saudi Arabia did not immediately comment. The Houthis called Sunday's drone strike retaliation for a Saudi attack on Sana'a the day before, and had publicly threatened Al Faisaliah after the coalition ordered the evacuation of a fuel depot in Sana'a ahead of expected strikes. Whether that depot has been hit is not established.</p>
+  <p>The tempo is the story, not any single strike. Al Faisaliah is at least the fourth Riyadh high-rise affected in a month: the 80-storey Public Investment Fund tower was hit several times in November, debris from an intercepted missile tore through upper floors of the Taawanyah Tower in Al-Olaya on 3 December injuring four, and an Aramco building in the King Abdullah Financial District was damaged in early November. A kingdom that spent a decade marketing Vision 2030 to foreign investors and tourists now has a monthly record of strikes on the buildings those investors were meant to occupy.</p>
+  <div class="div">
+    <b class="lbl">Divergence: who killed the nine, and who is counting</b>
+    <p><b>A factual dispute, and it has already produced a published correction.</b> The Guardian amended its story this morning: its original text said the strikes that killed nine were carried out by the Houthis in Saudi Arabia, when the claim was that nine died in Yemen from Saudi strikes. That is not a small slip &mdash; it inverts who did the killing &mdash; and it is worth recording because this brief is reading a corrected text, not an uncorrected one.</p>
+    <p><b>Why the confusion is structural rather than careless.</b> Casualty counts on the Saudi side come from Saudi civil defence; counts on the Yemeni side come from Houthi-run media. Each party reports its own dead and the other's attacks, and neither is independently verified. The asymmetry runs the other way too: Saudi Arabia confirms interceptions and describes damage as &ldquo;limited&rdquo; without releasing numbers, while Houthi media supply names and places. One side under-reports harm to itself; the other has an interest in maximising harm done to it.</p>
+    <p><b>What it means and what would settle it.</b> Treat the Saudi property damage as established and the Yemeni death toll as a Houthi claim, which is how this brief has labelled it above. The things that would settle it are the ones to watch for: a coalition statement acknowledging Monday's strikes and their targets, and any UN or ICRC figure for Sana'a, Taiz, Dhale and Ibb. The thread's own standing test is separate and still unanswered &mdash; whether any party announces an arrangement for continued humanitarian fuel imports through Ras Isa. None has.</p>
+  </div>
+  <p>The American channel is unchanged and is the reason this runs: the Saudi-led campaign is being fought alongside an American war with Iran, the strait and the Red Sea carry a quarter of seaborne crude, and the Makkah defence pact commits signatories to each other.</p>
+  <p class="sources">Sources: <a href="https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia">Guardian</a> (amended 8 December) &middot; <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7">AFP via Wikipedia's current-events portal</a> &middot; <a href="https://www.aljazeera.com/news/">Al Jazeera's news index</a> &middot; <a href="https://www.jpost.com/rss/rssfeedsisraelnews.aspx">Jerusalem Post feed</a>, whose headline feed is current again after serving items from June 2025 for several days &middot; earlier strikes as recorded <a href="2026-12-06.html#hormuz">here on 6 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Houthi strikes on Saudi Arabia, as a running tempo count:</p>
+      <label><input type="radio" name="q_riyadh_1" value="tempo"> Yes, keep the running count</label>
+      <label><input type="radio" name="q_riyadh_1" value="escalation"> Only on a real escalation</label>
+      <label><input type="radio" name="q_riyadh_1" value="less"> Less of this</label></div>
+    <div class="q"><p>The brief flagged another outlet's correction. Useful or noise?</p>
+      <label><input type="radio" name="q_riyadh_2" value="useful"> Useful</label>
+      <label><input type="radio" name="q_riyadh_2" value="noise"> Noise</label></div>
+  </fieldset>
+</article>
+
+<h2 class="section" id="also">Also today (13)</h2>
+<p class="secnote">Everything else worth knowing that came out of this morning's source checks and did not clear the lead bar. Each item says, at the end, why it sits below the line. The substance is here, not behind a link.</p>
+
+<details class="short" id="s-upns">
+  <summary><b>Rail</b> &middot; The environmental review of the Union Pacific&ndash;Norfolk Southern merger is under way, and the Board decides by 18 December whether to accept the twenty-one rival applications filed against it.</summary>
+  <div>
+    <p>Today's Federal Register carries a correction to a notice published on 4 December announcing the Surface Transportation Board's intent to prepare an Environmental Impact Statement on Union Pacific's acquisition of Norfolk Southern, docket FD 36873. The correction does two things. It fixes the count of parties that filed responsive applications &mdash; 21, not 23. And it restores an omitted footnote stating that the Board &ldquo;will decide whether to accept the responsive applications pursuant to 49 CFR 1180.4(c)(7) by December 18, 2026.&rdquo;</p>
+    <p>That footnote is the news. A responsive application is how a competitor or shipper forces its own conditions into a merger proceeding &mdash; trackage rights, gateway protections, divestitures. Whether the Board accepts twenty-one or a handful shapes the entire record, and it decides in ten days. This would be the first end-to-end combination of two Class I railroads in decades, creating a single transcontinental carrier.</p>
+    <p>Below the line because it is a correction to a procedural notice: no decision has been made and this brief has not read the application or the responsive filings. It is here because the negative check asked what the biggest untracked story was, and this was the answer. It opens as a thread today and leads when the Board rules.</p>
+    <p class="sources">Primary source &middot; <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24836.htm">STB correction, 91 FR 80276</a>; underlying notice at 91 FR 79765 &middot; the Board's own <a href="https://www.stb.gov/news-communications/latest-news/">latest-news page</a> was fetched and carried no readable list.</p>
+  </div>
+</details>
+
+<details class="short" id="s-eisenkot">
+  <summary><b>Israel</b> &middot; The seven-day clock on a Knesset confidence vote formally started yesterday, and the government Gadi Eisenkot is assembling to replace Benjamin Netanyahu would be a minority one.</summary>
+  <div>
+    <p>The countdown to a vote on Eisenkot's government officially began on 7 December, putting the vote on or before 14 December &mdash; which matches the date this brief carried yesterday. The significant change is in the description: Israeli coverage is now consistently calling it a minority government, and at least one prospective member, Chili Tropper, is reported to be considering resigning from the Knesset ahead of the vote, which in Israeli practice is a way of managing arithmetic rather than a protest.</p>
+    <p>Around it: Itamar Ben-Gvir called for fresh elections, arguing a unity government would produce paralysis. Likud's Karhi urged Eisenkot's and Liberman's members to vote against and accused Eisenkot of rejecting unity. An IDF soldier was detained and questioned on suspicion of inciting violence against Eisenkot. And Eisenkot told President Trump that Iran's chemical weapons threat is &ldquo;emerging, not immediate&rdquo; &mdash; the first reported substantive exchange between them.</p>
+    <p>The test this file set in November was whether Likud would put a written rotation proposal on the table including the length of Eisenkot's first term. No such number has appeared, and the rotation route now looks superseded by the minority-government route.</p>
+    <p>Below the line because the only hard new fact is the start of a procedural clock. The vote itself is the threshold event, and it will lead when it happens.</p>
+    <p class="sources">Independent corroboration &middot; <a href="https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates">Guardian live file</a> &middot; <a href="https://www.jpost.com/rss/rssfeedsisraelnews.aspx">Jerusalem Post</a> &middot; <a href="https://feeds.bbci.co.uk/news/world/rss.xml">BBC</a> &middot; timesofisrael.com refused with a 403 &middot; <a href="2026-12-07.html#s-israel">previously</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-fuel">
+  <summary><b>Energy</b> &middot; Diesel and petrol have now fallen for five straight weeks in the official weekly survey, and the 7 December reading had still not posted when this issue was built.</summary>
+  <div>
+    <p>The EIA's weekly retail series, which replaced the AAA feed that died last week, shows on-highway diesel at $5.474 a gallon for the week of 30 November and regular petrol at $3.505 &mdash; five consecutive weekly falls in both. Diesel is down from $6.292 on 2 November, 13 per cent in four weeks, and from a 2026 high of $6.529 on 21 September. Petrol is down from $4.153 over the same five weeks, and from a May high of $4.500.</p>
+    <figure>
+      <svg viewBox="0 0 700 272" role="img" aria-label="US on-highway diesel, weekly retail average, 2026">
+<title>US on-highway diesel, weekly retail average, 2026</title>
+<line x1="46.0" y1="225.4" x2="686.0" y2="225.4" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="228.4" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">3.50</text>
+<line x1="46.0" y1="192.2" x2="686.0" y2="192.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="195.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.00</text>
+<line x1="46.0" y1="159.1" x2="686.0" y2="159.1" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="162.1" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.50</text>
+<line x1="46.0" y1="126.0" x2="686.0" y2="126.0" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="129.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.00</text>
+<line x1="46.0" y1="92.9" x2="686.0" y2="92.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="95.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.50</text>
+<line x1="46.0" y1="59.8" x2="686.0" y2="59.8" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="62.8" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">6.00</text>
+<line x1="46.0" y1="26.6" x2="686.0" y2="26.6" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="29.6" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">6.50</text>
+<line x1="46.0" y1="232.0" x2="686.0" y2="232.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<line x1="46.0" y1="232.0" x2="46.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="46.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jan</text>
+<line x1="100.5" y1="232.0" x2="100.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="100.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Feb</text>
+<line x1="154.9" y1="232.0" x2="154.9" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="154.9" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Mar</text>
+<line x1="223.0" y1="232.0" x2="223.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="223.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Apr</text>
+<line x1="277.5" y1="232.0" x2="277.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="277.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">May</text>
+<line x1="332.0" y1="232.0" x2="332.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="332.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jun</text>
+<line x1="400.0" y1="232.0" x2="400.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="400.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jul</text>
+<line x1="454.5" y1="232.0" x2="454.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="454.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Aug</text>
+<line x1="522.6" y1="232.0" x2="522.6" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="522.6" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Sep</text>
+<line x1="577.1" y1="232.0" x2="577.1" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="577.1" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Oct</text>
+<line x1="631.5" y1="232.0" x2="631.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="631.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Nov</text>
+<path d="M46.0 226.9 L59.6 228.1 L73.2 223.4 L86.9 217.2 L100.5 213.4 L114.1 212.9 L127.7 211.4 L141.3 204.9 L154.9 199.1 L168.6 135.3 L182.2 121.3 L195.8 101.2 L209.4 99.4 L223.0 83.4 L236.6 85.7 L250.3 99.3 L263.9 102.7 L277.5 83.6 L291.1 83.7 L304.7 86.5 L318.3 91.4 L332.0 102.8 L345.6 112.1 L359.2 122.1 L372.8 137.1 L386.4 148.0 L400.0 154.0 L413.7 139.5 L427.3 117.1 L440.9 105.3 L454.5 102.9 L468.1 109.0 L481.7 95.9 L495.4 82.8 L509.0 86.3 L522.6 61.9 L536.2 40.9 L549.8 24.7 L563.4 34.4 L577.1 46.6 L590.7 47.9 L604.3 41.5 L617.9 36.4 L631.5 40.4 L645.1 51.3 L658.8 63.9 L672.4 80.0 L686.0 94.6" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="549.8" cy="24.7" r="3.1" fill="currentColor"/>
+<text x="549.8" y="14.7" font-size="10.5" fill="currentColor" text-anchor="middle">21 Sep &#183; 6.53 high</text>
+<circle cx="686.0" cy="94.6" r="3.1" fill="currentColor"/>
+<text x="42.0" y="12.0" font-size="10" fill="currentColor" opacity="0.6">$/gal</text>
+</svg>
+      <figcaption>EIA weekly on-highway diesel, 48 observations, 5 January to 30 November 2026. The series high is labelled; the final point deliberately is not. Survey dated to the Monday it was taken, so this is the direction series, not the level today.</figcaption>
+    </figure>
+    <p>One caution this file has learned the hard way: this is a weekly survey, so it measures the trend, not the price at the pump this morning. A fall of this size and duration is also the largest disinflationary impulse in the consumer basket right now &mdash; worth holding alongside the Fed meeting that begins today.</p>
+    <p>Below the line because there is no new print: the 7 December survey had not appeared when this was written, the same gap as yesterday evening. The chart is here because the series itself is now worth seeing whole.</p>
+    <p class="sources">Primary source &middot; <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=emd_epd2d_pte_nus_dpg&amp;f=w">EIA weekly diesel</a> and <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=emm_epmr_pte_nus_dpg&amp;f=w">weekly petrol</a>, parsed locally &middot; <a href="2026-12-07.html#s-fuel">previously</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-rates">
+  <summary><b>Rates</b> &middot; Bills rose and everything past two years did not move at all on Monday, on the eve of a Fed meeting that starts today and carries new projections.</summary>
+  <div>
+    <p>Treasury's daily par yield curve for Monday 7 December shows the three-month bill at 4.37 per cent, up three basis points from Friday; the six-month at 4.54, up three; the one-and-a-half-month at 4.32, up two. From two years out, nothing changed: the 2-year at 4.79, the 10-year at 5.01 and the 30-year at 5.37, each identical to Friday to the basis point. The 3-year and 20-year each slipped a single point.</p>
+    <p>A front end that rises while the long end sits still, on the day before a decision, is the market taking money off the table for near-term easing without changing its view of anything further out. The Federal Reserve's own calendar confirms the meeting is 8&ndash;9 December and is one of the four associated with a Summary of Economic Projections, so Wednesday brings a statement, a decision and a new dot plot.</p>
+    <p>For scale on the long end: the 10-year has now printed at or above 5.00 per cent in 37 sessions of 2026, with the year's high at 5.31 on 5 October. The 5 per cent line stopped being an event some time in September.</p>
+    <p>Below the line because the reader's standing instruction on the Fed is actual prints and the decision only &mdash; no state-of-play on a quiet day. Wednesday is not a quiet day and will lead.</p>
+    <p class="sources">Primary source &middot; <a href="https://home.treasury.gov/api/rates/current.json">Treasury's current-rates API</a> and the <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv">2026 par-yield archive</a>, 233 sessions &middot; <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">FOMC calendar</a> &middot; <a href="2026-12-07.html#s-rates">previously</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-mexc">
+  <summary><b>Financial crime</b> &middot; Treasury has pushed back the date on which American financial institutions must stop transmitting funds involving the crypto exchange MEXC Global.</summary>
+  <div>
+    <p>The Financial Crimes Enforcement Network published a final rule today extending the effective date of the special measure prohibiting certain transmittals of funds involving MEXC Global. The prohibition itself was imposed under section 311 of the Patriot Act &mdash; the authority that lets Treasury cut a foreign financial institution out of the dollar system by forbidding American institutions from handling its transactions, which in practice ends its access to dollars.</p>
+    <p>An extension of an effective date is usually one of three things: the industry said it could not build the controls in time, litigation is pending, or a negotiation is running. The notice as listed does not say which, and the full text was not read here. What it reliably tells you is that the prohibition is still coming and the date has moved.</p>
+    <p>Section 311 measures are among the sharpest instruments Treasury holds and have historically been used against banks in jurisdictions of concern; applying one to a crypto exchange continues a pattern that began with Bitzlato and Huione. For an American holding assets on an offshore exchange, the operative question is always whether the venue's dollar rails are about to close.</p>
+    <p>Below the line because it is a date change on a rule already made, and because the document was identified from the Federal Register index rather than read in full.</p>
+    <p class="sources">Primary source for existence and type &middot; <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">Federal Register documents API</a>, document 2026-24887.</p>
+  </div>
+</details>
+
+<details class="short" id="s-301">
+  <summary><b>Trade</b> &middot; The US Trade Representative opened comments and set a public hearing for the 2027 Special 301 review, the annual naming of countries whose intellectual-property enforcement Washington finds wanting.</summary>
+  <div>
+    <p>Special 301 is a statutory annual exercise: USTR identifies trading partners that deny adequate protection of intellectual property rights or fair market access to Americans relying on them, and places the worst on a Priority Watch List. The listing itself carries no tariff, but it is the formal predicate for action under section 301 and is routinely cited in later proceedings, which is why industry associations treat the comment round as a substantive filing rather than a formality.</p>
+    <p>The timing is what makes it worth noting. The 2027 review opens in the same week that Chinese exports to the United States were reported up 40 per cent year on year, that the Dutch technology industry asked Brussels for a collective response to American export rules, and that a Chinese court was reported to have cited data sovereignty to block a multimillion-dollar American claim. The comment docket is where the industries affected by all three will put their account on the record.</p>
+    <p>Below the line because opening a comment period is a scheduling act, not a decision. It matters in April, when the report lands.</p>
+    <p class="sources">Primary source for existence &middot; <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">Federal Register documents API</a>, document 2026-24821 &middot; the Chinese court item from the <a href="https://www.scmp.com/economy/china-economy">South China Morning Post's economy index</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-drones">
+  <summary><b>Procurement</b> &middot; A final rule published today lists the drone components that count as &ldquo;associated elements&rdquo; under the American Security Drone Act, which determines what federal agencies may not buy.</summary>
+  <div>
+    <p>The American Security Drone Act of 2023 bars federal agencies from procuring or operating unmanned aircraft made by covered foreign entities &mdash; in practice, Chinese manufacturers &mdash; and extends the bar to &ldquo;associated elements.&rdquo; The term was left to be defined, and the definition is where the money is: a list that captures flight controllers, radios, cameras, ground control stations and data links reaches far more suppliers than one that captures airframes.</p>
+    <p>Today's rule publishes the list. The agency line in the Federal Register index is blank, which happens when a document is issued jointly or by an office the index does not map, and the full text was not read here, so the specific components cannot be stated. What can be said is that the operative list now exists, and that every federal drone programme and every contractor selling into one has a compliance question with an answer as of today.</p>
+    <p>The second-order effect reaches public safety agencies. State and local police, fire and emergency management buy drones with federal grant money, and grant conditions typically track federal procurement bars &mdash; so a list written for federal agencies tends to become the list for everyone spending federal dollars.</p>
+    <p>Below the line because the rule was identified from the index and its substance &mdash; the actual list &mdash; has not been read. It is flagged for the next run.</p>
+    <p class="sources">Primary source for existence &middot; <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">Federal Register documents API</a>, document 2026-24845.</p>
+  </div>
+</details>
+
+<details class="short" id="s-414a">
+  <summary><b>Retirement</b> &middot; The Treasury published a correction to its final rule on automatic enrolment, the Secure 2.0 provision that makes new workplace retirement plans opt-out rather than opt-in.</summary>
+  <div>
+    <p>Section 414A of the tax code, added by the Secure 2.0 Act, requires most 401(k) and 403(b) plans established after 29 December 2022 to enrol employees automatically at between 3 and 10 per cent of pay, escalating annually to at least 10 and no more than 15 per cent, unless the employee opts out. Small employers, new businesses, church and governmental plans are excepted. Today's document is a correction to the final rule rather than the rule itself.</p>
+    <p>Automatic enrolment is the single most effective lever anyone has found for retirement participation: opt-out designs routinely produce participation above 90 per cent where opt-in designs produce half that, because the default does the work. It is also, in a sense, the consolation prize. A GAO report this brief covered in November found single-employer defined-benefit participation among private-sector workers fell from 27 per cent in 1975 to about 5 per cent in 2023. Automatic enrolment makes the replacement system work better; it does not restore the thing that was replaced.</p>
+    <p>Below the line because it is a correction to a rule already finalised, with no new obligation and no new date.</p>
+    <p class="sources">Primary source for existence &middot; <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">Federal Register documents API</a>, document C1-2026-23530.</p>
+  </div>
+</details>
+
+<details class="short" id="s-sudan">
+  <summary><b>Geopolitics</b> &middot; Human Rights Watch says it has evidence the United Arab Emirates trained Colombian mercenaries and Rapid Support Forces fighters, and issued operational instructions, during the war in Sudan.</summary>
+  <div>
+    <p>The finding is specific in a way that previous reporting on Emirati involvement has not been: not supply, but training and operational direction, and not only of the RSF but of a parallel force of Colombian contractors. The RSF is the party accused of the mass killings in El Geneina and El Fasher.</p>
+    <p>The American channel is direct and uncomfortable. The UAE is a major non-NATO ally, the largest single buyer in several recent American arms packages, and a central partner in the Horn of Africa operations this brief has been tracking. It is also the beneficiary of a licensing system that, as of today, carries a stated presumption of approval &mdash; see <a href="#arms">the State Department notice above</a>. Those two facts belong in the same paragraph, and they are rarely put there.</p>
+    <p>The mechanism that connects them is end-use monitoring: ITAR &sect;120.18(9) makes an unfavourable end-use monitoring finding a ground for denial, and the Blue Lantern programme is how such findings are made. Whether an allegation of this kind triggers one is a discretionary call.</p>
+    <p>Below the line because this brief has not read the HRW report, and because an NGO finding, however well evidenced, is not yet a government action. It becomes a lead if a licence is suspended or Congress blocks a notification.</p>
+    <p class="sources">Single-sourced &middot; Reuters via <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7">Wikipedia's current-events portal</a>, which is a tertiary route and is labelled as such.</p>
+  </div>
+</details>
+
+<details class="short" id="s-utilities">
+  <summary><b>Cyber</b> &middot; American energy utilities are being targeted by hackers linked to Iran, according to trade reporting, which puts the war's cyber front inside the domestic grid.</summary>
+  <div>
+    <p>Utility Dive's front page carries the claim today. It matters because of what utility control systems are: operational technology, often decades old, frequently reachable from business networks, and owned by hundreds of separate entities with wildly differing security budgets. A water or power utility serving fifty thousand people has the same exposure as one serving five million and a fraction of the staff.</p>
+    <p>Two things make this worth watching rather than filing. First, the standing American doctrine treats attacks on critical infrastructure as potentially warranting a kinetic response, which makes grid intrusion an escalation channel rather than a nuisance. Second, this brief has been tracking Iranian-linked activity against maritime targets and against food and agriculture systems; utilities would be the third sector in a pattern, and three sectors is a campaign.</p>
+    <p>Below the line because it rests on a single trade report with no named advisory from CISA or the Department of Energy attached, and because &ldquo;linked to&rdquo; is doing a great deal of work in the attribution. A joint advisory would move it up.</p>
+    <p class="sources">Single-sourced &middot; <a href="https://www.utilitydive.com/feeds/news/">Utility Dive news feed</a>. cisa.gov and the Department of Energy were not checked this run; that is a gap, not a finding.</p>
+  </div>
+</details>
+
+<details class="short" id="s-buyamerica">
+  <summary><b>Infrastructure</b> &middot; A federal commission has proposed a blanket Buy America waiver for small purchases and minor components, which is how domestic-content rules actually get loosened.</summary>
+  <div>
+    <p>The Appalachian Regional Commission published a proposed general-applicability public interest waiver today covering de minimis purchases and minor components under the Build America, Buy America requirements. Those requirements, from the 2021 infrastructure law, mandate that iron, steel, manufactured products and construction materials in federally assisted infrastructure projects be produced in the United States. A general waiver is a standing exception for a class of purchases, as opposed to a project-by-project one.</p>
+    <p>De minimis and minor-component waivers are the least controversial kind and also the most consequential in aggregate: a rule that requires domestic sourcing of every fastener and gasket in a water-treatment plant generates compliance cost out of all proportion to the domestic content it secures. Most agencies have adopted a version of this. The reason to note it is that the waiver is the mechanism by which a strict statute becomes a workable one, and the waivers are published while the statute is legislated &mdash; so the real content of Buy America lives in notices like this rather than in the Act.</p>
+    <p>Below the line because it is a proposal, open for comment, from a small commission, and because this brief did not read the text to establish the thresholds.</p>
+    <p class="sources">Primary source for existence &middot; <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">Federal Register documents API</a>, document 2026-24793.</p>
+  </div>
+</details>
+
+<details class="short" id="s-fmc">
+  <summary><b>Shipping</b> &middot; The Federal Maritime Commission is examining a capacity-sharing deal between MSC and Zim and reports of blank sailings, which is the regulator looking at how ocean carriers manage supply.</summary>
+  <div>
+    <p>A blank sailing is a scheduled voyage a carrier simply cancels. Done once, it is operational. Done systematically across an alliance, it withdraws capacity and supports freight rates, and the line between the two is exactly what a competition regulator exists to find. MSC is the largest container line in the world; capacity agreements between carriers are filed with the FMC and take effect automatically unless the Commission acts.</p>
+    <p>For an American importer the transmission is short: ocean freight is a direct input to landed cost, and the FMC's own authority was expanded by the Ocean Shipping Reform Act of 2022 specifically to address carrier conduct during the pandemic rate spike. Separately, FreightWaves' own front page carries an expectation that ocean freight gets cheaper in 2027 and that shippers are not counting on it &mdash; which is the same question from the buyer's side.</p>
+    <p>Below the line because an inquiry is not a finding, and because this brief read the trade headline rather than any Commission document.</p>
+    <p class="sources">Single-sourced &middot; <a href="https://www.freightwaves.com/feed">FreightWaves</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-afd">
+  <summary><b>Europe</b> &middot; The AfD is on the point of leading a German state government for the first time, in Saxony-Anhalt &mdash; waking a thread this file marked dormant in September.</summary>
+  <div>
+    <p>Le Monde reports this morning that the far-right AfD is about to take the head of a regional government for the first time. This file opened a Saxony-Anhalt thread after the election and set the trigger as a Minister-President vote in the Landtag, a coalition agreement, or fresh elections; the arithmetic recorded then was AfD holding 39 of 83 seats against a majority of 42. Separately, a Merz ally warned publicly against backing the far right in a state vote, which is the sound of the firewall being argued about rather than held.</p>
+    <p>The US channel is real but indirect, and this brief's altitude bar requires naming it rather than assuming it. A German state government does not set foreign policy. But Saxony-Anhalt holds Bundesrat votes, the AfD's platform is explicitly against arms transfers to Ukraine and against the sanctions architecture, and a party in government anywhere in Germany acquires patronage, administrative experience and a claim on federal coalition arithmetic in 2029.</p>
+    <p>Below the line because &ldquo;on the point of&rdquo; is not a vote. The thread's own trigger is a Landtag vote on a Minister-President, and that has not happened.</p>
+    <p class="sources">Single-sourced &middot; <a href="https://www.lemonde.fr/rss/une.xml">Le Monde</a>, read in French and paraphrased &middot; <a href="https://rss.dw.com/rdf/rss-en-all">Deutsche Welle</a> for the Merz-ally warning and for AfD activity against Holocaust remembrance institutions. <a href="https://www.handelsblatt.com/">Handelsblatt's front page</a> was read and carried nothing on it.</p>
+  </div>
+</details>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay (3)</h2>
+<p class="secnote">Judged against a local bar: what changes in Pasco, Pinellas, Hillsborough or at state level. Three items clear it today, and two of the three turn on hearings next week.</p>
+
+<details class="short" id="fl-vaccines">
+  <summary><b>Public health</b> &middot; An administrative judge hears the challenge to Florida's removal of four school vaccine requirements the week of 14 December, and a recommendation for the health department would let the change take effect before the year ends.</summary>
+  <div>
+    <p>Rule 64D-3.046 sets immunisation requirements for Florida schools from preschool through grade 12. The Department of Health proposed revisions on 24 August dropping four vaccines from the mandate &mdash; hepatitis B, varicella, pneumococcal and Haemophilus influenzae type B &mdash; and noticed a public hearing on 30 September. Groups of doctors and parents challenged the rule in administrative court. The hearing is set for 14 to 18 December.</p>
+    <p>The mechanism is the story and a former state surgeon general said so plainly. Those four were chosen because they sit in department rule rather than in statute. &ldquo;The Legislature is not gonna pass a law getting rid of MMR, DPT,&rdquo; Scott Rivkees said, &ldquo;so what he is doing is using rulemaking authority to get rid of these four vaccines, which were added by the Department of Health by rulemaking process.&rdquo; Surgeon General Joseph Ladapo's stated rationale is parental choice: &ldquo;We're not making a comment about the importance or the lack of importance of any vaccines.&rdquo;</p>
+    <p>For a parent in Pasco or Pinellas the practical question is what the school asks for next autumn, and the answer depends on a recommended order from an administrative law judge in the next three weeks.</p>
+    <p>Below the line because the hearing has not happened. It leads when the recommended order issues.</p>
+    <p class="sources">Independent corroboration &middot; <a href="https://www.wusf.org/health-news-florida/2026-12-07/florida-is-one-hearing-away-from-ending-these-four-school-vaccine-requirements">WLRN via WUSF</a> &middot; rule notice history confirmed at <a href="https://www.flrules.org/gateway/ruleno.asp?id=64D-3.046">flrules.org</a>, the state's own register.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-polk">
+  <summary><b>Energy &amp; land use</b> &middot; Lakeland is hiring consultants to write data-centre rules, Fort Meade holds hearings on a $2.6bn campus on 14 and 15 December, and Auburndale is weighing a moratorium that would not apply to the project in front of it.</summary>
+  <div>
+    <p>Three Polk cities are at three stages. Lakeland commissioners considered engaging the San Antonio firm Able City to draft rules on where data centres may be built, how much load local utilities can accept, how existing customers are protected from cost increases, noise, environmental safeguards and compliance. Fort Meade approved a 20-year development agreement in April for Stonebridge's $2.6bn campus on about 1,300 acres; hearings on revised site plans are on 14 and 15 December, retaining the approved 4.4 million square foot maximum. Auburndale received a Hillwood permit application on 4 November to convert two warehouses on a 75-acre site near Florida Polytechnic, and may consider a moratorium this month &mdash; which would not cover Hillwood.</p>
+    <p>The numbers on both sides are on the record. Stonebridge projects 456 jobs averaging above $100,000; Polk County granted a 90 per cent exemption on certain county property taxes for ten years in November 2025. Hillwood projects about 300 permanent jobs averaging $80,000 and more than $2bn in tax revenue over fifteen years, with no city incentives. About 500 people filled the Lake Ariana Civic Center for a four-hour workshop on 10 November.</p>
+    <p>The link to <a href="#pjm">the FERC complaint above</a> is cost allocation: Florida is not in PJM, but a municipal utility deciding how much load to accept and who pays for the upgrade is the same problem at city scale.</p>
+    <p>Below the line because the decisions are next week, and because Polk is adjacent to rather than inside the brief's Tampa Bay scope.</p>
+    <p class="sources">Independent corroboration &middot; <a href="https://www.wusf.org/politics-issues/2026-12-07/where-two-polk-county-data-center-projects-stand-lakeland-weighs-new-rules">LkldNow via WUSF</a> &middot; <a href="2026-12-07.html#fl-polk">previously</a>. Fox 13's Pasco feed and tampabay.com's outbound feed were both fetched; the Fox feed carried nothing local that cleared the bar and the Tampa Bay Times feed returned no items at all.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-amend3">
+  <summary><b>Local finance</b> &middot; The property-tax cut voters passed last month may raise what local governments pay to borrow, and three counties south of Tampa Bay expect to lose about $320m in the first two years.</summary>
+  <div>
+    <p>Amendment 3 raises the homestead exemption for non-school property taxes to $150,000 in 2027 and $250,000 in 2028. The debate so far has been about services &mdash; libraries, parks, staffing. The less obvious consequence is credit. Local governments borrow against property-tax revenue; a borrower with thinner reserves and a capped revenue base is a riskier borrower, and rating agencies price that. Fitch has collected preliminary information from most of the Florida governments it rates and says it will scrutinise those under the greatest pressure.</p>
+    <p>The concrete case is Sarasota County, which is considering borrowing more than $161m in the coming year for transportation, fire and emergency medical facilities and equipment, and a jail. Sarasota, Manatee and DeSoto together expect to lose roughly $320m in the first two fiscal years, before any borrowing-cost effect and before losses at cities and other taxing authorities inside them. A USF economist put the practical consequence as scope rather than cancellation: &ldquo;It may mean I only get 1 mile of road widened instead of 2 miles.&rdquo;</p>
+    <p>The compounding risk is state preemption: the effect on ratings is worse if the governor succeeds in limiting local authorities' ability to replace the revenue with other taxes and fees.</p>
+    <p>Below the line because no rating action has been taken and the figures are county and state-economist estimates rather than adopted budgets. A downgrade is the threshold event.</p>
+    <p class="sources">Single-sourced &middot; Suncoast Searchlight via <a href="https://www.wusf.org/politics-issues/2026-12-06/amendment-3-could-add-millions-to-local-governments-borrowing-costs">WUSF</a> &middot; <a href="2026-12-05.html#fl-amendment3">previously</a>.</p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>About the whole &ldquo;Also today&rdquo; tier</legend>
+  <div class="q"><p>Thirteen items were ranked below the line today. Was the boundary drawn in the right place?</p>
+    <label><input type="radio" name="q_also" value="right"> About right</label>
+    <label><input type="radio" name="q_also" value="promote"> Something there should have led</label>
+    <label><input type="radio" name="q_also" value="fewer"> Too many &mdash; cut the weakest</label>
+    <label><input type="radio" name="q_also" value="more"> Want more items, shorter</label></div>
+</fieldset>
+
+<button id="send" type="button">Send these answers as a GitHub issue</button>
+<p class="secnote">Opens a prefilled issue in a new tab. Nothing is submitted anywhere else; the answers are assembled in your browser.</p>
+
+<footer>
+  <h3>Sources checked this run</h3>
+  <p><b>Answered (34).</b> General and non-US press: <a href="https://lite.cnn.com/">CNN Lite</a>, <a href="https://feeds.bbci.co.uk/news/world/rss.xml">BBC world</a> and <a href="https://feeds.bbci.co.uk/news/business/rss.xml">business</a> feeds, <a href="https://www.bbc.co.uk/news">bbc.co.uk</a> articles, <a href="https://www.aljazeera.com/news/">Al Jazeera</a>, <a href="https://www.theguardian.com/world/rss">the Guardian</a>, <a href="https://www.scmp.com/rss/91/feed">South China Morning Post</a>, <a href="https://rss.dw.com/rdf/rss-en-all">Deutsche Welle</a>, <a href="https://www.lemonde.fr/rss/une.xml">Le Monde</a>, <a href="https://www.handelsblatt.com/">Handelsblatt</a>, <a href="https://www.cbc.ca/webfeed/rss/rss-business">CBC business</a>, <a href="https://www.jpost.com/rss/rssfeedsisraelnews.aspx">Jerusalem Post</a>, <a href="https://www.ft.com/rss/home">Financial Times</a>, <a href="https://www.yna.co.kr/rss/news.xml">Yonhap</a> and <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_7">Wikipedia's current-events portal</a>. Documents and data: <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-08&amp;per_page=200">the Federal Register documents API</a> and its <a href="https://www.federalregister.gov/api/v1/public-inspection-documents/current.json">public-inspection endpoint</a>, <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24894.htm">govinfo</a>, <a href="https://home.treasury.gov/api/rates/current.json">Treasury's rates API and archives</a>, <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=emd_epd2d_pte_nus_dpg&amp;f=w">the EIA weekly series</a>, <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm">the FOMC calendar</a>, <a href="https://www.supremecourt.gov/orders/ordersofthecourt/26">the Supreme Court's orders page</a>, <a href="https://data.sec.gov/submissions/CIK0001045810.json">EDGAR's submissions API</a>, <a href="https://selectcommitteeontheccp.house.gov/media/press-releases">the House Select Committee on China</a>, <a href="https://www.whitehouse.gov/presidential-actions/">whitehouse.gov presidential actions</a>, <a href="https://www.stb.gov/news-communications/latest-news/">the Surface Transportation Board</a>, <a href="http://english.customs.gov.cn/statics/report/monthly.html">China customs</a> and <a href="https://www.flrules.org/gateway/ruleno.asp?id=64D-3.046">flrules.org</a>. Trade, specialist and local: <a href="https://www.utilitydive.com/feeds/news/">Utility Dive</a>, <a href="https://www.freightwaves.com/feed">FreightWaves</a>, <a href="https://stockanalysis.com/stocks/nvda/">stockanalysis.com</a>, <a href="https://www.wusf.org/">WUSF</a>, <a href="https://www.fox13news.com/tag/us/fl/pasco">Fox 13's Pasco feed</a>, <a href="https://www.tampabay.com/arc/outboundfeeds/rss/">the Tampa Bay Times outbound feed</a> and <a href="https://www.nhc.noaa.gov/text/MIATWOAT.shtml">the National Hurricane Center</a>.</p>
+  <p><b>Fetched and not used.</b> Four of the above answered and produced nothing for this issue, and are named rather than dropped: the Tampa Bay Times feed returned zero items; <a href="https://elpais.com/rss/elpais/portada.xml">El Pa&iacute;s's front-page feed</a> is serving articles from February and March 2020 and is unusable; <a href="https://feeds.a.dj.com/rss/RSSMarketsMain.xml">the Wall Street Journal markets feed</a> is serving articles from January 2025 and is unusable; Yonhap answered in Korean and carried nothing with a US channel beyond an Nvidia 6G item. The National Hurricane Center was checked out of habit and the Atlantic season closed on 30 November. The Surface Transportation Board's news page answered but served no readable list, so the merger item rests on the Federal Register.</p>
+  <p><b>Refused (8).</b> text.npr.org 403 on its index for a second day, having answered on 6 December &mdash; it is the best general wire sweep available here and its loss is felt. sec.gov 403 on browse-edgar for a fifth day, while data.sec.gov answered, so the split recorded last week holds: EDGAR's data APIs work and EDGAR's documents do not. timesofisrael.com 403. channelnewsasia.com 404 on its latest-news path, which has changed. foreignaffairs.house.gov 404 on its press-releases path. www3.nhk.or.jp 404. Two new ones to replace: railwayage.com 403 on its feed, which was the obvious place to read the rail merger, and stripes.com 404 on its news RSS, which is where the European troop count was reported in November. Neither has a working substitute recorded yet.</p>
+  <p><b>Search sweeps.</b> Four searches were run where a document or a second newsroom was needed and a direct fetch had failed: on the FY2026 and FY2027 defence authorisations, on the PJM capacity complaint, on Chinese November trade, and on the Teter transcript. They surfaced a further set read only as result summaries, among them Utility Dive, Maryland Matters, Stars and Stripes, the Congressional Research Service, the New Straits Times, Bloomberg and AP in syndication, Bloomberg Law and Al Jazeera's economy desk. Anything taken only from a summary is labelled in the story that uses it.</p>
+  <p><b>Documents read in full at source.</b> Section 1249 of Public Law 119-60; the OPM nondisclosure notice and its response to comments, twenty-five pages; the BIS polysilicon onshoring procedures; the State Department arms-licensing notice; the FERC notice in EL27-21-000; the STB correction; the DEA temporary scheduling order and the withdrawal that accompanies it; and the Supreme Court's 7 December order list, including both of Justice Gorsuch's separate writings. Three documents resisted: the Teter transcript is a scanned image and will not parse, FERC's eLibrary was not reached, and the Hegseth draft directive has not been published anywhere.</p>
+
+  <h3>Dormant threads</h3>
+  <p>Saxony-Anhalt government formation &mdash; reactivated today, pending a Landtag vote on a Minister-President. Gulf states and Article 51 &mdash; no trigger. Autonomous weapons and the CCW &mdash; no trigger. Indonesia's free-meals programme &mdash; no trigger. Anak Krakatau &mdash; no trigger. Nepal&ndash;Tibet glacial flood and Loss and Damage &mdash; no trigger. Israel&ndash;Lebanon June framework &mdash; adjacent movement only, in military delegations meeting on Hezbollah disarmament. EU&ndash;Greenland partnership &mdash; no trigger.</p>
+  <p>Threads opened today: the Union Pacific&ndash;Norfolk Southern merger, from the negative check; the government-wide nondisclosure form; arms-export licensing policy; and federal criminal jurisdiction and delegation. Threads closed: none.</p>
+
+  <h3>How this was made</h3>
+  <p>Issue No. 95, written Tuesday 8 December 2026 between 2.38am and dawn Eastern time, which is why the Federal Register's public-inspection list for tomorrow was available and the EIA's Monday retail survey was not. Previous issues are in <a href="../index.html">the archive</a>. Figures come from the issuing authority's own published series wherever one exists; where a vendor page was used, the story says so. Nothing in this issue was taken from a search-engine summary of a paywalled page without being labelled.</p>
+</footer>
+
+</div>
+<script>
+(function(){
+  var btn = document.getElementById('send');
+  if (!btn) return;
+  btn.addEventListener('click', function(){
+    var out = [];
+    var seen = {};
+    var inputs = document.querySelectorAll('input[type=radio]');
+    for (var i = 0; i < inputs.length; i++) {
+      var n = inputs[i].name;
+      if (seen[n]) continue;
+      seen[n] = 1;
+      var picked = document.querySelector('input[name="' + n + '"]:checked');
+      if (!picked) continue;
+      var q = picked.closest('.q');
+      var label = q && q.querySelector('p') ? q.querySelector('p').textContent : n;
+      var ans = picked.parentNode.textContent.trim();
+      var art = picked.closest('article');
+      var where = art ? art.id : 'also-today';
+      out.push('- [' + where + '] ' + label + '\n  answer: ' + ans);
+    }
+    var body;
+    if (out.length === 0) {
+      body = 'Issue 2026-12-08 (No. 95)\n\nNo radio answers selected. Free text:\n\n';
+    } else {
+      body = 'Issue 2026-12-08 (No. 95)\n\n' + out.join('\n') + '\n\nAnything else:\n\n';
+    }
+    var url = 'https://github.com/historiocity/News-Agent/issues/new'
+      + '?labels=brief-feedback'
+      + '&title=' + encodeURIComponent('Feedback on the 8 December 2026 brief')
+      + '&body=' + encodeURIComponent(body);
+    window.open(url, '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
