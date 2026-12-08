@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Tuesday, 8 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+  .corr { background:var(--box); border-left:3px solid var(--accent); padding:.6rem .9rem; margin:.4rem 0 1rem; font-size:.94rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 95-grok &middot; Tuesday, 8 December 2026 &middot; Grok edition</div>
+  <h1>Nvidia’s lawyer contradicts Huang on the Megaspeed block as the board weighs a late filing, a draft Pentagon memo ties Ukraine aid and European troops to Friday’s funding deadline, a farm bill delays SNAP’s cost shift, and Brussels puts AWS and Azure under its gatekeeper law</h1>
+  <p class="sub">9 stories at length, 11 in brief. Every story carries one confidence marker; boxed callouts mark where independent accounts disagree.</p>
+  <p class="prov"><b>67 sources checked, 62 of them outside the watchlist.</b> Gathered in this order: one parallel sweep of 65 feeds covering wires, foreign, trade and regional outlets and the Federal Register (61 feeds answered, 54 distinct outlets). Watchlist outlets were fetched in that same sweep but read after the outside headlines. Then came article pages for every candidate, then primary documents and corroborating accounts found by search (the European Commission’s designation decision, Accenture’s 8-K, Reuters, AP, Politico, Agri-Pulse and others), then the negative check. The previous Grok edition was read last, for accountability only. 5 lead stories are new today. 4 continue threads from previous editions (Nvidia, the funding deadline, AI-era intrusions, Hormuz/oil), the cap being four. The encryption thread also moved (Ethereum’s BN254 warning) and was held to Also today for that reason. <b>Negative check:</b> US front pages this morning are led by the NYC subway killing, Schumer’s succession, Germany’s first far-right state premier, Pelosi’s farewell and the Roman telescope’s first images. Search beyond them found three stories no US front page led with: the EU’s cloud gatekeeper designation (a primary document), the farm bill text and the FT’s copper-smelter report. All three became leads (3, 6 and 7), displacing Schumer and Germany entirely. <b>No corrections</b> to recent Grok editions were needed. One item was upgraded: yesterday’s unconfirmed Accenture headline now stands on the company’s 8-K. See Accountability.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#nvidia-teter">Nvidia’s top lawyer contradicts Jensen Huang on when he learned of the Megaspeed block, and Nvidia’s board weighs missing its SEC filing deadline</a></li>
+    <li><a href="#shutdown-memo">With funding out at midnight Friday, a draft Hegseth memo would halt all US support to Ukraine and begin pulling some troops from Europe in a shutdown</a></li>
+    <li><a href="#farm-bill">A bipartisan farm bill delays the SNAP cost shift onto states to fiscal 2030 and makes E15 legal year-round, but House hardliners want it off the funding bill</a></li>
+    <li><a href="#cyber-wave">The State Department’s overseas payment system has been offline for two weeks after a breach, a 401(k) giant is still restoring systems, and Allstate says its outage was deliberate</a></li>
+    <li><a href="#hormuz-lng">An LNG carrier burns in Hormuz after a projectile strike, yet Brent slips under $90 as traders bet the oil still gets out</a></li>
+    <li><a href="#eu-dma-cloud">Brussels designates AWS and Azure as the first cloud “gatekeepers” under its Big Tech law, giving them six months to comply. Amazon will appeal</a></li>
+    <li><a href="#copper-smelter">Washington is in talks with Glencore and First Quantum on an Alabama copper smelter, which would be only the third in the country, the FT reports</a></li>
+    <li><a href="#scotus-arizona">The Supreme Court hears Arizona’s proof-of-citizenship and pre-election purge rules today, a test case for the federal push on voter rolls</a></li>
+    <li><a href="#fl-teco-coal">Florida: Tampa Electric will stop burning coal at Big Bend by 2032 in a $2 billion-plus gas conversion and is weighing another base-rate request next year</a></li>
+    <li><a href="#also-today">Also today (11)</a></li>
+  </ol>
+</nav>
+
+<article id="nvidia-teter">
+  <h2>Nvidia’s top lawyer contradicts Jensen Huang on when he learned of the Megaspeed block, and Nvidia’s board weighs missing its SEC filing deadline</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">Continuing: Nvidia</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The House Foreign Affairs and China committees on Monday released a 183-page transcript of general counsel Tim Teter’s closed-door interview of 2 December (CBS). Three accounts read from it agree on the key points. Teter said he told Huang “right away” when Nvidia put Megaspeed, the Singapore cloud firm at the centre of the diversion inquiry, on an internal no-sell list, and that Huang accepted the move. Huang told the same committees a day earlier that he learned of it “quite a bit later” (CBS, CNBC).</p>
+  <p>Teter also described “non-public” conditions China set for approving the 2020 Mellanox purchase, including keeping the business in Israel (BBC). TechCrunch, building on CBS reporting, ties that networking technology to how DeepSeek worked around export-limited chips.</p>
+  <p>The money side moved too. Nvidia shares fell as much as 8.8 percent on Monday after it disclosed a delay to its quarterly filing (Nikkei) and closed down 5.7 percent (CNBC). Semafor reports, citing people familiar, that the finance team expects to file on Wednesday but some directors would rather take longer. Companies get one five-day extension. After that, being out of compliance can limit buybacks, including the $150 billion programme Nvidia announced in September.</p>
+  <p><b>Why it matters here:</b> Nvidia is one of the largest weights in US index funds, and a late filing would turn a governance story into a disclosure one.</p>
+  <p><b>What to watch:</b> whether the 10-Q lands on Wednesday, and whether it reclassifies any Megaspeed revenue.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; When was Megaspeed blocked, and when did Huang know?</span>
+    <p><b>Substance: a factual dispute, on two dates.</b> Justice and Commerce said last month that Nvidia blocked Megaspeed in June 2025. Teter told lawmakers he is not sure the block came before October 2025, and CNBC’s reading of the transcript dates the decision to October. Separately, Teter says he told Huang at once, while Huang says he learned much later.</p>
+    <p><b>Cause.</b> Mundane first: the two executives were interviewed on consecutive days without seeing each other’s answers, and the government date comes from a different record. Interest matters too. Huang’s exposure rises if he knew early. Teter’s rises if the lawyer’s office sat on it.</p>
+    <p><b>What it means.</b> The contradiction is now on the record in two transcripts, so it is not a reporter’s inference. Neither account is documented yet. The internal no-sell-list entry, with its timestamp, would settle both questions, and it is the obvious next subpoena. Until then, treat the June 2025 government date as the best-documented one.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <div class="exp">
+      <p>CNBC adds a separate analysis: from the eve of the first reports linking Huang to a suspected spy until his reinstatement, Trump’s disclosed holdings in Nvidia and 24 related companies lost up to roughly $104 million on paper. The Huang-return rally recovered up to $38.5 million of that in one day. The figures are estimates from midpoints of disclosed ranges and assume no trades since September. CNBC says it found no evidence that Trump’s finances motivated his intervention.</p>
+      <p>Teter also said the earliest internal diversion worry he recalls “probably” involved Supermicro, and that Nvidia blocked several prospective Supermicro deals after checking end buyers (CNBC). Supermicro fell 5.9 percent on Monday.</p>
+      <p>On Megaspeed itself, Teter said Nvidia later counted GPUs on site and found the number “very close” to what was sold, but kept the block partly because it wanted Commerce’s sign-off (CBS).</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources</b> (3 independent newsrooms read the transcript (CBS, BBC, CNBC), plus Nikkei and Semafor on the filing; transcript itself not read):
+    <a href="https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/">CBS News</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo">BBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html">CNBC</a> &middot;
+    <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch</a> &middot;
+    <a href="https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2">Nikkei Asia</a> &middot;
+    <a href="https://www.semafor.com/article/12/07/2026/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay">Semafor</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-nvidia-teter" value="more"> More of this</label>
+    <label><input type="radio" name="fb-nvidia-teter" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="shutdown-memo">
+  <h2>With funding out at midnight Friday, a draft Hegseth memo would halt all US support to Ukraine and begin pulling some troops from Europe in a shutdown</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">Continuing: funding deadline</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Government funding runs out at midnight on Friday, 11 December. A draft memo from Defence Secretary Hegseth, first reported by the Wall Street Journal and seen by Reuters, directs US European Command and every Defence component to suspend “all activities in support of Ukraine” if the government shuts down (BBC). It also tells European Command to begin redeploying some troops, without saying how many or from where. The memo cites “insufficient funding”.</p>
+  <p>It follows Trump’s threat over the weekend to pull troops based abroad and cut foreign aid if no deal is reached. The BBC notes that the US keeps roughly 80,000 to 100,000 personnel in Europe, and that active-duty troops are exempt from furlough in a shutdown.</p>
+  <p>The sticking points are substantive. Democrats want to restrict future funding for the Iran war. Republicans, who control both chambers, have not agreed among themselves on the size and contents of the package (BBC). The Hill reports that Thune has offered Democrats a big concession on a year-end megabill; only the headline was readable, so its terms are not given here.</p>
+  <p><b>Why it matters here:</b> a shutdown pay gap hits federal workers and airports at once, and the memo turns a budget fight into a NATO question.</p>
+  <p><b>What to watch:</b> whether the memo is signed, and whether the House takes up a clean stopgap or the Senate’s larger package (see the farm bill, next).</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Would a shutdown force troops home?</span>
+    <p><b>Substance: a significance dispute, and partly a timing one.</b> Trump and now the draft memo present withdrawals as a consequence of a lapse in funding. An Axios report on Monday was headlined that Pentagon guidance says otherwise. Only that headline was readable here.</p>
+    <p><b>Cause.</b> Timing first: the Axios piece ran before the Hegseth memo surfaced, so it was weighing existing shutdown guidance, not this directive. Vantage second: the memo is a negotiating instrument as much as a plan, and its purpose, as the BBC puts it, is to pressure both parties.</p>
+    <p><b>What it means.</b> The BBC’s two facts point one way. Active-duty troops keep working in a shutdown, and the president can order withdrawals at any time. So a pullback would be a choice made during a shutdown, not something the lapse forces. Believe the memo describes a real option, not an automatic result. A signed order, or Pentagon shutdown guidance that names the redeployment, would settle it.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (WSJ (first report, headline only) and Reuters (saw the memo), both via the BBC; Hill, Axios, CNBC, Japan Times, Kyiv Independent headlines):
+    <a href="https://www.bbc.co.uk/news/articles/cmn503dlkgezo">BBC (citing Reuters and WSJ)</a> &middot;
+    <a href="https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/">The Hill (headline)</a> &middot;
+    <a href="https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/">The Hill on Thune (headline)</a> &middot;
+    <a href="https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats">Axios (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-shutdown-memo" value="more"> More of this</label>
+    <label><input type="radio" name="fb-shutdown-memo" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="farm-bill">
+  <h2>A bipartisan farm bill delays the SNAP cost shift onto states to fiscal 2030 and makes E15 legal year-round, but House hardliners want it off the funding bill</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>House and Senate agriculture leaders released the text of a five-year farm bill late on Sunday, the first since 2018 (CNBC, Reuters, The Hill). Its biggest change pushes back the 2025 tax law’s requirement that states pay part of SNAP benefits, from fiscal 2028 to fiscal 2030. Under that rule, states pay up to 15 percent of benefit costs, depending on their payment error rates. The Hill reports the penalty bites where error rates exceed 6 percent.</p>
+  <p>The bill also allows year-round, nationwide sales of E15, gasoline with up to 15 percent ethanol, which corn-state senators insisted on (The Hill). Reuters reports it drops language that would have overridden California and Massachusetts animal-welfare laws. It also voids an October rule that required farmers to pay up front for rural energy projects. SNAP recipients could buy rotisserie chickens (CNBC).</p>
+  <p>Reuters puts the stakes for states: more than 5.5 million people have lost SNAP under the 2025 law, which cut $187 billion from the programme. Klobuchar says the delay saves Minnesota property taxpayers $260 million over two years.</p>
+  <p><b>Why it matters here:</b> a state cost shift is a direct hit to state budgets written early next year, Florida’s included. Year-round E15 touches the pump price.</p>
+  <p><b>What to watch:</b> whether the text rides on this week’s stopgap. The Freedom Caucus calls the SNAP delay “unacceptable” (via Reuters).</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Does the farm bill ride on the funding bill?</span>
+    <p><b>Substance: a forecast dispute between the chambers.</b> CNBC and The Hill describe the bill as likely to hitch a ride on the stopgap. Politico reports that House Republican leaders are eyeing a funding measure with nothing attached, even if the Senate packages it.</p>
+    <p><b>Cause.</b> Vantage. The Senate-side accounts reflect Boozman, Klobuchar and Thune, who want a vehicle. The House account reflects leaders who need Freedom Caucus votes and are hearing the opposite. Both are probably accurate about their own chamber.</p>
+    <p><b>What it means.</b> The text is agreed, but its passage is not. The decider is the House Rules Committee’s version of the stopgap. If the farm bill is not in it, the SNAP delay depends on a separate vote before the session ends, or on the incoming Democratic majorities in January.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (5 independent newsrooms (CNBC, Reuters, The Hill, Politico, Agri-Pulse), plus the Washington Examiner):
+    <a href="https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html">CNBC</a> &middot;
+    <a href="https://www.investing.com/news/commodities-news/us-farm-bill-includes-delay-on-costly-food-aid-provision-a-win-for-democrats-5071637">Reuters</a> &middot;
+    <a href="https://thehill.com/homenews/senate/6263164-bipartisan-snap-reform-delay-farm-bill/">The Hill</a> &middot;
+    <a href="https://www.politico.com/newsletters/weekly-agriculture/2026/12/07/ag-leaders-clinch-farm-bill-deal-01195577">Politico</a> &middot;
+    <a href="https://www.agri-pulse.com/articles/25612-daybreak-dec-7-farm-bill-draft-no-to-save-our-bacon-yes-to-e15-snap-extension">Agri-Pulse</a> &middot;
+    <a href="https://www.washingtonexaminer.com/news/house/4825866/farm-bill-agreement-government-funding-talks/">Washington Examiner</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-farm-bill" value="more"> More of this</label>
+    <label><input type="radio" name="fb-farm-bill" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="cyber-wave">
+  <h2>The State Department’s overseas payment system has been offline for two weeks after a breach, a 401(k) giant is still restoring systems, and Allstate says its outage was deliberate</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">Continuing: AI-era intrusions</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>NBC News reported on Monday that the State Department shut down SHIFTS, the system embassies use to pay staff housing, schooling, payroll and local vendors, after a breach two weeks ago. It was still offline on Monday (via CNBC). A department official confirmed to CNBC that the vulnerability was patched and that a workaround keeps payments moving. NBC’s sources warn that a stolen account list could help expose intelligence-agency fronts.</p>
+  <p>Principal Financial, which administers 42,000 retirement plans, says it spotted “suspicious activity” on 2 December and took systems offline. It has found no sign that customer accounts were affected, and gives no timeline beyond “progress this week” (CNBC). CNBC also notes recent incidents at the Alabama and Texas state pension systems. Allstate’s chief executive, in an internal video verified by TechCrunch, said its week-long outage from 23 November was a deliberate shutdown, without saying what triggered it.</p>
+  <p>On Monday the White House issued a 12-month memo urging companies in power, water, health and transport to share threat data with the government. Semafor reports it is a stopgap in case Congress lets the 2015 information-sharing law lapse.</p>
+  <p><b>Why it matters here:</b> retirement plans and insurers are now on the target list, and companies are taking themselves offline rather than say what they found.</p>
+  <p><b>What to watch:</b> an SEC 8-K from Principal or Allstate naming a cyber incident; that is the first legal admission either would make.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Who is behind it?</span>
+    <p><b>Substance: a factual question that remains unresolved.</b> CNBC repeats a New York Times report that US officials believe China-linked hackers were behind several recent federal intrusions, possibly using an AI tool called Artex. China’s embassy denies state-backed hacking. Neither Principal nor Allstate has attributed anything, or even confirmed an intrusion.</p>
+    <p><b>Cause.</b> Access and interest. Officials briefing the Times have intelligence that is not public. The companies have legal and disclosure reasons to say as little as possible, and Allstate’s chief says detail would help attackers.</p>
+    <p><b>What it means.</b> Attribution for the federal cases is a single-newsroom account of official belief. For the private cases there is no attribution at all. Do not merge the two into one campaign yet. A joint CISA–FBI advisory, or a company filing naming an actor, would be the evidence.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (NBC via CNBC plus a State official on record; Principal and Allstate statements via CNBC and TechCrunch; Semafor on the memo):
+    <a href="https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html">CNBC (citing NBC)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html">CNBC on Principal</a> &middot;
+    <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">TechCrunch</a> &middot;
+    <a href="https://www.semafor.com/article/12/08/2026/white-house-urges-private-sector-to-share-cyber-info">Semafor</a> &middot;
+    <a href="https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179">The Register (headline)</a> &middot;
+    <a href="https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/">Utility Dive (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-cyber-wave" value="more"> More of this</label>
+    <label><input type="radio" name="fb-cyber-wave" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="hormuz-lng">
+  <h2>An LNG carrier burns in Hormuz after a projectile strike, yet Brent slips under $90 as traders bet the oil still gets out</h2>
+  <div class="meta">
+    <span class="chip">Macro &amp; markets</span>
+    <span class="chip new">Continuing: Hormuz and oil</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>An outbound LNG tanker was hit by an “unknown projectile” in the Strait of Hormuz late on Monday. UK Maritime Trade Operations said the fire was not yet contained, the crew was safe and no pollution had been reported (CNBC, Oilprice). It came a day after the US disabled the tanker Fogas in the Gulf of Oman for running the blockade, reported here yesterday.</p>
+  <p>The market shrugged. Brent was at $89.81 and WTI at $81.42 as Oilprice wrote early on Tuesday, citing Reuters on ample supply. Treasury Secretary Bessent said Iran would lose all oil income by month-end. CENTCOM estimates the blockade has kept more than $35 billion of Iranian crude off the market this year (CNBC). Vance said the risk to US troops does not justify major combat operations.</p>
+  <p>Gas is the slower squeeze. Qatar’s energy minister says repairs to damaged LNG trains will run to 2029. Qatar is loading about two cargoes a day, around two-thirds of pre-war rates, and LNG traffic through the strait is about half of pre-war levels (Oilprice, citing Bloomberg and Kpler).</p>
+  <p><b>The causal chain:</b> strikes on the strait raise freight and insurance, not yet crude prices. HSBC’s Parash Jain says ship-to-ship transfers now take 23 to 24 days, against up to 10 before the war. No pump-price series was read today, so no gasoline figure is given.</p>
+  <p><b>What to watch:</b> a hit on a crude tanker inside the strait. That is the event the sub-$90 price is betting against.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; One ship or three, and whose?</span>
+    <p><b>Substance: a factual dispute.</b> UKMTO and CNBC describe a single outbound LNG tanker and do not name its owner. Oilprice’s headline calls it Qatari, and cites an Iranian update saying three vessels caught fire on Monday.</p>
+    <p><b>Cause.</b> Access and interest. UKMTO reports only what it has confirmed from the ship. Iran has a reason to claim more hits, and an LNG carrier leaving the Gulf is very likely, but not certainly, Qatari.</p>
+    <p><b>What it means.</b> Believe one confirmed hit, nationality unconfirmed. Three ships is an Iranian claim until UKMTO or a shipowner confirms it. A named vessel from QatarEnergy or the flag state would settle it.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (UKMTO via CNBC and Oilprice (2 newsrooms); prices from Oilprice citing Reuters and Bloomberg):
+    <a href="https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html">CNBC</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html">Oilprice</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html">Oilprice on Brent</a> &middot;
+    <a href="https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html">Oilprice on Qatar</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-hormuz-lng" value="more"> More of this</label>
+    <label><input type="radio" name="fb-hormuz-lng" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="eu-dma-cloud">
+  <h2>Brussels designates AWS and Azure as the first cloud “gatekeepers” under its Big Tech law, giving them six months to comply. Amazon will appeal</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">New</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The European Commission on Tuesday designated Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act, the first cloud services to get the label (Commission release). Neither met the law’s automatic turnover and user thresholds. The Commission used its case-by-case route instead, citing their size, nearly two decades of leading market position, and proprietary features that make switching hard. It adds that heavy AI investment reinforces that lock-in.</p>
+  <p>Reuters, quoting a Commission official, says the obligations will cover data access and portability. The two providers cannot use data from customers’ hosted services to compete with them, and cannot impose exit penalties or data-retention terms on departing customers. Competition chief Teresa Ribera said interoperability rules may follow. Fines can reach 10 percent of global turnover (Euronews).</p>
+  <p>Amazon said the decision is wrong on the facts and the law and will appeal to the EU courts. Microsoft criticised the Commission for ignoring Google Cloud’s growing power (Reuters, Politico Europe). A third investigation, into whether the DMA’s rules fit cloud at all, is still open.</p>
+  <p><b>Why it matters here:</b> AWS and Azure are where US AI capex earns its return. EU rules on switching and data use land on the two largest US cloud businesses, and on the consultancies that migrate clients between them.</p>
+  <p><b>What to watch:</b> Amazon’s court filing, and any US government response.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Is cloud actually locked in?</span>
+    <p><b>Substance: a significance dispute.</b> The Commission says AWS and Azure create strong dependence that makes switching hard. Amazon says more than 70 percent of European customers already use several providers and that prices keep falling.</p>
+    <p><b>Cause.</b> Both can be true. Using two clouds is not the same as being able to move a workload, and the Commission is measuring switching cost while Amazon measures multi-homing. Each side picks the metric that fits its case.</p>
+    <p><b>What it means.</b> Amazon’s figure does not rebut the Commission’s finding. The court appeal will turn on whether the qualitative route was used lawfully, which Politico reports was debated inside the Commission and delayed the decision. Expect obligations to apply in June regardless, unless a court suspends them.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (Commission press release (primary) + Reuters, Politico Europe, Euronews, Le Monde (headline)):
+    <a href="https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act">European Commission</a> &middot;
+    <a href="https://www.investing.com/news/stock-market-news/amazon-microsoft-ordered-to-comply-witheus-big-tech-gatekeeper-rules-5072750">Reuters</a> &middot;
+    <a href="https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/">Politico Europe</a> &middot;
+    <a href="https://www.euronews.com/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-big-tech-rules">Euronews</a> &middot;
+    <a href="https://www.lemonde.fr/en/economy/article/2026/12/08/eu-brings-amazon-and-microsoft-cloud-services-under-strict-digital-rules_6798377_19.html">Le Monde (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-eu-dma-cloud" value="more"> More of this</label>
+    <label><input type="radio" name="fb-eu-dma-cloud" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="copper-smelter">
+  <h2>Washington is in talks with Glencore and First Quantum on an Alabama copper smelter, which would be only the third in the country, the FT reports</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">New</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>The Financial Times reported on Tuesday, citing people close to the talks, that the US government is in discussions with Glencore and First Quantum to build a copper smelter in Alabama. The project could get Commerce Department funding (via Reuters and LME Insight). It could process ore from First Quantum’s idled Cobre Panama mine or its La Granja project in Peru. No capacity, cost or timeline was reported. Glencore declined to comment, and the others did not respond.</p>
+  <p>The gap is real and documented. The US has two working primary smelters, owned by Freeport-McMoRan and Rio Tinto, and both are more than a century old (Investing.com). LME Insight cites USGS figures. Net import reliance for refined copper rose to an estimated 57 percent in 2025 from 45 percent, and about a third of US mine output left the country as concentrate. China produced about 48 percent of the world’s refined copper.</p>
+  <p><b>Why it matters here:</b> copper is the wiring of the AI build-out: data centres, transformers and transmission lines. A US smelter is the step after rare earths in the administration’s minerals push.</p>
+  <p><b>What to watch:</b> a Commerce announcement or a company confirmation; until then this is one newspaper’s sourcing.</p>
+  <p class="sources"><b>Sources</b> (1 originating newsroom (FT); Reuters, MarketWatch, Investing.com and LME Insight all rewrite it):
+    <a href="https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b">Financial Times (paywalled; headline)</a> &middot;
+    <a href="https://www.investing.com/news/stock-market-news/us-in-talks-with-glencore-first-quantum-to-build-copper-smelter-ft-reports-5072529">Reuters</a> &middot;
+    <a href="https://www.lmeinsight.com/us-explores-alabama-copper-smelter-project-with-glencore-first-quantum-financial-times/">LME Insight</a> &middot;
+    <a href="https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f">MarketWatch</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-copper-smelter" value="more"> More of this</label>
+    <label><input type="radio" name="fb-copper-smelter" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="scotus-arizona">
+  <h2>The Supreme Court hears Arizona’s proof-of-citizenship and pre-election purge rules today, a test case for the federal push on voter rolls</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The justices hear argument on Tuesday on two Arizona measures from 2022. One requires documentary proof of citizenship, such as a birth certificate or passport, to register on the state’s own form. The other lets officials cancel registrations of suspected noncitizens within 90 days of an election (ABC, NBC). Lower courts blocked both under the National Voter Registration Act. That law requires only a sworn attestation of citizenship and bars systematic purges in the 90 days before a federal election.</p>
+  <p>The line-up is unusual. Arizona’s Democratic attorney general, Kris Mayes, defends the citizenship requirement but not the purge. The Republican National Committee asked the court to hear the case and defends both (NBC). In 2013 the court held that states cannot demand extra proof from people using the federal form. It has never ruled on state forms.</p>
+  <p>The case does not touch the federal form, which still needs only an attestation (NBC). ABC cites a 2025 University of Maryland estimate that 21.3 million eligible Americans cannot readily prove citizenship with documents.</p>
+  <p><b>Why it matters here:</b> a ruling for Arizona would let other states add documentary proof to state registration. It would also back the Justice Department’s campaign on voter-roll maintenance.</p>
+  <p><b>What to watch:</b> how the justices treat the 90-day quiet period, which is the cleaner statutory question.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Is there a problem to fix?</span>
+    <p><b>Substance: a significance dispute resting on one factual question.</b> Fox frames the case as whether states keep the power to stop noncitizen voting. ABC and NBC stress that noncitizen voting is already illegal and that claims it is widespread are unfounded. NBC reports the Justice Department has brought about 200 prosecutions without establishing systematic fraud.</p>
+    <p><b>Cause.</b> Audience and vantage. Both framings report the same legal question. They differ on whether the harm being prevented is real, and the documented record is the roughly 200 prosecutions.</p>
+    <p><b>What it means.</b> The evidence supports “rare but non-zero.” The case will be decided on statutory text, not on fraud rates, so the framing fight matters more for 2028 legislation than for this ruling. A decision is due by the end of June.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (2 independent newsrooms read (ABC, NBC); Fox, The Hill and the Washington Examiner headlines):
+    <a href="https://abcnews.com/Politics/supreme-court-weighs-arizona-proof-citizenship-rule-voter/story?id=138726839">ABC News</a> &middot;
+    <a href="https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229">NBC News</a> &middot;
+    <a href="https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/">The Hill (headline)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-scotus-arizona" value="more"> More of this</label>
+    <label><input type="radio" name="fb-scotus-arizona" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="fl-teco-coal">
+  <h2>Florida: Tampa Electric will stop burning coal at Big Bend by 2032 in a $2 billion-plus gas conversion and is weighing another base-rate request next year</h2>
+  <div class="meta">
+    <span class="chip">Florida &amp; Tampa Bay</span>
+    <span class="chip new">New</span>
+    <span class="chip new">Local</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>Tampa Electric plans to stop burning coal by 2032, its vice-president of energy supply, Carlos Aldazabal, told the Tampa Bay Times. Coal costs “nearly double or triple” natural gas, he said. The last coal unit, Big Bend 4 in Apollo Beach, will be converted to gas-only turbines, with site work starting in late 2027. After the conversion, the landmark smokestack comes down, and the unit’s capacity more than doubles.</p>
+  <p>The cost is “north of $2 billion”, to be passed to customers once the work is complete. As a hedge against gas price spikes, all five units at the Polk Power Station will be able to burn oil. Aldazabal said a proposed Polk County data centre, the Auburndale Technology Center, could help cover the cost. That depends on the utility’s data-centre plan, which state regulators have not approved; hearings are expected early next year.</p>
+  <p>He also confirmed Tampa Electric is “contemplating” a request next year for a base-rate increase to take effect in 2028. Consumer advocates are still challenging the 2024 increase at the Florida Supreme Court.</p>
+  <p><b>Why it matters here:</b> this is where AI capex becomes a Tampa Bay power bill. A $2 billion plant, a data-centre customer to help pay for it, and a rate case coming. New Port Richey is outside Tampa Electric’s territory, but Public Service Commission rulings on data-centre cost sharing set the pattern for every utility in the state.</p>
+  <p class="sources"><b>Sources</b> (1 newsroom (Tampa Bay Times interview; text read through a syndicated copy, paywalled original); WTSP video headline from the same company account):
+    <a href="https://www.tampabay.com/news/environment/2026/12/07/teco-tampa-electric-bill-coal-price-transition-big-bend/">Tampa Bay Times</a> &middot;
+    <a href="https://www.wtsp.com/video/news/teco-provides-a-timeline-to-tear-down-their-final-coal-fired-stack-at-big-bend-power-plant/67-cc3b3d3f-dd57-4a86-876d-74159c67b95b">WTSP (video headline)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-fl-teco-coal" value="more"> More of this</label>
+    <label><input type="radio" name="fb-fl-teco-coal" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">11 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="a-accenture">
+  <summary><span class="chip">Your employer</span> Confirmed: Accenture fired John Walsh, its Americas chief executive, for cause over an undisclosed relationship with an employee. Manish Sharma takes over.</summary>
+  <div class="exp">
+    <p>Yesterday this brief carried this as an <i>Unconfirmed</i> FT headline. It now stands on Accenture’s own 8-K, dated 6 December. Walsh was terminated effective immediately after an outside-counsel review found he broke company policy through an undisclosed personal relationship with an employee. Because the firing is for cause, he gets no severance and forfeits outstanding equity awards. Accenture says the departure is unrelated to operations, clients or financial performance, and Fortune reports the board backed it unanimously. Manish Sharma, chief strategy and reinvention services officer, who ran the Americas in fiscal 2024 and 2025, succeeds him and keeps his current role. Fortune, from the 2025 proxy, estimates that a without-cause exit would have let Walsh keep about $6.0 million in equity. The Irish Times (an FT republication) notes that the Americas is almost half of Accenture’s $74 billion revenue.</p>
+    <p class="btl"><b>Below the line because</b> it is a personnel change with no stated effect on strategy, which is below the lead bar even for the reader’s employer; it runs because yesterday’s unconfirmed item needed closing.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/acn-20261206.htm">Accenture 8-K (SEC)</a> &middot;
+    <a href="https://www.investing.com/news/stock-market-news/accenture-fires-americas-ceo-over-undisclosed-employee-relationship-5070786">Reuters</a> &middot;
+    <a href="https://fortune.com/2026/12/07/accenture-americas-ceo-relationship-stock-losses/">Fortune</a> &middot;
+    <a href="https://www.irishtimes.com/business/2026/12/08/accenture-fires-americas-chief-over-relationship-with-employee/">Irish Times / FT</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-china-trade">
+  <summary><span class="chip">World economy</span> China’s November exports rose 30.2 percent from a year earlier and imports 41.8 percent, putting the surplus for the year to date at about $1.16 trillion.</summary>
+  <div class="exp">
+    <p>Customs data published on Tuesday show November exports of about $429.7 billion and a monthly surplus of about $117.5 billion. The year-to-date surplus of $1.16 trillion puts China on course for another record (AP, SCMP, RTHK, Reuters via Investing). Reuters frames the number as raising the stakes for a Xi–Trump summit. The FT headline says exports jumped by a third despite pushback from the EU and US. For the US channel, a surplus this size is the main exhibit in any tariff escalation, and an import surge of 41.8 percent hints at stockpiling of commodities.</p>
+    <div class="div">
+      <span class="t">Divergence &mdash; Surging or slowing?</span>
+      <p><b>Substance: a framing dispute over the same release.</b> AP and SCMP lead on exports soaring. CNBC’s headline says exports slowed for a second month, while imports surged the most in over five years.</p>
+      <p><b>Cause.</b> Different comparisons. The year-on-year level is very high, while the growth rate is lower than the previous month’s. Both describe the same numbers.</p>
+      <p><b>What it means.</b> For US policy the level matters more than the second derivative. Treat the record surplus as the fact. December’s print, due in January, will show whether the slowdown is a trend.</p>
+    </div>
+    <p class="btl"><b>Below the line because</b> it is foreign data with a US channel only through tariff politics that has not yet moved; it becomes a lead if Washington responds.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://apnews.com/article/china-trade-data-surplus-november-a857088a5a5533e859197b230ee71812">AP</a> &middot;
+    <a href="https://www.scmp.com/economy/china-economy/article/3377216/china-exports-jump-302-imports-surge-418-november-trade-surplus-nears-record">SCMP</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html">CNBC (headline)</a> &middot;
+    <a href="https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds">Nikkei Asia</a> &middot;
+    <a href="https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce">FT (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-bn254">
+  <summary><span class="chip">AI &amp; tech</span> The Ethereum Foundation says the BN254 curve should now be treated as insecure, even against ordinary computers, and tells Tornado Cash users to withdraw calmly.</summary>
+  <div class="exp">
+    <p>In a blog post on Sunday, Foundation researchers Justin Drake and Antonio Sanso said BN254, used since 2017 to verify zero-knowledge proofs on Ethereum, should be treated as insecure “including against classical, non-quantum attackers” (The Register). Forged proofs could authorise fraudulent withdrawals from privacy systems or bridges that depend on it. Ordinary wallets are not affected. It is the first concrete downstream casualty named since last week’s disclosures of AI-assisted cryptanalysis, though the attack itself remains undisclosed. Separately, NATO’s Mark Rutte said on Monday that the alliance’s encryption standard could be broken sooner than expected because of AI (Semafor). The NYT reports that the NSA fears AI threatens a vital security tool.</p>
+    <p class="btl"><b>Below the line because</b> it continues yesterday’s lead without a new US government fact, and the brief is at its cap of four continuing leads.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941">The Register</a> &middot;
+    <a href="https://www.semafor.com/article/12/07/2026/nato-chief-rutte-says-alliances-encryption-threatened-by-ai-advances">Semafor</a> &middot;
+    <a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html">NYT (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-antitrust">
+  <summary><span class="chip">US politics &amp; policy</span> Justice Department antitrust lawyers will be the first loaned out to handle a surge of immigration habeas cases, a memo seen by Semafor says.</summary>
+  <div class="exp">
+    <p>A memo from Associate Attorney General Stanley Woodward sends antitrust-division lawyers to US Attorneys’ offices to work habeas litigation. The DOJ did not comment on the leak but pointed to a 24 November directive sending all four civil divisions to the habeas influx (Semafor). The division is reviewing Nvidia’s acquisitions of Groq and Hugging Face, so staffing is not abstract for the AI beat. Semafor notes the division has frequently settled cases and approved large mergers under Blanche.</p>
+    <p class="btl"><b>Below the line because</b> it is a staffing memo whose effect on specific merger reviews is not yet visible; it becomes a story if a review deadline passes unopposed.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.semafor.com/article/12/07/2026/doj-demotes-antitrust">Semafor</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-saudi-nuclear">
+  <summary><span class="chip">Geopolitics</span> The Senate is expected to vote today on blocking Trump’s civilian nuclear agreement with Saudi Arabia. Sen. Todd Young has come round to supporting the deal.</summary>
+  <div class="exp">
+    <p>Sens. Merkley and Markey’s disapproval resolution needs a simple majority to advance. Young’s office told Semafor he now backs the agreement after talking to the administration. Sen. John Kennedy has said he will oppose it, and Rand Paul is seen as a possible no. The agreement would govern US civilian nuclear cooperation with Riyadh.</p>
+    <p class="btl"><b>Below the line because</b> the vote looks unlikely to succeed, and the brief will lead on it only if it does.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.semafor.com/article/12/08/2026/senators-to-vote-on-saudi-nuclear-deal">Semafor</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-taiwan-funds">
+  <summary><span class="chip">Geopolitics</span> Two senators say the administration has not obligated $1.3 billion in Taiwan security funds or notified Congress of a $14 billion arms sale ahead of this month’s G20.</summary>
+  <div class="exp">
+    <p>Sens. Bennet and Curtis wrote to the Defence Secretary that $300 million in foreign military financing and $1 billion for the Taiwan Security Cooperation Initiative have not been obligated. They say the $14 billion sales package has been described as a “negotiating chip” with China (Semafor). The letter suggests Taiwan’s weapons are on the table before the Xi meeting, which matters for the China trade numbers above.</p>
+    <p class="btl"><b>Below the line because</b> it is a letter, not an action; it moves up if the sale is delayed past the summit.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.semafor.com/article/12/08/2026/senate-duo-calls-for-release-of-taiwan-funds">Semafor</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-kratom">
+  <summary><span class="chip">Science &amp; public health</span> After a weekend temporary ban on synthetic kratom derivatives, the administration is weighing limits on the natural leaf itself.</summary>
+  <div class="exp">
+    <p>STAT reports that the DEA has limited kratom derivatives nationally. Semafor, citing an administration official, says further restrictions on leaf products are now under consideration, after eight Republican senators led by Grassley asked the DEA and FDA last month for a tougher line. The official said the president wants to take it on through a “serious process”.</p>
+    <p class="btl"><b>Below the line because</b> only the derivatives action is final; the leaf restriction is still being weighed.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/">STAT</a> &middot;
+    <a href="https://www.semafor.com/article/12/08/2026/trump-admin-weighs-more-kratom-regulation">Semafor</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-nyt-grok">
+  <summary><span class="chip">AI &amp; tech</span> The New York Times is suing SpaceX, which now owns Grok, alleging it used Times articles to train and run the chatbot.</summary>
+  <div class="exp">
+    <p>The suit follows the Times’s cases against OpenAI, Microsoft and Perplexity (The Verge). Disclosure: this edition is published under the Grok name, and the item is held to the same standard as any other. The Times’s earlier suits raise the same question, whether training and answering from news copy is fair use, so this one adds a defendant rather than a new theory.</p>
+    <p class="btl"><b>Below the line because</b> it repeats a legal theory already being litigated; a ruling in any of these cases would be the lead.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright">The Verge</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-porsche">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Porsche is recalling more than 14,000 Panameras and recent 911s over driver airbags that can fire without a crash. The reader’s 2012 911 is outside the described range.</summary>
+  <div class="exp">
+    <p>According to the NHTSA filing, as reported by Fox 13, a pinched wire in the steering-wheel harness can short and trip the driver airbag. The recall covers more than 10,000 Panameras built over the past four years and just over 4,000 “recently built” 911s. Porsche linked a February 2025 Panamera deployment, which injured the driver, to a June 2026 deployment in a 911 moving at walking speed. Warning signs include faulty steering-wheel buttons or horn, an airbag warning, or smoke or a smell from the column. Owners will be contacted in January. A 2012 991.1 is not a recent build, but the VIN check on NHTSA’s site is the definitive answer.</p>
+    <p class="btl"><b>Below the line because</b> on the facts reported it does not reach a 2012 car; it is here so the reader can confirm in one check.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.fox13news.com/news/porsche-recalls-over-14000-panameras-911s-after-airbags-deploy-without-collisions">Fox 13 (citing NHTSA)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-npr-mainstreet">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> New Port Richey has chosen the Main Street Reserve proposal to redevelop the old building at Main and Bank streets, Bay News 9 reports.</summary>
+  <div class="exp">
+    <p>Only the Bay News 9 headline was read; the article page returned a server error, so the developer’s plan, price and timeline are not given here. It is the reader’s own downtown, which is why it appears at all. Marked unconfirmed until the city’s agenda packet or a second account is read.</p>
+    <p class="btl"><b>Below the line because</b> the substance could not be read this morning; it returns if the terms are consequential.</p>
+    <p class="sources"><span class="chip">Unconfirmed</span> <a href="http://www.baynews9.com/fl/tampa/news/2026/12/07/city-of-new-port-richey-chooses-main-street-reserve-proposal-for-redevelopment-of-old-main-and-bank-street-building">Bay News 9 (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-kenya">
+  <summary><span class="chip">Geopolitics</span> Kenya’s High Court has declared unconstitutional the $2.5 billion health deal that made Kenya the first country in Trump’s “America First” global health strategy.</summary>
+  <div class="exp">
+    <p>Kenya signed the five-year agreement a year ago, after USAID was dismantled, and committed to raising its own health spending by $850 million in return (BBC). The ruling puts the template for post-USAID bilateral health aid in question in its first country.</p>
+    <p class="btl"><b>Below the line because</b> the US channel runs through a programme template, not money already lost; it becomes a story if Washington suspends funds or other countries’ deals are challenged.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko">BBC</a></p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb">
+  <p>Also today, overall:</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Provenance: accounts compared per lead</h4>
+  <ul>
+<li><a href="#nvidia-teter">Lead 1</a>: Independent corroboration; 3 independent newsrooms read the transcript (CBS, BBC, CNBC), plus Nikkei and Semafor on the filing; transcript itself not read. <i>Continuing.</i></li>
+<li><a href="#shutdown-memo">Lead 2</a>: Independent corroboration; WSJ (first report, headline only) and Reuters (saw the memo), both via the BBC; Hill, Axios, CNBC, Japan Times, Kyiv Independent headlines. <i>Continuing.</i></li>
+<li><a href="#farm-bill">Lead 3</a>: Independent corroboration; 5 independent newsrooms (CNBC, Reuters, The Hill, Politico, Agri-Pulse), plus the Washington Examiner.</li>
+<li><a href="#cyber-wave">Lead 4</a>: Independent corroboration; NBC via CNBC plus a State official on record; Principal and Allstate statements via CNBC and TechCrunch; Semafor on the memo. <i>Continuing.</i></li>
+<li><a href="#hormuz-lng">Lead 5</a>: Independent corroboration; UKMTO via CNBC and Oilprice (2 newsrooms); prices from Oilprice citing Reuters and Bloomberg. <i>Continuing.</i></li>
+<li><a href="#eu-dma-cloud">Lead 6</a>: Primary source; Commission press release (primary) + Reuters, Politico Europe, Euronews, Le Monde (headline).</li>
+<li><a href="#copper-smelter">Lead 7</a>: Single-sourced; 1 originating newsroom (FT); Reuters, MarketWatch, Investing.com and LME Insight all rewrite it.</li>
+<li><a href="#scotus-arizona">Lead 8</a>: Independent corroboration; 2 independent newsrooms read (ABC, NBC); Fox, The Hill and the Washington Examiner headlines.</li>
+<li><a href="#fl-teco-coal">Lead 9</a>: Single-sourced; 1 newsroom (Tampa Bay Times interview; text read through a syndicated copy, paywalled original); WTSP video headline from the same company account.</li>
+  </ul>
+
+  <h4>Sources checked this run &mdash; 67, of which 62 outside the watchlist</h4>
+  <p><b>Pointed at by a thread (5):</b> Semafor (funding deadline, Nvidia) &middot; Oilprice (Hormuz/oil) &middot; Tampa Bay Times (Florida; paywalled, read through a syndicated copy) &middot; Bay News 9 (Florida) &middot; WUSF (Florida).</p>
+  <p><b>Not pointed at by any thread (62):</b> ABC News &middot; ABC Australia &middot; Al Jazeera &middot; American Banker (feed empty) &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; BBC (top, world, US, business) &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; CNBC (markets, finance, tech) &middot; Daily Wire &middot; Defense One &middot; DW &middot; El Pa&iacute;s &middot; Washington Examiner &middot; Federal Register public inspection &middot; Fox 13 &middot; Fox News (latest, politics) &middot; France 24 &middot; Financial Times (headlines) &middot; Haaretz &middot; The Hill &middot; Japan Times &middot; Kyiv Independent &middot; Le Monde &middot; MarketWatch &middot; NBC News &middot; NHK &middot; Nikkei Asia &middot; New York Post &middot; New York Times (headlines) &middot; PBS &middot; Politico &middot; ProPublica &middot; Reason &middot; SCMP &middot; SCOTUSblog &middot; SpaceNews (feed empty) &middot; STAT &middot; TechCrunch &middot; The Register &middot; Times of Israel &middot; Utility Dive &middot; The Verge &middot; WFLA &middot; WSJ (headlines) &middot; European Commission (DMA decision) &middot; SEC EDGAR (Accenture 8-K) &middot; Reuters (via Investing.com) &middot; Investing.com &middot; AP &middot; Politico Europe &middot; Euronews &middot; Fortune &middot; Irish Times &middot; RTHK &middot; LME Insight &middot; Agri-Pulse &middot; WTSP.</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The NYC subway killing of Liang Jie Cai leads several US outlets and has drawn a protest from Beijing. It is crime without a policy change yet, which is an anti-topic. Schumer’s succession and Ocasio-Cortez’s choice are horse-race politics. Germany’s first AfD state premier and Eisenkot’s coalition are foreign politics with no US channel established today. The Fed decision is due Wednesday, and markets price a quarter-point increase (CNBC, El Pa&iacute;s). By rule this brief runs Fed decisions, not previews. The Roman telescope’s first images are a milestone with no new finding yet. Searching beyond the front pages produced leads 3, 6 and 7.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>UAP disclosure implementation (nothing in any feed) &middot; Fed (decision Wednesday; no print today) &middot; 10-year yield (no issuer series read today, so no level is printed) &middot; Florida Amendment 3 (WUSF explainer and a Hillsborough scam warning; no new rule) &middot; space-based weapons (Breaking Defense on stalled UN talks; no new US fact) &middot; Pentagon minerals waivers, retatrutide, Medicaid fair-share fees (nothing new found).</p>
+
+  <h4>Accountability</h4>
+  <p><b>No corrections.</b> <b>Upgraded:</b> yesterday’s Also today ran an <i>Unconfirmed</i> FT headline that Accenture had fired its Americas chief. Accenture’s 8-K now confirms it and names John Walsh (Also today). <b>Held up:</b> yesterday’s Hormuz lead reported the disabling of the Fogas. CNBC today describes the same Sunday action, and CENTCOM’s $35 billion blockade estimate is unchanged. Yesterday’s Nvidia item reported the Justice Department’s Alice Huang inquiry. Nikkei now cites that inquiry as one driver of Monday’s fall. <b>Open:</b> yesterday’s Unconfirmed report of eight banks leaking Social Security numbers. WFLA’s page returned 403 again, and no second account was found, so it stays unconfirmed and is not repeated. Attribution for the intrusion wave also remains open (lead 4).</p>
+
+  <h4>Could not reach</h4>
+  <p>The Hill, Axios, WFLA, Utility Dive and The Register’s Korea article (403; headlines only, labelled) &middot; FT, NYT and WSJ article pages (paywalled; headlines only) &middot; Le Monde article (bot block; Commission release used instead) &middot; MarketWatch articles (401) &middot; Tampa Bay Times (paywall; read through a syndicated copy) &middot; Bay News 9 article on New Port Richey (500) &middot; the House transcript, the Hegseth memo and the Arizona briefs (read as reported) &middot; Guardian, NPR and Lawfare feeds (403) &middot; Yahoo Finance feed (404).</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Grok edition for Tuesday, 8 December 2026, built on the Issue 10 (2026-09-10b) layout.</li>
+    <li>9 lead stories, 11 short items; 5 new, 4 continuing (cap 4). Florida: lead 9 on local merit, plus two short items.</li>
+    <li>Written independently. The same-day Claude edition was not opened, read or fetched before this edition’s selection, headlines and copy were frozen. Its filename appeared once in a directory listing after a quiet git pull; nothing in it was viewed. The live config was compared only on its first 110 lines (beats, altitude bar, local section, anti-topics and settled preferences, unchanged from the 7 December copy). No git log or index line was viewed before the freeze.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → __" + i.value + "__");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on __Issue No. 95-grok — 8 December 2026__\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-08-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
