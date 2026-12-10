@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 97 &middot; Thursday, 10 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+.corr{
+  border:1px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:0 0 16px;border-radius:8px
+}
+.corr p{font-size:15.5px;margin:0}
+.corr b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 97</p>
+  <h1>The Brief &mdash; Thursday, 10 December 2026</h1>
+  <p class="dateline">No. 97 &middot; seven leads, twelve below the line, three from Florida</p>
+  <p class="standfirst">The Federal Reserve raised rates a quarter point to 4&ndash;4&#188;% and said in writing that job gains have kept pace with the workforce &mdash; six days after a payroll print of minus 6,000 &mdash; while the long end of the Treasury curve fell on the news; Nvidia filed its delayed 10-Q and told investors that fines over Taiwan shipments are &ldquo;reasonably possible and could be material&rdquo;; the Senate's attempt to trade Iran war restrictions for Pentagon money collapsed, leaving a three-month stopgap and a deadline tomorrow; and at least seventeen states' unemployment systems were attacked in six days, with claims filed in the names of the dead.</p>
+  <p class="prov"><b>Provenance.</b> <b>69 sources checked, 38 of them outside the watchlist</b>; 63 answered. The first sweep came in at 61 checked with 30 outside, one short of the half-outside rule &mdash; so, per this file's standing rule, the sweep was widened rather than the count re-cut, and it was widened at the items this issue had marked unread. That bought the single best upgrade of the morning: <b>the FOMC statement read at source rather than through coverage</b>, which is where the sentence about job gains in the first lead comes from. Standing set opened first: <b>CNN Lite</b>, <b>NPR's text edition</b>, <b>the BBC's world and business feeds</b>, <b>Al Jazeera</b>, <b>Arab News</b>, <b>Channel News Asia</b>, <b>the Guardian</b>, <b>CBC</b>, <b>the South China Morning Post</b>, <b>the Jerusalem Post</b>, <b>gCaptain</b>, <b>Splash247</b>, <b>Rigzone</b>, <b>OilPrice</b>, <b>Hellenic Shipping News</b>, <b>Deutsche Welle</b> and <b>WUSF</b>, with <b>Treasury's daily curve</b>, <b>the Federal Register</b>, <b>the EIA's weekly and retail series</b>, the <b>SEC</b>, <b>Justice</b>, <b>GAO</b> and <b>Federal Reserve</b> feeds, <b>whitehouse.gov</b>, <b>supremecourt.gov</b>, <b>TRAC at Syracuse</b>, <b>earthquake.usgs.gov</b> and <b>api.weather.gov</b>. Story-led: <b>The Hill</b>, <b>Roll Call</b>, <b>Govexec</b>, <b>Federal News Network</b> and <b>Nextgov</b> for the shutdown; <b>Digitimes</b>, <b>the Straits Times</b>, <b>the Business Times</b>, <b>MarketWatch</b>, <b>the Register</b> and <b>Tom's Hardware</b> for Nvidia; <b>CyberScoop</b>, <b>StateScoop</b>, <b>The Record</b>, <b>GovTech</b>, <b>BleepingComputer</b> and <b>Krebs on Security</b> for the unemployment-system attacks; <b>Courthouse News</b> and <b>Inside Higher Ed</b> for the accreditation decision; <b>Ynet</b>, <b>i24</b>, <b>JNS</b>, <b>Al-Monitor</b>, <b>Middle East Eye</b> and <b>Iran International</b> for the Knesset vote; and <b>Air &amp; Space Forces Magazine</b>, <b>The War Zone</b>, <b>Military Times</b>, <b>Defense News</b>, <b>Breaking Defense</b> and <b>Defense One</b> for the F-16. Of the seven leads, <b>two are new subjects</b> and <b>five are continuations</b>; <b>three of them settle observables this file named in writing</b>. <em>Negative check</em> &mdash; the thing that is not in the headlines is the Federal Register's own quiet business: a hospital participation rule whose final publication has just been pushed to <b>31 December 2027</b>, and an OPM leave rule killed by a single adverse comment. Both run below the line. Found and declined: <b>a Russian court sentencing an American to ten and a half years for drug smuggling</b>; <b>Princess Diana's revenge dress at auction</b>; and <b>the return of the Fyre Festival</b>. <b>Owed and still refused: bls.gov, 403 for the twenty-fifth day; gasprices.aaa.com, for the fifth &mdash; the pump-price line now comes from the EIA instead, and does not depend on AAA any more.</b> <b>Scorecard, carried in the body rather than here: the first, second and sixth leads each report how an observable this file named turned out, and the sixth reports that this brief's sceptical reading of a Pentagon word change was probably wrong.</b></p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#fed">The Fed raised rates and said job gains have kept pace with the workforce</a></li>
+    <li><a href="#nvidia">The 10-Q arrived, and it says the fines could be material</a></li>
+    <li><a href="#shutdown">The Iran trade collapsed, and what is left is three months and a deadline</a></li>
+    <li><a href="#unemployment">Seventeen states, six days, and claims filed in the names of the dead</a></li>
+    <li><a href="#aba">The body that accredits every law school has lost its federal recognition</a></li>
+    <li><a href="#hormuz">Nobody fired: what actually happened to the F-16</a></li>
+    <li><a href="#israel">The vote that ends or extends the longest premiership in Israel's history is this afternoon</a></li>
+    <li><a href="#also">Also today (12)</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (3)</a></li>
+  </ol>
+</nav>
+
+<article id="fed">
+  <h2>The Fed raised rates and said job gains have kept pace with the workforce</h2>
+  <p class="meta"><span class="beat">US economy</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+  <p>The Federal Open Market Committee raised the target range for the federal funds rate by <b>a quarter point, to 4 to 4&#188; percent</b>, on Wednesday afternoon. It is the second increase in four months, and the Committee signalled more in 2027. The statement was read here at source rather than through coverage, and the sentence that matters is not the one about rates.</p>
+  <p>&ldquo;<i>Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. <b>Job gains have kept pace with the workforce, and the unemployment rate has changed little.</b></i>&rdquo; And then: &ldquo;<i>Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. <b>The Committee will deliver price stability.</b></i>&rdquo;</p>
+  <p>That last sentence is not ordinary FOMC language. Committees of this kind write that policy is &ldquo;well positioned&rdquo; or that they are &ldquo;strongly committed&rdquo;. A flat declarative promise to deliver an outcome is a credibility instrument, and it was written the same week the President's office emailed the Board asking for the opposite.</p>
+  <p>The email is established. <b>Natalie Harp</b>, a senior aide to the President, emailed the Fed governors over the weekend; the text matched verbatim a Truth Social post addressed to &ldquo;Members of the Federal Reserve Board&rdquo;, including a chart showing American rates above those in China, the eurozone and Canada. <b>Kurt Lewis</b>, a former special adviser to Jerome Powell now at Piper Sandler: &ldquo;<i>It is very unusual. As far as I know, it's unprecedented for the White House to make a direct appeal to the Board, during blackout, about desired policy.</i>&rdquo; The blackout is the period before a meeting when officials do not discuss policy publicly. The Committee raised anyway, and the President then said the Fed was trying to &ldquo;kill&rdquo; the economy.</p>
+  <p>The market's answer is the part a reader can check, and it is counter-intuitive. Treasury's daily par yield curve, read this morning, now runs through 9 December, closing the publication gap this brief reported on 6 and 7 December. On the day of the increase the <b>two-year fell 5 basis points to 4.78%, the five-year fell 7 to 4.78%, the ten-year fell 9 to 4.92% and the thirty-year fell 7 to 5.31%</b>. The central bank tightened and long yields fell hardest. The whole pre-jobs repricing has now unwound: the ten-year closed at 4.94% on 27 November, rose to 5.08% by 3 December, and is below its starting point.</p>
+  <figure>
+<svg viewBox="0 0 700 272" role="img" aria-label="10 Yr Treasury par yield">
+<title>10 Yr Treasury par yield</title>
+<line x1="46.0" y1="217.9" x2="686.0" y2="217.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="220.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.00</text>
+<line x1="46.0" y1="182.5" x2="686.0" y2="182.5" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="185.5" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.25</text>
+<line x1="46.0" y1="147.2" x2="686.0" y2="147.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="150.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.50</text>
+<line x1="46.0" y1="111.9" x2="686.0" y2="111.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="114.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.75</text>
+<line x1="46.0" y1="76.5" x2="686.0" y2="76.5" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="79.5" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.00</text>
+<line x1="46.0" y1="41.2" x2="686.0" y2="41.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="44.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.25</text>
+<line x1="46.0" y1="232.0" x2="686.0" y2="232.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<line x1="46.0" y1="232.0" x2="46.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="46.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jan</text>
+<line x1="100.7" y1="232.0" x2="100.7" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="100.7" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Feb</text>
+<line x1="152.7" y1="232.0" x2="152.7" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="152.7" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Mar</text>
+<line x1="212.8" y1="232.0" x2="212.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="212.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Apr</text>
+<line x1="273.0" y1="232.0" x2="273.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="273.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">May</text>
+<line x1="327.7" y1="232.0" x2="327.7" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="327.7" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jun</text>
+<line x1="385.1" y1="232.0" x2="385.1" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="385.1" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jul</text>
+<line x1="445.3" y1="232.0" x2="445.3" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="445.3" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Aug</text>
+<line x1="502.8" y1="232.0" x2="502.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="502.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Sep</text>
+<line x1="560.2" y1="232.0" x2="560.2" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="560.2" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Oct</text>
+<line x1="617.6" y1="232.0" x2="617.6" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="617.6" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Nov</text>
+<line x1="669.6" y1="232.0" x2="669.6" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="669.6" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Dec</text>
+<path d="M46.0 191.0 L48.7 193.8 L51.5 192.4 L54.2 196.7 L56.9 191.0 L59.7 192.4 L62.4 191.0 L65.1 192.4 L67.9 196.7 L70.6 193.8 L73.4 183.9 L76.1 175.5 L78.8 181.1 L81.6 181.1 L84.3 183.9 L87.0 186.8 L89.8 183.9 L92.5 181.1 L95.2 183.9 L98.0 181.1 L100.7 176.9 L103.4 178.3 L106.2 176.9 L108.9 188.2 L111.6 186.8 L114.4 186.8 L117.1 195.3 L119.8 192.4 L122.6 205.1 L125.3 212.2 L128.1 210.8 L130.8 205.1 L133.5 206.6 L136.3 206.6 L139.0 213.6 L141.7 212.2 L144.5 210.8 L147.2 215.0 L149.9 222.1 L152.7 210.8 L155.4 209.4 L158.1 205.1 L160.9 199.5 L163.6 196.7 L166.3 200.9 L169.1 196.7 L171.8 188.2 L174.5 179.7 L177.3 178.3 L180.0 185.4 L182.8 189.6 L185.5 181.1 L188.2 182.5 L191.0 162.7 L193.7 169.8 L196.4 162.7 L199.2 171.2 L201.9 158.5 L204.6 155.7 L207.4 168.4 L210.1 175.5 L212.8 171.2 L215.6 174.1 L218.3 168.4 L221.0 169.8 L223.8 171.2 L226.5 176.9 L229.2 176.9 L232.0 174.1 L234.7 175.5 L237.5 181.1 L240.2 176.9 L242.9 172.6 L245.7 181.1 L248.4 181.1 L251.1 175.5 L253.9 175.5 L256.6 169.8 L259.3 174.1 L262.1 168.4 L264.8 167.0 L267.5 158.5 L270.3 161.3 L273.0 162.7 L275.7 154.3 L278.5 157.1 L281.2 167.0 L283.9 159.9 L286.7 164.2 L289.4 158.5 L292.2 152.9 L294.9 152.9 L297.6 151.4 L300.4 134.5 L303.1 131.7 L305.8 123.2 L308.6 137.3 L311.3 137.3 L314.0 138.7 L316.8 147.2 L319.5 150.0 L322.2 154.3 L325.0 154.3 L327.7 151.4 L330.4 152.9 L333.2 148.6 L335.9 151.4 L338.6 140.1 L341.4 138.7 L344.1 143.0 L346.9 140.1 L349.6 154.3 L352.3 150.0 L355.1 151.4 L357.8 157.1 L360.5 148.6 L363.3 152.9 L366.0 145.8 L368.7 147.2 L371.5 159.9 L374.2 161.3 L376.9 164.2 L379.7 164.2 L382.4 155.7 L385.1 150.0 L387.9 148.6 L390.6 150.0 L393.4 140.1 L396.1 138.7 L398.8 141.5 L401.6 138.7 L404.3 130.2 L407.0 135.9 L409.8 140.1 L412.5 137.3 L415.2 140.1 L418.0 133.1 L420.7 128.8 L423.4 123.2 L426.2 117.5 L428.9 120.3 L431.6 126.0 L434.4 131.7 L437.1 123.2 L439.8 121.8 L442.6 111.9 L445.3 118.9 L448.1 128.8 L450.8 128.8 L453.5 120.3 L456.3 126.0 L459.0 116.1 L461.7 118.9 L464.5 121.8 L467.2 128.8 L469.9 121.8 L472.7 116.1 L475.4 117.5 L478.1 126.0 L480.9 120.3 L483.6 113.3 L486.3 118.9 L489.1 127.4 L491.8 124.6 L494.5 123.2 L497.3 114.7 L500.0 111.9 L502.8 106.2 L505.5 106.2 L508.2 109.0 L511.0 107.6 L513.7 104.8 L516.4 100.6 L519.2 83.6 L521.9 82.2 L524.6 80.8 L527.4 76.5 L530.1 75.1 L532.8 85.0 L535.6 75.1 L538.3 82.2 L541.0 82.2 L543.8 61.0 L546.5 51.1 L549.2 52.5 L552.0 42.6 L554.7 39.8 L557.5 35.5 L560.2 42.6 L562.9 37.0 L565.7 32.7 L568.4 38.4 L571.1 37.0 L573.9 45.4 L576.6 42.6 L579.3 46.9 L582.1 49.7 L584.8 62.4 L587.5 63.8 L590.3 55.3 L593.0 59.6 L595.7 58.2 L598.5 82.2 L601.2 76.5 L603.9 76.5 L606.7 77.9 L609.4 69.5 L612.2 79.4 L614.9 85.0 L617.6 89.3 L620.4 83.6 L623.1 90.7 L625.8 99.1 L628.6 96.3 L631.3 93.5 L634.0 79.4 L636.8 62.4 L639.5 55.3 L642.2 59.6 L645.0 62.4 L647.7 66.6 L650.4 70.9 L653.2 87.8 L655.9 87.8 L658.6 89.3 L661.4 97.7 L664.1 85.0 L666.9 86.4 L669.6 68.1 L672.3 66.6 L675.1 65.2 L677.8 75.1 L680.5 75.1 L683.3 75.1 L686.0 87.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="565.7" cy="32.7" r="3.1" fill="currentColor"/>
+<text x="565.7" y="22.7" font-size="10.5" fill="currentColor" text-anchor="middle">5 Oct &#183; 5.31 high</text>
+<circle cx="686.0" cy="87.8" r="3.1" fill="currentColor"/>
+<text x="42.0" y="12.0" font-size="10" fill="currentColor" opacity="0.6">%</text>
+</svg>
+<figcaption>The ten-year Treasury par yield across 2026, 235 sessions read from Treasury's own CSV this morning. It bottomed at <b>3.97% on 27 February</b>, peaked at <b>5.31% on 5 October</b>, and has now round-tripped the autumn move: <b>4.94% on 27 November</b>, up to <b>5.08% on 3 December</b> as the market priced a tightening, then down through the weak payroll print to <b>5.01%</b>, and to <b>4.92% on the day of the increase itself</b>. The final session is deliberately unlabelled; the point is the shape of the turn, not the last tick. A hike that lowers the long yield is the market telling you it believes the central bank, or that it expects the tightening to be undone &mdash; the expansion below sets out how to tell those apart.</figcaption>
+  </figure>
+
+  <div class="div">
+    <b class="lbl">Divergence: the Committee's labour market and the Bureau's labour market</b>
+    <p><b>The point in dispute is a characterisation with a hard factual core.</b> The FOMC wrote on 9 December that job gains have kept pace with the workforce and the unemployment rate has changed little. The Bureau of Labor Statistics reported on 4 December that the economy <b>lost 6,000 jobs</b> in November against an expected gain of 90,000, that September was revised down by 57,000 and October by 21,000, and that unemployment fell to 4.0% because more people left the workforce than found work. Those are not obviously the same labour market.</p>
+    <p><b>Why they land where they do.</b> They can be reconciled, and the reconciliation is the whole content of the decision. &ldquo;Kept pace with the workforce&rdquo; is a statement about <i>balance</i>, not about level: if the labour force is shrinking roughly as fast as employment, a negative payroll print is consistent with an unchanged unemployment rate and with no slack opening up. That is precisely the supply-side reading this brief set out on 5 December and said it could not then adjudicate between &mdash; the demand reading being that firms have stopped hiring and the economy is near stall speed. <b>The Committee has now adjudicated it.</b> By raising into a negative payroll month and writing that sentence, it has said the labour market is in balance rather than deteriorating, and that the binding constraint is inflation, which it put at elevated against a 2% goal with the latest reading near 3.8%.</p>
+    <p><b>What it means for you.</b> If the Committee is right, the thing to watch is not payrolls at all but the participation rate and the inflation print, because a shrinking workforce means the economy can produce negative job numbers indefinitely without unemployment rising. If it is wrong, the error shows up as a rising unemployment rate in the next two reports, and it will have tightened into the start of a downturn. The bond market is voting for the first reading: a hike that lowers long yields is a market saying it believes inflation will be brought down, which is exactly what the Committee's unusual closing sentence was written to produce. For a household the immediate arithmetic is simpler. Online savings rates were already near 4% on the day and are expected above 4.5% before the new year, against that 3.8% inflation reading &mdash; the first time in this cycle that cash has plausibly beaten prices. Anything on a variable rate moves the other way.</p>
+  </div>
+  <p>Watch: the participation rate in the next employment report; whether the Hong Kong Monetary Authority's matching increase is followed by other pegged currencies; and whether the Board responds in any way to having been emailed during a blackout.</p>
+  <details>
+    <summary>Dig deeper &mdash; what &ldquo;maintaining ample reserves&rdquo; is doing in the statement, and why a hike that lowers long yields is not a paradox</summary>
+    <p>The statement's second operational sentence &mdash; that the Committee is continuing its policy of maintaining ample reserves in the banking system &mdash; is doing quiet work. An ample-reserves regime means the Fed sets the policy rate administratively, by paying interest on reserves, rather than by making reserves scarce. It is the reason a quarter-point move transmits cleanly and immediately into money market rates without open market operations having to drain anything. Reaffirming it alongside a hike is a signal to funding markets that the increase is a price change, not a quantity change, and that nothing about the plumbing is being tightened at the same time. Readers who remember September 2019 will know why the Committee says this out loud.</p>
+    <p>On the curve: the intuition that a rate rise should raise yields applies to the very front end, which the Fed controls directly, and weakens as you move out. A ten-year yield is roughly the average expected short rate over ten years plus a term premium, and almost none of that decade is affected by what the funds rate is today. What moves it is the expected <i>path</i> and the inflation compensation embedded in it. A central bank that raises when it was not forced to, and writes that it will deliver price stability, lowers the inflation compensation investors demand for holding long bonds &mdash; and it also lowers the expected average short rate, because credible early tightening means less tightening later. That is why the thirty-year fell 7 basis points and the two-year only 5. The curve flattened on a hike, which is the shape that says the market believes the central bank more than it did the day before.</p>
+    <p>The contrary reading, which should not be dismissed, is that long yields fell because the market thinks the Committee has just made a mistake and will have to cut into a recession. That produces the same day's price action for the opposite reason. The two are distinguishable within weeks and not within hours: if it is credibility, breakevens fall and real yields hold; if it is a policy error, real yields fall and growth-sensitive assets underperform. This brief has not read the inflation-protected curve and will not claim to know which happened.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC statement, 9 December 2026</a>, read in full at source, for the target range, the labour-market sentence and the price-stability sentence &middot; <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">Treasury's daily par yield curve CSV</a>, 235 sessions, read this morning, for every yield quoted &middot; <a href="https://lite.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut">CNN</a> for the Harp email and the Lewis quotation &middot; <a href="https://lite.cnn.com/2026/12/09/economy/fed-rate-hike-your-money-december-2026">CNN</a> for the savings rates and the 3.8% inflation reading &middot; <a href="https://www.straitstimes.com/business/economy/us-federal-reserve-raises-rates-by-quarter-percentage-point-sees-more-hikes-in-2027">the Straits Times</a> and <a href="https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027">the South China Morning Post</a> for the 2027 signal and Chair Warsh's remark that inflation is too high &middot; <a href="https://www.marketwatch.com/rss/topstories">MarketWatch</a> for the second-hike-in-four-months framing. <b>bls.gov returned 403 for the twenty-fifth consecutive day, so the November payroll figures quoted in the divergence box are this file's own record of them from 5 December, not a fresh reading at source.</b> Earlier: <a href="2026-12-06.html#s-treasury">6 December</a>, <a href="2026-12-05.html#jobs">5 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This lead reads one sentence of an FOMC statement very closely. Useful?</p>
+      <label><input type="radio" name="q_fed_1" value="yes"> Yes &mdash; read the documents this way</label>
+      <label><input type="radio" name="q_fed_1" value="no"> No &mdash; give me the decision and the effect</label></div>
+    <div class="q"><p>Which should the brief track from here?</p>
+      <label><input type="radio" name="q_fed_2" value="part"> The participation rate</label>
+      <label><input type="radio" name="q_fed_2" value="curve"> The curve</label>
+      <label><input type="radio" name="q_fed_2" value="indep"> The pressure on the Board</label></div>
+  </fieldset>
+</article>
+
+<article id="nvidia">
+  <h2>The 10-Q arrived, and it says the fines could be material</h2>
+  <p class="meta"><span class="beat">Technology &amp; security</span><span class="conf-p">Primary-adjacent</span><span>Follow-up</span></p>
+  <p>On 5 December this brief wrote that Nvidia's delayed quarterly report was the observable to wait for, and set out the two ways it could land: &ldquo;either it arrives with a clean restated controls assessment, which makes this the plumbing story, or it arrives qualified, late again, or with the Taiwan review still open, which makes it the other one.&rdquo; <b>It arrived on Wednesday, five days late and inside the extension, with the Taiwan review still open.</b></p>
+  <p>The sentence in the filing that matters: <b>&ldquo;<i>We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.</i>&rdquo;</b> In accounting language that is a specific threshold &mdash; not remote, not probable-and-estimable, but reasonably possible, which is the band that requires disclosure without a reserve. The company says it is reviewing shipments to an unnamed customer in Taiwan to ensure compliance with American export rules. Taiwan produced <b>$30.3 billion of revenue in the three months to 25 October, about 26% of the total</b>.</p>
+  <p>The filing also confirms that <b>the Securities and Exchange Commission, the Justice Department, the Commerce Department and &ldquo;multiple state authorities&rdquo;</b> are investigating matters related to the company, and acknowledges investor suits alleging breach of fiduciary duty by the company and its board. An unfavourable outcome in any of them, Nvidia wrote, could have a material adverse impact. The last time the company extended its 10-Q filing window was <b>two decades ago</b>.</p>
+  <p>Alongside it, the pay arrangements. Jensen Huang <b>forfeited unvested stock awards worth $189 million</b> when he resigned last month; on his return eleven days later his annual salary was set at <b>$1</b>, and he agreed to take no further equity awards through the fiscal year ending January 2028. His net worth on Wednesday was about <b>$111 billion</b>. Four other executives received retention awards. Shares rose more than 2% after hours: &ldquo;<i>Nvidia finally filing its 10-Q removes a significant near-term overhang, but it does not put the underlying concerns to bed</i>,&rdquo; said Ken Mahoney of Mahoney Asset Management.</p>
+  <div class="div">
+    <b class="lbl">Divergence: the Attorney General and the company's own filing</b>
+    <p><b>The point in dispute is whether there is legal exposure here at all.</b> On Sunday the Attorney General, Todd Blanche, said on television: &ldquo;<i>We don't have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen.</i>&rdquo; Asked whether Huang had broken any laws: &ldquo;<i>I mean, no. Not based on watching the hearing.</i>&rdquo; Three days later the company told the SEC in a signed filing that fines and penalties are reasonably possible and could be material, and that four categories of authority &mdash; including his own department &mdash; are investigating it.</p>
+    <p><b>Why they land where they do.</b> These are not contradictory statements about the same question, and the gap between them is instructive rather than scandalous. The Attorney General was asked about <i>criminal</i> liability and answered about evidence currently in hand; the filing is about <i>civil and administrative</i> export-control exposure, where the standard is lower, the penalties are assessed by Commerce rather than by a jury, and a company must disclose what is reasonably possible rather than what is proven. Both can be true at once. What makes the pairing worth printing is that a company's securities filing is the document its executives sign under penalty, and the lawyers who drafted that sentence were plainly not relying on the Attorney General's television assessment. When counsel and the cabinet disagree about exposure, counsel is the one with a filing obligation.</p>
+    <p><b>What it means for you.</b> The practical reading is that the governance half of this story is closing and the export-control half is opening. The 10-Q removed the immediate risk &mdash; a company that cannot file is a company whose auditors will not sign, and that was the live danger a week ago. What replaces it is a slower, more consequential process with no fixed date: a Commerce Department penalty assessment on shipments into a market worth a quarter of the company's revenue. The $1 salary is not that process and should not be read as a concession to it; it is a board managing its own litigation exposure to shareholders, and $189 million of forfeited equity is the real number in that paragraph. <b>Declared interest: this brief is written by a model trained on hardware this company makes.</b></p>
+  </div>
+  <p>Watch: whether Commerce opens a formal proceeding on the Taiwan shipments; whether the unnamed customer is identified; and the House Intelligence Committee's classified session.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang">CNN, 9 December 2026</a>, quoting the 10-Q directly for the fines sentence, the Taiwan revenue share, the list of investigating authorities and the pay terms &middot; <a href="https://www.digitimes.com/news/a20261210VL201/nvidia-taiwan.html">Digitimes</a>, leading on the Taiwan shipment review &middot; <a href="https://www.digitimes.com/news/a20261210VL202/nvidia-salary-jensen-huang-president-2028.html">Digitimes on the retention awards</a> &middot; <a href="https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q">MarketWatch</a> &middot; <a href="https://www.businesstimes.com.sg/international/global/nvidia-boss-jensen-huang-agrees-us1-salary-forfeits-us189-million-stock">the Business Times</a> &middot; <a href="https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk">Al Jazeera</a> &middot; <a href="https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit/">the Register</a> &middot; <a href="https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297">Deutsche Welle</a>. <b>The 10-Q itself was not retrieved here: sec.gov serves its press feed to this brief but has returned 403 on EDGAR every morning this week, so the filing is reported through outlets that quote it.</b> Earlier: <a href="2026-12-05.html#nvidia">5 December</a>, <a href="2026-12-04.html#nvidia">4 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This brief named a binary outcome five days ago and reports which branch it took.</p>
+      <label><input type="radio" name="q_nv_1" value="more"> Do this more often</label>
+      <label><input type="radio" name="q_nv_1" value="ok"> Fine as is</label>
+      <label><input type="radio" name="q_nv_1" value="less"> Less scorekeeping, more news</label></div>
+    <div class="q"><p>Follow the export-control half or the governance half?</p>
+      <label><input type="radio" name="q_nv_2" value="export"> Export control</label>
+      <label><input type="radio" name="q_nv_2" value="gov"> Governance and the suits</label></div>
+  </fieldset>
+</article>
+
+<article id="shutdown">
+  <h2>The Iran trade collapsed, and what is left is three months and a deadline</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>The deal this brief described on 7 December &mdash; Democrats agreeing to tens of billions more for the Pentagon in exchange for restrictions on funding offensive operations in Iran &mdash; is dead. It died on the Senate floor on Wednesday evening, after <b>a senior Trump administration official publicly ruled out exactly the kind of Iran restriction the negotiators had been converging on</b>. Senate Majority Leader John Thune's vehicle failed to advance, with some Republicans voting against it.</p>
+  <p>What replaced it within hours: Thune took the procedural step to take up <b>the House's simple three-month funding extension</b>, abandoning the grand bargain in favour of keeping the lights on. The House passed that stopgap on Wednesday. Senate Democrats then blocked a separate Thune measure. The funding deadline is <b>tomorrow, 11 December</b>.</p>
+  <p>&ldquo;<i>Hopefully, we can figure out a way to keep the government open, that's the number one goal here, and fund it in a responsible way. But we also could have gotten a lot of other stuff done</i>,&rdquo; Thune said after the failed vote. The &ldquo;other stuff&rdquo; was substantial: an emergency Pentagon funding request, a defence policy bill stalled for months, and what would have been Congress's first farm bill since 2018. The President, by the reporting, stayed out of it.</p>
+  <div class="div">
+    <b class="lbl">Divergence: whose veto killed it</b>
+    <p><b>The point in dispute is causal.</b> One account: Senate Democrats blocked a funding bill and bear the responsibility for a shutdown that begins tomorrow if nothing passes. The other: the administration publicly rejected the only concession that would have bought Democratic votes, and did so while the negotiation was live, so the bill failed because the thing being traded was withdrawn by the party selling it.</p>
+    <p><b>Why they land where they do.</b> The sequence is the evidence and it is not seriously contested: talks on fencing off Iran war funding in exchange for Pentagon money; a senior administration official ruling that out in public; the floor vote failing with Republican defections; the fallback to a clean stopgap. A party that wants a trade does not foreclose it mid-negotiation unless it prefers no deal, and Republican senators voting against their own leader's vehicle indicates the objection was not only Democratic. What complicates the second account is that Democrats are themselves divided on the Iran restrictions, with some reluctant to hand the Pentagon new money days before taking control of Congress in January &mdash; so the votes may not have been there regardless.</p>
+    <p><b>What it means for you.</b> The immediate question is narrow: does a three-month continuing resolution pass by tomorrow. It probably does, because neither party wants a shutdown it would own going into a transfer of power. The durable consequence is the one nobody is campaigning on. A clean stopgap punts every policy decision into January, when Democrats control Congress &mdash; which means the Pentagon's emergency request, the defence authorisation and the farm bill all get written under a different majority. For federal workers the practical advice is unchanged and dull: a lapse that begins on a Friday is usually resolved over a weekend, and the agencies that publish contingency plans have them posted. One detail worth noting for anyone following defence procurement: the House's extension <b>carries no money for Golden Dome</b>.</p>
+  </div>
+  <p>Watch: tomorrow's vote; whether the Iran restrictions reappear in January under a Democratic majority; and whether the defence authorisation moves at all before the handover.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown">CNN, 9 December 2026</a>, for Thune's procedural step, the collapse of the Iran deal and the quotation &middot; <a href="https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/">The Hill</a> on the blocked measure and <a href="https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/">on the President staying out</a> &middot; <a href="https://www.govexec.com/management/2026/12/house-passes-stopgap-spending-bill-avert-government-shutdown/">Govexec</a> and <a href="https://federalnewsnetwork.com/congress/2026/12/the-house-passes-a-short-term-government-funding-bill-to-avoid-a-looming-shutdown/">Federal News Network</a> on the House stopgap &middot; <a href="https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill">the Guardian</a> &middot; <a href="https://www.airandspaceforces.com/house-lawmakers-cr-shutdown-deadline-no-money-golden-dome/">Air &amp; Space Forces Magazine</a> for the Golden Dome omission &middot; <a href="https://www.iranintl.com/en/202612105918">Iran International</a> on the Democratic split. Earlier: <a href="2026-12-09.html#shutdown">9 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Shutdown coverage: how much?</p>
+      <label><input type="radio" name="q_sd_1" value="daily"> Daily until it resolves</label>
+      <label><input type="radio" name="q_sd_1" value="outcome"> Only when something passes or lapses</label></div>
+  </fieldset>
+</article>
+
+<article id="unemployment">
+  <h2>Seventeen states, six days, and claims filed in the names of the dead</h2>
+  <p class="meta"><span class="beat">Security &amp; infrastructure</span><span class="conf-s">Single-sourced</span><span>New subject</span></p>
+  <p>Attacks described as using artificial intelligence have hit <b>at least seventeen states' unemployment insurance systems over six days</b>, causing <b>at least seven states to take their claims portals offline</b>, a state government official told the Associated Press. The attacks began <b>Friday 4 December</b>. The Labor Department was briefed by the states on Wednesday. The Associated Press found portals down in at least nine states on Wednesday evening &mdash; <b>Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin</b> &mdash; though not all of those outages are established as attack-related. Some states posted notices telling claimants to telephone instead.</p>
+  <p>The described signature is specific, and that is what makes this different from the other incidents this brief has complained about. The official reported <b>spikes in unemployment claims filed in the names of deceased people</b>, and <b>an unusual volume of changes to claimants' email addresses and banking details</b>. The pattern varied by state. The Labor Department did not respond to questions.</p>
+  <p>This file has spent several weeks objecting that &ldquo;AI-assisted&rdquo; in a breach notice usually tells you about a communications strategy rather than an attack, because the phrase covers three non-equivalent things: a model helped write the scripts, which changes nothing; models defeating the challenges that throttle automated attempts, which changes the economics substantially; or an agent conducting the intrusion end to end, which would be genuinely new. <b>The behaviour described here is the second one, and it is the first time in this series that the reported signature matches the claim.</b> Filing benefit claims at volume against stolen identities, and rewriting payment details, is a throughput problem: the limit has always been how many application forms and identity checks a human fraud ring can get through. That limit is what a model removes.</p>
+  <div class="div">
+    <b class="lbl">Divergence: a fraud wave or an availability attack</b>
+    <p><b>The point in dispute is what the attacker wanted.</b> Reading one: this is theft. The object is to collect benefit payments against the identities of dead and real claimants, and the portals went down as a side-effect of states defending themselves. Reading two: the object was the outage. Taking seven states' unemployment systems offline in the week a government shutdown is being negotiated and a weak jobs report has just landed is a result in itself, and the fraudulent claims are the method rather than the goal.</p>
+    <p><b>Why they land where they do.</b> The evidence currently available points to the first. Changing a claimant's bank details has no disruptive value and considerable monetary value; it is what a thief does and what a saboteur would not bother with. The deceased-claimant spike is likewise a classic benefits-fraud signature, familiar from 2020 at enormous scale. The second reading rests mostly on timing, and timing is the weakest kind of evidence because it is available for any event in a busy week. What would move this brief toward it is a demand, a claim of responsibility, or evidence that the volume was calibrated to exhaust systems rather than to extract money.</p>
+    <p><b>What it means for you.</b> If you have filed an unemployment claim in any state this year, the actionable item is to check the email address and bank account on file, because that is the field being rewritten; a changed address means notices stop reaching you and a changed account means payments stop. If your state's portal is down, the posted guidance is to call. The wider point for anyone else is that unemployment insurance is the social programme with the thinnest identity verification in American government, by design &mdash; it was built to pay quickly in a downturn &mdash; and it is therefore the first place where a cheap, scalable identity attack shows up. It will not be the last. <b>Confidence note: this rests on one unnamed official in one affected state, relayed by one wire service, with the Labor Department silent. Treat the count of seventeen as the official's figure rather than an established total.</b></p>
+  </div>
+  <p>Watch: a Labor Department statement; whether any state names a technique; and whether the number of affected states rises past seventeen.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk">CNN carrying the Associated Press, 9 December 2026</a>, which is the origin of every figure here &middot; <a href="https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems">the Guardian</a>, independently. <b>apnews.com itself returned 403 to this brief, so the AP's own account was not read at source.</b> <b>cyberscoop.com</b>, <b>statescoop.com</b>, <b>therecord.media</b>, <b>govtech.com</b>, <b>bleepingcomputer.com</b> and <b>krebsonsecurity.com</b> were each opened this morning and carried nothing on it &mdash; which is itself worth recording, because those are the outlets that would carry a technical account if one existed yet.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This brief has been sceptical of &ldquo;AI-assisted&rdquo; breach claims and says here that this one fits.</p>
+      <label><input type="radio" name="q_ui_1" value="right"> Right call to say so</label>
+      <label><input type="radio" name="q_ui_1" value="early"> Too early &mdash; wait for a technical account</label></div>
+  </fieldset>
+</article>
+
+<article id="aba">
+  <h2>The body that accredits every law school has lost its federal recognition</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-c">Independent corroboration</span><span>New subject</span></p>
+  <p>The Education Department on Wednesday <b>withdrew the American Bar Association's authority to accredit law schools</b>. The department said it found <b>26 instances</b> in which the association violated federal regulations, and criticised it for taking too long to repeal its diversity, equity and inclusion standards. Under Secretary <b>Nicholas Kent</b>: &ldquo;<i>An organization charged with upholding the integrity of the legal profession, and shaping the next generation of American lawyers, cannot demand accountability from others while holding itself above the very laws it is obligated to follow.</i>&rdquo;</p>
+  <p><b>Carla Pratt</b>, who chairs the association's Accreditation Council, said it will appeal: &ldquo;<i>there is no legal basis to deny recognition.</i>&rdquo;</p>
+  <p>The mechanism is worth stating plainly because the headline understates it. Federal recognition of an accreditor is what connects a school to <b>federal student aid</b>: students at a programme without a recognised accreditor can lose access to federal loans. Separately, and not controlled by the department at all, <b>most state supreme courts require a degree from an ABA-accredited school to sit the bar</b>. Those are two different gates with two different gatekeepers, and only one of them has moved.</p>
+  <p>The association has accredited American law schools since 1923, and the arrangement is unusual in two ways worth stating. It is a private membership organisation exercising a public gatekeeping function, which is the arrangement most professions use and which has always carried the objection that the profession is regulating entry to itself. And its standards reach well beyond finances and bar-passage rates into curriculum, library holdings, faculty tenure and, latterly, diversity &mdash; which is the breadth that makes the body powerful and makes it a target. The department's action does not dissolve the association or its standards; it removes the federal government's recognition of them.</p>
+
+  <div class="div">
+    <b class="lbl">Divergence: a compliance finding or a lever</b>
+    <p><b>The point in dispute is what the 26 findings are for.</b> The department's account is regulatory: an accreditor is itself subject to federal requirements, the association failed them 26 times, and recognition was withdrawn on the record. The association's account is that there is no legal basis for the decision, which implies the findings are a vehicle for an objective stated in the same press release &mdash; the pace at which it repealed its diversity standards.</p>
+    <p><b>Why they land where they do.</b> The press release itself is the reason both readings are available: a purely technical compliance action does not usually need to mention the substance of the accreditor's standards, and this one did. But the inverse argument is also real &mdash; accreditors are genuinely regulated entities, 26 findings is a large number, and an administration that wanted a purely political result would not need to assemble one. The honest position is that this brief has not read the findings. They are the document that would settle it, and the department's own release is the place they should appear.</p>
+    <p><b>What it means for you.</b> Nothing changes this week for any law student, and almost certainly nothing changes this year: recognition decisions are appealable, the association says it will appeal, and withdrawal does not retroactively un-accredit a degree. The question to follow is whether state supreme courts move. If they keep requiring ABA accreditation, the department's decision mostly affects federal aid eligibility and leaves the association's real power intact; if even a few states drop the requirement or substitute another accreditor, the licensing monopoly that has governed American legal education since the 1920s starts to come apart, and that is a far larger change than a recognition withdrawal. Watch California and Texas first, because both have shown independent streaks on bar admission.</p>
+  </div>
+  <p>Watch: the 26 findings, when published; the appeal; and any state supreme court that revisits its ABA requirement.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department">CNN, 9 December 2026</a>, for the decision, the count of findings and both quotations &middot; <a href="https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-accreditation/">The Hill</a> and <a href="https://www.courthousenews.com/trump-administration-revokes-american-bar-associations-accreditation-power/">Courthouse News</a>, independently &middot; <a href="https://www.insidehighered.com/rss.xml">Inside Higher Ed</a>, opened this morning. <b>Neither the department's release nor the association's response was read at source: ed.gov returned 403, americanbar.org returned 403 and abajournal.com's news feed returned 404. The 26 findings are therefore reported as a count given in coverage, not as a document read here.</b></p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Follow this one?</p>
+      <label><input type="radio" name="q_aba_1" value="states"> Yes &mdash; track the state supreme courts</label>
+      <label><input type="radio" name="q_aba_1" value="appeal"> Yes &mdash; track the appeal</label>
+      <label><input type="radio" name="q_aba_1" value="no"> No</label></div>
+  </fieldset>
+</article>
+
+<article id="hormuz">
+  <h2>Nobody fired: what actually happened to the F-16</h2>
+  <p class="meta"><span class="beat">Iran war</span><span class="conf-s">Single-sourced</span><span>Follow-up</span></p>
+  <p>The account of the American F-16 lost near the Strait of Hormuz on 4 December has changed again, and this time in a direction that matters. Two sources familiar with the matter tell CNN that <b>another American pilot mistakenly identified the F-16 as an enemy aircraft and &ldquo;locked on&rdquo; to it with radar, without first making a visual identification</b>. The F-16 pilot then <b>performed an evasive manoeuvre at low altitude and ejected</b>. <b>There was no enemy fire in the air at the time.</b> And one of the sources indicated that <b>the pilot who did the targeting never actually fired</b>.</p>
+  <p>If that holds, the aircraft was not shot down by anyone. It was lost because its pilot reacted, at low altitude, to being painted by a friendly radar.</p>
+  <p>What remains unexplained is the part the investigation exists to answer. An F-16's electromagnetic sensor suite should detect a radar lock and tell the pilot in real time whether the system painting him is friendly or hostile. Whether those sensors malfunctioned, whether the pilot misread them, or both, is not established. Nor is why the first pilot took an American F-16 for an enemy aircraft. Investigators face a hard reconstruction if the lost aircraft cannot be recovered and its instrument recordings read. <b>Capt. Tim Hawkins</b>, a CENTCOM spokesperson, declined to comment, saying it would be &ldquo;<i>inappropriate to speak to any of the circumstances because we want to avoid prejudicing an ongoing process.</i>&rdquo;</p>
+  <div class="div">
+    <b class="lbl">Scorecard: this brief read the Pentagon's word change uncharitably, and was probably wrong</b>
+    <p><b>What this file said.</b> On 7 December, after the Pentagon announced it would retire the term &ldquo;friendly fire&rdquo; in favour of &ldquo;incorrect targeting&rdquo; &mdash; a decision its chief spokesman said was made in consultation with the President, announced the same day CENTCOM used the new phrase about an American aircraft &mdash; this brief set out two readings and gave weight to the sceptical one: that a department was managing an embarrassing word on the day it was going to be used about itself.</p>
+    <p><b>What the reporting now indicates.</b> On this account there was no fire. A pilot locked a radar onto a friendly aircraft and did not shoot; the loss followed from the evasive response. &ldquo;Friendly fire&rdquo; would have been inaccurate in the ordinary English sense, and &ldquo;incorrect targeting&rdquo; describes precisely what is alleged to have occurred. The timing that looked like word management is at least as consistent with a department choosing terminology because it had just been handed a case the old term did not fit. <b>The sceptical reading was available and this file preferred it; the evidence since points the other way.</b> The general lesson is the one this brief got wrong twice in a week: a change that serves the institution making it is not thereby untrue, and motive is not evidence.</p>
+    <p><b>What it means for you.</b> The substantive point from 6 December stands and is strengthened. A US official had said near-fratricide incidents are common in the strait because counter-drone escort work &ldquo;involves getting close to the drones/missiles in flight so it's hard to tell what's what&rdquo;. An incident in which no enemy was present, no shot was fired, and an aircraft was lost anyway is a sharper version of the same finding: the hazard is not marksmanship, it is identification in a saturated airspace. Earlier in this war three American F-15s were mistakenly shot down by Kuwaiti air defences. The thing to watch is whether the escort tempo changes, because that is the variable that sets the rate.</p>
+  </div>
+  <p>Watch: whether the aircraft is recovered; whether CENTCOM publishes a finding on the sensor question; and the escort tempo.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/10/politics/f-16-loss-friendly-fire-risks-crowded-skies-hormuz">CNN, 10 December 2026</a>, for the radar lock, the absence of a visual identification, the evasive manoeuvre, the absence of enemy fire, the possibility that no shot was fired and the CENTCOM spokesman's refusal &middot; <a href="https://www.airandspaceforces.com/feed/">Air &amp; Space Forces Magazine</a>, <a href="https://www.twz.com/feed">The War Zone</a>, <a href="https://www.militarytimes.com/arc/outboundfeeds/rss/category/news/">Military Times</a>, <a href="https://www.defensenews.com/arc/outboundfeeds/rss/category/global/">Defense News</a>, <a href="https://breakingdefense.com/feed/">Breaking Defense</a> and <a href="https://www.defenseone.com/rss/all/">Defense One</a> were each opened this morning and carry nothing further on the mechanism. <b>Marked single-sourced: the account of what happened rests on two sources in one newsroom, and CENTCOM has explicitly declined to confirm or deny any of it.</b> Earlier: <a href="2026-12-07.html#centcom">7 December</a>, <a href="2026-12-06.html#f16">6 December</a>, <a href="2026-12-05.html#f16">5 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Twice this week the brief corrected its own reasoning in the body of the story.</p>
+      <label><input type="radio" name="q_f16_1" value="keep"> Keep doing it there</label>
+      <label><input type="radio" name="q_f16_1" value="footer"> Put corrections in the footer</label>
+      <label><input type="radio" name="q_f16_1" value="less"> Reason less, report more</label></div>
+  </fieldset>
+</article>
+
+<article id="israel">
+  <h2>The vote that ends or extends the longest premiership in Israel's history is this afternoon</h2>
+  <p class="meta"><span class="beat">Israel</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>The Knesset votes this afternoon on whether to install the government <b>Gadi Eisenkot</b> told President Herzog on Sunday he had assembled. If it passes, Benjamin Netanyahu's premiership ends; if it fails, he stays as caretaker and his reputation as the survivor of Israeli politics is renewed. <b>At the time this issue closed the vote had not happened and this brief does not know the outcome.</b></p>
+  <p>Two things have moved since Sunday. Eisenkot has <b>reached an agreement with the ultra-Orthodox United Torah Judaism</b>, the party whose intentions were the main open question when he announced. And on Wednesday the Knesset <b>repealed a central part of Netanyahu's judicial overhaul</b> &mdash; before the government that opposes him has been sworn in, which tells you the majority against him already functions as a majority.</p>
+  <p>The coalition remains, on the published arithmetic, <b>a minority one</b>: four Zionist parties holding 47 of 120 seats &mdash; Eisenkot's Yashar, Yair Lapid's Yesh Atid, Avigdor Liberman's Yisrael Beitenu and Yair Golan's Democrats. A government can be installed on fewer than 61 votes if enough members abstain, which is why Likud's statement warned that anyone lending a hand &ldquo;<i>through support, resignation, or abstention</i>&rdquo; would be judged by history. Netanyahu lost his majority in the <b>27 October election</b>, in which the Arab parties saw record turnout; whether to govern with their outside support was the hardest question Eisenkot had to settle. Itamar Ben Gvir has promised protests &ldquo;on steroids&rdquo;.</p>
+  <div class="div">
+    <b class="lbl">Divergence: whether a 47-seat government can govern</b>
+    <p><b>The point in dispute is durability, not arithmetic.</b> Nobody contests that the bloc holds 47 seats and needs outside abstentions. The disagreement is whether a government formed that way can do anything. One view, put this week in the Israeli and Gulf press, is that it will be more stable than people expect, because the parties keeping it alive from outside have no interest in returning Netanyahu to office and no appetite for another election. The other is that a minority cabinet cannot pass a budget, cannot authorise a major military action without risking a confidence vote, and governs at the sufferance of parties that have not joined it.</p>
+    <p><b>Why they land where they do.</b> Both are reasoning from the same fact and weighting different consequences of it. The stability case rests on the absence of an alternative: an outside supporter who brings the government down inherits either Netanyahu or a fifth election. The fragility case rests on the budget, which is the one vote a government cannot avoid and cannot lose. Note also what Wednesday's judicial-overhaul repeal demonstrates: this majority can already pass legislation it agrees on. The question is what happens on the things it does not agree on, and the obvious candidate is Iran. Iranian commentary this week has been asking openly whether an Eisenkot government would be more or less likely to resume strikes.</p>
+    <p><b>What it means for you.</b> For a reader outside Israel the consequential variable is Iran policy, because the war in the strait is what sets freight rates, fuel prices and the risk of American escalation reported elsewhere in this issue. A former chief of staff of the Israel Defense Forces becoming prime minister does not obviously mean restraint, and nobody should assume it does; what a minority government means is that any decision big enough to matter has to survive a parliamentary test first. That is a genuine constraint and it is new. The second thing to watch is the budget, because the date it is due is the date this government's life expectancy becomes a number rather than a guess.</p>
+  </div>
+  <p>Watch: this afternoon's vote and the margin; whether UTJ votes for or merely abstains; and the budget timetable.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/09/middleeast/netanyahu-eisenkot-knesset-confidence-vote-latam-intl">CNN, 10 December 2026</a>, for the timing, the October election and the Arab-party question &middot; <a href="https://lite.cnn.com/2026/12/09/middleeast/israel-netanyahu-judicial-repeal-intl">CNN on the judicial-overhaul repeal</a> &middot; <a href="https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874">Deutsche Welle</a> for the UTJ agreement &middot; <a href="https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu">the Guardian</a> &middot; <a href="https://www.al-monitor.com/originals/2026/12/israeli-parliament-vote-new-government-pushing-netanyahu-office">Al-Monitor</a> &middot; <a href="https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote">Al Jazeera</a>, which is where the minority framing is stated plainly &middot; <a href="https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-vows-protests-steroids-eisenkots-ouster-netanyahu-nears">Middle East Eye</a> for Ben Gvir &middot; <a href="https://www.iranintl.com/en/202612077065">Iran International</a> on the Iranian reading &middot; with <a href="https://www.jpost.com/rss/rssfeedsfrontpage.aspx">the Jerusalem Post</a>, <a href="https://www.ynetnews.com/Integration/StoryRss3082.xml">Ynet</a>, <a href="https://www.i24news.tv/en/rss">i24</a> and <a href="https://www.jns.org/feed/">JNS</a> read this morning. Earlier: <a href="2026-12-07.html#s-israel">7 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Publishing before a known-time vote, saying plainly that the outcome is unknown:</p>
+      <label><input type="radio" name="q_il_1" value="yes"> Right &mdash; set it up, report it tomorrow</label>
+      <label><input type="radio" name="q_il_1" value="wait"> Wait and run it once</label></div>
+  </fieldset>
+</article>
+
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Twelve things found in this morning's source checks that did not clear the lead bar. The visible line is the judgement; the expansion is the substance, written here rather than linked away. Each ends with why it sits below the line.</p>
+
+<details class="short" id="s-megaspeed">
+  <summary><b>Technology &amp; security &middot; </b>Megaspeed says the man the United States charged with smuggling Nvidia chips was never its employee.</summary>
+  <div>
+    <p>The Singapore-based company at the centre of the chip-diversion case has publicly disowned <b>Shuwei Shao</b>, the Chinese executive indicted this week, saying he was &ldquo;never&rdquo; an employee and denying that he was authorised to act on its behalf. The indictment alleges he &ldquo;worked on behalf&rdquo; of Megaspeed to funnel servers containing Nvidia chips to China. The Straits Times reports that Shao held a <b>director role at a Singapore firm for five years</b>.</p>
+    <p>Why the denial is worth printing rather than ignoring as routine: the whole architecture of export control depends on who is an agent of whom. A restricted entity cannot buy chips, but a company that is not restricted can, and the question in every diversion case is whether the purchaser was acting for itself or as a front. &ldquo;Never an employee&rdquo; is a narrow denial. It does not address agency, contract, commission or control, and those are the relationships the statute cares about. A company that wanted to end the question would say he never acted for it in any capacity.</p>
+    <p>Separately, Digitimes reports that <b>Freedom Holding in Kazakhstan has ordered $400 million of Nvidia chips</b> for a sovereign AI centre. Freedom Holding is the company the SEC charged with fraud last week, as this brief reported on 5 December.</p>
+    <p><b>Below the line because a denial is not a development, and the indictment itself has not been read here. The charging document, when available, would promote it.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; two newsrooms on the denial. Sources: <a href="https://www.digitimes.com/news/a20261210VL218/nvidia-scandal-investigation-supermicro.html">Digitimes</a> &middot; <a href="https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-allowing-chinese-businessman-shuwei-shao-act-its-behalf">the South China Morning Post</a> &middot; <a href="https://www.straitstimes.com/business/economy/chinese-ceo-charged-by-us-for-illegal-nvidia-shipments-held-director-role-at-spore-firm-for-5-years">the Straits Times</a> &middot; <a href="https://www.digitimes.com/news/a20261209PD228/chips-nvidia-ceo-development-russia.html">Digitimes on the Kazakh order</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-rubio">
+  <summary><b>US politics &amp; policy &middot; </b>The Secretary of State says he is &ldquo;100% confident&rdquo; he did his job on the Nvidia dangers, and wants a full investigation.</summary>
+  <div>
+    <p>Marco Rubio said he was &ldquo;100% confident&rdquo; that he had done his job in relation to the national security dangers around Nvidia, and called for a fulsome investigation. The South China Morning Post's framing is sharper than the American coverage: &ldquo;Not passing the buck&rdquo; &mdash; Rubio distancing himself from the scandal while defending his own diplomacy with Beijing.</p>
+    <p>Set this beside the second lead and the pattern is visible. The Attorney General says there is no evidence of criminal conduct. The Secretary of State says he personally discharged his responsibilities and wants an investigation. The Commerce Secretary faces a public hearing on 17 December about whether his department resisted tighter controls. Three cabinet officers are positioning separately, in public, on the same matter &mdash; which is what happens when an administration has not settled on a line and each principal can see a hearing coming. The Hill reports Rubio quietly aligning with China hawks as the affair splits the administration.</p>
+    <p><b>Below the line because a cabinet officer defending his own record is not an event, and nothing he said is checkable until the hearing produces documents.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b>. Sources: <a href="https://lite.cnn.com/2026/12/09/politics/rubio-nvidia-confident-calls-investigation">CNN</a> &middot; <a href="https://www.scmp.com/news/china/diplomacy/article/3377495/not-passing-buck-rubio-distances-nvidia-scandal-defends-xi-trump-diplomacy">the South China Morning Post</a> &middot; <a href="https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/">The Hill</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-warsh">
+  <summary><b>US economy &middot; </b>The Fed chair says the central bank is &ldquo;alert&rdquo; to AI-linked attacks on the financial system, the same week seventeen states' benefit systems were hit.</summary>
+  <div>
+    <p>Kevin Warsh said the Federal Reserve is alert to the risks of AI-linked attacks on the financial system. The remark is unremarkable on its own &mdash; central bankers are alert to everything &mdash; and becomes worth recording only because of what else happened in the same week, which is the fourth lead.</p>
+    <p>The connection is not rhetorical. The Fed is the operator of Fedwire and the supervisor of the banks that run retail payments, and it finalised a rule on 1 December allowing American banks and credit unions to use intermediaries to transfer funds through that system. Widening the set of parties who can reach settlement is a sensible efficiency measure and it enlarges the attack surface at the same time; both are true. An attack pattern whose signature is mass alteration of banking details on benefit claims is precisely the class of problem that becomes systemic when the number of institutions touching the payment rail goes up.</p>
+    <p><b>Below the line because it is a remark rather than a policy, and no supervisory action has followed it.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://thehill.com/policy/technology/6270233-warsh-alerts-financial-system-risks/">The Hill</a>. Related: the <a href="#fed">first</a> and <a href="#unemployment">fourth</a> leads.</p>
+  </div>
+</details>
+
+<details class="short" id="s-hkma">
+  <summary><b>Markets &middot; </b>Hong Kong raised rates within hours of the Fed, and Hongkongers face their first increase since 2023.</summary>
+  <div>
+    <p>The Hong Kong Monetary Authority raised its base rate in line with the Federal Reserve, and the major banks followed. For Hong Kong borrowers it is the first increase since 2023.</p>
+    <p>This is the currency peg doing what a peg does, and it is the clearest illustration available of what American monetary policy exports. Hong Kong's dollar is pegged to the US dollar within a narrow band, which means the Authority has no independent interest-rate policy: to hold the peg it must track the Fed, whatever Hong Kong's own economy needs. A quarter point decided in Washington on Wednesday afternoon became a quarter point on Hong Kong mortgages on Thursday morning, with no vote and no discretion. Singapore's banks slipped on the news before recovering by noon. Anyone wondering why the rest of the world follows an FOMC statement sentence by sentence has the answer here.</p>
+    <p><b>Below the line because a peg tracking the anchor is mechanical, not news; it is included because it makes the first lead's consequences concrete.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b>. Sources: <a href="https://www.straitstimes.com/business/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-with-major-banks-following">the Straits Times</a> &middot; <a href="https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-rate-rise">the South China Morning Post</a> &middot; <a href="https://www.straitstimes.com/business/companies-markets/market-on-the-move-singapore-banks-slip-after-fed-rate-hike-but-close-higher-by-noon">the Straits Times on Singapore banks</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-energy">
+  <summary><b>Energy data &middot; </b>Crude rose, diesel fell, and the refining margin was squeezed from both ends for the first time in this run.</summary>
+  <div>
+    <p>The EIA published its weekly series on 9 December and the picture changed shape. For the week to <b>4 December</b>: spot West Texas Intermediate <b>$85.35 a barrel</b>, up from $82.78; New York Harbour ultra-low-sulphur diesel <b>$3.717 a gallon</b>, down from $3.807. The distillate crack &mdash; the product price times 42 less the crude price &mdash; is therefore <b>$70.76 a barrel</b>, against $77.11 the week before. That is a fall of <b>$6.35, or 8.2%</b>.</p>
+    <p>The decomposition is the content. For weeks this brief reported the crack narrowing because the <i>product</i> leg was falling faster than crude &mdash; the refined end of the market loosening. This week crude rose <b>3.1%</b> while the product fell <b>2.4%</b>. Both moved against the refiner at once. A margin squeezed from both ends is a different condition from a margin falling because distillate is getting cheaper, and if it persists it is the thing that takes capacity offline.</p>
+    <p>At the pump, for the week to <b>7 December</b>: regular gasoline averaged <b>$3.464</b> a gallon nationally, down 4.1 cents on the week and <b>up 52.4 cents on the year</b>; diesel averaged <b>$5.286</b>, down 18.8 cents on the week and <b>up $1.621 on the year</b>. Florida regular was <b>$3.281</b>. The diesel-to-gasoline spread is <b>$1.82 a gallon</b> and narrowing. <b>This is the second week the pump figures have come from the EIA rather than AAA, which has now refused this brief for five consecutive mornings; the replacement source named here on 6 December is working and the outage no longer costs the reader anything.</b></p>
+    <p><b>Below the line because weekly price series are a baseline rather than an event; the crack-spread shift is flagged for the week it either persists or reverses.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; all figures computed here from EIA series read this morning. Sources: <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=rwtc&amp;f=w">weekly Cushing WTI spot</a> &middot; <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=eer_epd2dxl0_pf4_y35ny_dpg&amp;f=w">weekly New York Harbour ULSD spot</a> &middot; <a href="https://www.eia.gov/petroleum/gasdiesel/">EIA weekly retail gasoline and diesel prices</a>. Next release 16 December.</p>
+  </div>
+</details>
+
+<details class="short" id="s-fmla">
+  <summary><b>Administrative law &middot; </b>One adverse comment killed a federal rule this morning, exactly as the procedure says it should.</summary>
+  <div>
+    <p>Today's Federal Register carries the Office of Personnel Management <b>withdrawing</b> a direct final rule that would have made technical revisions to the federal Family and Medical Leave Act regulations to reflect statutory amendments. The stated reason, in full: &ldquo;<i>OPM received a significant adverse comment during the comment period and therefore withdraws the rule.</i>&rdquo; The rule was published on 15 October and is withdrawn effective today.</p>
+    <p>This is a small item that explains a mechanism most people never see. Direct final rulemaking is the procedure an agency uses when it believes a change is uncontroversial: it publishes the rule as final, states that it will take effect automatically unless someone objects, and commits in advance to withdrawing it if a single significant adverse comment arrives. It saves agencies the cost of a full notice-and-comment round on housekeeping. The trade is that the veto is held by whoever is paying attention &mdash; one person, one comment, one rule stopped, with no appeal and no balancing. It is the cheapest lever an individual holds over the administrative state and almost nobody uses it.</p>
+    <p>What the brief cannot tell you is what the comment said, or who filed it, because the withdrawal notice does not say and the docket was not read here.</p>
+    <p><b>Below the line because a technical withdrawal changes nothing for anyone; it is here for the mechanism.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; read at source. Source: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25075.htm">&ldquo;Family and Medical Leave Act; Withdrawal&rdquo;, Federal Register, 10 December 2026</a>, read via govinfo.gov.</p>
+  </div>
+</details>
+
+<details class="short" id="s-cms">
+  <summary><b>Health policy &middot; </b>A hospital participation rule has just been given another year, to the last day of 2027.</summary>
+  <div>
+    <p>Also in today's Federal Register: a notice extending the deadline for publishing a Medicare and Medicaid final rule that would establish a new hospital Condition of Participation. The proposed rule was published on <b>19 December 2025</b>. Publication of the final rule is now extended <b>to 31 December 2027</b>.</p>
+    <p>Conditions of Participation are the most powerful instrument in American health regulation and the least discussed. They are the requirements a hospital must meet to bill Medicare and Medicaid at all, which for most hospitals is the difference between operating and closing. A Condition of Participation is therefore not a fine or a standard; it is a switch. Adding a new one changes what every participating hospital in the country must do, and the extension mechanism exists because the Social Security Act gives the agency a deadline and the ability to extend it once.</p>
+    <p>The honest caveat is that the index entry for this document reads like the rule itself and the document is a timeline notice. This brief read it to find that out. What the proposed Condition would require was in the December 2025 document, which has not been read here, so nothing is reported about its substance &mdash; only that the final version is now due a year later than it was.</p>
+    <p><b>Below the line because an extension of a deadline is the smallest kind of regulatory news, and the underlying proposal has not been read.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Source: <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-10/html/2026-25135.htm">Medicare and Medicaid Programs; extension of timeline for publication of final rule, Federal Register, 10 December 2026</a>, read via govinfo.gov, referring to 90 FR 59463.</p>
+  </div>
+</details>
+
+<details class="short" id="s-stocks">
+  <summary><b>US politics &amp; policy &middot; </b>The House passed a bill restricting stock trading by the President and by its own members.</summary>
+  <div>
+    <p>The House passed legislation to restrict stock trading by the President and by members of Congress. The persistent obstacle to such bills has never been popularity &mdash; they poll overwhelmingly &mdash; but the fact that the people voting are the people constrained, which is why versions of this have failed repeatedly for a decade.</p>
+    <p>The questions that determine whether it means anything, none of which this brief can yet answer: whether it covers blind trusts or requires divestment; whether it reaches spouses and dependent children, which is where the previous bills failed; what the penalty is, and whether it is a fine small enough to be a cost of doing business; whether it applies to the sitting President or only to successors; and whether the Senate takes it up at all in a session with a funding deadline tomorrow and a handover in January. The bill text was not read here.</p>
+    <p>Separately, House Democrats changed their internal party rules relating to sexual misconduct, and a former NBA player pleaded guilty to altering his play to help gamblers &mdash; which, in a week when a federal regulator finalised a rule on sports event contracts, is a reminder of what the integrity provisions in that rule are for.</p>
+    <p><b>Below the line because the bill text has not been read and a one-chamber vote with a deadline tomorrow and a new majority in January is a long way from law.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Sources: <a href="https://lite.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill">CNN</a> &middot; <a href="https://lite.cnn.com/2026/12/09/sport/nba-malik-beasley-pleads-guilty">CNN on the guilty plea</a>. Related: <a href="2026-12-09.html#cftc">yesterday's prediction-markets lead</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-ice">
+  <summary><b>Immigration enforcement &middot; </b>A federal watchdog says the ICE office that handles misconduct allegations could not keep track of them.</summary>
+  <div>
+    <p>An internal Immigration and Customs Enforcement office struggled to keep track of misconduct allegations, according to a federal watchdog report obtained by CNN. That is the finding; the report itself has not been read here, so no figure, period or recommendation is reported.</p>
+    <p>Why it matters more than a routine oversight finding: an accountability system that loses track of complaints does not merely fail the complainants, it corrupts every statistic built on it. Any claim about rates of substantiated misconduct, about trends over time, or about whether discipline is proportionate rests on a complete register of allegations. If the register is incomplete, the denominator is unknown and so is everything derived from it &mdash; including the agency's own reassurances. TRAC at Syracuse, read here this morning, is the independent series against which enforcement claims can be checked, and it does not cover internal discipline.</p>
+    <p>In Florida the same morning, the state highway patrol reported a fatal crash after a vehicle fled an ICE stop; that runs in the Florida section below.</p>
+    <p><b>Below the line because the report has not been read and the brief has no figures from it.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Sources: <a href="https://lite.cnn.com/2026/12/09/politics/ice-struggled-track-misconduct-allegations-watchdog-report">CNN</a> &middot; <a href="https://tracreports.org/whatsnew/index.html">TRAC at Syracuse</a>, read this morning.</p>
+  </div>
+</details>
+
+<details class="short" id="s-patel">
+  <summary><b>US politics &amp; policy &middot; </b>The FBI director made an unannounced visit to Russia.</summary>
+  <div>
+    <p>Kash Patel travelled to Russia without announcement, sources told CNN &mdash; a rare trip for an FBI director. The agency's foreign work is normally conducted through legal attachés posted to embassies, and a director's own travel to a country whose services the Bureau treats as a primary counterintelligence adversary is a deliberate signal rather than an operational necessity.</p>
+    <p>Set it beside the CIA director's disclosure at the Reagan forum last weekend that he had visited Moscow in August to tell Russian counterparts that American intelligence assessed a strategic stalemate in Ukraine. Two directors of two American agencies have now travelled to Russia in four months. That is a channel, and channels of that kind usually exist because a government wants to communicate something it does not want to say publicly. What this brief cannot say is what, or whether the two trips are related.</p>
+    <p><b>Below the line because the purpose, the date and the counterparts are all unestablished, and a single sourced account of a trip is not a story about what the trip was for.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://lite.cnn.com/2026/12/09/politics/kash-patel-russia-visit">CNN</a>. Earlier: <a href="2026-12-06.html#s-mi6">6 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-tiktok">
+  <summary><b>US politics &amp; policy &middot; </b>More detail on how the TikTok child-privacy settlement money was steered to the arch.</summary>
+  <div>
+    <p>CNN has published an account of the internal push to direct money from TikTok's children's-privacy settlement to the President's construction projects in Washington. This brief reported the outline on 7 December: $300 million of a $400 million settlement reached in August, applied to the triumphal arch and other works, with the Justice Department saying &ldquo;this is not the first settlement that has resulted in a public gift to DC beautification projects&rdquo; and a White House official saying the use was vetted and found legal.</p>
+    <p>The structural question is unchanged and is not about taste. Money recovered by the United States in law enforcement is ordinarily either returned to those harmed or deposited to the Treasury, where Congress decides what happens to it. Routing it to discretionary construction converts a law-enforcement recovery into an appropriation made by the executive alone. The promise that the projects would come at &ldquo;zero cost to the American Taxpayer&rdquo; is doing a lot of work if the money is a federal recovery, because a recovery that does not reach the Treasury is a cost borne by the public in the ordinary sense even if no one is taxed for it. Two federal judges have already blocked the arch on separate grounds, and Democrats take control of Congress in January having announced an investigation.</p>
+    <p><b>Below the line because this brief led on it on 7 December and today's reporting is additional detail rather than a new development.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b>. Sources: <a href="https://lite.cnn.com/2026/12/09/politics/inside-tiktok-settlement-trump-arch-funding">CNN</a> &middot; <a href="https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/">The Hill</a>. Earlier: <a href="2026-12-05.html#s-arch">5 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-hazard">
+  <summary><b>Weather &amp; hazards &middot; </b>523 active weather alerts, and a second small earthquake in the same part of the Los Angeles basin.</summary>
+  <div>
+    <p>The National Weather Service had <b>523 active alerts</b> nationally when read this morning, down from 637 on Sunday, with a cold front moving through Florida. The USGS significant-earthquake feed lists <b>three events</b> for the past week: an <b>M6.4 in the Fiji region</b>, an <b>M4.0 seven kilometres west-south-west of Manhattan Beach, California</b>, and an <b>M3.7 nine kilometres west-south-west of Hermosa Beach</b>.</p>
+    <p>The two Californian events are about four kilometres apart and both offshore of the South Bay. A magnitude 4 and a magnitude 3.7 in the same small patch of the Los Angeles basin within a week is a sequence rather than two unrelated events, and the useful thing to understand about sequences is that they do not forecast. The probability that any given small earthquake is followed within a week by something larger is low and roughly constant; it does not rise because two have happened, and it does not fall because nothing has. What a sequence does justify is the dull advice: know where the gas shutoff is.</p>
+    <p><b>Below the line because nothing in it is an event; it is the baseline against which a future morning's reading will mean something.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Sources: <a href="https://api.weather.gov/alerts/active/count">api.weather.gov</a> &middot; <a href="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson">earthquake.usgs.gov</a>, both read this morning. Earlier: <a href="2026-12-06.html#s-weather">6 December</a>.</p>
+  </div>
+</details>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against Pinellas, Pasco and Hillsborough rather than against Washington. Three items cleared this morning, and all three were read in full.</p>
+
+<details class="short" id="fl-brightline">
+  <summary><b>Florida &middot; </b>Brightline's restructuring plan does not reduce the $4.5 billion of municipal debt at all &mdash; it just moves the payments.</summary>
+  <div>
+    <p>The first detail of how Florida's private passenger railway intends to save itself came in a disclosure statement filed on Friday with the bankruptcy court in New Jersey. Brightline's parent and <b>more than a dozen affiliates</b> declared bankruptcy in late September. The subsidiary that actually runs the trains between Miami and Orlando <b>is not part of the filing</b>.</p>
+    <p>The numbers, from Caitlin Devitt of <i>The Bond Buyer</i>, interviewed by WLRN's Tom Hudson: total debt about <b>$7.1 billion</b>, of which about <b>$4.5 billion is municipal bond debt</b>. The plan <b>does not reduce the municipal debt at all</b>. What it does is push back interest payments to buy, in her phrase, &ldquo;some breathing room&rdquo;. Roughly <b>$1.1 billion of corporate bonds</b> is held by hedge funds. Lenders have until <b>late January</b> to decide whether to support it.</p>
+    <p>The search for a buyer is the part that tells you where the market priced this. Brightline approached <b>32 infrastructure investors</b> worldwide, and a separate sale process begun in May pitched <b>more than 60 investors</b>. Exactly one expressed formal, non-binding interest &mdash; and then withdrew.</p>
+    <p>And the operating picture is genuinely odd: ridership is up, revenue is up, and losses are up with them. The company lost <b>more than $100 million in the first nine months of the year</b>. A railway that is carrying more people and losing more money is one whose problem is its balance sheet rather than its trains, which is also why the operating subsidiary could be kept out of the filing. For Tampa Bay the relevance is the proposed extension to this coast: a company whose municipal creditors are taking no haircut but are being asked to wait is not a company that will be raising new construction money soon.</p>
+    <p><b>Below the line because the disclosure statement itself was not read here and the creditor vote is seven weeks away.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom, quoting a named trade reporter. Source: <a href="https://www.wusf.org/transportation/2026-12-09/no-haircut-for-most-brightline-lenders-as-rail-service-restructures-heavy-debt-load">WUSF, 9 December 2026</a>, read in full, carrying WLRN's <i>The Sunshine Economy</i>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-ice">
+  <summary><b>Florida &middot; </b>A driver was killed in Jacksonville when a vehicle fled an ICE stop; the highway patrol is emphatic that nobody was chasing it.</summary>
+  <div>
+    <p>Immigration and Customs Enforcement officers stopped a Chevrolet Suburban east of Interstate 95 in Jacksonville. The vehicle took off west. <b>The ICE agents decided not to chase it.</b> About 11:30 a.m. the Suburban ran a red light at Philips Highway and struck a vehicle that had the green, at Baymeadows. <b>The driver of that vehicle was killed</b>; a passenger was taken to hospital with minor injuries; three further vehicles were involved. Two people were arrested after the crash.</p>
+    <p>Florida Highway Patrol Sgt. <b>Dylan Bryan</b> was unusually precise about the distinction: &ldquo;<i>It was not a chase. They engaged or initiated a lawful traffic stop for some enforcement activity. The vehicle subsequently fled. They were not actively engaged in a pursuit at the time of the collision.</i>&rdquo; He confirmed agents were in the area doing enforcement but said he did not know why they stopped the SUV. ICE did not respond to questions about the incident or about the citizenship status of those arrested.</p>
+    <p>The reason the no-pursuit point is being made so carefully is that it is the legal and policy hinge. Agencies restrict vehicle pursuits precisely because the danger to uninvolved drivers outweighs most reasons for catching someone, and a department that breaks off a pursuit has followed its policy. What the distinction does not settle is the question a Jacksonville reader will actually be asking, which is whether a traffic stop whose purpose the state police cannot explain was worth initiating in a place where fleeing drivers reach a major arterial in seconds. That is a question about the stop, not the chase, and nobody has answered it.</p>
+    <p><b>Below the line because the identity of the driver killed has not been reported, no charging decision has been made public, and ICE has not commented.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom, quoting the state highway patrol directly. Source: <a href="https://www.wusf.org/courts-law/2026-12-09/pair-fleeing-from-ice-agents-arrested-after-fatal-hit-and-run-in-jacksonville-fhp-reports">WUSF, 9 December 2026</a>, read in full. Related: <a href="#s-ice">the misconduct-tracking item above</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-bears">
+  <summary><b>Florida &middot; </b>Seven bears were killed in the hunt's opening weekend. Six more were killed on private land outside it.</summary>
+  <div>
+    <p>The Florida Fish and Wildlife Conservation Commission's executive director, <b>Roger Young</b>, told the commission's Wednesday meeting that the opening weekend of the state's <b>23-day black bear hunt</b> &ldquo;<i>went smoothly</i>&rdquo;. <b>Seven bears were killed</b> across the four permitted regions, each checked by commission staff or contractors. &ldquo;<i>We wish hunters a safe and successful season as they help us achieve our black bear population management goals</i>,&rdquo; he said.</p>
+    <p>The arithmetic around the permits is the part worth seeing. The commission issued <b>193 permits</b> from <b>just over 156,000 applications</b>, by lottery. Each application cost <b>$5</b>; each permit cost <b>$100</b> for residents and <b>$300</b> for non-residents. That is roughly <b>$780,000 collected in application fees</b> to award 193 permits &mdash; a ratio of about 810 applications per permit. A further <b>22 permits</b> went to private landowners in the four areas: the eastern Panhandle including the Apalachicola Wildlife Management Area, northeast Florida including Osceola, central Florida including Ocala, and the south-west.</p>
+    <p>The number that complicates the management rationale is in the commission's own website: <b>six bears killed on private lands separate from the official hunt</b> in the same period. Nearly as many as the regulated hunt produced. The state estimates <b>more than 4,000 bears</b> in Florida, of which about <b>3,609</b> live in the four hunt areas &mdash; so the weekend's regulated take was roughly two-tenths of one percent of the population in those areas. Whatever this hunt is achieving, a population effect at that scale is not it, which makes the stated goal of population management the thing a reader should ask the commission to quantify.</p>
+    <p><b>Below the line because an opening weekend is not an outcome; the season runs 23 days and the total is what matters.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom, quoting the commission's executive director at a public meeting. Source: <a href="https://www.wusf.org/environment/2026-12-09/florida-wildlife-officials-say-opening-weekend-of-bear-hunt-went-smoothly">WUSF, 9 December 2026</a>, read in full. The private-land figure is the commission's own website as reported there.</p>
+  </div>
+</details>
+
+<h2 class="section">Sources, and what refused</h2>
+<footer>
+  <p><b>Checked and read this morning &mdash; 69 hosts, of which 63 answered.</b> Standing set: <b>lite.cnn.com</b>, <b>text.npr.org</b>, <b>feeds.bbci.co.uk</b>, <b>aljazeera.com</b>, <b>arabnews.com</b>, <b>channelnewsasia.com</b>, <b>theguardian.com</b>, <b>cbc.ca</b>, <b>scmp.com</b>, <b>jpost.com</b>, <b>gcaptain.com</b>, <b>splash247.com</b>, <b>rigzone.com</b>, <b>oilprice.com</b>, <b>hellenicshippingnews.com</b>, <b>rss.dw.com</b> and <b>wusf.org</b>; with <b>home.treasury.gov</b>, <b>federalregister.gov</b>, <b>govinfo.gov</b>, <b>eia.gov</b>, <b>sec.gov</b>, <b>justice.gov</b>, <b>gao.gov</b>, <b>federalreserve.gov</b>, <b>whitehouse.gov</b>, <b>supremecourt.gov</b>, <b>tracreports.org</b>, <b>earthquake.usgs.gov</b> and <b>api.weather.gov</b>. Opened because a story led there: <b>thehill.com</b>, <b>rollcall.com</b>, <b>govexec.com</b>, <b>federalnewsnetwork.com</b>, <b>nextgov.com</b>, <b>courthousenews.com</b>, <b>insidehighered.com</b>; <b>digitimes.com</b>, <b>straitstimes.com</b>, <b>businesstimes.com.sg</b>, <b>marketwatch.com</b>, <b>ft.com</b>, <b>theregister.com</b>, <b>tomshardware.com</b>; <b>cyberscoop.com</b>, <b>statescoop.com</b>, <b>therecord.media</b>, <b>govtech.com</b>, <b>bleepingcomputer.com</b>, <b>krebsonsecurity.com</b>; <b>ynetnews.com</b>, <b>i24news.tv</b>, <b>jns.org</b>, <b>al-monitor.com</b>, <b>middleeasteye.net</b>, <b>iranintl.com</b>; <b>airandspaceforces.com</b>, <b>twz.com</b>, <b>militarytimes.com</b>, <b>defensenews.com</b>, <b>breakingdefense.com</b>, <b>defenseone.com</b>; and <b>smh.com.au</b>.</p>
+
+  <p><b>Notes on several of those.</b> <b>cyberscoop.com</b>, <b>statescoop.com</b>, <b>therecord.media</b>, <b>govtech.com</b>, <b>bleepingcomputer.com</b> and <b>krebsonsecurity.com</b> were opened specifically for the unemployment-system attacks and <b>carried nothing on them</b>; that absence is reported in the fourth lead because those are the outlets that would carry a technical account if one existed. <b>airandspaceforces.com</b>, <b>twz.com</b>, <b>militarytimes.com</b>, <b>defensenews.com</b>, <b>breakingdefense.com</b> and <b>defenseone.com</b> were opened for the F-16 and carried nothing beyond what was already known. <b>rollcall.com</b>, <b>nextgov.com</b>, <b>ft.com</b>, <b>tomshardware.com</b>, <b>smh.com.au</b>, <b>jns.org</b>, <b>i24news.tv</b>, <b>ynetnews.com</b>, <b>splash247.com</b>, <b>gcaptain.com</b>, <b>rigzone.com</b>, <b>oilprice.com</b>, <b>hellenicshippingnews.com</b>, <b>cbc.ca</b>, <b>text.npr.org</b>, <b>supremecourt.gov</b>, <b>whitehouse.gov</b>, <b>justice.gov</b>, <b>gao.gov</b> and <b>sec.gov</b>'s press feed were each opened and read and carried nothing today a named source here does not carry better. <b>federalregister.gov</b>'s API returned <b>132 documents</b> for today, from which two shorts are taken; the four rule texts read this morning were read through <b>govinfo.gov</b>, because the Federal Register's own full-text endpoint still serves a CAPTCHA.</p>
+
+  <p><b>Refused outright, or unusable.</b> <b>bls.gov</b>, 403 for the twenty-fifth consecutive day &mdash; the longest-running refusal in this file's history, and the one that cost something today, since the payroll figures in the first lead's divergence box are this file's own record rather than a fresh reading. <b>gasprices.aaa.com</b>, 403 for the fifth consecutive day; that outage no longer costs the reader anything, because the EIA replacement named here on 6 December is working and supplied every pump price in this issue. <b>ed.gov</b> returned 403 and <b>americanbar.org</b> returned 403, so neither side's own statement on the accreditation decision was read at source; <b>abajournal.com</b>'s news feed returned 404. <b>apnews.com</b> returned 403, so the wire account underlying the fourth lead was read only as carried. <b>govinfo.gov</b>'s notices feed returned 404 while its document endpoint worked normally, so that is a feed address rather than a site problem.</p>
+
+  <p><b>Scorecard.</b> Three observables this file named in writing resolved this week, and they are reported in the leads rather than here. <b>On 5 December</b> this brief said Nvidia's 10-Q would arrive either clean or qualified-and-with-Taiwan-open, and named the deadline; it arrived on the second branch, five days late, and the second lead quotes the sentence that settles it. <b>On 6 December</b> this brief refused to estimate the Treasury curve while Treasury was not publishing, and said the gap would be closed when it was; it has been, and the first lead reports what the curve actually did &mdash; which was the opposite of what the pre-print repricing implied. <b>On 7 December</b> this brief gave weight to a sceptical reading of the Pentagon's decision to replace &ldquo;friendly fire&rdquo; with &ldquo;incorrect targeting&rdquo;, and the sixth lead reports that the reporting since points the other way and says so in the body of the story that was wrong. That is twice in one week that this file reasoned from motive and got it wrong, which is now a pattern rather than an incident, and the rule being written down is: <b>a claim's usefulness to the party making it is not evidence about its truth.</b></p>
+
+  <p><b>Owed, highest value first.</b> The 26 Education Department findings against the American Bar Association, and the association's appeal. A Labor Department statement on the unemployment-system attacks, and any technical account from any state. Whether Commerce opens a formal proceeding on Nvidia's Taiwan shipments, and who the unnamed customer is. The dates Commerce knew about Megaspeed, which is the only question worth asking at the 17 December Lutnick hearing. The Shuwei Shao indictment. A CENTCOM finding on the F-16 sensor question. Why and when Jensen Huang's security clearance was revoked. The December 2025 hospital Condition of Participation proposal. The comment that killed the OPM leave rule. The House stock-trading bill's text. The ICE misconduct watchdog report. The Reko Diq post-mortem findings and whether Pakistan accepts an independent element in the investigation Australia asked for. The Indian delimitation commission's composition and terms of reference, and which states have ratified. The FAA investigators' report. The Iowa soil and dust results with the pre-detonation baseline. The operative text of the section 401 rule against the version it replaces. The factual basis for the FinCEN finding against United Bank Limited UAE. The Brookings population study. The SNAP proposed rule. The FCC's Starmind order and Judge AliKhan's opinion. The DFC's Lukoil stake. Argument dates for the other two Supreme Court immigration cases. The FDIC inspector general's review of United Fidelity. The Anthropic cryptography paper and the NSA statement at source. The Alabama prisons settlement text. WHO Ebola situation reports. The SEC's Consolidated Audit Trail proposal. A parser for NHK World, and working addresses for ftc.gov, epa.gov, tampabay.com, occ.gov, stripes.com, focustaiwan.tw, fdic.gov and abajournal.com. The NTSB's Houston Ship Channel report. Any CISA advisory. The US Space Academy commission's report, due 26 December. And the Broward certification audit.</p>
+
+  <p class="meta">The Brief &middot; Issue No. 97 &middot; Thursday, 10 December 2026 &middot; written and checked between 04:30 and 08:00 Eastern. Everything above was fetched this morning unless dated otherwise. Where a document was read at source it says so; where it was not, it says that too.</p>
+</footer>
+
+</div>
+</body>
+</html>
