@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Thursday, 10 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+  .corr { background:var(--box); border-left:3px solid var(--accent); padding:.6rem .9rem; margin:.4rem 0 1rem; font-size:.94rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 97-grok &middot; Thursday, 10 December 2026 &middot; Grok edition</div>
+  <h1>A Fed that hiked 12–0 now points to two more hikes, Nvidia’s filing admits control failures at the top, Congress faces a Saturday shutdown with the Iran war in dispute, and the FBI director’s Moscow trip comes into focus</h1>
+  <p class="sub">9 stories at length, 11 in brief. Every story carries one confidence marker; boxed callouts mark where independent accounts disagree.</p>
+  <p class="prov"><b>73 sources checked, 63 of them outside the watchlist.</b> Gathered in this order: one parallel sweep of 67 feeds covering wires, foreign, trade and regional outlets and the Federal Register (61 answered, 52 distinct outlets with content). Watchlist outlets were fetched in that same sweep but read after the outside headlines. Then article pages for every candidate, then primary documents (the Fed’s statement and projections, Treasury’s par yield series, Nvidia’s 10-Q and 8-K on SEC EDGAR, the House roll call and bill text, Senator Hawley’s bill, the UK AI Security Institute’s report), then corroborating accounts found by search, then the negative check. This brief’s own 9 December edition was read last, for accountability only. 5 lead stories are new today. 4 continue threads from earlier editions (the Fed decision, Nvidia, the funding deadline, AI-era intrusions), the cap being four. The Hormuz and Iran-war thread moved too, and was held to Also today for that reason. The Fed result was the observable this brief had named the day before (a hike, and the White House email), and is reported as the answer to it. <b>Negative check:</b> US front pages and wires this morning are led by the Fed and Trump’s response, the NYC subway killing, Schumer’s succession and Whitmer’s decision, the Israeli vote and Diana’s dress. Search beyond them produced three leads that no feed led with: the UK AI Security Institute’s own results (lead 6), the bill text behind the House stock-ban coverage (lead 9) and Hawley’s bill text (lead 8). It also reshaped lead 7: Nscale’s pause turned out to connect to a line in Nvidia’s own 10-Q. <b>No corrections</b> to recent Grok editions were needed. See Accountability.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#fed-hike">The Fed raised rates 12–0 to 4–4¼% and its median now points to two more hikes in 2027, a day after the White House emailed governors to demand a cut; CPI prints at 8:30 this morning</a></li>
+    <li><a href="#nvidia-10q">Nvidia’s overdue 10-Q confirms SEC, Justice and Commerce investigations and admits material control weaknesses at the top, as Huang takes a $1 salary before a closed House Intelligence briefing today</a></li>
+    <li><a href="#funding-deadline">Funding lapses at 12:01 a.m. Saturday: the House passed a clean stopgap to 19 March, 344–74, while the Senate’s bigger package failed 45–50 and Iran war limits are the sticking point</a></li>
+    <li><a href="#ui-attacks">At least 17 states’ unemployment systems have been hit since 4 December and eight state portals were down Wednesday; only an anonymous official calls it AI-driven</a></li>
+    <li><a href="#patel-moscow">FBI Director Patel flew to Moscow from 6 December and met the FSB chief, Axios reports; the Justice Department confirmed a trip only after a day of flight-tracker questions</a></li>
+    <li><a href="#aisi-kimi">The UK’s AI Security Institute says China’s open-weight Kimi K3.1 Pro matches Anthropic’s Mythos 5 at hacking, but its own data shows OpenAI’s GPT-6 Astra is further ahead</a></li>
+    <li><a href="#nscale-pause">Nscale pauses construction of the West Virginia campus built for Anthropic’s $45 billion contract; Nvidia’s new filing says its $32 billion of neocloud commitments only start if those firms get financing</a></li>
+    <li><a href="#hawley-moratorium">Hawley’s “moratorium” on AI data centers is a permit regime: nothing of 20 megawatts or more gets built or upgraded for a year unless a binding agreement guarantees no household rate increase</a></li>
+    <li><a href="#stock-ban">The House voted 296–126 to bar the president, vice president, Congress and Supreme Court justices from buying individual stocks; CNBC’s account leaves out the justices and the bill text includes them</a></li>
+    <li><a href="#also-today">Also today (11)</a></li>
+  </ol>
+</nav>
+
+<article id="fed-hike">
+  <h2>The Fed raised rates 12–0 to 4–4¼% and its median now points to two more hikes in 2027, a day after the White House emailed governors to demand a cut; CPI prints at 8:30 this morning</h2>
+  <div class="meta">
+    <span class="chip">Macro &amp; markets</span>
+    <span class="chip new">Continuing: Fed decision</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The Federal Open Market Committee voted 12–0 on Wednesday to lift the target range a quarter point to 4–4¼%, and its statement says activity is “expanding at a strong pace” while inflation “remains elevated” (Fed statement). The projections table is the harder news. The median funds-rate path is 4.1% for end-2026 and 4.6% for end-2027, up from 4.1% in September, which is two more quarter-point hikes. The central-tendency range of 4.6–4.9% allows three. PCE inflation for 2026 is still 3.7%, and 2027 was nudged up to 2.4% (Fed projections). Chair Warsh did not submit a projection (Semafor).</p>
+  <p>Markets did not read it as one thing. The S&P 500 was down about 1.2% to 7,169 late Wednesday (CBS). The Treasury’s own par curve shows the 10-year fell to 4.92% from 5.01% the day before, and the 2-year to 4.78% from 4.83% (Treasury series), which suggests the long end read the path as consistent with inflation coming down. The dollar reached its strongest since April 2025 (Semafor) and the yen touched ¥161.68, the weakest since July (Japan Times).</p>
+  <p>The politics ran alongside. CNBC and the New York Times reported that Trump aide Natalie Harp emailed Fed governors other than Warsh to press for cuts. ABC adds that the text matched Trump’s Tuesday-night Truth Social post word for word. ABC’s headline says Trump emailed the Board; the sourcing says it went through Harp, and Warsh says he received nothing from Trump (Semafor). Incoming Banking chair Warren has demanded records of Warsh’s contacts with Trump.</p>
+  <p><b>Why it matters here:</b> a hike cycle that now has a second leg priced into 2027 is the clearest read of where mortgage, card and Treasury financing costs go next.</p>
+  <p><b>What to watch:</b> November CPI at 8:30 a.m. ET. Consensus is 3.7% year on year and −0.1% on the month (ABC). October’s report was never published because of last year’s shutdown, so this print has no October comparison.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; How hawkish was it?</span>
+    <p><b>Substance: a dispute about significance, not facts.</b> CNBC calls it a “hawkish hike surprise” because the 2027 path implies two to three more hikes. CBS, quoting a Moody’s credit officer, calls the decision itself no surprise. MarketWatch reports that Wall Street economists are split on whether it is one more hike, two or three.</p>
+    <p><b>Cause.</b> They are measuring different things. The hike itself was priced near 95% beforehand (this brief’s 9 December edition), so only the 2027 path could surprise. CNBC measures them against a labour market that had just softened. The outlets calling it expected are describing the decision, not the path. The split among economists is a real spread in the dots (range 3.6–4.9% for 2027), not a reporting quirk.</p>
+    <p><b>What it means.</b> Believe the median: two more quarter-points, with a real chance of three if inflation does not turn. The 10-year falling nine basis points suggests investors think the Fed gets inflation down without overshooting, a bet that CPI today starts to test. Watch core goods and shelter in the print, and whether Warsh drops regular press conferences in 2027 as he hinted.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <div class="exp">
+      <p>Two numbers from the projections table are worth keeping. Real GDP growth for 2026 was raised to 2.9% from 2.3% in September, and the unemployment-rate median stayed at 4.1%. A Fed that sees stronger growth, steady unemployment and sticky inflation is hiking into strength. The statement itself says job gains “have kept pace with the workforce”.</p>
+      <p>The 10-year yield is a sourcing point, not a trend call. The figures above are the Treasury’s daily par series for 8 and 9 December, the issuer’s own numbers, and a single day’s fall is not a turn. The brief’s standing rule applies: direction comes from the weekly and monthly record, not one session.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources</b> (2 primary documents (Fed statement, Fed projections), the Treasury yield series, and 5 independent newsrooms (CNBC, Semafor, ABC, CBS, Japan Times); BBC read for the email and context):
+    <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve statement</a> &middot;
+    <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm">Fed projections</a> &middot;
+    <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612">Treasury par yield curve</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html">CNBC</a> &middot;
+    <a href="https://www.semafor.com/article/12/09/2026/fed-votes-unanimously-to-raise-rates">Semafor</a> &middot;
+    <a href="https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258">ABC News</a> &middot;
+    <a href="https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443">ABC News (CPI)</a> &middot;
+    <a href="https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/">CBS News</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cr15jxzv4w24o">BBC</a> &middot;
+    <a href="https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/">Japan Times</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-fed-hike" value="more"> More of this</label>
+    <label><input type="radio" name="fb-fed-hike" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="nvidia-10q">
+  <h2>Nvidia’s overdue 10-Q confirms SEC, Justice and Commerce investigations and admits material control weaknesses at the top, as Huang takes a $1 salary before a closed House Intelligence briefing today</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">Continuing: Nvidia</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>Nvidia filed its delayed quarterly report late Wednesday, after filing a notice of lateness on 4 December. It says the SEC, the Justice and Commerce departments and several state authorities are investigating matters related to Megaspeed, other customers, export-control compliance, Huang’s relationships and decisions, and the board’s own conduct. Management also concedes a material weakness: senior management failed to set “an appropriate tone at the top” and did not report relationships as its Code of Conduct requires. The company says the weaknesses did not misstate earlier financials (10-Q; CNBC).</p>
+  <p>On export controls, Nvidia is reviewing Taiwan deliveries of controlled products involving one customer. If it finds violations it will self-report, and it calls fines “reasonably possible” and potentially material, with no estimate. An 8-K filed alongside says Huang resigned on 11 November for violating the Code of Conduct and the conflict-of-interest policy, forfeiting about $189 million in unvested stock. After reinstatement he takes a $1 salary through fiscal 2028, no cash bonus and no new equity in the March 2027 cycle. CFO Colette Kress, general counsel Tim Teter and two other officers each received $15 million in retention stock (8-K).</p>
+  <p>Revenue for the quarter ended 25 October was $115.8 billion against $57.0 billion a year earlier, so the numbers are not the problem. Huang briefs the House Intelligence Committee behind closed doors today (NYT, Semafor), and an incoming Senate investigations chair has floated subpoenaing the board (Semafor). CNBC reports the stock is down 44% from its October record.</p>
+  <p><b>Why it matters here:</b> Nvidia is a top index weight, and this is now a governance and criminal-exposure story, not a late-filing one.</p>
+  <p><b>What to watch:</b> any loss estimate on the Taiwan matter, and whether the House or Senate moves to the board.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Is the subpoena new?</span>
+    <p><b>Substance: a dispute over timing and significance.</b> The FT’s headline says Nvidia “was subpoenaed over Megaspeed in delayed financial filing”, which reads as fresh news. The 10-Q itself says the Northern District of California served a grand jury subpoena on Megaspeed and related people in December 2025, about eleven months ago.</p>
+    <p><b>Cause.</b> Mundane. The FT is summarising what the filing newly disclosed, and a headline compresses that into a subpoena. The company had not said so publicly before the filing. I could read only the FT headline, not the article.</p>
+    <p><b>What it means.</b> The criminal process predates Huang’s resignation by eleven months. The new facts are the breadth (SEC, Commerce, states) and the explicit admission that the board’s decisions are under review. Treat the grand jury as old news and the board exposure as the live item.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <div class="exp">
+      <p>CNBC also reports, citing the Times, that other current and former Megaspeed executives had contact with China’s Ministry of State Security and that some may have been assets, according to US officials who did not name them. Megaspeed denied links to a man charged in the diversion case (BBC). Neither claim is in Nvidia’s own filing, so both stay with their reporters.</p>
+      <p>The 10-Q also discloses that one non-marketable holding carried an unrealised gain of $12.7 billion from a November transaction. CNBC’s source says it is the Anthropic stake following that company’s IPO. The filing does not name it.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources</b> (2 primary filings (10-Q, 8-K), plus 5 independent accounts (CNBC, BBC, Semafor, NYT, FT headline)):
+    <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Nvidia 10-Q (SEC EDGAR)</a> &middot;
+    <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm">Nvidia 8-K (SEC EDGAR)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html">CNBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html">CNBC (Megaspeed)</a> &middot;
+    <a href="https://www.semafor.com/article/12/10/2026/huang-heads-to-house-intel-committee-for-classified-hearing">Semafor</a> &middot;
+    <a href="https://www.semafor.com/article/12/09/2026/incoming-senate-investigations-chair-floats-subpoenaing-nvidias-board">Semafor (subpoena)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cw62pd2vdv0go">BBC</a> &middot;
+    <a href="https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c">FT (headline only)</a> &middot;
+    <a href="https://www.nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html">NYT (headline only)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-nvidia-10q" value="more"> More of this</label>
+    <label><input type="radio" name="fb-nvidia-10q" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="funding-deadline">
+  <h2>Funding lapses at 12:01 a.m. Saturday: the House passed a clean stopgap to 19 March, 344–74, while the Senate’s bigger package failed 45–50 and Iran war limits are the sticking point</h2>
+  <div class="meta">
+    <span class="chip">US debt &amp; fiscal</span>
+    <span class="chip new">Continuing: funding deadline</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The House on Wednesday passed a bare-bones continuing resolution through 19 March by 344–74, with full-year money for the legislative branch, military construction and the VA (CBS, AP via Fox 13). The Senate wants one vehicle that also carries the farm bill, health provisions, the defence authorisation with its warrantless-surveillance extension, and a weapons-stockpile supplement. Senate Democrats blocked the procedural vote on that vehicle 45–50, short of the 60 needed. They said they had not seen the text, and they want language barring offensive funding for the Iran war (CBS, El País). Thune then teed up the House bill, but has not said he will take it (AP via Fox 13).</p>
+  <p>The deadline is 12:01 a.m. Saturday (El País). Republicans lose their Senate majority in January. Last year’s shutdown lasted 43 days (El País). Separately, rival $1.1 trillion defence-bill texts from the two chambers each contain provisions the other rejects, though both target AI-chip flows to China and rebuke the administration’s equity stakes in private companies (Semafor).</p>
+  <p>The Pentagon draft memo from earlier this week, which would suspend Ukraine support and begin pulling troops from Europe in a shutdown, is now a campaign issue. Illinois Governor Pritzker has demanded Hegseth’s resignation over it (Fox News). Essential staff such as air-traffic controllers keep working in a lapse and are paid afterwards (El País).</p>
+  <p><b>Why it matters here:</b> a lapse in peak travel season, with debt interest and Social Security unaffected (El País) but dozens of agencies shut.</p>
+  <p><b>What to watch:</b> whether Thune holds a cloture vote on the House bill Thursday or Friday, and whether Democrats get an Iran-funding vote in exchange.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Who rejected what?</span>
+    <p><b>Substance: partly a dispute over facts.</b> Fox 13’s headline says the Senate “rejects short-term government funding bill”. CBS, El País and the body of the same AP story say the Senate rejected a procedural vote on Thune’s broader package, 45–50. The House stopgap had not yet been voted on by the Senate.</p>
+    <p><b>Cause.</b> Headline compression: AP described Thune’s package as a short-term measure that would have funded the government into spring, so “short-term bill” fits the broad vehicle too. On the substance, Thune says there is no time to consider items separately, Democrats say the package is sprawling and unseen, and House leaders say the Senate can simply take their bill. Each is describing the same impasse from its own vantage.</p>
+    <p><b>What it means.</b> The cheap exit still exists. The House bill is alive and passed with more than two-thirds of the House, and Johnson has not closed the door on a Senate package. What would settle it is a cloture vote on the House bill, which needs at least 60 votes. If Democrats attach an Iran amendment, a Friday-night lapse becomes likely.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (5 independent newsrooms compared (CBS, AP via Fox 13, El País, Semafor, Fox News)):
+    <a href="https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/">CBS News</a> &middot;
+    <a href="https://www.fox13news.com/news/senate-rejects-short-term-government-funding-bill-days-before-looming-shutdown">Fox 13 (AP)</a> &middot;
+    <a href="https://english.elpais.com/usa/2026-12-10/time-is-running-out-to-avoid-a-partial-us-government-shutdown-what-happens-next-in-congress.html">El País</a> &middot;
+    <a href="https://www.semafor.com/article/12/09/2026/congress-releases-rival-funding-bills-as-shutdown-looms">Semafor</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html">CNBC (Iran amendment)</a> &middot;
+    <a href="https://www.foxnews.com/politics/pritzker-renews-call-pete-hegseth-resign-amid-plan-cut-ukraine-aid-shutdown-negligence">Fox News</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-funding-deadline" value="more"> More of this</label>
+    <label><input type="radio" name="fb-funding-deadline" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="ui-attacks">
+  <h2>At least 17 states’ unemployment systems have been hit since 4 December and eight state portals were down Wednesday; only an anonymous official calls it AI-driven</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">Continuing: AI-era intrusions</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>Unemployment-insurance sites for Maryland, Texas, New Jersey, Kansas, Pennsylvania, South Dakota, South Carolina and Wisconsin were down or showed offline notices on Wednesday (CBS/AP). Maryland’s notice says its BEACON system is offline “in response to a cybersecurity incident”. Kansas says it has a “technical incident”. Wisconsin’s site says maintenance, while the governor’s spokesperson says it was taken offline over bad actors trying to infiltrate state systems.</p>
+  <p>A government official in an affected state told the AP that AI attacks have hit at least 17 states’ unemployment systems in six days, forcing at least seven offline, and that the Labor Department was told on Wednesday. The pattern described is claims filed for dead people and unusual changes to claimants’ email and bank details. The Labor Department says a criminal investigation is under way, and nobody has said who is behind it (AP via CBS).</p>
+  <p>The wider picture is real. The FBI’s cyber chief told CNBC that attackers using an open-source LLM-driven tool, ARTEX, are completing intrusions with data theft in under three hours. A State Department overseas payment platform was breached and shut for about a day (Defense One), the FBI’s criminal database was hacked in November and Rep. Raskin alleges Patel told staff not to document it (CBS), and Principal’s 401(k) systems have been offline since a 2 December “suspicious activity” event (CNBC). Axios headlines a scoop that a hidden wave far exceeds public disclosures. I could not read it, so it is not relied on.</p>
+  <p><b>Why it matters here:</b> these are benefit systems that pay people, and Principal, a 401(k) administrator, is a financial counterparty.</p>
+  <p><b>What to watch:</b> a Labor Department or CISA statement, and which portals come back first.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Is it AI, and is it coordinated?</span>
+    <p><b>Substance: a dispute over characterisation.</b> The “AI attacks” label and the figure of 17 states come from one anonymous official, relayed by AP. The states themselves say “technical incident” or “maintenance” and name no cause. The fraud pattern, claims for dead people and swapped bank details, is the standard unemployment-insurance fraud, which needs no AI.</p>
+    <p><b>Cause.</b> State agencies usually say as little as possible while systems are down, so their wording is no evidence against the official. The official was in the Labor Department briefing and has an interest in explaining a multi-state outage. The AI link may also be borrowed from the FBI’s same-week public warning.</p>
+    <p><b>What it means.</b> Believe the outages (eight named states) and take the 17-state figure as plausible but single-sourced. “AI-driven” is unverified. A named tool or a Labor Department attribution would settle it. Until then, the safe reading is a coordinated fraud campaign of unknown technique.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (3 independent accounts compared (CBS/AP, CNBC, Defense One); the 17-state count rests on one anonymous official, so the story is single-sourced):
+    <a href="https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/">CBS News (AP)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/10/unemployment-insurance-websites-down-in-several-us-states-after-suspected-cyberattack.html">CNBC</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html">CNBC (FBI interview)</a> &middot;
+    <a href="https://www.defenseone.com/threats/2026/12/state-dept-probes-hack-unclassified-diplomat-payment-system/417632/">Defense One</a> &middot;
+    <a href="https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/">CBS News (FBI database)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/09/principal-outage-account-access.html">CNBC (Principal)</a> &middot;
+    <a href="https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks">Axios (headline only)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-ui-attacks" value="more"> More of this</label>
+    <label><input type="radio" name="fb-ui-attacks" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="patel-moscow">
+  <h2>FBI Director Patel flew to Moscow from 6 December and met the FSB chief, Axios reports; the Justice Department confirmed a trip only after a day of flight-tracker questions</h2>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip new">New today</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Attorney General Blanche confirmed late Wednesday that Patel went to Russia, saying it covered cybersecurity, counterterrorism and “other issues where we don’t necessarily agree” (Al Jazeera, BBC). It is the first trip by an FBI director since Mueller’s in 2013. Axios first reported it and says Patel met FSB director Alexander Bortnikov. The FBI would say only that he “just returned from a series of counterpart engagements”. Rubio declined to answer, and the Kremlin declined to comment (BBC, Al Jazeera).</p>
+  <p>Flight data shows a Justice Department Boeing 757 arriving at Moscow’s Vnukovo from Riga on Sunday 6 December and leaving after just over an hour. It flew in again on Tuesday, when TASS says it spent about 90 minutes there before going on to St Petersburg (Al Jazeera). The Kyiv Independent’s Ukrainian official says Washington asked Kyiv not to strike Moscow while Patel was there. The same request was made around CIA Director Ratcliffe’s August visit, when Ukraine paused strikes on Moscow and St Petersburg for three days (Kyiv Independent).</p>
+  <p>This comes after Trump met Putin at last month’s summit with Xi in Shenzhen (BBC). In October the FBI denied Patel was going to Moscow before the midterms (BBC). House Democrats had already questioned a planned October trip to a “hostile foreign power”.</p>
+  <p><b>Why it matters here:</b> a second senior US security chief has now travelled to Moscow unannounced while Ukraine talks continue, and the administration gives no readout.</p>
+  <p><b>What to watch:</b> any Russian readout of the Bortnikov meeting, and whether Congress asks for one.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; What was the trip, and how long was it?</span>
+    <p><b>Substance: a factual dispute on scope, and a gap on purpose.</b> The BBC reports Patel flew to Moscow “over the weekend”. The Kyiv Independent puts the trip at 6–8 December, and flight data shows two separate landings, Sunday and Tuesday, the second followed by a flight to St Petersburg. Blanche describes routine counterpart talks, while Axios says the meeting was with the head of Russia’s main security service.</p>
+    <p><b>Cause.</b> The Justice Department has said almost nothing, so everyone else is reconstructing from what they can see: Axios from sources, TASS from aviation contacts and the Kyiv Independent from a Ukrainian official who had an interest in showing the US asked Ukraine to stand down. Timing matters too: the BBC’s “weekend” was written before the Tuesday flight was reported.</p>
+    <p><b>What it means.</b> It was not a single weekend touch-down: two landings, a St Petersburg leg and a stated 6–8 December span. The trip and the FSB meeting are documented by tracking and by Axios’s two sources. The request to Ukraine rests on one Ukrainian official. The agenda is unknown, and a Russian or FBI readout would settle it.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (4 independent accounts compared (Axios via Al Jazeera, BBC, Kyiv Independent, TASS via Al Jazeera); the FSB meeting rests on Axios alone):
+    <a href="https://www.aljazeera.com/news/2026/12/10/us-confirms-fbis-patel-made-unannounced-trip-to-russia">Al Jazeera (AP/Reuters)</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo">BBC</a> &middot;
+    <a href="https://kyivindependent.com/us-asked-ukraine-not-to-strike-moscow-during-fbi-director-kash-patels-unannounced-visit-to-moscow/">Kyiv Independent</a> &middot;
+    <a href="https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources">Fox News</a> &middot;
+    <a href="https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow">Axios (headline only)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-patel-moscow" value="more"> More of this</label>
+    <label><input type="radio" name="fb-patel-moscow" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="aisi-kimi">
+  <h2>The UK’s AI Security Institute says China’s open-weight Kimi K3.1 Pro matches Anthropic’s Mythos 5 at hacking, but its own data shows OpenAI’s GPT-6 Astra is further ahead</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">New today</span>
+    <span class="chip new">Primary source read</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The UK AI Security Institute published results on 8 December from three new simulated networks. On “Doing Life”, a hardened corporate network with real-time antivirus, Moonshot AI’s open-weight Kimi K3.1 Pro finished the 23-step attack in 3 of 10 attempts and Anthropic’s Claude Mythos 5 in 2 of 10. On the harder version that starts from outside the network, Kimi solved it once in ten, and Mythos reached step 21 of 23 at best. Neither completed “Zero Energy”, a network with no planted path. AISI says Kimi never refused a task, needed no jailbreak and cost about $42 per successful run (AISI).</p>
+  <p>The institute’s own caveats are long. The ranges have no active defenders and no penalty for tripping alerts, they are all on-premises, and ten to twelve attempts cannot rule out modest differences. “Comparable” means within run-to-run variation. It adds that OpenAI’s GPT-6 Astra and GPT-6.2 Astra solved Zero Energy in every completed run this month (AISI). Mythos 5 is the June closed-model frontier and “not Anthropic’s most capable model” (AISI), and the institute says its July estimate of an open-weight lag of four to seven months has broadly held.</p>
+  <p>The Register headlines that open-weight models have caught up with the model Anthropic held back, and suggests the warnings may have been marketing. TechRadar leads with “anyone can download it” and mentions GPT-6 in passing. The Register’s piece, as I read it, does not mention GPT-6.</p>
+  <p><b>Why it matters here:</b> this is the policy argument in numbers. US lawmakers are weighing limits on open-weight models and Anthropic has already barred Claude from encryption-breaking work (CBS, Register), while the same week’s FBI warnings describe attacks in under three hours.</p>
+  <p><b>What to watch:</b> ranges with active defenders, and whether anyone tests Kimi on exploit development, which AISI says it did not.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Parity, or lag?</span>
+    <p><b>Substance: a dispute over significance.</b> The Register’s framing is that open weights have caught the feared frontier model and the sky should now be falling. AISI’s framing is that the gap to the frontier holds at roughly four to seven months and that the frontier has already moved on.</p>
+    <p><b>Cause.</b> The Register is sceptical of Anthropic’s motives, and its angle is the open model. AISI is the measuring body and reports the inconvenient detail itself, that another lab’s models cleared the hardest range every time. Secondary coverage takes the headline from the first paragraph. Timing: AISI published on 8 December, and the coverage came one to two days later.</p>
+    <p><b>What it means.</b> Believe the lag, not the parity. An open model at June’s closed level is exactly what a four-to-seven-month lag predicts, and it is a more serious fact than “Kimi equals Mythos” because it applies to every frontier capability. Do not read the results as “can break your network”: the ranges have no defenders. A defended-range result would settle how worried to be.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (1 primary document (AISI blog) compared with 3 independent accounts (The Register, TechRadar and Chip Dispatch via search excerpts, The Record via excerpt)):
+    <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">UK AI Security Institute</a> &middot;
+    <a href="https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745">The Register</a> &middot;
+    <a href="https://www.techradar.com/pro/chinas-kimi-k3-1-pro-matches-claude-mythos-5-in-cyber-tests-and-anyone-can-download-it">TechRadar</a> &middot;
+    <a href="https://therecord.media/china-anthropic-mythos-kimi">The Record</a> &middot;
+    <a href="https://chipdispatch.com/articles/open-weight-kimi-k3-1-pro-matches-claude-mythos-5-on-uk-cyber-ranges">Chip Dispatch</a> &middot;
+    <a href="https://www.cbsnews.com/video/anthropic-bans-users-using-claude-break-encryptions/">CBS News</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-aisi-kimi" value="more"> More of this</label>
+    <label><input type="radio" name="fb-aisi-kimi" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="nscale-pause">
+  <h2>Nscale pauses construction of the West Virginia campus built for Anthropic’s $45 billion contract; Nvidia’s new filing says its $32 billion of neocloud commitments only start if those firms get financing</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech</span>
+    <span class="chip new">New today</span>
+    <span class="chip new">Capex</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Nscale, the Nvidia-backed London cloud company, said Wednesday evening it is starting a staged ramp-down of work at its 2,250-acre Monarch Compute Campus in Mason County, West Virginia, because full project financing is not yet secured (Nscale statement via WV MetroNews). It says critical crews stay and that work will resume and speed up once financing closes, expected in the first quarter of 2027 (Reuters, MetroNews). Anthropic agreed in August to take $45 billion of capacity over six years, and the first building was planned for 460 megawatts (AFP, Bloomberg via MetroNews).</p>
+  <p>Bloomberg’s account is harsher: Nscale has been waiting on a credit backstop from Nvidia, has put off its IPO, stopped hiring for many roles, delayed paying invoices and dropped a proposed $1.65 billion purchase of Anyscale (Bloomberg Law). AFP adds that the loan-guarantee talks have run long and the Huang scandal has distracted Nvidia.</p>
+  <p>Nvidia’s 10-Q says its neocloud “cloud service agreements” total $32 billion through 2032, but “commitments take effect only if the neoclouds secure financing”, and the substantial majority have not taken effect (10-Q). It also says neoclouds have lately met delays or changes in planned capital raising and trouble finishing sites on schedule. Nvidia provides credit-support guarantees for some neocloud leases, power and systems.</p>
+  <p><b>Why it matters here:</b> this is where AI spending meets the debt market. A $45 billion customer contract is not enough to finance a build when lenders hesitate, and the chip supplier’s guarantee is the missing piece.</p>
+  <p><b>What to watch:</b> whether Nvidia signs the backstop, and Anthropic’s public response.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Pause, or crunch?</span>
+    <p><b>Substance: a dispute over characterisation.</b> Nscale calls it a temporary, staged ramp-down already partly planned (a holiday shutdown was already scheduled for 23 December to 3 January). Bloomberg calls it a pause after a cash crunch. The FT’s headline says it “halts” construction, and MarketWatch says the deal “is on the line”.</p>
+    <p><b>Cause.</b> Nscale has every reason to stress that the work will resume and that its holiday plan predates this. Bloomberg has sources on late invoices and a stalled backstop. MarketWatch’s “on the line” is the headline writer’s inference. All of them describe the same Wednesday statement.</p>
+    <p><b>What it means.</b> The pause is real and the restart date is conditional on financing that has dragged for weeks, so treat “temporary” as an aim, not a fact. Nothing reported says Anthropic has cancelled. What would settle it is a signed Nvidia guarantee or a financing close, and its absence by the end of January would change the reading.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (5 independent accounts compared (Nscale statement via MetroNews, Reuters via Investing.com, Bloomberg Law, AFP, MarketWatch), plus Nvidia’s 10-Q; FT read by headline only):
+    <a href="https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/">WV MetroNews</a> &middot;
+    <a href="https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953">Reuters via Investing.com</a> &middot;
+    <a href="https://news.bloomberglaw.com/ip-law/nscale-pauses-work-on-anthropic-data-hub-after-cash-crunch-2">Bloomberg Law</a> &middot;
+    <a href="https://www.afp.com/en/nscale-funding-squeeze-halts-work-giant-us-data-center">AFP</a> &middot;
+    <a href="https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1">MarketWatch</a> &middot;
+    <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Nvidia 10-Q (SEC EDGAR)</a> &middot;
+    <a href="https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3">FT (headline only)</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-nscale-pause" value="more"> More of this</label>
+    <label><input type="radio" name="fb-nscale-pause" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="hawley-moratorium">
+  <h2>Hawley’s “moratorium” on AI data centers is a permit regime: nothing of 20 megawatts or more gets built or upgraded for a year unless a binding agreement guarantees no household rate increase</h2>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip new">New today</span>
+    <span class="chip new">Primary source read</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>Senator Hawley (R-Mo.) introduced the Moratorium on AI Data Centers Act on Wednesday, the first such bill from a Senate Republican (his office; TechCrunch). The text bars construction or upgrading of an AI data center, defined as 20 megawatts or more of peak load, from starting or continuing for one year from enactment. That covers upgrades to existing sites. The exception is a binding agreement with the state’s utility commission, or a law already in force, guaranteeing no rate increases for residential customers (bill text).</p>
+  <p>His office lists five conditions: ratepayer protection, with data centers covering utility costs over the life of their service agreements; compensation of 150% of fair market value for eminent-domain takings; local hearings; public disclosure of every incentive; and a ban on non-disclosure agreements that keep residents from examining a project (press release). KCTV5 adds that compliance would be checked by a third-party auditor chosen by the commission.</p>
+  <p>Democrats are pointing the same way. Sanders and incoming House Energy and Commerce chair Pallone have called for moratoria, while California Democrat Peters called one “punting on first down” and argued Congress should work with industry on the risks (Semafor). Semafor notes voters rejected data-center developments in several ballot measures this year.</p>
+  <p><b>Why it matters here:</b> this puts a rate-protection test, not a ban, in front of every big AI build, and it comes from the party that has backed the buildout.</p>
+  <p><b>What to watch:</b> no path this Congress. The test is whether the incoming Democratic House writes its own version.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Ban, or conditions?</span>
+    <p><b>Substance: a dispute over characterisation.</b> Semafor describes the bill as a one-year moratorium “unless developers agree to transparency requirements”. Breitbart and TechCrunch call it a moratorium. The bill text makes the ratepayer guarantee, a binding agreement through the utility commission, the condition that lifts the pause.</p>
+    <p><b>Cause.</b> “Moratorium” is the author’s own label and a good headline word. “Transparency” describes disclosure, hearings and the NDA ban, and leaves out the ratepayer guarantee, which is the one with teeth. None of the accounts is wrong, but they stress different parts.</p>
+    <p><b>What it means.</b> Read it as a conditional permit with a real ratepayer test. Any project that can obtain a binding no-rate-increase agreement could proceed. The 20-megawatt threshold would catch most AI sites. Watch whether utility commissions would sign such guarantees, which would settle whether this is a pause or a ban in practice.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (1 primary document set (bill text, Hawley press release, read through search excerpts) compared with 4 independent accounts (TechCrunch, Semafor, Breitbart, KCTV5)):
+    <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/">Hawley press release</a> &middot;
+    <a href="https://www.hawley.senate.gov/wp-content/uploads/2026/12/OFFICIAL-Moratorium-on-AI-Data-Centers-Act.pdf">Bill text (PDF)</a> &middot;
+    <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">TechCrunch</a> &middot;
+    <a href="https://www.semafor.com/article/12/09/2026/democrat-criticizes-data-center-moratoriums-as-lazy">Semafor</a> &middot;
+    <a href="https://www.breitbart.com/politics/2026/12/09/josh-hawley-calls-nationwide-1-year-moratorium-data-centers/">Breitbart</a> &middot;
+    <a href="https://www.kctv5.com/2026/12/09/sen-josh-hawley-proposes-1-year-moratorium-data-centers-nationwide/">KCTV5</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-hawley-moratorium" value="more"> More of this</label>
+    <label><input type="radio" name="fb-hawley-moratorium" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<article id="stock-ban">
+  <h2>The House voted 296–126 to bar the president, vice president, Congress and Supreme Court justices from buying individual stocks; CNBC’s account leaves out the justices and the bill text includes them</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New today</span>
+    <span class="chip new">Primary source read</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The House passed the Stop Insider Trading Act (H.R. 11235) on Wednesday under a two-thirds suspension of the rules, 296–126 with 10 not voting (House Clerk roll call 346). The introduced text, dated 4 December, bars members of Congress, the president, the vice president and Supreme Court justices, and their spouses and dependent children, from buying securities of publicly traded companies. It forces no one to sell. Sales need public notice 7 to 14 days ahead. Diversified funds, small-business interests and blind trusts are excluded (bill text; AP).</p>
+  <p>A broader bill from Rep. Luna, covering high officials in all three branches and barring prediction-market activity, fell short (CNBC). Steil’s July version, which spared the president and vice president and carried voter-ID language, passed 232–198, and Senate Democrats blocked a narrower one in September with 53 votes, seven short of 60 (Breitbart). Republicans stripped the voter-ID language this time.</p>
+  <p>Democratic leader Jeffries called it “cosmetic” before the vote and says the House will write its own in January with divestment (Breitbart; Fox 13). With a handful of Senate legislative days left, CNBC says it likely will not become law this Congress.</p>
+  <p><b>Why it matters here:</b> it lands in a week when CBS and The Verge headlines are about officials’ chip-stock holdings, and it sets the baseline that incoming Democrats say they will tighten.</p>
+  <p><b>What to watch:</b> whether Thune brings it up before adjournment, and the divestment bill in January.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Who is covered?</span>
+    <p><b>Substance: a factual dispute.</b> CNBC says the bill would stop “members of Congress, the president and vice president” from buying stocks, with no mention of the Supreme Court. Fox 13 (AP), Breitbart, NBC and the Washington Post, and the bill text, all include justices.</p>
+    <p><b>Cause.</b> Most likely a drafting slip: CNBC’s story was filed the same evening and contrasts the bill with Luna’s all-branches bill, which can blur which one covers what. Nothing suggests an interest at stake. I read the bill as introduced on 4 December and not the engrossed text, so a late amendment is a small residual risk, though three outlets that saw the final version list justices.</p>
+    <p><b>What it means.</b> Believe the version that includes justices. The real contest is not coverage but whether holdings must be sold: the passed bill requires notice, not divestment. The Senate vote, or lack of one before the year ends, would settle whether it has any near-term life.</p>
+  </div>
+  <p class="sources"><b>Sources</b> (2 primary documents (House Clerk roll call, bill text) compared with 5 independent accounts (CNBC, AP via Fox 13, Breitbart, NBC and the Washington Post via search excerpts)):
+    <a href="https://clerk.house.gov/Votes/2026346">House Clerk roll call 346</a> &middot;
+    <a href="https://www.congress.gov/bill/119th-congress/house-bill/11235/text/ih">Congress.gov: H.R. 11235</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html">CNBC</a> &middot;
+    <a href="https://www.fox13news.com/news/bill-limiting-stock-trading-president-congress-supreme-court-passes-house">Fox 13 (AP)</a> &middot;
+    <a href="https://www.breitbart.com/politics/2026/12/09/house-passes-stock-buying-ban-covering-the-president-and-supreme-court/">Breitbart</a> &middot;
+    <a href="https://www.nbcnews.com/politics/congress/house-passes-bill-ban-stock-purchases-lawmakers-president-president-su-rcna613818">NBC News</a> &middot;
+    <a href="https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/">Washington Post</a>
+  </p>
+  <div class="fb">
+    <p>Right weight for this story?</p>
+    <label><input type="radio" name="fb-stock-ban" value="more"> More of this</label>
+    <label><input type="radio" name="fb-stock-ban" value="less"> Less / should not have led</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">11 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="a-homes">
+  <summary><span class="chip">Macro &amp; markets</span> Existing-home sales fell 6.2% in November to a 3.49 million pace, the lowest since July 2010, while GDP grew 4.3% in the third quarter.</summary>
+  <div class="exp">
+    <p>The National Association of Realtors reported sales of 3.49 million at a seasonally adjusted annual rate, down 6.2% from October and 14.7% from a year earlier. Economists surveyed by the Wall Street Journal had expected a 4% drop (Breitbart, quoting the WSJ and NAR). Closings lag contracts, and the weak numbers reflect deals signed in October, when mortgage rates hit a three-year high. CBS reports the same record low. I could not reach NAR’s own release, so the figures are secondhand. The point for the reader is the pairing: housing is in its deepest slump in sixteen years while GDP grew at a 4.3% annual rate in the third quarter, and, as Breitbart’s summary puts it, continued expansion elsewhere eases pressure on the Fed to cut to support housing.</p>
+    <p class="btl"><b>Below the line because</b> the data is old by the time it prints, and the Fed decision already carries the consequence.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.breitbart.com/economy/2026/12/09/existing-home-sales-plunge-to-lowest-since-2010-as-broader-economy-powers-ahead/">Breitbart</a> &middot;
+    <a href="https://www.cbsnews.com/video/sales-of-existing-homes-fall-to-lowest-level-since-2010-amid-rising-mortgage-rates/">CBS News</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-iran-oil">
+  <summary><span class="chip">Geopolitics</span> Trump says the US cannot bring troops home from Iran, Brent is near $90, and Rubio and Iran’s oil minister disagree about whether Iranian crude is leaving Hormuz.</summary>
+  <div class="exp">
+    <p>Trump wrote Wednesday that the US cannot bring troops home because Iran can never have a nuclear weapon (CNBC). Brent traded at $89.88 and WTI at $82 at Oilprice’s latest update, down as reports of ship-to-ship transfers in the Gulf outweighed earlier tanker attacks, and glut fears pressed prices (Oilprice). A Houthi missile strike damaged Riyadh’s Kingdom Tower on Tuesday night, injuring 13, and the Saudi government told people not to share footage (BBC). Rubio said the US is defending oil shipments through Hormuz and that the only oil not moving is Iranian. Iran’s acting oil minister called that “fantasies” (CNBC). Iran’s foreign minister said the US has failed to achieve its war aims (CNBC).</p>
+    <div class="div">
+      <span class="t">Divergence &mdash; Is Iranian oil leaving Hormuz?</span>
+      <p><b>Substance: a factual dispute.</b> Rubio says the only crude not shipping is Iran’s. Iran’s oil ministry says its oil is moving.</p>
+      <p><b>Cause.</b> Both are party statements with a stake in the claim: Rubio’s serves the case that the blockade works, and the Iranian minister’s serves the case that it does not. Neither cites data.</p>
+      <p><b>What it means.</b> Rank neither. Tanker tracking and Treasury or customs data on Iranian exports would settle it, and this brief’s 9 December edition reported China’s crude imports back at pre-war levels. Believe the Brent price, which is a market fact.</p>
+    </div>
+    <p class="btl"><b>Below the line because</b> the oil price is edging down and no new supply fact appeared; the Iran-war limits are carried in the funding lead.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html">CNBC</a> &middot;
+    <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html">Oilprice</a> &middot;
+    <a href="https://www.bbc.co.uk/news/articles/cr782q4gv2glo">BBC</a> &middot;
+    <a href="https://www.pbs.org/newshour/show/houthi-strikeshouthis-strike-central-riyadh-with-direct-hit-on-saudi-landmark">PBS</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-eisenkot">
+  <summary><span class="chip">Geopolitics</span> Israel’s Knesset votes at 5:30 p.m. local time (10:30 a.m. ET) on Eisenkot’s minority government, whose guidelines commit to Trump’s Gaza plan.</summary>
+  <div class="exp">
+    <p>Al Jazeera reports Eisenkot’s coalition has 54 seats against Netanyahu’s 46, short of 61 and reliant on Arab-party support or abstention, with all coalition agreements signed Wednesday. The Times of Israel and Axios report that the guidelines commit the government to implement Trump’s 20-point Gaza plan and to thwart a nuclear Iran, per search excerpts. Haaretz’s headline reports an agreement between the incoming prime minister and defence minister on a six-year, $334 billion defence budget, and the Times of Israel’s headline says Eisenkot is defending an ultra-Orthodox draft deal before IDF service activists. Rubio has said the US will assess the new government’s policies once it is formed (Jerusalem Post, via excerpt). The outcome was not known when this was written.</p>
+    <p class="btl"><b>Below the line because</b> it matters to this reader only through the Gaza and Iran channels, and the result will be known within hours.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset">Al Jazeera</a> &middot;
+    <a href="https://www.timesofisrael.com/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/">Times of Israel</a> &middot;
+    <a href="https://www.axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts">Axios (headline)</a> &middot;
+    <a href="https://www.haaretz.com/israel-news/israel-security/2026-12-09/ty-article/.premium/eisenkot-lieberman-plan-massive-increase-in-defense-spending-through-2032/000001a2-5">Haaretz (headline)</a> &middot;
+    <a href="https://www.jpost.com/middle-east/article-917676">Jerusalem Post</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-sarov">
+  <summary><span class="chip">Geopolitics</span> A 3 December blast at Russia’s Sarov nuclear weapons centre killed six, not the five Russia reported, according to obituaries Reuters found.</summary>
+  <div class="exp">
+    <p>Reuters reports, via the Japan Times, that obituaries show six people died in the 3 December explosion at the Russian Federal Nuclear Center in Sarov, 400 kilometres southeast of Moscow, against Russia’s official figure of five. Two senior scientists who had worked on experimental systems for the Defence Ministry since 2022 were among the dead, according to those obituaries. Authorities have not named the victims. The New York Post, in a separate story, repeats the claim that the blast killed scientists behind an experimental military project, and I found no independent account of what the project was.</p>
+    <div class="div">
+      <span class="t">Divergence &mdash; Five dead or six?</span>
+      <p><b>Substance: a factual dispute.</b> The Russian official toll is five. Obituaries found by Reuters imply six.</p>
+      <p><b>Cause.</b> The state controls the count at a closed city and has reason to understate. Obituaries are private notices from families and colleagues, with no such interest, but they can be incomplete or misdated.</p>
+      <p><b>What it means.</b> Take six as the better-supported figure and treat the weapons-programme link as unconfirmed. What settles it is an official victim list or satellite imagery of the site.</p>
+    </div>
+    <p class="btl"><b>Below the line because</b> there is no US channel yet, and the programme claim rests on one wire’s reading of obituaries.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.japantimes.co.jp/news/2026/12/10/world/russian-nuclear-blast-scientists-killed/">Japan Times (Reuters)</a> &middot;
+    <a href="https://nypost.com/2026/12/10/world-news/russian-sarov-nuclear-plant-explosion-killed-scientists-behind-experimental-military-project/">New York Post</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-mmr">
+  <summary><span class="chip">Science &amp; public health</span> The American Academy of Pediatrics now advises an extra early measles shot for babies 6 to 11 months old who live in or travel to outbreak areas.</summary>
+  <div class="exp">
+    <p>The AAP recommended Wednesday that families talk to their doctors about an early MMR “dose 0” for infants aged 6 to 11 months who live in or are travelling to outbreak areas, followed by an earlier second dose. The standard schedule is a first dose at 12 to 15 months and a second at 4 to 6 years (STAT). PBS, Ars Technica and CBS headlines match, though I read only STAT’s text. It is a professional society’s recommendation, not a change to the national schedule, and the Ars headline says outbreaks are raging, so the practical effect is that parents planning holiday travel have a reason to call the pediatrician this week.</p>
+    <p class="btl"><b>Below the line because</b> it is professional guidance for a defined group, not a change to the national schedule.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/">STAT</a> &middot;
+    <a href="https://www.pbs.org/newshour/health/as-measles-spreads-u-s-pediatricians-advise-vaccinating-more-babies-early">PBS</a> &middot;
+    <a href="https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/">Ars Technica</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-wto">
+  <summary><span class="chip">World economy</span> The US has formally told the WTO it intends to bar Canadian suppliers from federal procurement, citing Canada’s “Buy Canadian” policy.</summary>
+  <div class="exp">
+    <p>CBC reports the US Trade Representative sent a formal notice to the World Trade Organization this week proposing changes to the US procurement commitments under the Agreement on Government Procurement. The notice says Canada’s December 2025 “Buy Canadian” framework cost every party, including the US, non-discriminatory access to Canadian federal procurement. It follows a presidential memorandum this autumn directing staff to identify Canadian-origin goods in federal civilian procurement and remove them. The US buys on average about US$1.6 billion of Canadian goods a year through that channel (CBC). Prime Minister Carney says Canada is seeking the best deal for all sectors. I found only CBC’s account, so the notice’s details are unconfirmed.</p>
+    <p class="btl"><b>Below the line because</b> a modest dollar value, and the legal route through the WTO is slow.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.cbc.ca/news/politics/trump-block-procurement-canadian-goods-trade-war-9.7454798">CBC</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-aba">
+  <summary><span class="chip">US politics &amp; policy</span> The Education Department terminated the American Bar Association’s power to accredit law schools, effective immediately.</summary>
+  <div class="exp">
+    <p>The department said the ABA’s accrediting council was not sufficiently independent and cited more than two dozen instances of non-compliance with federal rules. The termination took effect immediately (Washington Examiner). The Hill, the New York Times, WFLA and Reason carry the same decision, though I read only the Examiner’s body and the others’ headlines. State bar admission rules generally rely on ABA accreditation, so the open question is which body the department recognises next and how states respond. Nothing in the sources read says.</p>
+    <p class="btl"><b>Below the line because</b> no replacement body is named yet, so consequences are second-order until states act.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.washingtonexaminer.com/policy/education/4829134/education-department-aba-law-school-accrediting/">Washington Examiner</a> &middot;
+    <a href="https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/">The Hill (headline)</a> &middot;
+    <a href="https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html">NYT (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-euro">
+  <summary><span class="chip">US financials</span> The EU agreed a legal framework for a digital euro, explicitly to cut reliance on Visa, Mastercard, Apple Pay and Google Pay.</summary>
+  <div class="exp">
+    <p>The European Parliament and Council agreed Thursday on the legal framework, clearing the way for the ECB to launch it. The ECB wants it available by 2029, but still needs a separate decision on issuance, and a pilot is expected in 2027. People will need a digital-euro account separate from their bank accounts (DW). Le Monde’s headline frames it as reducing reliance on US payment giants. For the reader’s financials beat, the channel is US card networks and wallets, which lose a future slice of European volume. Fees, holding limits and offline use are not covered in the DW text I read.</p>
+    <p class="btl"><b>Below the line because</b> launch is years away, and the framework leaves the key design limits to later decisions.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046">DW</a> &middot;
+    <a href="https://www.lemonde.fr/en/economy/article/2026/12/10/eu-agrees-to-create-a-digital-euro-to-reduce-reliance-on-us-payment-giants_6800224_19.html">Le Monde (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-yen">
+  <summary><span class="chip">World economy</span> The yen briefly hit ¥161.68 per dollar, its weakest since the July joint US–Japan support operation, as the Bank of Japan is reported ready to raise to 1.5%.</summary>
+  <div class="exp">
+    <p>The Japan Times says the yen fell to ¥161.68 after the Fed’s hike and signalling of more, then recovered to about ¥161, the weakest since Japan and the United States acted to support the currency in July. Nikkei’s headline says the Bank of Japan will raise its policy rate to 1.5% and is poised to keep hiking in 2027; the article is paywalled, so the date and vote are not confirmed. The US channel is the dollar leg of the Fed decision and the intervention precedent set in July.</p>
+    <p class="btl"><b>Below the line because</b> the BOJ move is reported from a paywalled headline, and the Fed lead already carries the dollar side.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/">Japan Times</a> &middot;
+    <a href="https://asia.nikkei.com/economy/bank-of-japan/boj-to-raise-policy-rate-to-1.5-poised-to-continue-hikes-in-2027">Nikkei Asia (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-climate">
+  <summary><span class="chip">Science &amp; public health</span> Copernicus says November was the first month on record more than 2°C above pre-industrial levels, and the Met Office puts 2027 at about 1.7°C above, a new annual record.</summary>
+  <div class="exp">
+    <p>Al Jazeera, citing AFP and Reuters, reports that Copernicus found November 2026 averaged more than 2°C above pre-industrial levels for the first time in any month, with a record 12 consecutive days from 19 to 30 November at or above that mark. Copernicus puts the chance that 2026 is as warm or warmer than 2024, the hottest year on record, at more than 70%. The Met Office forecasts 2027 at 1.7°C, in a range of 1.58 to 1.82°C, above the 1850–1900 average, and the BBC piece it co-wrote ties part of that to the strongest El Niño on record. Copernicus director Buontempo said a 2°C month does not mean the long-term Paris threshold has been exceeded (El País). Al Jazeera adds that the UN climate talks ended in November without a political agreement.</p>
+    <div class="div">
+      <span class="t">Divergence &mdash; Did the world cross 2°C?</span>
+      <p><b>Substance: a dispute about significance.</b> Al Jazeera’s headline says global temperatures “exceed 2 degrees for first time on record”, and El País’s says global warming exceeded “the 2-degree threshold”. Copernicus’s director says that does not mean the long-term Paris threshold is exceeded. A second wording gap: the BBC headline says 2027 is “virtually certain” to be the hottest year, while Le Monde’s headline of the same Met Office forecast says “very likely”.</p>
+      <p><b>Cause.</b> The headlines compress a monthly figure into a threshold word. Paris targets are long-term averages, so one month cannot breach them. On the probability words, the BBC piece is the Met Office’s own collaboration, and Le Monde’s is a translation of an agency account, so I rank the BBC wording higher but did not reach the Met Office page.</p>
+      <p><b>What it means.</b> Believe the monthly record and treat the Paris question as open: El Niño is adding heat that will fade. The 2027 forecast range sits wholly above the 2024 record of 1.55°C, which is why the confidence words are high. A two-year run of annual averages above 1.5°C, which El País says 2024 and 2026 will now form, is the better test.</p>
+    </div>
+    <p class="btl"><b>Below the line because</b> no US policy channel moved today, and the headline number is a monthly, not an annual, figure.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record">Al Jazeera (AFP, Reuters)</a> &middot;
+    <a href="https://english.elpais.com/climate/2026-12-10/warmest-november-on-record-is-setting-the-stage-for-2026-to-end-on-a-milestone-note.html">El País</a> &middot;
+    <a href="https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo">BBC Weather with the Met Office</a> &middot;
+    <a href="https://www.lemonde.fr/en/environment/article/2026/12/10/2027-very-likely-to-be-hottest-on-record-says-uk-weather-agency_6800092_114.html">Le Monde (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-brightline">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Brightline’s bankruptcy plan gives most lenders “no haircut”, after the company tried and failed to find a buyer for the business.</summary>
+  <div class="exp">
+    <p>The disclosure statement filed Friday in New Jersey says the parent contacted 32 infrastructure investors, generating “limited interest”, and pitched more than 60 in a separate sale effort. One made a non-binding offer and later withdrew. Lenders have until late January to vote on a plan that extends repayment, and the train operator between Miami and Orlando is outside the filing. Brightline lost more than $100 million in the first nine months of the year and about $300 million once payments to lenders are counted, even as ridership and revenue rose (WUSF, from the Miami Herald). The source says trains keep running while the vote is pending. This rests on one report of the court filing, which I did not read.</p>
+    <p class="btl"><b>Below the line because</b> the vote is in late January and it is one source on a court filing I did not read.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.wusf.org/transportation/2026-12-09/no-haircut-for-most-brightline-lenders-as-rail-service-restructures-heavy-debt-load">WUSF (Miami Herald)</a></p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb">
+  <p>Also today, overall:</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Provenance: accounts compared per lead</h4>
+  <ul>
+<li><a href="#fed-hike">Lead 1</a>: Primary source; 2 primary documents (Fed statement, Fed projections), the Treasury yield series, and 5 independent newsrooms (CNBC, Semafor, ABC, CBS, Japan Times); BBC read for the email and context. <i>Continuing.</i></li>
+<li><a href="#nvidia-10q">Lead 2</a>: Primary source; 2 primary filings (10-Q, 8-K), plus 5 independent accounts (CNBC, BBC, Semafor, NYT, FT headline). <i>Continuing.</i></li>
+<li><a href="#funding-deadline">Lead 3</a>: Independent corroboration; 5 independent newsrooms compared (CBS, AP via Fox 13, El País, Semafor, Fox News). <i>Continuing.</i></li>
+<li><a href="#ui-attacks">Lead 4</a>: Single-sourced; 3 independent accounts compared (CBS/AP, CNBC, Defense One); the 17-state count rests on one anonymous official, so the story is single-sourced. <i>Continuing.</i></li>
+<li><a href="#patel-moscow">Lead 5</a>: Independent corroboration; 4 independent accounts compared (Axios via Al Jazeera, BBC, Kyiv Independent, TASS via Al Jazeera); the FSB meeting rests on Axios alone.</li>
+<li><a href="#aisi-kimi">Lead 6</a>: Primary source; 1 primary document (AISI blog) compared with 3 independent accounts (The Register, TechRadar and Chip Dispatch via search excerpts, The Record via excerpt).</li>
+<li><a href="#nscale-pause">Lead 7</a>: Independent corroboration; 5 independent accounts compared (Nscale statement via MetroNews, Reuters via Investing.com, Bloomberg Law, AFP, MarketWatch), plus Nvidia’s 10-Q; FT read by headline only.</li>
+<li><a href="#hawley-moratorium">Lead 8</a>: Primary source; 1 primary document set (bill text, Hawley press release, read through search excerpts) compared with 4 independent accounts (TechCrunch, Semafor, Breitbart, KCTV5).</li>
+<li><a href="#stock-ban">Lead 9</a>: Primary source; 2 primary documents (House Clerk roll call, bill text) compared with 5 independent accounts (CNBC, AP via Fox 13, Breitbart, NBC and the Washington Post via search excerpts).</li>
+  </ul>
+
+  <h4>Sources checked this run &mdash; 73, of which 63 outside the watchlist</h4>
+  <p><b>Pointed at by a thread (10):</b> Federal Reserve (statement and projections) &middot; US Treasury daily par yield curve &middot; SEC EDGAR (Nvidia filings) &middot; Congress.gov &middot; Federal Register &middot; Semafor &middot; Oilprice &middot; Tampa Bay Times &middot; Bay News 9 &middot; WUSF.</p>
+  <p><b>Not pointed at by any thread (63):</b> ABC News &middot; ABC Australia &middot; Al Jazeera &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; BBC (top, world, US, business, weather) &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; CNBC (markets, finance, tech) &middot; Daily Wire &middot; Defense One &middot; DW &middot; El Pa&iacute;s &middot; Washington Examiner &middot; Fox 13 &middot; Fox News &middot; France 24 &middot; Financial Times (headlines) &middot; Haaretz &middot; The Hill &middot; Japan Times &middot; Kyiv Independent &middot; Le Monde &middot; MarketWatch &middot; NBC News &middot; NHK &middot; Nikkei Asia &middot; New York Post &middot; New York Times (headlines) &middot; PBS &middot; Politico &middot; ProPublica &middot; Reason &middot; South China Morning Post &middot; SCOTUSblog &middot; SpaceNews &middot; STAT &middot; TechCrunch &middot; The Register &middot; Times of Israel &middot; Utility Dive &middot; The Verge &middot; WFLA &middot; House Clerk &middot; UK AI Security Institute &middot; The Record &middot; TechRadar &middot; Chip Dispatch &middot; Reuters (via Investing.com and Japan Times) &middot; Bloomberg Law &middot; AFP &middot; WV MetroNews &middot; Washington Post &middot; Associated Press &middot; KCTV5 &middot; Jerusalem Post &middot; Curiosmos &middot; Disclosure Diaries &middot; AARO products page (UAP check, search excerpts) &middot; Senator Hawley&rsquo;s Senate office.</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The NYC subway killing of Liang Jie Cai and Mayor Mamdani’s apology lead several outlets. It is crime without a policy change yet, which is an anti-topic, though the Justice Department’s push to send federal agents to New York is a watch item. Schumer’s succession, Whitmer ruling out a run, Ocasio-Cortez’s decision and the 2028 field are horse-race politics. Germany’s first AfD state premier is foreign politics with no US channel. The Fed decision and the funding fight were both already on the list. Searching beyond them reshaped the leads: the AISI report, the stock-ban text and Hawley’s bill were found by searching for primary documents behind headlines, not by front pages, and the Nscale pause was tied to Nvidia’s filing.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>UAP disclosure: AARO’s products page still lists only Volume I of the historical record report and the FY2025 annual report, the public reporting tool is not live, and the DIA’s 4 December reply date passed with no public answer (AARO page, Curiosmos and Disclosure Diaries via search; nothing new, so no item) &middot; Fed (decision reported in lead 1; CPI prints at 8:30 a.m.) &middot; Hegseth Ukraine memo (carried inside lead 3) &middot; Hormuz and the Houthis (Also today) &middot; Principal outage (inside lead 4) &middot; Florida: Willie Crain execution and Amazon&rsquo;s $30 million Pinellas hub were read as headlines only and did not clear the local bar.</p>
+
+  <h4>Accountability</h4>
+  <p><b>Held up:</b> the 9 December edition said the Fed hike was priced at about 95% and that the White House email did not change the numbers. The 12–0 hike and the median projection bear that out (lead 1). It also said the Nvidia filing was due and the lawyer and CEO still disagreed. The 10-Q landed late Wednesday and now carries the board investigation and material-weakness language (lead 2). <b>Moved against the framing:</b> the 9 December Houthi item said a projectile hit the Kingdom Centre in Riyadh. BBC and Oilprice call the building Kingdom Tower. It is the same landmark under a different name, and 13 were injured. <b>Open:</b> attribution for the intrusion wave, which still rests on anonymous sourcing (lead 4).</p>
+
+  <h4>Could not reach</h4>
+  <p>Axios article pages (403 to scripted fetch; headlines and search excerpts only, labelled) &middot; FT, NYT and Haaretz article pages (paywalled; headlines only) &middot; MarketWatch articles (401) &middot; The Hill (403) &middot; Times of Israel (403) &middot; Le Monde article (402) &middot; Guardian, NPR and Lawfare feeds (403) &middot; Yahoo Finance feed (404) &middot; the National Association of Realtors release (not found; figures read from Breitbart and CBS) &middot; Met Office’s own page (404; BBC Weather piece used) &middot; Bay News 9 article on unemployment cyberattacks (connection failed).</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Grok edition for Thursday, 10 December 2026, built on the Issue 10 (2026-09-10b) layout, not on a previous Grok edition.</li>
+    <li>9 lead stories, 11 short items; 5 new, 4 continuing (cap 4). Florida: one short item on local merit.</li>
+    <li>Written independently. The same-day Claude edition was not opened, read or fetched before this edition&rsquo;s selection, headlines and copy were frozen. Its filename appeared once in the repository index listing, which showed names only. No story title, lead or marker from it was viewed before the freeze.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → __" + i.value + "__");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on __Issue No. 97-grok — 10 December 2026__\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-10-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
