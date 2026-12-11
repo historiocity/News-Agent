@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 98 &middot; Friday, 11 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+.corr{
+  border:1px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:0 0 16px;border-radius:8px
+}
+.corr p{font-size:15.5px;margin:0}
+.corr b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head><body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 98</p>
+  <h1>The Brief &mdash; Friday, 11 December 2026</h1>
+  <p class="dateline">No. 98 &middot; nine leads, fifteen below the line, three from Florida</p>
+  <p class="standfirst">The Labor Department issued a final rule that doubles the entry-level wage floor for hiring a foreign worker on an H-1B or a green card and moves every tier above it, with transfers of up to <b>$6.65 billion a year</b> &mdash; and noted in passing that a federal court has vacated the $100,000 H-1B fee. November consumer prices <b>fell 0.1%</b>, the first monthly decline since June, while the year ran at <b>3.7%</b>; and the same database, read at source this morning through a route that works, shows the unemployment rate fell to <b>4.0%</b> because the labour force is <b>a million people smaller</b> than a year ago. An Nvidia-backed data-centre developer paused construction in West Virginia for want of project financing and took <b>1,587 points</b> off the Dow. And the Equal Employment Opportunity Commission abolished all six workforce demographic reports it has collected since 1966, on the ground, among others, that they are unconstitutional.</p>
+  <p class="prov"><b>Provenance.</b> <b>74 sources checked, 39 of them outside the watchlist</b>; 47 answered. The first three sweeps came in at 53 checked with 25 outside &mdash; one short of the half-outside rule &mdash; so, per this file's standing rule, the sweep was widened rather than the count re-cut, and it was widened twice at the items this issue had marked unread. Of the nine leads, <b>five are new subjects and four are continuations</b>; four leads rest on a primary document read in full this morning and three of those documents were not reported anywhere this file could reach. <b>The negative check's answer:</b> the biggest story not on this brief's list is South Korea's National Assembly impeaching the chief justice of its Supreme Court, 169&ndash;4 &mdash; the first such impeachment in the country's history. It is not on the list because this file has no Korean judicial thread and the altitude bar asks what changes for this reader; the answer is "the stability of a treaty ally's courts", which is real but second-order. It runs below the line. <b>One operational note that belongs on the face of the issue:</b> <b>bls.gov</b> has refused this brief for twenty-six consecutive days, and this morning the agency's own public API at <b>api.bls.gov</b> answered on the first attempt and returned every series this issue needed. Every inflation and labour figure below is a primary reading, not a wire summary.</p>
+</header>
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#wage">The wage floor for hiring a foreign engineer just moved from the 17th percentile to the 34th</a></li>
+    <li><a href="#cpi">Prices fell, and the unemployment rate fell because a million people left</a></li>
+    <li><a href="#nscale">A data centre stopped for want of financing, and the Dow lost 1,587 points</a></li>
+    <li><a href="#nvidia">Nvidia says it will stop selling its systems abroad and start keeping them</a></li>
+    <li><a href="#votes">Two Senate foreign-policy votes failed this week by four votes between them, unreported</a></li>
+    <li><a href="#eeoc">The agency that enforces discrimination law has abolished the data it screens with</a></li>
+    <li><a href="#shutdown">A three-month stopgap, and what died with the deal</a></li>
+    <li><a href="#headstart">Head Start's rulebook was rescinded this morning, and a citizenship check proposed</a></li>
+    <li><a href="#israel">Israel has a 58&ndash;50 minority government and a prime minister who was chief of staff</a></li>
+    <li><a href="#also">Also today (15)</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (3)</a></li>
+  </ol>
+</nav>
+<article id="wage">
+  <h2>The wage floor for hiring a foreign engineer just moved from the 17th percentile to the 34th</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New</span></p>
+  <p>The Labor Department filed a final rule for publication this morning that rewrites the wage floor underneath most skilled immigration to the United States. It was read here in full at source. <b>Wage Level I rises from the 17th percentile of the occupational wage distribution to the 34th; Level II from the 34th to the 52nd; Level III from the 50th to the 70th; Level IV from the 67th to the 88th.</b> The four levels are the prevailing wage an employer must certify it will pay, and they govern PERM green cards in the EB-2 and EB-3 categories and the labour condition applications behind H-1B, H-1B1 and E-3 visas.</p>
+  <p>The Department's own number for what this moves is the figure to hold on to: <b>annualised transfer payments of up to $6.65 billion</b> from US employers to other entities and individuals, including the sponsored workers, and <b>up to $46.69 billion over ten years</b> at a 7% discount rate in 2025 dollars. Against that, the only quantified cost is <b>$3.60 million a year</b> &mdash; rule familiarisation. &ldquo;<i>The rule is not expected to result in any cost savings.</i>&rdquo;</p>
+  <p>Two things make it unusually consequential. First, it was finalised unchanged: &ldquo;<i>DOL is issuing this final rule as proposed in the NPRM, without modifications to the regulatory text</i>,&rdquo; after a comment file that includes TechNet, the Chamber of Commerce, Business Roundtable, Compete America, Nasscom, the Computer &amp; Communications Industry Association, Cato and Niskanen on one side and the Economic Policy Institute and the AFL-CIO's professional employees' department on the other. Second, Level I is the rung graduates enter on. Doubling it is not a marginal adjustment to a salary band; it is a change in whether that hire is made at all.</p>
+  <p>It applies prospectively, to prevailing-wage requests and labour condition applications filed on or after the effective date &mdash; <b>60 days after publication</b>, which puts it in February. Existing determinations are not reopened.</p>
+  <p>Buried in the Department's reply to commenters is a fact this brief has been waiting on since September: <b>&ldquo;<i>The Department also notes that a Federal district court vacated the policy implementing a $100,000 fee</i>,&rdquo;</b> citing <i>State of California v. Mullin</i>, 833 F.Supp.3d 50 (D. Mass. 2026). The $100,000 H-1B entry payment is dead, and the brief learned it from a footnote in an unrelated rule.</p>
+  <div class="div">
+    <b class="lbl">Divergence: whether the percentiles are evidence or arithmetic run backwards</b>
+    <p><b>The point in dispute is a method, not a number.</b> Commenters including TechNet and the Chamber told the Department it had chosen the OEWS <i>mean</i> as its target first and then run an optimisation to find percentile values that would land on it &mdash; &ldquo;<i>reverse engineering rather than reasoned decision-making</i>,&rdquo; as the rule summarises the objection. The Department's answer is that the methodology is &ldquo;transparent, reproducible, supported by the available data&rdquo; and that the Immigration and Nationality Act requires the levels to reflect experience, education and level of supervision, which the 2005 methodology did not.</p>
+    <p><b>Why each side lands where it does, and the part that is timing.</b> This is the third attempt at the same policy. A 2020 interim final rule set the levels at roughly the 45th, 62nd, 78th and 95th percentiles and was <b>set aside by federal courts</b> &mdash; for failing to establish good cause to skip notice and comment, not on the merits. A January 2021 final rule used roughly the 35th and 90th as its Level I and Level IV endpoints. Today's 34th and 88th sit just inside that. The Department ran a full notice-and-comment process this time and says plainly that the earlier decisions &ldquo;did not decide the plaintiffs' substantive challenges&rdquo;. Commenters say correcting the procedure does not cure the substance. <b>Both readings are about what a court has not yet decided</b>, which is why neither can be adjudicated on today's record. Note also what commenters flagged and the Department denied: that the rule implements the Presidential Proclamation of 19 September 2025 rather than the agency's own analysis.</p>
+    <p><b>What it means for you.</b> The evidence supports treating this as live law in February and as genuinely at risk in court &mdash; the procedural defect that killed the 2020 version has been fixed, and the substantive challenge has never been tested. The observable that settles it is a complaint filed in the next sixty days, and the venue will tell you how confident the challengers are. For anyone budgeting technical headcount, the planning assumption should be that February wage determinations come in materially higher, because even a successful challenge will not arrive before the effective date.</p>
+  </div>
+  <details>
+    <summary>Dig deeper: what a wage level is, and why Level I is the whole fight</summary>
+    <p>A prevailing wage is not a market wage. It is an administrative construct: the Office of Foreign Labor Certification takes the Bureau of Labor Statistics' Occupational Employment and Wage Statistics survey, finds the occupation and the metropolitan area, and reads off a percentile. Which percentile depends on a four-tier structure meant to proxy experience, education and supervisory responsibility. Level I is for a worker who has &ldquo;only a basic understanding of the occupation&rdquo;; Level IV is for one who plans and leads. The employer then certifies it will pay at least that figure.</p>
+    <p>Everything about the system's effect runs through where those four numbers sit. At the 17th percentile, Level I is below what five-sixths of people in that occupation and city earn, which is why critics of the existing structure &mdash; including the Department itself, in this rule &mdash; describe it as permitting employers to &ldquo;replace, rather than supplement, U.S. workers&rdquo;. At the 34th it is still below the median, but the gap narrows by roughly half.</p>
+    <p>The practical channel is the graduate pipeline. A new computer-science graduate on optional practical training who converts to H-1B is almost always certified at Level I. So is the first green-card filing for that worker. Raising Level I therefore raises the price of the single most common sponsored hire in the technology industry, and it does so in the occupations and cities where the wage distribution is widest &mdash; which is to say in software, in the Bay Area, Seattle and New York, where a percentile is worth more dollars than it is in a flat distribution.</p>
+    <p>The word &ldquo;transfers&rdquo; in the Department's cost analysis is doing a lot of work and is worth unpacking, because $6.65 billion a year is not a cost to the economy in the way a compliance burden is. It is money moving from employers to workers &mdash; sponsored workers who get paid more, and, the Department argues, US workers in the same occupations whose wages are no longer undercut. Whether that second effect happens is the empirical claim the rule rests on and cannot prove; the Department concedes the benefits are &ldquo;not monetized&rdquo; and rests its justification on its statutory mandate rather than on a benefit-cost comparison. That is a legally careful posture and also an admission.</p>
+    <p>One enforcement data point arrived the same day from outside the document: Indian press reports that the Labor Department has <b>suspended Kroger's green-card applications and opened an investigation into its foreign hiring</b>. The report was reachable only as a headline here &mdash; <b>thehindu.com</b>'s article body did not render for a fetcher &mdash; so it is recorded, not used. If it holds, it says the Department is pairing the rule with case-by-case suspension of a named employer's filings, which is a far sharper instrument than a percentile.</p>
+  </details>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the final rule read in full this morning from the Federal Register's public-inspection text. Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/225.txt">DOL/ETA final rule, RIN 1205-AC30, DOL Docket ETA-2026-0001</a>, filed for public inspection 11 December 2026; the NPRM it follows is 91 FR 15454 (27 March 2026). The Kroger report: <a href="https://www.thehindu.com/news/international/us-labour-department-suspends-kroger-green-card-applications-investigates-foreign-hiring/article71802898.ece">The Hindu</a>, headline only. <b>dol.gov</b>'s own newsroom returned 403, so the Department's press framing was not read.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This lead is built entirely from one rule text. Useful?</p>
+      <label><input type="radio" name="q_wage_1" value="yes"> Yes &mdash; find the documents nobody read</label>
+      <label><input type="radio" name="q_wage_1" value="no"> No &mdash; wait until someone reacts to it</label></div>
+    <div class="q"><p>Should the brief track this to the courtroom?</p>
+      <label><input type="radio" name="q_wage_3" value="track"> Yes &mdash; follow the litigation</label>
+      <label><input type="radio" name="q_wage_3" value="effect"> Only when wage determinations change</label>
+      <label><input type="radio" name="q_wage_3" value="drop"> Drop it</label></div>
+  </fieldset>
+</article>
+<article id="cpi">
+  <h2>Prices fell, and the unemployment rate fell because a million people left</h2>
+  <p class="meta"><span class="beat">Macro &amp; markets</span><span class="conf-p">Primary source</span><span>New print</span></p>
+  <p>November consumer prices <b>fell 0.1%</b> on the month, seasonally adjusted &mdash; the first monthly decline since June. The annual rate is <b>3.7%</b>. Core prices, excluding food and energy, <b>rose 0.2%</b> on the month and <b>2.9%</b> on the year. All four figures were read this morning from the Bureau of Labor Statistics' own API, which answered on the first attempt after twenty-six days of the agency's website refusing this brief outright.</p>
+  <p>Energy did the work: the energy index <b>fell 4.6%</b> in a month and gasoline, unadjusted, <b>fell 11.3%</b>. Over the year energy is still <b>up 14.1%</b> and gasoline <b>up 22.2%</b>. Underneath that, the things that do not swing: shelter <b>+0.4%</b> on the month and <b>+3.7%</b> on the year, food <b>+0.5%</b> and <b>+3.4%</b>, electricity <b>+0.7%</b> and <b>+3.7%</b>. Used cars fell <b>1.6%</b> and are <b>down 4.9%</b> on the year, the one large category that is cheaper than it was.</p>
+  <p>Average hourly earnings were <b>$38.10</b>, up <b>3.0%</b> on the year against prices up 3.7%. Pay is losing to prices, and has been for most of the year.</p>
+  <p>Then the part that settles an argument this brief ran two days ago. The Federal Open Market Committee raised rates on 9 December and wrote that &ldquo;job gains have kept pace with the workforce, and the unemployment rate has changed little&rdquo;, six days after a payroll print of minus 6,000. <a href="2026-12-10.html#fed">This brief said the test was the participation rate</a>. The household survey, read at source: <b>the unemployment rate is 4.0%, down from 4.1% in October and from 4.5% a year ago.</b> And <b>the civilian labour force is 170.505 million, against 171.541 million in November 2025 &mdash; 1,036,000 people fewer.</b> Household employment over the same twelve months fell by 123,000. The number of unemployed fell by 913,000.</p>
+  <p>So the Committee's sentence was accurate, and the mechanism is the one named here on Wednesday: participation has gone from <b>62.5% to 61.8%</b>, and an unemployment rate falls when people stop looking. One figure moving the other way: the long-term unemployed are <b>28.0%</b> of all unemployed, against 24.4% a year ago. Fewer people out of work, and those who are, are out of work for longer.</p>
+  <figure>
+<svg viewBox="0 0 700 272" role="img" aria-label="US civilian labour force, November 2025 to November 2026">
+<title>US civilian labour force, millions, November 2025 to November 2026</title>
+<line x1="46" y1="202.9" x2="686" y2="202.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41" y="205.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">169.0</text>
+<line x1="46" y1="173.7" x2="686" y2="173.7" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41" y="176.7" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">169.5</text>
+<line x1="46" y1="144.6" x2="686" y2="144.6" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41" y="147.6" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">170.0</text>
+<line x1="46" y1="115.4" x2="686" y2="115.4" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41" y="118.4" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">170.5</text>
+<line x1="46" y1="86.3" x2="686" y2="86.3" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41" y="89.3" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">171.0</text>
+<line x1="46" y1="57.1" x2="686" y2="57.1" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41" y="60.1" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">171.5</text>
+<line x1="46" y1="232" x2="686" y2="232" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<line x1="46" y1="232" x2="46" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="46" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="start">Nov 25</text>
+<line x1="152.7" y1="232" x2="152.7" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="152.7" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jan</text>
+<line x1="259.3" y1="232" x2="259.3" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="259.3" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Mar</text>
+<line x1="366" y1="232" x2="366" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="366" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">May</text>
+<line x1="472.7" y1="232" x2="472.7" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="472.7" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jul</text>
+<line x1="579.3" y1="232" x2="579.3" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="579.3" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Sep</text>
+<line x1="686" y1="232" x2="686" y2="236" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="686" y="248" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">Nov 26</text>
+<path d="M46 54.8 L99.3 57.4 L152.7 117.5 L206 116.4 L259.3 139.5 L312.7 144.9 L366 140 L419.3 182 L472.7 197.4 L526 157.6 L579.3 129.3 L632.7 104.8 L686 115.1" fill="none" stroke="currentColor" stroke-width="2"/>
+<circle cx="46" cy="54.8" r="3.4" fill="currentColor"/>
+<text x="54" y="46" font-size="10.5" fill="currentColor" text-anchor="start">Nov 2025 &#183; 171.54m</text>
+<circle cx="472.7" cy="197.4" r="3.4" fill="currentColor"/>
+<circle cx="686" cy="115.1" r="3.4" fill="currentColor"/>
+<text x="680" y="140" font-size="10.5" fill="currentColor" text-anchor="end">Nov 2026 &#183; 170.51m</text>
+<text x="42" y="12" font-size="10" fill="currentColor" opacity="0.6">millions</text>
+</svg>
+<figcaption>The US civilian labour force, seasonally adjusted, thirteen consecutive months read from the BLS public API this morning (series LNS11000000). It stood at <b>171.541m</b> in November 2025, troughed at <b>169.094m</b> in July &mdash; the unlabelled marker &mdash; recovered to <b>170.683m</b> in October, and was <b>170.505m</b> in November 2026. The path is not a straight line down; the twelve-month change is nonetheless <b>minus 1,036,000</b>. October 2025 is absent from the household series entirely, because last year's shutdown prevented collection, which is also why BLS could not compute an annual inflation rate for October this year.</figcaption>
+  </figure>
+  <div class="div">
+    <b class="lbl">Divergence: the two surveys disagree about the year by nearly 900,000 jobs</b>
+    <p><b>The point in dispute is a number, and both numbers are official.</b> The establishment survey says total non-farm payrolls rose from 158.449m in November 2025 to 159.209m in November 2026 &mdash; <b>plus 760,000 jobs</b>. The household survey says the number of employed people fell from 163.760m to 163.637m &mdash; <b>minus 123,000</b>. Same agency, same month, same release, a gap of roughly 883,000.</p>
+    <p><b>Why they land where they do, and it is mundane.</b> They count different things. The establishment survey counts filled payroll positions, so a person with two jobs is two; it excludes the self-employed and unincorporated farm work; and it is benchmarked annually to unemployment-insurance records. The household survey counts people, includes the self-employed, and is multiplied up by population controls that are themselves revised each January. In a year when immigration enforcement has been reducing the measured population, the population control is the most likely single source of the divergence &mdash; which cuts in the direction of the household survey understating employment and the labour force both. Neither survey is lying; the household survey has far the larger sampling error and is also the only one that can produce an unemployment rate at all.</p>
+    <p><b>What it means for you.</b> Believe the <i>direction</i> of both and the <i>level</i> of neither to the hundred thousand. The policy-relevant reading is the one the Committee made: with the labour force shrinking, payrolls can print negative indefinitely without unemployment rising, so payrolls are no longer the variable that tells you whether the economy is weakening. Two things would settle it: the annual benchmark revision to the payroll survey, and the January population-control update to the household survey. Until then, watch the unemployment rate and the long-term-unemployed share together &mdash; the second is already moving the wrong way while the first improves, and that pairing is what a labour market looks like when it stops hiring rather than when it starts firing.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; every figure above read this morning from <a href="https://api.bls.gov/publicAPI/v2/timeseries/data/CUSR0000SA0?startyear=2025&amp;endyear=2026">the BLS public API</a> (series CUSR0000SA0, CUUR0000SA0, CUSR0000SA0L1E, CUUR0000SA0L1E, CUSR0000SA0E, CUUR0000SETB01, CUSR0000SAF1, CUSR0000SAH1, CUSR0000SEHF01, CUSR0000SETA02, CES0000000001, CES0500000003, LNS11000000, LNS12000000, LNS13000000, LNS14000000, LNS11300000, LNS13025703). <b>bls.gov</b>'s release pages returned 403 for the twenty-sixth consecutive day, so the component tables and the Bureau's own commentary were not read. Two figures here are second-hand and labelled as such in the shorts: <a href="https://lite.cnn.com/2026/12/10/economy/us-inflation-cpi-consumer-prices-november">CNN's reading of the release</a> gives computer hardware at a record 10.5% annual rate and airline fares up nearly 30%, neither of which this file pulled itself before the API's 25-request daily cap was reached.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>The labour-force chart replaces the usual yield curve. Keep alternating?</p>
+      <label><input type="radio" name="q_cpi_1" value="yes"> Yes &mdash; chart whatever the lead is about</label>
+      <label><input type="radio" name="q_cpi_1" value="rates"> No &mdash; the curve every day</label></div>
+    <div class="q"><p>Was the two-survey divergence box worth the space?</p>
+      <label><input type="radio" name="q_cpi_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_cpi_2" value="short"> Shorter next time</label>
+      <label><input type="radio" name="q_cpi_2" value="no"> No &mdash; give me the number and move on</label></div>
+  </fieldset>
+</article>
+<article id="nscale">
+  <h2>A data centre stopped for want of financing, and the Dow lost 1,587 points</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-c">Independent corroboration</span><span>New</span></p>
+  <p><b>Nscale</b>, a London-based company that rents out GPU capacity, said it had begun a &ldquo;managed ramp-down&rdquo; on a major data centre in <b>West Virginia</b>, pausing construction while it addresses &ldquo;project financing&rdquo;. That sentence did more damage to American equity indices on Thursday than any policy announcement this week.</p>
+  <p>The <b>Dow fell 1,587 points, or 3.1%</b> &mdash; its worst day in five weeks. The <b>S&amp;P 500 fell 2.9%</b> and the <b>Nasdaq 3%</b>, each the worst in nearly three weeks. The transmission path is specific rather than atmospheric: <b>Caterpillar fell almost 8%</b>, and Caterpillar has the second-largest weight in the Dow. The West Virginia campus was developed with Nvidia and with Caterpillar, which sells the power equipment. <b>Nvidia fell 5.5%</b>, erasing every gain since Jensen Huang was reinstated. <b>Nebius fell 9.9%</b> and <b>CoreWeave 6.4%</b>. The dollar index rose almost 1%, its best day in over a year.</p>
+  <p>Nvidia holds more than 5% of Nscale after a financing round in October 2025. And Nvidia's own quarterly report, filed the night before and <a href="2026-12-10.html#nvidia">covered here yesterday</a>, had named this exact risk: challenges for the companies it calls neoclouds are &ldquo;<i>elevated</i>&rdquo;, and they may face &ldquo;<i>delays or changes</i>&rdquo; in their ability to secure financing and complete projects. The filing described the hazard on Wednesday evening; the hazard appeared on Thursday morning.</p>
+  <p>The second input was the inflation print. Traders now price a <b>76% chance</b> of another increase in January, against 60% a month ago, and the Committee's own dot plot shows two more in 2027. &ldquo;<i>The market is worrying that the Fed is actually going to raise rates multiple times next year</i>,&rdquo; said Michael Lebowitz of RIA Advisors. Higher rates and project financing are the same problem seen from two ends.</p>
+  <p>What to watch is not the index. It is whether a second company of this kind announces a pause, and whether any of them says what the financing was contingent on. <b>Nscale's own newsroom carried no statement this file could read, and its site still lists West Virginia as an available data centre.</b></p>
+  <details>
+    <summary>Dig deeper: why project financing, not demand, is the constraint that bites first</summary>
+    <p>A neocloud buys GPUs, puts them in a building, and sells time on them. It is not a software business and its economics are nothing like one. The capital goes in up front &mdash; chips, land, transformers, switchgear, cooling, and a grid connection that may take years &mdash; and the revenue arrives over a contract term that is usually shorter than the asset's book life. That shape is why these companies are financed the way toll roads and power stations are financed: at the project level, with the asset and its contracted cash flows pledged against the debt, rather than on the parent's balance sheet.</p>
+    <p>Project finance has a particular failure mode. The lender's underwriting depends on a small number of assumptions &mdash; the offtake contract, the construction cost, the power price, the interest rate &mdash; and if any one of them moves far enough, the facility does not get smaller, it does not close. There is no partial drawdown that lets you build four-fifths of a data centre. So the observable, when financing goes wrong, is binary and public: construction stops. That is what a &ldquo;managed ramp-down&rdquo; is. It is also why this is a different kind of signal from a weak earnings report. A revenue miss tells you demand softened by some percentage. A paused site tells you a credit committee said no.</p>
+    <p>The reason it travelled into the Dow through Caterpillar rather than through a technology name is worth holding on to, because it is the clearest evidence yet that the AI buildout has become a heavy-industry story. The constraint on data centres stopped being chips some time ago; it is now generation, transmission and the equipment in between. Caterpillar sells engines and gensets into exactly that gap. When a single project pauses and the stock falls 8%, the market is telling you how much of that order book it had assumed was contracted and how little it believes is.</p>
+    <p>Two cautions against over-reading. First, one pause is one pause: Nscale is a mid-sized operator with sites in Norway, Iceland, Portugal, the United Kingdom, Texas and North Carolina, and a company addressing financing on one campus is not a company in distress. Second, the inflation print and the Fed's projections are doing some of the work here, and a 3% index day with a 1% dollar move is a macro day as much as a sector day. What makes the combination worth a lead rather than a short is that the two causes reinforce: the thing that makes project debt expensive is the same thing that makes the Fed hike, and the Fed has now told the market it expects to do it twice more.</p>
+  </details>
+  <p class="sources">Confidence: <b>Independent corroboration</b> on the market moves and the pause; the Nscale statement itself was not read at source. Sources: <a href="https://lite.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality">CNN's market report, 10 December</a>, which carries the Nscale language, the Nvidia shareholding and the index and single-stock moves; <a href="https://www.nscale.com/newsroom">Nscale's newsroom</a> and its data-centre list, fetched and read, which confirm the West Virginia site exists and carry no statement about it. <b>marketwatch.com</b> returned 401 and <b>reuters.com</b> 401, so no second newsroom's closing prices were obtained; the percentages are one outlet's.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Is the financing side of the AI buildout worth standing coverage?</p>
+      <label><input type="radio" name="q_nscale_1" value="yes"> Yes &mdash; open a thread on it</label>
+      <label><input type="radio" name="q_nscale_1" value="no"> No &mdash; only when a project actually stops</label></div>
+    <div class="q"><p>Daily index moves: in or out?</p>
+      <label><input type="radio" name="q_nscale_2" value="in"> In, when there is a cause</label>
+      <label><input type="radio" name="q_nscale_2" value="out"> Out &mdash; I can see a ticker</label></div>
+  </fieldset>
+</article>
+
+<article id="nvidia">
+  <h2>Nvidia says it will stop selling its systems abroad and start keeping them</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>Jensen Huang spent Thursday in a closed hearing before the House Intelligence Committee &mdash; his third appearance and the first announced in advance as classified. The reported reaction was uniformly bad for him. The substantive announcement in his prepared remarks is the thing that will outlast the reaction.</p>
+  <p>Going forward, Huang said, <b>Nvidia will retain ownership of the computer systems it supplies to overseas customers</b> &mdash; &ldquo;<i>giving us visibility into where every system is and who is using it</i>&rdquo; &mdash; and will carry out <b>periodic physical inspections</b>. Read as commerce that is a shift from selling hardware to leasing it. Read as export control it is something larger: title that stays with a US company is a hook that lets Washington attach continuing conditions to a machine after it has left the country, which is precisely what the present regime cannot do once a box is sold.</p>
+  <p>He also apologised. The affair with former Megaspeed executive Alice Huang, whom US officials suspect of ties to Chinese intelligence, &ldquo;<i>was a serious personal mistake</i>&rdquo;. Taking his personal devices into China and leaving them unattended around her &ldquo;<i>reflected poor judgment about security</i>&rdquo;. &ldquo;<i>I have seen no evidence that they were compromised, but that is not the standard.</i>&rdquo; And: &ldquo;<i>I should have been more careful. I'm sorry.</i>&rdquo;</p>
+  <p>It did not land. <b>Jim Himes</b>, the committee's senior Democrat: &ldquo;<i>From start to finish, this is a counterintelligence catastrophe.</i>&rdquo; Himes said that, on what he learned in the hearing, <b>federal officials still have not examined the devices Huang took into China</b>, and still have not given him a defensive briefing about his contacts. <b>Pat Fallon</b>, Republican of Texas, said he went in rooting for Huang and came out wondering &ldquo;whether this was criminal activity&rdquo;, and joined calls for him to resign. <b>Dan Crenshaw</b> criticised the number of times Huang said he did not recall and asked the FBI for a more rigorous investigation. Chairman <b>Rick Crawford</b> was more circumspect, saying he was disappointed by Huang's inability to answer some questions while appreciating his cooperation.</p>
+  <p>What to watch: whether the ownership-retention model turns up as a condition in a licence rather than a promise in a prepared statement, and whether Commerce opens a formal proceeding. The Commerce Secretary is before Congress on <b>17 December</b>.</p>
+  <div class="div">
+    <b class="lbl">Divergence: one source says the hearing went better than the microphones did</b>
+    <p><b>The point in dispute is how much Huang actually answered.</b> Crenshaw described a &ldquo;substantial&rdquo; number of &ldquo;I don't recall&rdquo; responses. A source familiar with the hearing told the same newsroom there were <i>fewer</i> such answers than at the last few appearances, and that Huang said he had been able to review corporate records that were unavailable to him while he was out of the company.</p>
+    <p><b>Why the accounts differ, and it is not obviously motive.</b> Both can be true at once: fewer non-answers than last time is entirely compatible with a substantial number of them. The members spoke on the record, immediately, to cameras; the unnamed source spoke to a reporter with an interest in how the company is seen. But note the mundane explanation first &mdash; the two statements measure different things, one a level and one a change, and this brief wrote down a week ago that reasoning from a speaker's interest is not evidence about the truth of what they said.</p>
+    <p><b>What it means for you.</b> Do not treat either characterisation as information about the substance. The hearing was classified; nothing said inside it is verifiable from outside, and the only checkable outputs are the prepared remarks and the members' statements. The two facts that would settle anything are both physical: whether the devices get examined, and whether a licence condition appears. Until then the business commitment is the only part of Thursday that can be tested.</p>
+  </div>
+  <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; the sales-model pledge is carried by four newsrooms on three continents, the prepared remarks by one. Sources: <a href="https://lite.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress">CNN, which obtained a copy of the opening remarks</a>; <a href="https://feeds.bbci.co.uk/news/world/rss.xml">the BBC</a>, <a href="https://rss.dw.com/rdf/rss-en-all">Deutsche Welle</a>, <a href="https://www.cbc.ca/webfeed/rss/rss-topstories">CBC</a> and <a href="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu</a> on the overhaul and the apology; and <a href="https://intelligence.house.gov/news/">the committee's own news page</a>, which confirms the 4 December announcement of a classified hearing for 10 December and that Chairman Crawford issued a statement afterwards. <b>The statement page itself did not resolve, so Crawford's words are as quoted by CNN.</b> <b>investor.nvidia.com</b> was fetched and carries nothing on the hearing. <b>sec.gov</b>'s press feed returned 403.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Ten days of Nvidia. Is the cadence right?</p>
+      <label><input type="radio" name="q_nvidia_1" value="right"> Right</label>
+      <label><input type="radio" name="q_nvidia_1" value="less"> Less &mdash; only on documents</label>
+      <label><input type="radio" name="q_nvidia_1" value="more"> More</label></div>
+    <div class="q"><p>Which thread matters more from here?</p>
+      <label><input type="radio" name="q_nvidia_2" value="model"> The ownership model and export control</label>
+      <label><input type="radio" name="q_nvidia_2" value="ci"> The counterintelligence investigation</label></div>
+  </fieldset>
+</article>
+<article id="votes">
+  <h2>Two Senate foreign-policy votes failed this week by four votes between them, unreported</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New</span></p>
+  <p>Read off the Senate's own roll-call list rather than anybody's coverage, the last working week of this Congress contains two foreign-policy votes that no outlet this file could reach has carried at all. Both failed narrowly.</p>
+  <p><b>Vote 298, Tuesday 8 December. Rejected 49&ndash;50.</b> A motion to proceed to <b>S.J.Res. 221</b>, a joint resolution providing for congressional disapproval of <b>the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia</b>, under section 123 of the Atomic Energy Act of 1954. A section 123 agreement is what lets American nuclear technology go to a foreign state, and Congress's only lever over one is a disapproval resolution. The Saudi agreement survived by one vote, in a chamber that changes hands in January.</p>
+  <p><b>Vote 302, Thursday 10 December. Rejected 46&ndash;50.</b> A motion to discharge <b>S.Res. 932</b> from the Foreign Relations Committee &mdash; a resolution requesting information on <b>Venezuela's human rights practices</b> under section 502B(c) of the Foreign Assistance Act of 1961. That section is a reporting demand, not a sanction: the chamber declined to ask the question.</p>
+  <p>Both are mechanisms rather than headlines, which is presumably why neither travelled. They are also the two ways a legislature constrains foreign policy without voting on a war: vetoing a nuclear transfer, and compelling a human-rights report that can trigger an aid cut-off. Each held by a margin one absence would have reversed.</p>
+  <p>And in the House on Thursday evening, a <b>fourth vote to rein in the President's war powers in Iran</b>, on a resolution by Rep. <b>Thomas Massie</b>. Four Republicans voted for it &mdash; Massie, <b>Brian Fitzpatrick</b>, <b>Nancy Mace</b> and <b>Warren Davidson</b> &mdash; fewer than in September, and three of them leave Congress in weeks. Davidson, who held his Ohio seat by a little more than three points, was the only returning Republican in favour. Seven Republicans were absent. <b>Chip Roy</b> voted no while saying he regretted not filing his own August resolution forcing a vote on the war with a dollar figure and a duration attached: &ldquo;<i>I just think we ought to be in the affirmative, not in the negative when your troops are in the field.</i>&rdquo;</p>
+  <p>A motion to proceed to the <b>fiscal 2027 budget resolution</b> was also rejected, 40&ndash;58, on 9 December. What to watch: whether the Saudi agreement draws a second disapproval resolution before it enters force.</p>
+  <div class="div">
+    <b class="lbl">Divergence: a third roll call that is not what its question line says it is</b>
+    <p><b>The point in dispute is what the Senate actually voted on, on Wednesday 9 December.</b> The chamber's own question line for <b>vote 300</b> reads: cloture on the motion to proceed to <b>H.R. 2913</b>, &ldquo;a bill to authorize support for Ukraine, and for other purposes&rdquo;. Rejected 45&ndash;50. Read alone, that is a Ukraine bill failing to clear a procedural hurdle, and this brief very nearly printed it as one. The companion morning edition in this archive, citing CBS, AP and El Pa&iacute;s, describes the same 45&ndash;50 roll call as the procedural vote on <b>Senate Republicans' broader year-end package</b> &mdash; the farm bill, the defence authorisation with its surveillance extension, health provisions and a weapons supplement.</p>
+    <p><b>Why both can be accurate, and the explanation is mundane procedure.</b> The phrase &ldquo;and for other purposes&rdquo; in the question line is the tell. The Senate routinely takes a bill the House has already passed and uses it as a <i>shell</i>: the text is struck and replaced by amendment with whatever the leadership wants to move, while the number and the original title persist on the calendar. So the roll call is correctly described both as a vote on H.R. 2913 and as a vote on the package, because by Wednesday they were the same object. The reported reason Democrats withheld cloture &mdash; that they had not seen the text and wanted language barring offensive funding for the Iran war &mdash; fits a package, not a Ukraine bill.</p>
+    <p><b>What it means for you.</b> Believe the package reading, and treat a Senate question line as the name of a vehicle rather than a description of its contents. The practical consequence is that there was <i>no</i> standalone Senate vote on Ukraine support this week, and anyone who reads the roll-call list the way this file first did will conclude there was. <b>congress.gov has returned 403 for weeks</b>, so the amendment history that would settle it in one click cannot be read here; the thing that would settle it is the <i>Congressional Record</i> for 9 December. This correction was made before publication rather than after, which is the only reason it is in a box instead of at the top of the story.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> for the Senate votes &mdash; question text, tally, result and date read from <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">the Senate's roll-call menu</a> this morning. <b>congress.gov returned 403</b>, so the operative text of S.J.Res. 221, H.R. 2913 and S.Res. 932 could not be read and no claim is made about their contents beyond the question line. The package reading of vote 300 is from <a href="2026-12-10-grok.html">this archive's companion morning edition of 10 December</a>, which cites CBS, AP and El Pa&iacute;s; those accounts were not read here directly. The House vote is <a href="https://lite.cnn.com/2026/12/10/politics/house-votes-trump-iran-rebuke">CNN's account</a>: <b>the tally was not obtained</b>, because <b>clerk.house.gov</b>'s vote pages do not render for a fetcher and this file's standing rule forbids guessing a roll-call number &mdash; a guess in September returned an unrelated August nomination vote. <b>state.gov returned 403</b>, so there is no US government description of the Saudi agreement here.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Reading the roll-call list as a source in its own right &mdash; keep doing it?</p>
+      <label><input type="radio" name="q_votes_1" value="yes"> Yes &mdash; every run</label>
+      <label><input type="radio" name="q_votes_1" value="sometimes"> Only when something passes</label></div>
+    <div class="q"><p>Which of these four should become a tracked thread?</p>
+      <label><input type="radio" name="q_votes_2" value="saudi"> The Saudi nuclear agreement</label>
+      <label><input type="radio" name="q_votes_2" value="ukraine"> The Ukraine bill</label>
+      <label><input type="radio" name="q_votes_2" value="venezuela"> Venezuela reporting</label>
+      <label><input type="radio" name="q_votes_2" value="all"> All of them</label></div>
+  </fieldset>
+</article>
+
+<article id="eeoc">
+  <h2>The agency that enforces discrimination law has abolished the data it screens with</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New</span></p>
+  <p>The Equal Employment Opportunity Commission filed a final rule for publication this morning rescinding <b>all six</b> of the workforce demographic reports it has required since 1966, together with the recordkeeping provisions that exist only to support them. It takes effect <b>60 days after publication</b>.</p>
+  <p>The reports are the <b>EEO-1</b> (private employers with 100 or more employees, and certain federal contractors &mdash; filed annually), the <b>EEO-2</b> (joint labour-management apprenticeship committees), the <b>EEO-3</b> (certain unions), the <b>EEO-4</b> (state and local governments), the <b>EEO-5</b> (public elementary and secondary school systems) and the <b>EEO-6</b> (institutions of higher education). Each requires a filer to classify its workforce by race, ethnicity and sex and report the counts, whether or not any allegation has ever been made against it.</p>
+  <p>The Commission gives <b>three grounds, each stated to be independently sufficient</b>. First, statutory: Title VII section 709(c) permits only reports that are &ldquo;reasonable, necessary, or appropriate&rdquo; for enforcement, and the Commission concludes these are not, because workforce composition &ldquo;<i>alone cannot establish whether discrimination occurred</i>&rdquo; and the burden &mdash; <b>over 5 million hours and $273 million</b> &mdash; outweighs the value. Second, constitutional: requiring the reports &ldquo;<i>violates the Constitution because they pressure filers to make race- and sex-conscious employment decisions without a justification that withstands strict scrutiny</i>&rdquo;. Third, constitutional avoidance, if the second ground is wrong.</p>
+  <p>The sharpest sentence in the rule is the mechanism it alleges: requiring every covered entity to report its composition &ldquo;<i>to a regulatory agency that might use that information against the entity if the report does not match the agency's expectations creates a foreseeable incentive for employers to curate race- and sex-based outcomes</i>&rdquo;. On that reading the reports do not detect discrimination, they induce it.</p>
+  <p>Sixteen alternatives were considered and rejected, among them transferring the series to a statistical agency, a restricted-access or cell-suppression regime, keeping EEO-1 Component 1 only, collecting biennially or by sample, raising the employee threshold, and retaining the records while dropping the reports. Substantive Title VII obligations are untouched, as is the Commission's power to subpoena demographic records in a specific charge investigation. What ends is the universal series &mdash; the sixty-year panel that every pay-gap study, state fair-employment agency and institutional investor has used.</p>
+  <p>What to watch: a legal challenge, and whether states step into the gap. The rule preserves state and local reporting requirements in a redesignated section 1602.10.</p>
+  <div class="div">
+    <b class="lbl">Divergence: a limit on what this box can do, stated first</b>
+    <p><b>The dispute is about significance, and this file has only one side's account of it.</b> The Commission's position is that a report which cannot prove discrimination is not &ldquo;appropriate for enforcement&rdquo;. Its critics' position, as the rule itself summarises it under the heading of reliance interests, is that the reports are a <i>screening</i> instrument rather than proof &mdash; the thing that tells an agency where to look before any charge exists. Both readings turn on the same statutory phrase.</p>
+    <p><b>Why the asymmetry, and it is a sourcing fact, not a judgement.</b> <b>eeoc.gov returned 404</b> for its newsroom and no comment filing was reachable, so every characterisation of the opposing view above is drawn from the agency's own paraphrase of its opponents inside a document written to defeat them. That is a weak evidentiary position and the right response is to say so rather than to stage a balance. What can be verified from the four corners of the rule is the Commission's reasoning, the burden figures it cites, the sixteen alternatives it rejected, and the fact that it adopted the proposal unchanged after a public hearing on 11 August and a comment period that closed on 24 August.</p>
+    <p><b>What it means for you.</b> Treat the statutory argument as genuinely arguable and the constitutional one as the reason the rule is written the way it is &mdash; three independent grounds is the structure an agency uses when it expects to lose one of them. The observable that resolves the policy question rather than the legal one: whether the Commission opens any systemic or pattern-or-practice matter in 2027 that it could not have found with a charge in hand. If it does, the screening argument was wrong. If its systemic docket shrinks, that was the data's job.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the final rule read in full this morning. Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/183.txt">EEOC final rule, RIN 3046-AB37, 29 CFR part 1602</a>, filed for public inspection 11 December 2026; the proposal it adopts is 91 FR 46332 (23 July 2026). <b>eeoc.gov returned 404</b>, so neither the Commission's press statement nor the hearing record was read.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Federal statistical series being discontinued &mdash; standing beat or not?</p>
+      <label><input type="radio" name="q_eeoc_1" value="yes"> Yes &mdash; track every one</label>
+      <label><input type="radio" name="q_eeoc_1" value="no"> No &mdash; only when a number I use disappears</label></div>
+    <div class="q"><p>When only one side of a disagreement is reachable, what should the box do?</p>
+      <label><input type="radio" name="q_eeoc_2" value="say"> Say so and stop, as here</label>
+      <label><input type="radio" name="q_eeoc_2" value="omit"> Omit the box entirely</label></div>
+  </fieldset>
+</article>
+<article id="shutdown">
+  <h2>A three-month stopgap, and what died with the deal</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-s">Single-sourced</span><span>Follow-up</span></p>
+  <p>Funding lapses tonight. <a href="2026-12-10.html#shutdown">Yesterday's issue</a> reported that the attempt to trade Iran war restrictions for Pentagon money had collapsed, leaving a stopgap and a deadline. The stopgap is a House-passed extension to <b>19 March</b>, carried <b>344&ndash;74</b> with <b>160 Democrats</b> voting for it, and with full-year money for the legislative branch, military construction and the Department of Veterans Affairs attached.</p>
+  <p><b>John Thune</b> said the Senate will vote on it Friday unless something &ldquo;gels&rdquo; with Democrats: &ldquo;<i>We play the hand we're dealt, and we're going to keep the government open.</i>&rdquo; As of the last roll call on the Senate's own list this morning it had not voted. The President: &ldquo;<i>I think we'll avert it.</i>&rdquo;</p>
+  <p>The consequential part is the wreckage. Thune's plan was to move the year's remaining business as one package with funding as the leverage: <b>the annual defence policy bill, a five-year farm bill, an extension of a key piece of the nation's surveillance authorities, and a water resources bill</b>. Senate Democrats blocked that package on Wednesday, <b>45&ndash;50</b> on cloture &mdash; the roll call discussed in <a href="#votes">the fifth lead</a>, which appears on the Senate's own list under the name of an unrelated Ukraine bill &mdash; saying they had not seen the text and wanted language barring offensive funding for the Iran war. The House's three-month approach then killed the leverage. Thune: the House plan &ldquo;<i>very much aligned with the priorities of Patty Murray and Chuck Schumer and Hakeem Jeffries</i>&rdquo;, and &ldquo;<i>obviously, the Democrats have no incentive now to work with us on any of these things, really. They know they, you know, in January, they take over.</i>&rdquo;</p>
+  <p>Speaker <b>Mike Johnson</b> meanwhile conceded to his right flank in a way that delays the defence authorisation, the surveillance extension and a Senate-passed college sports bill &mdash; the last dying with two Florida Republicans, Carlos Gim&eacute;nez and Mar&iacute;a Elvira Salazar, voting no.</p>
+  <p>Why Democrats did not force a shutdown, per <b>Rosa DeLauro</b>: &ldquo;<i>We are laying the groundwork to fully cut off funding for President Trump's illegal war of choice in Iran when we take control of the Congress.</i>&rdquo; <b>Ro Khanna</b> dissented &mdash; the House voted &ldquo;<i>to keep the war going till March, a hundred days</i>&rdquo;.</p>
+  <p>What to watch today: the Senate vote. After: whether the surveillance authority lapses, and <b>19 March</b>, when a Democratic House and Senate hold the appropriations pen against a President who has told them he will accept no restriction on the war.</p>
+  <p class="sources">Confidence: <b>Single-sourced</b> on the detail &mdash; one newsroom for the quotations, the 160-Democrat count and the list of bills. Sources: <a href="https://lite.cnn.com/2026/12/10/politics/senate-vote-government-shutdown">CNN on Thune and the plan's collapse</a> and <a href="https://lite.cnn.com/2026/12/11/politics/iran-war-funding-shutdown-democrats-trump">CNN's analysis of the Democratic calculation</a>; <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">the Senate roll-call list</a> for the fact that no funding vote had been taken as of Thursday; and <a href="https://www.nextgov.com/rss/all/">Nextgov</a> on the federal-workforce exposure; and <a href="2026-12-10-grok.html">this archive's companion edition of 10 December</a> for the 344&ndash;74 House tally and the full-year items attached, which it sources to CBS and AP. The 45&ndash;50 cloture tally is this file's own reading of the Senate roll-call list. <b>congress.gov returned 403</b>, so the text and number of the House bill were not verified here.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Should the brief track the four bills that fell out of the package?</p>
+      <label><input type="radio" name="q_shutdown_1" value="all"> All four</label>
+      <label><input type="radio" name="q_shutdown_1" value="spy"> Only the surveillance extension</label>
+      <label><input type="radio" name="q_shutdown_1" value="none"> None &mdash; wait for January</label></div>
+    <div class="q"><p>Thirteen days on the funding fight. Enough?</p>
+      <label><input type="radio" name="q_shutdown_2" value="yes"> Yes &mdash; drop it until March</label>
+      <label><input type="radio" name="q_shutdown_2" value="no"> No &mdash; stay on it</label></div>
+  </fieldset>
+</article>
+
+<article id="headstart">
+  <h2>Head Start's rulebook was rescinded this morning, and a citizenship check proposed</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+  <p>Two Head Start documents were filed for publication this morning, and together they are the largest change to the programme's rules in two decades. Both were read here in full.</p>
+  <p>The first is a final rule that <b>rescinds 45 CFR parts 1301 through 1305 in their entirety</b> &mdash; the Head Start Program Performance Standards, last revised in 2024 &mdash; and replaces them with a streamlined part 1301. Most of it <b>takes effect on publication</b>, with five provisions delayed 60 days. The Department puts annualised savings at <b>about $385 million</b> at a 7% discount rate, measured at full implementation in 2031 and assumed to continue in perpetuity.</p>
+  <p>What goes: federal qualification requirements for several non-education staff positions; the requirement to run a coordinated coaching strategy for education staff; the staff-break requirements introduced in 2024; and the minimum frequency at which programmes must aggregate and analyse child assessment data. What does <i>not</i> go, because the Department backed off its own proposal after comments: a <b>5% administrative cost ceiling</b>, an <b>English-language instruction requirement</b>, and a restriction on requiring or incentivising postsecondary education for staff. Screening, minimum service duration and home visiting, disability services, suspension and expulsion rules, transportation safety and data protection were retained or strengthened.</p>
+  <p>Three new obligations arrive with the deregulation. Section 1301.01(c)(4) <b>bars self-attestation of eligibility</b>, except for children experiencing homelessness. Section 1301.03(d) requires meals and snacks to be structured as learning opportunities, with outdoor activity when weather permits. And section 1301.06(b) requires programmes to &ldquo;<i>provide educational material and instruction that demonstrates healthy marriage as a positive good</i>&rdquo; &mdash; a new federal content mandate inside a rule whose stated purpose is reducing federal prescription. The Department delays it 60 days on the explicit ground that no programme has been doing it.</p>
+  <p>The second document is a proposed rule that would require <b>citizenship and immigration status verification</b>, so that &ldquo;<i>only U.S. citizens, U.S. nationals, and qualified aliens receive public benefits through the Head Start program</i>&rdquo;. Comments close <b>30 days after publication</b> &mdash; docket ACF-2026-0958. Read alongside the self-attestation ban, the two documents together convert enrolment from a declaration into a documentary process.</p>
+  <p>What to watch: the comment close, and the first designation-renewal cycle.</p>
+  <div class="div">
+    <b class="lbl">Divergence: the rule's two claims, and how it proposes to hold them together</b>
+    <p><b>The point in dispute is internal to the document.</b> The Head Start Act, at section 641A(a)(2)(C)(ii), forbids revisions that &ldquo;eliminate or reduce the quality, scope, or types&rdquo; of services required when the 2007 Act passed. This rule asserts it reduces none of those things and simultaneously claims $385 million a year in savings and the removal of dozens of requirements. Those are hard to hold together on their face, and the Department knows it.</p>
+    <p><b>How it reconciles them, which is the mechanism worth seeing.</b> Not by argument but by enforcement design. New section 1301.16(i) provides that a programme which uses the rule's new flexibility in a way that <i>results in</i> the elimination or reduction of quality, scope or types of services becomes subject to <b>open competition for its grant</b>. So the statutory floor moves from an ex ante prescription in the standards to an ex post sanction in the designation-renewal system. The rule also states the principle directly: &ldquo;<i>flexibility is permission, it is not a mandate</i>&rdquo;, and notes that states and philanthropies are free to keep applying the former standards as their own benchmarks.</p>
+    <p><b>What it means for you.</b> This is a real and testable design, not a dodge &mdash; but it relocates the burden of proof. Under the old rules a programme that cut a service was non-compliant on inspection; under these, it is non-compliant only once a monitoring review establishes that a local decision caused a reduction. The observable is the <b>first designation-renewal cohort decided under 1301.16(i)</b>: if programmes are put to competition on that ground, the floor holds; if the clause is never invoked while service hours fall, the savings were the service. For a parent, the practical change arriving soonest is documentary: no more attesting to eligibility.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; both documents read in full this morning. Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/172.txt">final rule, RIN 0970-AD30, &ldquo;Reducing Federal Burden for Head Start Programs&rdquo;</a> and <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/211.txt">proposed rule, RIN 0970-AD47, &ldquo;Ensuring Program Integrity for Head Start Programs&rdquo;</a>, both filed for public inspection 11 December 2026. The rule's evidence for its teacher-ratio changes is an ASPE report of September 2026, &ldquo;Research Does Not Identify an Optimal Teacher-Child Ratio That Improves Child Outcomes&rdquo;; <b>aspe.hhs.gov returned 403</b> and that report was not read. <b>acf.hhs.gov returned 202</b> with no readable press page and <b>regulations.gov returned 403</b>, so the docket itself was not opened.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Early-years policy: keep it as a lead-level beat?</p>
+      <label><input type="radio" name="q_hs_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_hs_1" value="short"> Below the line is fine</label></div>
+    <div class="q"><p>Should the brief file a note when a comment period closes?</p>
+      <label><input type="radio" name="q_hs_2" value="yes"> Yes &mdash; remind me on the date</label>
+      <label><input type="radio" name="q_hs_2" value="no"> No</label></div>
+  </fieldset>
+</article>
+
+<article id="israel">
+  <h2>Israel has a 58&ndash;50 minority government and a prime minister who was chief of staff</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p><a href="2026-12-10.html#israel">This brief said yesterday</a> that Thursday's confidence vote would decide the longest premiership in Israel's history. The Knesset approved the country's <b>38th government by 58 votes to 50, with 12 abstentions</b>, and <b>Gadi Eisenkot</b> was sworn in as Israel's 15th prime minister, also taking the interior ministry. Benjamin Netanyahu is out of office.</p>
+  <p>The number that matters is 58, because a majority is 61. <b>This is a minority government.</b> The Arab party <b>Ra'am</b> voted for it; the <b>Arab Joint List abstained</b>; and several members of Eisenkot's own bloc voted against precisely because the government depends on Arab parties &mdash; <b>Naftali Bennett</b>, Yashar's <b>Elyasaf Peretz</b>, Yisrael Beytenu's <b>Sharon Sharabi</b>, and United Torah Judaism's <b>Meir Porush</b> and <b>Elyakim Stark</b>. The coalition is Yashar, six B'Yachad members who broke from Bennett, Yesh Atid, the Democrats, Yisrael Beytenu and UTJ. Likud's <b>Nir Barkat</b> abstained after publicly asking Netanyahu to resign as party leader to allow a unity government.</p>
+  <p>Eisenkot's line at the swearing-in: &ldquo;<i>Loyalty will be to the kingdom, not the king.</i>&rdquo; Netanyahu's, from the opposition benches: bringing down the Iranian regime is the top priority and he will support the mission from there. The President invited Eisenkot to the White House and called him &ldquo;<i>a really nice guy</i>&rdquo;.</p>
+  <p>The US channel is the war. A government of 58 that needs Ra'am to survive, facing an opposition that agrees with it about Iran and disagrees about everything else, is not a government positioned to change the direction of a conflict &mdash; and the man it replaced has said he will back the campaign from outside. For a reader tracking whether anything about the Iran war moves, the honest reading is that the Israeli variable has become <i>less</i> likely to move, not more, because the new prime minister's majority depends on partners who would leave over the war and an opposition that would attack him for easing it.</p>
+  <p>What to watch: the first no-confidence motion; the conscription law, which is what UTJ is in the coalition for; and whether anything in the Iran campaign changes in the first fortnight.</p>
+  <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; the tally and the named defections from one newsroom reading the vote, the outcome from five. Sources: <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786">The Jerusalem Post on the 58&ndash;50 vote and who broke ranks</a>; <a href="https://www.theguardian.com/world/rss">The Guardian</a>, <a href="https://feeds.bbci.co.uk/news/world/rss.xml">the BBC</a>, <a href="https://rss.dw.com/rdf/rss-en-all">Deutsche Welle</a>, <a href="https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml">Channel NewsAsia</a> and <a href="https://www.batimes.com.ar/feed">the Buenos Aires Times</a> on the change of government; <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10">Wikipedia's current-events portal</a> as the negative check. <b>The Knesset's own press page returned a malformed response and timesofisrael.com returned 403</b>, so the official vote record was not read.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Israel's new government: how closely?</p>
+      <label><input type="radio" name="q_israel_1" value="iran"> Only where it touches the Iran war</label>
+      <label><input type="radio" name="q_israel_1" value="full"> Full political coverage</label>
+      <label><input type="radio" name="q_israel_1" value="less"> Less than this</label></div>
+    <div class="q"><p>Was yesterday's framing of the vote useful in hindsight?</p>
+      <label><input type="radio" name="q_israel_2" value="yes"> Yes &mdash; name the test in advance more often</label>
+      <label><input type="radio" name="q_israel_2" value="no"> No</label></div>
+  </fieldset>
+</article>
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Fifteen things found in this morning's source checks that did not clear the lead bar. The visible line is the judgement; the expansion is the substance, written here rather than linked away. Each ends with why it sits below the line.</p>
+
+<details class="short" id="s-cfpb">
+  <summary><b>US financials &middot; </b>The consumer bureau finalised a mortgage-servicing rule this morning, and the compliance date is a year after next December.</summary>
+  <div>
+    <p>The Consumer Financial Protection Bureau filed a final rule amending <b>Regulation X</b>, which governs what a mortgage servicer must do when a borrower stops being able to pay. Five changes: servicers may evaluate <b>incomplete</b> loss-mitigation applications in more circumstances; the procedural safeguards against foreclosure are widened to cover options offered on the basis of those incomplete applications; new alternative early-intervention notice requirements apply during forbearance; servicers must retain records evidencing compliance; and the remaining COVID-19 language comes out of the regulation.</p>
+    <p>The dates are the part a reader can act on. The rule is <b>effective 75 days after publication</b>, but the <b>mandatory compliance date is 13 December 2027</b> &mdash; a year and a day beyond the effective date. That gap is the whole operational story: a servicer may adopt the streamlined review as soon as it takes effect and is not obliged to until the end of next year, so for twelve months two regimes run side by side and which one a borrower gets depends on who services the loan.</p>
+    <p>The docket number, CFPB-2024-0024, shows this started under the previous administration as a borrower-protection measure. It arrives as a streamlining one.</p>
+    <p><b>Below the line because nothing changes for any borrower for 75 days, and nothing is required of any servicer for a year; it is a rule to diarise, not a development.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; the rule read in full. Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/387.txt">CFPB final rule, RIN 3170-AB04, 12 CFR part 1024</a>, filed for public inspection 11 December 2026; <a href="https://www.consumerfinance.gov/about-us/newsroom/">the Bureau's newsroom</a>, fetched and carrying nothing on it yet.</p>
+  </div>
+</details>
+
+<details class="short" id="s-h2b">
+  <summary><b>US politics &amp; policy &middot; </b>The same morning the wage floor rose for skilled visas, the government released 64,716 extra low-wage seasonal ones.</summary>
+  <div>
+    <p>Homeland Security and Labor filed a joint temporary rule issuing <b>up to 64,716 additional H-2B visas</b> for fiscal 2027, on top of the statutory cap. H-2B is the seasonal non-agricultural programme &mdash; landscaping, hospitality, seafood processing, construction labour. The supplemental visas go only to employers that attest they are &ldquo;<i>suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss)</i>&rdquo;, and only to nationals of designated countries, distributed in three allocations by the petitioner's start date of need.</p>
+    <p>The rule is effective from the date it is filed for public inspection &mdash; today &mdash; through <b>30 September 2027</b>, with one provision running to 2030. No petitions under the supplemental allocations will be accepted after <b>15 September 2027</b> or approved after 30 September.</p>
+    <p>Put beside this morning's prevailing-wage rule, the pair describes the policy precisely: the price of hiring a foreign engineer rises sharply, and the supply of foreign seasonal labourers is expanded by a number larger than the annual statutory cap. Whatever one thinks of either, they are not the same immigration policy, and the employer attestation standard is the only thing rationing the second.</p>
+    <p><b>Below the line because supplemental H-2B allocations have been issued most years and the mechanism is routine; the interest here is the juxtaposition, not the rule.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; read in full. Source: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/257.txt">DHS/DOL temporary rule, RIN 1615-AD27 and 1205-AC35</a>, filed for public inspection 11 December 2026.</p>
+  </div>
+</details>
+
+<details class="short" id="s-tps">
+  <summary><b>US politics &amp; policy &middot; </b>Lebanon's protected status is terminated, and family reunification parole ends for seven countries at once.</summary>
+  <div>
+    <p>Two immigration notices filed this morning. The first <b>terminates Temporary Protected Status for Lebanon</b>, effective 60 days after publication: the designation was due to expire on 27 November 2026, and after reviewing country conditions the Secretary determined Lebanon &ldquo;<i>no longer continues to meet the conditions for designation</i>&rdquo;. After the effective date, Lebanese nationals holding TPS lose it.</p>
+    <p>The second <b>terminates the Family Reunification Parole programmes for Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti and Honduras</b> &mdash; schemes dating from 2007, 2014 and 2023 that let US citizens and permanent residents bring in relatives with approved immigrant petitions while they waited for a visa. It supersedes a notice of the same title published on 15 December 2025. Termination is effective on publication. Individual parole notices will follow, giving people 60 days unless they already have an adjustment-of-status application on file as of the publication date. Employment authorisation based on the parole is revoked.</p>
+    <p>The population affected is people with approved family petitions, in the United States lawfully, who now have 60 days to find another basis to stay.</p>
+    <p><b>Below the line because both are the expected next step in a programme-by-programme wind-down this file has tracked since the autumn; the numbers affected are not in either notice.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; both notices read. Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/329.txt">USCIS, Termination of the Designation of Lebanon for TPS, CIS No. 2875-26</a>; <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/224.txt">USCIS, Termination of Family Reunification Parole Processes, CIS No. 2883-26</a>; <a href="https://www.uscis.gov/newsroom/all-news">the agency's newsroom</a>, fetched, carrying neither. <a href="https://www.jpost.com/international/article-917841">The Jerusalem Post</a> carried the Lebanon decision.</p>
+  </div>
+</details>
+
+<details class="short" id="s-curve">
+  <summary><b>Macro &amp; markets &middot; </b>Equities fell 3%, the dollar had its best day in a year, and the Treasury curve did not move at all.</summary>
+  <div>
+    <p>Treasury's own daily par yield curve for Thursday 10 December, read at source: <b>two-year 4.78%, five-year 4.78%, ten-year 4.93%, twenty-year 5.35%, thirty-year 5.30%</b>. Against Wednesday: the two-year unchanged, the five-year unchanged, the ten-year up a single basis point, the twenty-year unchanged, the thirty-year down one. On a day when an inflation print pushed the implied probability of a January increase from 60% to 76%, the Dow fell 3.1% and the dollar index rose almost 1%, the bond market did nothing.</p>
+    <p>That is worth recording rather than explaining away. The curve has already done its repricing: the ten-year was <b>5.01% on 8 December</b> and <b>5.08% on 3 December</b> before falling through the weak payroll print and the Fed's decision. A market that has moved 15 basis points in a week and then sits still through a hawkish surprise is telling you the hawkish surprise was already in the price.</p>
+    <p>The twenty-year at 5.35% against a thirty-year at 5.30% keeps the hump at the twenty-year point that this file has been tracking since October. Five basis points of inversion at the long end is not a market expecting a soft landing.</p>
+    <p><b>Below the line because &ldquo;nothing happened&rdquo; is a one-paragraph observation, however useful; it earns a lead only if the hump moves.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Sources: <a href="https://home.treasury.gov/api/rates/current.json">Treasury's current-rates artifact</a>, effective date 10 December 2026, and <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rate-archives/par-yield-curve-rates-2026.csv">the 2026 par-yield CSV</a>. The January probability is CME FedWatch as reported by <a href="https://lite.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality">CNN</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-canada">
+  <summary><b>Geopolitics &middot; </b>Canada is building its first foreign intelligence service, and one stated purpose is reducing dependence on the CIA.</summary>
+  <div>
+    <p>Prime Minister <b>Mark Carney</b> announced that Canada has been quietly building a foreign intelligence capability and will establish its first dedicated overseas service, expanding the Canadian Security Intelligence Service's mandate to collect abroad on <b>geopolitical and economic matters &mdash; explicitly including trade and diplomacy</b>. Canada has had a domestic security service and a signals-intelligence agency for decades but never a foreign human-intelligence service; it has relied on allies, principally the United States.</p>
+    <p>The reason this clears a US-channel bar rather than being a curiosity about Canadian institutions is the stated rationale. The wire account of the announcement puts it as reducing dependence on the CIA, and Carney framed it as Canada determining &ldquo;its own destiny&rdquo;. A Five Eyes partner standing up independent collection on <i>trade</i> is a partner that has concluded it cannot rely on shared product when the subject of the intelligence is the sharer. Read it next to the Senate hearing the same week at which members questioned the Pentagon's posture toward Canada &mdash; one senator called it &ldquo;a huge geopolitical mistake&rdquo;.</p>
+    <p>No budget, headcount or standing-up date was in the accounts read here, and <b>pm.gc.ca</b>'s news index was fetched without the announcement text being located.</p>
+    <p><b>Below the line because an announced intention to build an agency is not an agency; the first observable is a budget line or a statutory amendment.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; four newsrooms. Sources: <a href="https://feeds.bbci.co.uk/news/world/rss.xml">the BBC</a>, <a href="https://www.theguardian.com/world/rss">The Guardian</a>, <a href="https://www.cbc.ca/webfeed/rss/rss-topstories">CBC</a> (also for the Senate hearing), <a href="https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml">Channel NewsAsia</a>, and <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10">Wikipedia's current-events portal</a> citing AFP for the CIA-dependence rationale. <a href="https://www.pm.gc.ca/en/news">pm.gc.ca</a> fetched; statement not found.</p>
+  </div>
+</details>
+
+<details class="short" id="s-korea">
+  <summary><b>Geopolitics &middot; </b>South Korea's National Assembly impeached the chief justice of its Supreme Court, 169&ndash;4 &mdash; this run's negative-check find.</summary>
+  <div>
+    <p>The National Assembly voted <b>169 to 4</b> to impeach <b>Cho Hee-dae</b>, chief justice of the Supreme Court &mdash; the first impeachment of a sitting chief justice in South Korean history. The stated grounds include failure to safeguard judicial independence during the 2024 martial law crisis and alleged irregularities in the handling of an election-law case against Lee Jae Myung before he became president. The Constitutional Court has begun proceedings; the chief justice is suspended pending its ruling, as the opposition takes its argument to foreign press.</p>
+    <p>This is in the issue because it is the honest answer to the question this brief asks itself every run: what is the biggest story today that is not on my list? A legislature removing the head of its judiciary, with the complainant's party in power and the case partly about a case against the president, is the kind of event that decides whether a country's courts constrain its politics.</p>
+    <p>The US channel is real but indirect: South Korea hosts roughly 28,500 American troops and is the counterparty to a trade and investment relationship under renegotiation, and the predictability of its courts is part of that. It is not a channel that changes a price the reader pays.</p>
+    <p><b>Below the line because the altitude bar asks what changes for this reader, and the answer &mdash; the stability of a treaty ally's courts &mdash; is second-order until the Constitutional Court rules.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b>. Sources: <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_10">Wikipedia's current-events portal</a>, citing AFP via RFI and the Korea Herald; <a href="https://www.koreaherald.com/">the Korea Herald</a>'s own front page, which carries the impeachment vote, the start of Constitutional Court proceedings and a profile of the first impeached chief justice.</p>
+  </div>
+</details>
+<details class="short" id="s-pqc">
+  <summary><b>AI &amp; tech industry &middot; </b>A closed briefing by OpenAI and Anthropic moved House members toward accelerating federal post-quantum encryption.</summary>
+  <div>
+    <p>Members of both parties came out of a classified briefing supporting a faster federal shift to <b>quantum-resistant encryption</b>, and the briefers were <b>OpenAI and Anthropic</b> rather than government cryptographers. Some members then asked for a separate briefing from the administration's own cyber officials &mdash; which is the detail that tells you what happened in the room: they were persuaded by people who are not the government and would now like to hear the government's version.</p>
+    <p>This file opened a thread on <b>10 December</b>'s predecessor runs about Anthropic's cryptography work and the repricing it caused in crypto assets. The movement here is institutional rather than technical. A frontier lab briefing Congress on the timeline for breaking RSA is a lab asserting standing as a source of intelligence about its own field's capabilities, and the members' request for a government briefing is Congress noticing the asymmetry.</p>
+    <p>No timeline, no bill number and no classified content was reported. The federal migration programme already exists under the 2022 quantum computing preparedness statute and NIST's standards; what is at issue is the pace, and pace in federal IT is set by appropriations &mdash; which this Congress has just punted to 19 March.</p>
+    <p><b>Below the line because &ldquo;members signalled support&rdquo; is not a decision, and the substance was classified; a bill or an OMB deadline would promote it.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one trade outlet, reporting members' characterisations of a closed briefing. Source: <a href="https://www.nextgov.com/rss/all/">Nextgov, 10 December 2026</a>, which also carries a separate report that Cyber Command and other Defense Department systems have been targeted by foreign hackers using a modified version of an AI hacking tool linked to a Chinese engineer.</p>
+  </div>
+</details>
+
+<details class="short" id="s-virginia">
+  <summary><b>Energy &amp; grid &middot; </b>Virginia has become the first state to make utilities publish detailed grid-utilisation data &mdash; the number that decides who pays for data centres.</summary>
+  <div>
+    <p>Virginia now requires its utilities to report detailed grid utilisation data, described by the trade press as &ldquo;the most detailed utility data ever made public&rdquo;. The reason this matters far beyond Virginia is that every argument about whether data centres are raising household electricity bills turns on a number nobody outside a utility has: how much of the existing network is actually being used, where, and at what hours.</p>
+    <p>Without it, a utility proposing new transmission to serve a large load can assert necessity and a regulator has no independent basis to test it; with it, the same proposal can be checked against spare capacity. That is why the reporting is described as a tool of public scrutiny and a potential threat to utility profits, and why Virginia &mdash; which hosts the largest concentration of data centres in the world &mdash; is where it happened first.</p>
+    <p>Hold the national figure beside it: electricity prices are up <b>3.7% over the year</b> on this morning's primary reading of the CPI, in line with headline inflation and ahead of wages.</p>
+    <p><b>Below the line because the data is not published yet and no proceeding has turned on it; the first rate case argued from the new filings is the story.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one trade outlet. Source: <a href="https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/">Utility Dive, 10 December 2026</a>. <b>scc.virginia.gov returned 404</b>, so the commission's order was not read and the reporting requirement's scope and dates are not established here.</p>
+  </div>
+</details>
+
+<details class="short" id="s-tva">
+  <summary><b>Energy &amp; grid &middot; </b>The Tennessee Valley Authority wants a new gas plant in Kentucky and opened scoping this morning.</summary>
+  <div>
+    <p>TVA filed a notice of intent to prepare an <b>Environmental Impact Statement</b> for a proposed <b>natural-gas-fired generating station in Todd County, Kentucky</b>, under the title &ldquo;New Build Capacity 2032&rdquo;. Scoping comments are due <b>29 January 2027</b>, with a public open house to be scheduled.</p>
+    <p>Two things make this more than routine. The name: a federal utility is planning capacity for 2032 and starting its environmental review now, which is an honest statement of how long the pipeline is from intention to electrons. And the fuel: TVA published an Integrated Resource Plan in August 2026, and the first project out of it is gas, not nuclear, in a region whose load growth is driven substantially by data centres.</p>
+    <p>TVA is statutorily required to do &ldquo;least-cost planning&rdquo; evaluating the full range of resources including conservation and renewables. A single-project notice does not tell you whether that happened; the EIS alternatives chapter will, and that is the document to read when it appears.</p>
+    <p><b>Below the line because a notice of intent is the first step of a multi-year process and no capacity, cost or customer is named in it.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; the notice read in full. Source: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/625/259.txt">TVA notice of intent, EIS identification number EISX-455-00-000-1793716376</a>, filed for public inspection 11 December 2026. <b>tva.com/nepa returned 403</b>, so the scoping materials were not reached.</p>
+  </div>
+</details>
+
+<details class="short" id="s-nextera">
+  <summary><b>Energy &amp; grid &middot; </b>A $66.8 billion utility merger bought its settlement by ending a $494 million surcharge for a reactor that was never built.</summary>
+  <div>
+    <p>NextEra and Dominion reached a settlement with South Carolina stakeholders over their <b>$66.8 billion</b> merger, and the centre of the deal is the termination of a <b>$494 million nuclear surcharge</b> on customer bills. State regulators are due to vote by the end of January.</p>
+    <p>The surcharge is the residue of the abandoned V.C. Summer expansion, the project whose collapse in 2017 left South Carolina ratepayers paying for two reactors that do not exist. Ending it is the concession that makes a merger of this size politically survivable in that state, and it is a reminder of the arithmetic behind the nuclear-revival story: the AP1000 design is complete and licensed, and the trade press's framing this week is that nobody wants to be first after Vogtle <b>because the financial risk is lopsided</b> &mdash; utilities bear the overrun, ratepayers bear the surcharge, and the federal government bears neither.</p>
+    <p>That is the same constraint that stopped a data centre in West Virginia yesterday, seen from the regulated side of the meter: the technology is ready and the capital structure is not.</p>
+    <p><b>Below the line because the regulators have not voted, and a settlement agreement is a proposal until they do.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one trade outlet for the settlement terms. Sources: <a href="https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/">Utility Dive, 9 December 2026</a>, and its 10 December commentary on the AP1000. <a href="https://psc.sc.gov/">The South Carolina Public Service Commission's site</a> was fetched; the docket and the scheduled vote date were not located in it.</p>
+  </div>
+</details>
+
+<details class="short" id="s-gao">
+  <summary><b>US politics &amp; policy &middot; </b>The auditors say the Pentagon cannot tell whether its expanded border mission is working, because it never defined success.</summary>
+  <div>
+    <p>The Government Accountability Office reported that the Defense Department's draft concept plan for its expanded support to the southern border describes objectives and operational tasks but does not define <b>how it will measure progress toward any of its objectives</b>, does not define how it will measure progress toward its operational tasks, and has not determined future requirements for <b>personnel, equipment or locations</b>.</p>
+    <p>The finding is narrower than it sounds and more damaging for it. This is not a judgement about whether the military should be at the border; it is a finding that the department deploying troops there has no instrument that could tell it, or Congress, whether the deployment achieves anything &mdash; and no stated view of what it will need next year. Appropriations decisions about the mission therefore cannot be informed by its effectiveness, because effectiveness is not measured.</p>
+    <p>GAO published four reports the same day, among them one finding that the Census Bureau needs further testing before it uses <b>mail carriers as enumerators</b> for the 2030 count &mdash; a change tested this year in Spartanburg, South Carolina and Huntsville, Alabama, and a live thread in this file.</p>
+    <p><b>Below the line because the report's recommendations are process recommendations and the full text was not read &mdash; gao.gov's product pages returned 403 and only the published summaries were available.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> for the summary text, which is GAO's own. Source: <a href="https://www.gao.gov/rss/reports.xml">GAO's reports feed</a>, 10 December 2026 &mdash; GAO-27-109472 on the border mission and GAO-27-109166 on the census. The report PDFs themselves returned 403.</p>
+  </div>
+</details>
+
+<details class="short" id="s-measles">
+  <summary><b>Science &amp; public health &middot; </b>The measles death toll rose to 13 the same week every state's epidemiologists agreed on what counts as a measles death.</summary>
+  <div>
+    <p>The CDC's website now reports <b>13 measles-related deaths in 2026</b>, up from 12. The increase follows the <b>Council of State and Territorial Epidemiologists</b> &mdash; more than 3,000 members from every state, territory and the District of Columbia &mdash; agreeing this week on updated criteria for classifying a measles fatality, an effort undertaken after the CDC asked for a consistent approach. This file opened a thread on exactly that definitional question on 7 December; the trigger has fired.</p>
+    <p>The context figures: more than <b>9,200 confirmed cases</b> and at least <b>19 deaths</b> since January 2025, the worst resurgence in more than three decades, and the Pan American Health Organization revoked the United States' measles elimination status last month after nearly thirty years.</p>
+    <p>The reason a definition matters more than one additional death: a count that rises because the rule changed is not the same as a count that rises because more people died, and for the next year every comparison across states and across months will straddle the change. Anyone citing a measles death toll from here should say which definition produced it.</p>
+    <p><b>Below the line because one reclassified death is a small number and the new criteria themselves were not read &mdash; cstepublichealth.org refused the connection outright.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one wire account of CDC website data. Source: <a href="https://www.jpost.com/health-and-wellness/article-917844">Reuters via The Jerusalem Post, 11 December 2026</a>. <b>cdc.gov returned 403</b> on its measles data page, so the figure was not read at the agency; <a href="https://data.cdc.gov/api/views/metadata/v1">data.cdc.gov</a> answered but its dataset index did not surface the series.</p>
+  </div>
+</details>
+
+<details class="short" id="s-freight">
+  <summary><b>Macro &amp; markets &middot; </b>Diesel is down about a dollar in five weeks, rail had its best November ever, and importers expect a record December.</summary>
+  <div>
+    <p>Three freight readings that together describe an economy moving more goods at lower fuel cost. EIA's weekly print for the week ending 7 December: <b>retail diesel $5.286 a gallon</b>, down 18.8 cents on the week and down from $5.695 two weeks earlier &mdash; and still <b>$1.62 above a year ago</b>. Regular gasoline <b>$3.464</b>, down 4.1 cents on the week and <b>52.4 cents above a year ago</b>. Florida: <b>$3.358</b>, up 7.7 cents on the week.</p>
+    <p>Against that, the Association of American Railroads' monthly report gives <b>record US rail traffic and intermodal volumes for November</b>, driven by carload commodities and industrial steel, and the National Retail Federation has raised its import forecast to record volumes for November and December with a stronger start to 2027.</p>
+    <p>The distinction that keeps this honest, and that this file has got wrong before: falling diesel is a <i>fuel surcharge</i> story and shows up separately from linehaul rates, which are a capacity-and-demand story. Both are moving, in opposite directions for shippers &mdash; cheaper fuel, tighter capacity.</p>
+    <p><b>Below the line because the EIA print is Monday's and already in the record; the new information is the AAR and NRF readings, which are forecasts and monthly aggregates rather than events.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> for the fuel prices. Sources: <a href="https://www.eia.gov/petroleum/gasdiesel/">EIA's gasoline and diesel update</a>, release date 8 December 2026, read from its three HTML tables; <a href="https://www.freightwaves.com/feed">FreightWaves</a> for the diesel framing, the AAR report and the NRF forecast; <a href="https://www.aar.org/news/">aar.org</a> was fetched and its November report was not located on the page served.</p>
+  </div>
+</details>
+
+<details class="short" id="s-stocks">
+  <summary><b>US politics &amp; policy &middot; </b>The House passed a stock-trading restriction covering the President and itself, and the Democrats who voted for it say it is too weak.</summary>
+  <div>
+    <p>The House passed a bill by Administration Committee chairman <b>Bryan Steil</b> barring officials in all three branches &mdash; including the President, the Vice President, federal judicial officers and senior executive-branch officials, and extending to spouses and dependent children &mdash; from <b>future</b> purchases and sales of individual listed stocks, with stricter reporting and penalties.</p>
+    <p>What it does not do is the point. It does not require anyone to sell existing holdings while in office, and it still permits trading in private stock. Officials may keep certain investment funds. Many Democrats who voted for it say they will pass an outright ban in January.</p>
+    <p>A competing proposal by <b>Anna Paulina Luna</b>, which went further, was voted down after the Office of Government Ethics and members raised drafting objections &mdash; but the pressure behind it is what forced Steil to extend his bill to all three branches. An earlier version passed in July carrying voter-ID language and was blocked in the Senate. The governing statute has not been updated since 2012, and the Republican Senate has not taken a floor vote on any version that covered the President.</p>
+    <p><b>Below the line because the Senate has not scheduled it and a bill that grandfathers existing holdings changes no current officeholder's portfolio.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://lite.cnn.com/2026/12/09/politics/house-passes-stock-trading-bill">CNN, 9 December 2026</a>. <b>congress.gov returned 403</b>, so the bill text and number were not verified &mdash; an item owed since 10 December and still owed.</p>
+  </div>
+</details>
+
+<details class="short" id="s-ice">
+  <summary><b>US politics &amp; policy &middot; </b>ICE's internal watchdog took about 30,000 misconduct emails in five months and kept no reliable record of them.</summary>
+  <div>
+    <p>A Department of Homeland Security inspector general report, not publicly released, found that ICE's <b>Office of Professional Responsibility</b> used an <b>email inbox</b> to receive and review an estimated <b>30,000 emails</b> between January and May relating to excessive use of force and other misconduct &mdash; a sharp increase on previous years &mdash; and that the office did not maintain &ldquo;<i>complete or reliable data on allegations</i>&rdquo; from August 2025 to May 2026.</p>
+    <p>The consequence is stated by the auditors in a single line: &ldquo;<i>ICE's poor data management significantly limited our ability to determine whether ICE properly assessed and referred excessive use-of-force allegations for investigation or further review.</i>&rdquo; That is the finding that matters. It is not that allegations were dismissed; it is that nobody, including the inspector general, can establish what happened to them.</p>
+    <p>An ICE spokesperson called the report &ldquo;<i>performative outrage over a process ICE was already modernizing</i>&rdquo;, attributed the rise in allegations to a &ldquo;left wing manufactured surge&rdquo;, and said the agency is building &ldquo;a fully auditable digital tipline and centralized case management system&rdquo;.</p>
+    <p><b>Below the line because the report has not been published and this file has read only one newsroom's account of it; oig.dhs.gov returned 404 for its reports index.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom, which says it reviewed the unreleased report. Source: <a href="https://lite.cnn.com/2026/12/09/politics/ice-struggled-track-misconduct-allegations-watchdog-report">CNN, 9 December 2026</a>. This was named as an owed item in <a href="2026-12-10.html#s-ice">yesterday's issue</a> and is now partly answered.</p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>Tune the next issue</legend>
+  <div class="q"><p>Fifteen items below the line. Were the right things ranked below it?</p>
+    <label><input type="radio" name="q_also" value="yes"> Yes</label>
+    <label><input type="radio" name="q_also" value="promote"> No &mdash; one of these should have led</label>
+    <label><input type="radio" name="q_also" value="fewer"> Too many; cut the tier</label>
+    <label><input type="radio" name="q_also" value="more"> Too few; I want more of these</label></div>
+</fieldset>
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against Pasco, Pinellas, Tampa and the state, not against Washington.</p>
+
+<details class="short" id="fl-fire">
+  <summary><b>Florida &middot; </b>Pinellas commissioners discussed charging a separate fee for fire services, because of Amendment 3.</summary>
+  <div>
+    <p>Pinellas County commissioners on Thursday discussed introducing a <b>fire assessment fee</b>, explicitly in anticipation of the impact of <b>Amendment 3</b>. This is the mechanism this brief has said since November was the one to watch, and it is now on a commission agenda in the reader's own county.</p>
+    <p>The logic is simple and worth stating plainly, because it is how a property-tax cut becomes a bill rather than a saving. Amendment 3 constrains what a county can raise from ad valorem property taxes. Fire protection is one of the largest items those taxes fund. A <b>special assessment</b> is not an ad valorem tax: it is a charge levied on each parcel for a specific service, it is not calculated on assessed value, and it is not subject to the same constitutional cap. Shifting fire funding from the millage to an assessment therefore keeps the service funded and moves the cost off the capped line &mdash; and it changes who pays, because an assessment per parcel falls more heavily on lower-valued property than a millage does.</p>
+    <p>No rate, no effective date and no vote: this was a discussion item. The county's own agenda page was not reachable this morning.</p>
+    <p><b>Below the line because nothing was voted, and the number that decides whether this is a saving or a transfer &mdash; the proposed rate &mdash; does not exist yet.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one local newsroom's account of a commission discussion. Source: <a href="https://www.wfla.com/news/pinellas-county/pinellas-county-considering-fee-for-fire-services-amid-amendment-3-worries/">WFLA, 11 December 2026</a>, headline and summary; <b>wfla.com's article pages returned 403</b>, so the discussion itself was not read. <b>pinellas.gov returned 404</b> for its commission agenda index.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-freekill">
+  <summary><b>Florida &middot; </b>Two competing repeals of Florida's &ldquo;free kill&rdquo; law have been filed, and the difference between them is a damages cap.</summary>
+  <div>
+    <p>Representatives <b>Clay Yarborough</b> and <b>Dana Trabulsy</b> have filed competing bills to repeal Florida's so-called &ldquo;free kill&rdquo; provision, with <b>Byron Donalds</b> signalling support for caps. The Senate version limits payouts; the House version has no cap.</p>
+    <p>The provision at issue is the Florida rule that bars adult children and parents of adult decedents from recovering non-economic damages in medical malpractice wrongful-death claims &mdash; which means that when an adult with no spouse and no minor children dies through negligence, there is in practice no one who can sue for the loss. Florida is the only state with that bar. Repeal has passed the legislature before and been vetoed, and the fight each time has been over whether repeal arrives with a cap on non-economic damages attached.</p>
+    <p>That is the whole substance of these two filings, and it is not a technicality: a repeal with a low cap restores the right to sue while limiting recovery to a level at which few cases are economic to bring. The governor's position and the cap number are the two things to watch.</p>
+    <p><b>Below the line because these are filed bills before a session that has not begun, and no cap figure has been published.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one state outlet's summary. Source: <a href="https://floridapolitics.com/feed/">Florida Politics, 10 December 2026</a>. The bill texts were not read. The same outlet reports the state's chief financial officer, <b>Blaise Ingoglia</b>, urging insurers to publicly defend Florida's 2023 tort reforms &mdash; the context in which any cap will be argued.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-wnv">
+  <summary><b>Florida &middot; </b>A locally acquired West Nile case has been confirmed in Pinellas County.</summary>
+  <div>
+    <p>The Florida Department of Health in Pinellas County announced on Thursday <b>one confirmed case of locally acquired West Nile virus</b>. &ldquo;Locally acquired&rdquo; is the operative phrase: it means the infection was contracted from mosquitoes in the county rather than imported by a traveller, which establishes local transmission rather than exposure.</p>
+    <p>One case is one case. The reason it is in the issue is that this file has carried a vector-borne disease thread for Tampa Bay since the dengue cluster in the autumn, and the question that thread exists to answer is whether the mosquito season is now effectively year-round in Pinellas and Hillsborough. A confirmed local West Nile infection in the second week of December is evidence on that question and is the kind of data point that only a county health department publishes.</p>
+    <p>What a reader can do with it: the county's mosquito-control advisories are the actionable output, and the state arbovirus surveillance report &mdash; published weekly, as a PDF that this file has never been able to parse &mdash; is where the case will appear with its serology.</p>
+    <p><b>Below the line because a single case is thin, and the surveillance report that would put it in context was not read.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; the county health department as reported by one local newsroom. Source: <a href="https://www.wfla.com/feed/">WFLA, 10 December 2026</a>, headline and summary only; the article page returned 403. <a href="https://www.wusf.org/">WUSF</a> and <a href="https://fox13news.com/tag/us/fl/pasco">Fox 13's Pasco tag feed</a> were read this morning and carry nothing on it; <b>tampabay.com</b> was fetched and is paywalled beyond the lede as usual.</p>
+  </div>
+</details>
+<button id="send">Send this feedback as a GitHub issue</button>
+
+<h2 class="section">Sources, and what refused</h2>
+<footer>
+  <p><b>Checked this morning &mdash; 74 hosts, of which 47 answered.</b> Standing set: <b>lite.cnn.com</b>, <b>feeds.bbci.co.uk</b>, <b>bbc.com</b>, <b>aljazeera.com</b>, <b>theguardian.com</b>, <b>channelnewsasia.com</b>, <b>cbc.ca</b>, <b>scmp.com</b>, <b>rss.dw.com</b>, <b>jpost.com</b>, <b>thehindu.com</b>, <b>batimes.com.ar</b>, <b>handelsblatt.com</b>, <b>gcaptain.com</b>, <b>en.wikipedia.org</b> and <b>wusf.org</b>; with the standing document set <b>federalregister.gov</b>, <b>home.treasury.gov</b>, <b>eia.gov</b>, <b>justice.gov</b>, <b>gao.gov</b>, <b>supremecourt.gov</b>, <b>senate.gov</b> and <b>clerk.house.gov</b>. Opened because a story led there, or because the half-outside rule needed widening at the items marked unread: <b>api.bls.gov</b>, <b>bea.gov</b>, <b>consumerfinance.gov</b>, <b>uscis.gov</b>, <b>intelligence.house.gov</b>, <b>investor.nvidia.com</b>, <b>nscale.com</b>, <b>nextgov.com</b>, <b>utilitydive.com</b>, <b>freightwaves.com</b>, <b>aar.org</b>, <b>stb.gov</b>, <b>ntsb.gov</b>, <b>cftc.gov</b>, <b>ustr.gov</b>, <b>psc.sc.gov</b>, <b>pm.gc.ca</b>, <b>koreaherald.com</b>, <b>data.cdc.gov</b>, <b>floridapolitics.com</b>, <b>wfla.com</b>, <b>fox13news.com</b> and <b>tampabay.com</b>.</p>
+
+  <p><b>The find of the run is a route, not a story.</b> <b>bls.gov</b> has returned 403 to this brief for twenty-six consecutive days &mdash; the longest refusal in this file's history &mdash; and this morning the Bureau's own public API at <b>api.bls.gov</b> answered every request on the first attempt and supplied the entire inflation and labour-market basis of the second lead. Two operating notes for whoever runs this next: the unregistered API is capped at <b>twenty-five requests a day</b>, which was reached this morning and cost two component series; and a single GET returns one series at a time, so the twenty-five must be budgeted before the run starts, not during it. The agency's website being unreachable has cost this brief primary sourcing on every CPI and payroll print since mid-November, and did not need to.</p>
+
+  <p><b>Notes on several of the rest.</b> <b>bea.gov</b>, <b>ntsb.gov</b>, <b>stb.gov</b>, <b>cftc.gov</b>, <b>ustr.gov</b>, <b>justice.gov</b>, <b>supremecourt.gov</b>, <b>gcaptain.com</b>, <b>scmp.com</b>, <b>handelsblatt.com</b>, <b>aljazeera.com</b>, <b>data.cdc.gov</b>, <b>investor.nvidia.com</b>, <b>fox13news.com</b>, <b>tampabay.com</b> and <b>wusf.org</b> were each fetched and read and carried nothing today that a named source here does not carry better &mdash; <b>stb.gov</b> in particular was opened for the 18 December Union Pacific&ndash;Norfolk Southern acceptance decision and served no readable list again. The Federal Register's <b>public-inspection</b> endpoint returned <b>120 documents</b> for today and is the source of four leads and four shorts; its <b>documents.json</b> endpoint returned a count of zero for 11 December, exactly as this file's notes predict before 8:45am Eastern. <b>clerk.house.gov</b> answered with a page containing no vote data, which is why the Iran war-powers tally is absent above rather than guessed.</p>
+
+  <p><b>Refused outright, or unusable.</b> <b>bls.gov</b>, 403, twenty-sixth consecutive day. <b>sec.gov</b>, 403. <b>dol.gov</b>, 403 &mdash; so the Department published the largest immigration-wage change in twenty years this morning and its own newsroom could not be read. <b>eeoc.gov</b>, 404. <b>cdc.gov</b>, 403. <b>aspe.hhs.gov</b>, 403. <b>acf.hhs.gov</b> returned 202 with no readable content. <b>regulations.gov</b>, 403, so no docket was opened. <b>congress.gov</b>, 403 &mdash; the standing refusal that cost the most today, since three Senate resolutions are discussed above from their question lines alone. <b>state.gov</b>, 403. <b>oig.dhs.gov</b>, 404. <b>cbo.gov</b>, 403. <b>fdic.gov</b>, 403. <b>nrc.gov</b>, 403. <b>fmc.gov</b>, 404. <b>tva.com</b>, 403. <b>scc.virginia.gov</b>, 404. <b>pinellas.gov</b>, 404. <b>apnews.com</b>, 403. <b>reuters.com</b> and <b>marketwatch.com</b>, 401 &mdash; which is why Thursday's closing prices are one newsroom's. <b>text.npr.org</b>, 403, the first failure of this file's best general sweep in weeks. <b>timesofisrael.com</b>, 403. <b>time.com</b>, 404. <b>heraldtribune.com</b>, 402. <b>cstepublichealth.org</b> refused the connection outright. <b>main.knesset.gov.il</b> returned a malformed status.</p>
+
+  <p><b>Scorecard.</b> <b>Two observables this file named in writing resolved overnight, and both are reported in the leads rather than here.</b> On 10 December this brief said the test of the Committee's labour-market sentence was the participation rate, and that an error would show up as a rising unemployment rate; the primary data says participation fell to 61.8%, the unemployment rate fell to 4.0%, and <b>the Committee was right</b>. On 10 December this brief also said Thursday afternoon's Knesset vote would decide the matter; it did, 58&ndash;50. <b>One long-standing owed item closed itself without being chased:</b> the $100,000 H-1B entry payment, open on this watchlist since 20 September, has been vacated by a federal district court &mdash; <i>State of California v. Mullin</i>, 833 F.Supp.3d 50 (D. Mass. 2026) &mdash; and this brief learned it from a footnote in an unrelated Labor Department rule. <b>One standing discipline note:</b> the half-outside-the-watchlist rule bound twice this morning and was satisfied twice by widening at items the issue had marked unread, never by recounting. That is now the fifth consecutive occasion on which widening at the unread items has produced something the issue used &mdash; this time the BLS API, the Senate roll-call list and the House Intelligence Committee's own news page.</p>
+
+  <p><b>Dormant threads, one line each.</b> <b>Gulf states &amp; Article 51</b> &mdash; no trigger since 20 October. <b>Autonomous weapons regulation</b> &mdash; superseded by the live &ldquo;Autonomous and AI-assisted weapons&rdquo; thread. <b>Indonesia free-meals programme</b> and <b>Anak Krakatau</b> &mdash; nothing since September; both are candidates for retirement. <b>Nobel economics 2026</b> &mdash; resolved and retiring. <b>Nepal&ndash;Tibet glacial flood</b>, <b>Israel&ndash;Lebanon June framework</b> and <b>EU&ndash;Greenland partnership</b> &mdash; dormant since September; the Lebanon thread is the one most likely to wake, and today's TPS termination is not that trigger.</p>
+
+  <p><b>Owed, highest value first.</b> The operative text of S.J.Res. 221 and the terms of the US&ndash;Saudi section 123 agreement &mdash; the single most valuable outstanding item, because a one-vote survival deserves to be reported on what it actually permits. The text and number of the House funding bill and of the Steil stock-trading bill. H.R. 2913's contents. The DHS inspector general's ICE report, when published. The Nscale statement and what its West Virginia financing was contingent on. Whether Commerce writes Nvidia's ownership-retention model into a licence condition, and what the 17 December Lutnick hearing says about dates. The CSTE measles-death criteria. The Virginia commission's grid-data order. The Head Start docket and the ASPE teacher-ratio report. The Kroger suspension at source. The 18 December Surface Transportation Board decision on the 21 responsive applications in FD 36873. The ten-year benchmark revision to the payroll survey and the January population controls. The two CPI component series the API cap cost: food at home, and computer hardware. A working address for <b>bls.gov</b>'s release pages, <b>congress.gov</b>, <b>eeoc.gov</b>, <b>oig.dhs.gov</b>, <b>regulations.gov</b>, <b>pinellas.gov</b>'s agendas and <b>wfla.com</b>'s article pages. And the answer to the standing question below.</p>
+
+  <p><b>Standing question to the reader, unanswered since 11 September.</b> Oil strikes and the pump price run as one causal chain in this brief, by your instruction. The question asked again in September was whether that still holds when the strait in question is the Bab el-Mandeb rather than Hormuz, because they are different waters with different war-risk listings and different products moving through them. It is still unanswered, and it still changes how two threads are written.</p>
+
+  <p class="meta">The Brief &middot; Issue No. 98 &middot; Friday, 11 December 2026 &middot; written and checked between 01:40 and 04:30 Eastern. Everything above was fetched this morning unless dated otherwise. Where a document was read at source it says so; where it was not, it says that too.</p>
+</footer>
+
+</div>
+<script>
+document.getElementById('send').addEventListener('click', function () {
+  var out = [];
+  document.querySelectorAll('article, h2.section').forEach(function (el) {
+    var id = el.getAttribute('id') || 'section';
+    var sets = el.tagName === 'ARTICLE' ? el.querySelectorAll('fieldset') : [];
+    var lines = [];
+    sets.forEach(function (fs) {
+      fs.querySelectorAll('input[type=radio]:checked').forEach(function (r) {
+        lines.push('- ' + r.name + ': ' + r.value + ' (' + r.parentNode.textContent.trim() + ')');
+      });
+    });
+    if (lines.length) { out.push('## ' + id + '\n' + lines.join('\n')); }
+  });
+  var tier = [];
+  document.querySelectorAll('input[name=q_also]:checked').forEach(function (r) {
+    tier.push('- q_also: ' + r.value + ' (' + r.parentNode.textContent.trim() + ')');
+  });
+  if (tier.length) { out.push('## also-today\n' + tier.join('\n')); }
+  if (!out.length) { out.push('(no answers selected)'); }
+  var body = 'Feedback on issue No. 98, 11 December 2026.\n\n' + out.join('\n\n');
+  var url = 'https://github.com/historiocity/News-Agent/issues/new?labels=brief-feedback'
+    + '&title=' + encodeURIComponent('Brief feedback: 2026-12-11')
+    + '&body=' + encodeURIComponent(body);
+  window.open(url, '_blank');
+});
+</script>
+</body>
+</html>
