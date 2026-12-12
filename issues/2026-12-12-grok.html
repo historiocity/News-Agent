@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &mdash; Saturday, 12 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .corr { background:var(--box); border-left:3px solid var(--accent); padding:.6rem .9rem; margin:.4rem 0 1rem; font-size:.94rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 99-grok &middot; Saturday, 12 December 2026 &middot; Grok edition</div>
+  <h1>AI&rsquo;s money problems reach Texas and West Virginia, a cyber emergency spreads to health exchanges, and Congress gives the executive the Copyright Office</h1>
+  <p class="sub">Ten stories at length, eleven in brief. Built on the Issue 10 layout (2026-09-10b); not on the Claude or Action edition for today.</p>
+  <p class="prov"><b>91 sources checked, 75 of them outside the watchlist.</b> Six lead stories are subjects with no lead in the last three issues of this brief; four continue threads (state cyberattacks, Nscale and AI financing, the Fed path, Iran and oil), under the cap of four. Every lead compared at least two independent accounts, or a primary document plus one; the provenance of each is in its source line. <b>Biggest story not on my list:</b> the Serbian explosives-factory blast (several dead, hundreds hurt per Al Jazeera and ABC Australia), which I left out for want of a US policy channel, and the Milwaukee Islamic-centre shooting, an individual act of violence with no policy consequence yet; both are in the footer. The Pentagon&rsquo;s ninth UAP release did not appear in any news feed I swept; I found it by checking the archive directly, and it leads.<br><br>
+  <b>Where this edition could not reach.</b> The FDIC, BLS, CDC, War.gov, Axios, Banking Dive, Utility Dive, The Hill, NYT and AP pages returned errors to direct fetch, so those items are read through search summaries or other outlets and say so.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#ai-financing">Two-thirds of the data centres planned in Texas have no customer under contract, and the Nvidia-backed West Virginia campus is paused for want of money</a></li>
+    <li><a href="#fed-ai-goods">A Fed policymaker says AI-linked goods now add more to core inflation than the oil shock did, though the November print was in line</a></li>
+    <li><a href="#state-cyber">Maryland declared a cyber emergency and health-insurance exchanges went dark in nine states, but the link to AI is still officials&rsquo; belief, not a finding</a></li>
+    <li><a href="#copyright-office">The stopgap that passed Friday also took the Copyright Office out of the Library of Congress and put it under the executive, with AI-training rules in the balance</a></li>
+    <li><a href="#fdic-stablecoin">The FDIC finalised its stablecoin-issuer rule and cut its 2027 budget 5%, with 243 fewer posts including 90 examiners</a></li>
+    <li><a href="#uap-release-09">The Pentagon&rsquo;s ninth UAP release added 81 files on 11 December, including 1952 Washington radar records and a 2026 AARO memo</a></li>
+    <li><a href="#scotus-us-attorneys">The Supreme Court will decide whether Trump can keep acting US attorneys in place without Senate confirmation, in cases from Nevada and New York</a></li>
+    <li><a href="#iran-oil">Brent fell 6% to $84.77 on a House war-powers vote while the IEA cut its 2027 supply forecast, and Iran called an American medicine offer a lie</a></li>
+    <li><a href="#ukraine-ceasefire">Russia and Ukraine each backed brief holiday ceasefires, but only two windows are in Moscow&rsquo;s own account and Kyiv has not said they are agreed</a></li>
+    <li><a href="#measles-count">The CDC now counts 17 measles deaths, matching the states, after an official count that left out four and a definition no one had written</a></li>
+    <li><a href="#also-today">Also today (11)</a> &mdash; ranked below the line, each one opens.</li>
+  </ol>
+</nav>
+
+<article id="ai-financing">
+  <h2>Two-thirds of the data centres planned in Texas have no customer under contract, and the Nvidia-backed West Virginia campus is paused for want of money</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">Continuing: Nscale pause</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>ERCOT, which runs the Texas grid, published two reports on 10 December. Its community-impact report counts 429 planned data-centre facilities asking for about 177 GW; 286 of them (67%, 107.9 GW) have no end-use customer under contract, and among the larger loads (75 MW and up) 137 facilities have none. A separate audit verified 344 large-load projects totalling 180.072 GW but does not say which lack customers (Utility Dive and data-centre trade press describing the reports).</p>
+  <p>The same week, Nscale, a London neocloud that Jensen Huang had praised, paused construction of its 8 GW Monarch campus in Mason County, West Virginia, until it secures financing; the company hopes to resume early next year. Anthropic has agreed to lease capacity there in a deal worth up to $44.6 billion. Of $105.8 billion in contracts listed in Nscale&rsquo;s 12 November IPO filing, only $6.4 billion is classed as active. Its board is weighing bridge financing and a new Nvidia credit backstop (FT, via CNBC); Nvidia&rsquo;s latest 10-Q discloses up to $3.5 billion of guarantees on neocloud leases, $712 million escrowed. West Virginia&rsquo;s governor said he was disappointed and that 500&ndash;600 workers could be affected.</p>
+  <p>Markets read it as a warning: the Dow had its worst day since early November on Thursday and 474 S&amp;P 500 stocks fell, the most this year (CNBC). Wells Fargo analysts said credit risk is turning into project delay.</p>
+  <p><b>What to watch:</b> whether Nscale closes bridge financing or an Nvidia backstop in the next few weeks, how many of the Texas requests convert to signed customers, and the next hyperscaler capex guidance. Nvidia&rsquo;s own 10-Q is the place any guarantee would be drawn.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is the AI build-out cooling or still accelerating?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. Semafor and CNBC&rsquo;s market desk frame a spreading &ldquo;AI cooldown.&rdquo; IDC&rsquo;s count, reported by The Register the same day, has third-quarter server revenue at $227.6 billion, up 97.3% on a year earlier and the highest ever, with unit shipments up 30.7%. Meta rose strongly in the same week.</p>
+    <p><b>Why they differ.</b> They measure different layers. IDC counts hardware already bought by hyperscalers and large clouds, with average selling prices up 51% on memory shortages, so part of the revenue is price, not volume. ERCOT counts <em>requests to connect</em>, which cost little to file and say nothing about whether anyone will pay. Nscale sits in a third layer: a leveraged intermediary that has to raise outside debt before it can build for a tenant. Interest rates matter most there, and the Fed raised them on 9 December.</p>
+    <p><b>What it means for you.</b> Believe both: spending by the biggest buyers is still rising, and the weak point is the financed, intermediated layer and the speculative queue. Do not read the ERCOT figure as 67% of data centres being unwanted; read it as most of the queue being unproven. What would settle it: signed customers for the queued megawatts, and whether Nscale&rsquo;s Monarch financing closes with or without an Nvidia guarantee.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; how Nvidia sits on both sides of the financing</summary>
+    <div class="exp">
+      <p>Nvidia is a supplier, an investor and a guarantor here, which is why the Nscale story is an Nvidia story. Its 10-Q lists up to $3.5 billion of maximum exposure for land, power and shell guarantees supporting select neocloud lease obligations, with $712 million escrowed and no payments made. Nscale&rsquo;s own filing separately names a guarantee of up to $860 million for its Ward County, Texas lease, with $470 million escrowed. A further residual-value backstop for Monarch was reported as under discussion; I could not find it in a filing, so it is unconfirmed.</p>
+      <p>That structure helps a developer raise debt and concentrates risk in the chip supplier. If lenders now want Nvidia&rsquo;s name behind each project, the cost of growth is being paid with the supplier&rsquo;s balance sheet. This brief covered the pause on 10 December; the new facts are the ERCOT customer count, the contract-active share, and the Wells Fargo and Ameriprise commentary.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/">Utility Dive on the ERCOT reports (our fetch got a 403; read through search)</a> &middot;
+    <a href="https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf">ERCOT community-impact report (primary)</a> &middot;
+    <a href="https://www.ercot.com/files/docs/2026/12/10/Batch_Zero_Verification_and_Audit_Report_2026-12-10-.pdf">ERCOT Batch Zero audit (primary)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html">CNBC on Nscale</a> &middot;
+    <a href="https://wvpublic.org/story/energy-environment/construction-of-mason-county-data-center-paused/">West Virginia Public Broadcasting</a> &middot;
+    <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Nvidia 10-Q</a> &middot;
+    <a href="https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm">Nscale S-1/A</a> &middot;
+    <a href="https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095">The Register on IDC</a> &middot;
+    <a href="https://www.semafor.com/article/12/11/2026/markets-tank-as-ai-fears-spread-with-us-stock-futures-set-for-further-declines">Semafor</a> &middot;
+    <a href="2026-12-10-grok.html#nscale-pause">10 December: the pause</a>
+  </p>
+  <div class="fb">
+    <p>Follow neocloud financing as a standing thread?</p>
+    <label><input type="radio" name="fb-ai-financing-0" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-ai-financing-0" value="no"> No</label>
+    <p>Is the Texas queue-versus-customer angle useful?</p>
+    <label><input type="radio" name="fb-ai-financing-1" value="yes"> Yes &mdash; more grid-side data</label>
+    <label><input type="radio" name="fb-ai-financing-1" value="no"> Not really</label>
+  </div>
+</article>
+
+<article id="fed-ai-goods">
+  <h2>A Fed policymaker says AI-linked goods now add more to core inflation than the oil shock did, though the November print was in line</h2>
+  <div class="meta">
+    <span class="chip">Macro &amp; markets</span>
+    <span class="chip">Continuing: Fed path</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Two days after the Federal Open Market Committee raised its rate a quarter point to 4&ndash;4.25%, unanimously, Chicago Fed President Austan Goolsbee said &ldquo;at best inflation progress has stalled out&rdquo; and that on multiple measures it is getting worse. His specific claim: consumer-electronics inflation is running at 15%, against &minus;4% a year ago, and &ldquo;consumer electronics is adding more to core inflation right now than the oil price shock did at its peak,&rdquo; which he called supply-shock inflation turning demand-driven. He is not a voter this year but will be in 2027 (CNBC).</p>
+  <p>Governor Christopher Waller, a permanent voter, said the committee&rsquo;s signal of two to three more hikes in 2027 was what he needed to see instead of the half-point move he had favoured, and that the market&rsquo;s January-hike pricing moved from about 70% to about 75% after the meeting; CME FedWatch had 73.5% on Friday for the 26&ndash;27 January meeting. Asked about a White House aide&rsquo;s email to governors demanding lower rates, Waller said he &ldquo;read it and deleted it.&rdquo;</p>
+  <p>The data Goolsbee leaned on is Thursday&rsquo;s November CPI: headline &minus;0.1% on the month and 3.7% on the year; core +0.2% and 2.9%, both in line with forecasts; computer software and accessories up 0.1% on the month and 25.4% on the year. The ten-year Treasury par yield was 4.88% on Friday (Treasury&rsquo;s own series), down from 4.93% on Thursday.</p>
+  <p><b>What to watch:</b> next week&rsquo;s inflation data and AI earnings (CNBC&rsquo;s week-ahead), and whether electronics prices keep climbing as memory shortages persist. I could not reach the BLS tables (403), so Goolsbee&rsquo;s 15% and his &ldquo;more than oil&rdquo; comparison are his, not mine.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; has inflation got worse, or only changed shape?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute, with one claim I cannot verify. The print was &ldquo;in line&rdquo; and core slowed to 0.2% from October&rsquo;s 0.3% (CNBC); Goolsbee says several indicators are &ldquo;going the wrong way.&rdquo; Separately, his statement that electronics now contribute more to core than oil did at its peak is a comparison of contributions, which the CPI release would show but the coverage does not.</p>
+    <p><b>Why they differ.</b> Vantage and purpose. A forecast-driven policymaker talks about direction and composition; a monthly print reports a level against consensus. A committee that has just promised two or three more hikes also needs a story for why they are warranted while headline CPI is falling and gasoline fell 8.6% in the month. The software-and-accessories number is a hard figure; the claim that it is displacing oil as a driver is an interpretation.</p>
+    <p><b>What it means for you.</b> Believe the print: inflation is not accelerating in aggregate, and the energy relief is real. Believe, provisionally, that a part of core is now tied to AI hardware demand &mdash; the 25.4% category is hard evidence of that. Hold the &ldquo;more than oil&rdquo; comparison as unverified until the BLS contribution table is read. What would settle it: the contribution tables for November and December, and whether goods inflation keeps rising after energy stops falling.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why this connects the AI story to your borrowing costs</summary>
+    <div class="exp">
+      <p>The Fed&rsquo;s signal is one decision with two audiences. For markets, a median of two more quarter-point hikes in 2027, with eight of 18 participants pointing to a third, tells floating-rate borrowers what to expect. For the AI story it is the interest-rate half of the financing squeeze above: neoclouds funded with debt face a rising cost while the supplier&rsquo;s own demand is raising goods prices.</p>
+      <p>The channel Goolsbee describes runs from chip demand to memory and component prices to consumer electronics and software prices. IDC&rsquo;s count of average server selling prices up 51% shows the same pressure upstream. If it persists, it is a reason central bankers may see AI capex as inflationary, not only a growth story. That is an inference; no source I read states it as policy.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html">CNBC on Goolsbee and Waller</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html">CNBC on the November CPI</a> &middot;
+    <a href="https://www.bls.gov/news.release/archives/cpi_12102026.htm">BLS November CPI release (primary; our fetch got a 403)</a> &middot;
+    <a href="https://home.treasury.gov/api/rates/current.json">Treasury par yield curve, 11 December (primary)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/11/stock-market-next-week-outlook-for-dec-14-18-2026-.html">CNBC week-ahead</a> &middot;
+    <a href="2026-12-11-grok.html#cpi-markets">11 December: the CPI print</a> &middot;
+    <a href="2026-12-10-grok.html#fed-hike">10 December: the hike</a>
+  </p>
+  <div class="fb">
+    <p>Fed commentary between decisions: keep or cut?</p>
+    <label><input type="radio" name="fb-fed-ai-goods-0" value="keep"> Keep when it connects to an AI or energy story</label>
+    <label><input type="radio" name="fb-fed-ai-goods-0" value="cut"> Cut &mdash; prints and decisions only</label>
+  </div>
+</article>
+
+<article id="state-cyber">
+  <h2>Maryland declared a cyber emergency and health-insurance exchanges went dark in nine states, but the link to AI is still officials&rsquo; belief, not a finding</h2>
+  <div class="meta">
+    <span class="chip">Security &amp; privacy</span>
+    <span class="chip">Continuing: state attacks</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Maryland Gov. Wes Moore declared a state of emergency on Friday over the cyberattacks that have knocked state web portals offline across the country this past week, calling up cyber-trained National Guard members and asking Washington to regulate AI (PBS NewsHour). The wave began around 4 December, according to an unnamed state official quoted by the AP; the Labor Department was told on Wednesday that at least 17 states had been hit. On Thursday the unemployment sites in Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin were down, and the AP described claims filed in the names of dead people and an unusual number of changes to claimants&rsquo; email and bank details. Labor says it is leading a federal criminal investigation.</p>
+  <p>Friday night the problem widened. NBC News found at least nine state health-insurance marketplaces showing errors or &ldquo;emergency&rdquo; maintenance &mdash; including New Jersey, Oregon, Illinois, Minnesota, Georgia and Virginia &mdash; close to the peak of enrolment season, and most extended their deadlines. The Centers for Medicare &amp; Medicaid Services said several state exchanges had been taken offline for unscheduled maintenance because of &ldquo;unusual activity&rdquo; and that the federal exchange is still running. New Mexico and Illinois both pointed to a vendor that supplies their application platform; Iowa took its statewide payment system offline over suspicious activity on a vendor&rsquo;s server, and said nothing showed its own systems were compromised.</p>
+  <p><b>What to watch:</b> whether CMS or Labor names a vendor common to the unemployment and exchange systems; whether any state reports money actually paid out on a fraudulent claim; and whether the exchanges reopen before enrolment deadlines lapse. CMS says the federal exchange (HealthCare.gov) is operating.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is this an AI-driven campaign, or an intrusion wave nobody has attributed?</span>
+    <p><b>What is disputed.</b> Mostly a <em>facts</em> dispute about attribution. PBS says the attacks &ldquo;are believed to have been assisted by&rdquo; AI tools; Stateline says officials believe AI was used in some of the breaches; the AP says it is not clear where the attacks came from, whether they are connected, or how fast systems will recover. The states&rsquo; own notices say &ldquo;unusual activity,&rdquo; &ldquo;precautionary,&rdquo; or a vendor problem &mdash; none says AI.</p>
+    <p><b>Why they differ.</b> Vantage and timing. The AI claim comes from officials speaking anonymously and from a general FBI warning issued earlier this month about AI-enabled campaigns against critical infrastructure; it is an inference from tooling and speed, not a forensic finding. The states are describing what they did operationally in the first days, with every incentive to say &ldquo;no evidence our systems were compromised.&rdquo; Moore and Bill Gates (on CNBC) both used the episode to argue for AI regulation, so the AI framing also serves a policy argument. The mundane explanation for the exchange outages is a shared software vendor, which would be a supply-chain problem whether or not AI was involved.</p>
+    <p><b>What it means for you.</b> Believe that a multi-state, vendor-linked intrusion campaign against payment and benefits systems is established. Treat &ldquo;AI-enabled&rdquo; as plausible and unproven. What would settle it: a Labor or FBI attribution that names the technique, or a vendor disclosure showing one common platform behind both the unemployment and exchange outages.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why the vendor detail matters more than the AI label</summary>
+    <div class="exp">
+      <p>Two things distinguish this from a string of unrelated outages. First, the pattern the AP&rsquo;s official described &mdash; claims in dead people&rsquo;s names, then changes to bank and email details &mdash; is the signature of fraud aimed at diverting payments, not of disruption for its own sake. New Jersey said its defences &ldquo;prevented several attempts&rdquo; to export claimant data, which says data theft was also attempted. Note the dates do not line up: New Jersey says it took systems offline on 2 December, two days before the date the AP&rsquo;s official gave for the start. Second, three states (New Mexico, Illinois, Iowa) independently pointed at third-party vendors within a day. If one platform sits behind several states&rsquo; exchanges, the number of affected states is a count of customers of that vendor, not of separate targets.</p>
+      <p>This brief led on the unemployment attacks on 10 December, when 17 states and eight down portals were the story and only an anonymous official tied it to AI. What is new is the spread to health coverage, a declared emergency, and a named federal criminal investigation. The same Friday, Semafor grouped a US insurer&rsquo;s outage (see Principal, below), 20 Australian businesses and six countries&rsquo; border systems under &ldquo;AI-assisted&rdquo; attacks &mdash; a grouping that is the author&rsquo;s, not any investigator&rsquo;s.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.pbs.org/newshour/nation/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies">PBS NewsHour / AP on Maryland&rsquo;s emergency and the unemployment attacks</a> &middot;
+    <a href="https://floridaphoenix.com/2026/12/11/repub/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/">Stateline via Florida Phoenix</a> &middot;
+    <a href="https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175">NBC News on the exchanges</a> &middot;
+    <a href="https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted">Semafor</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html">CNBC, Gates</a> &middot;
+    <a href="2026-12-10-grok.html#ui-attacks">10 December: the unemployment attacks</a>
+  </p>
+  <div class="fb">
+    <p>This is a continuing story from 10 December. Cadence?</p>
+    <label><input type="radio" name="fb-state-cyber-0" value="movement"> Only when something moves</label>
+    <label><input type="radio" name="fb-state-cyber-0" value="daily"> Daily while it is live</label>
+    <label><input type="radio" name="fb-state-cyber-0" value="drop"> Drop it</label>
+    <p>Should AI-attribution claims be tested this hard each time?</p>
+    <label><input type="radio" name="fb-state-cyber-1" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-state-cyber-1" value="less"> Less &mdash; just report them</label>
+  </div>
+</article>
+
+<article id="copyright-office">
+  <h2>The stopgap that passed Friday also took the Copyright Office out of the Library of Congress and put it under the executive, with AI-training rules in the balance</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Buried in the funding extension the Senate passed 82&ndash;14 on Friday night is a provision that separates the Copyright Office from the Library of Congress and places it in the executive branch. The same provision takes away the President&rsquo;s power to appoint the Librarian of Congress, handing it to Congress. That second half is what both parties wanted after Trump fired Librarian Carla Hayden last year; the first half is what Republicans added, and what Democrats say they did not want, according to The New York Times. The vehicle, H.R. 1520, began life in the House as an organ-transplant anti-discrimination bill (GovInfo).</p>
+  <p>Why AI companies care: the Office&rsquo;s register, Shira Perlmutter, led a May 2025 report concluding that some AI training on copyrighted works may not be lawful; Trump tried to fire her the next day, and the Supreme Court earlier this year blocked her removal, so she remains in the post (NYT). Reuters says the provision clears the way for Trump to replace her with an ally of AI firms, and notes the administration has since sided with OpenAI against the New York Times and other publishers in court. The Office&rsquo;s reports are advisory, but courts sometimes look to them.</p>
+  <p>Senators Warner and Padilla criticised the provision and voted for the bill anyway. Trump has said he will sign it; the shutdown tracker had not recorded a signature as of 2 a.m. Saturday.</p>
+  <p><b>What to watch:</b> whether Perlmutter is removed or her case is mooted once the bill is signed; who Trump names; and whether anyone sues over the structure. I have not read the bill&rsquo;s amended text, only the House version of its shell.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; does the law let Trump replace Perlmutter?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute among careful accounts. Reuters: the provision &ldquo;paves the way&rdquo; for Trump to replace her. NYT: it hands him control of the office, and she &ldquo;remains&rdquo; register for now. Gizmodo cites legal experts saying that today Trump cannot simply order the acting librarian to fire her.</p>
+    <p><b>Why they differ.</b> They are describing different moments. Before the bill, the Librarian of Congress, not the President, appoints the head of the Office (Gizmodo), which is why the Supreme Court fight turned on who the boss was. After it, the office reports to the executive, so removal becomes a presidential decision, which is Reuters&rsquo;s point. The word &ldquo;remains&rdquo; describes the present; &ldquo;clears the way&rdquo; describes the day after signature. The NYT also discloses that it is suing OpenAI and Microsoft over AI training, which is an interest worth knowing.</p>
+    <p><b>What it means for you.</b> Expect her removal to become possible, not automatic: it depends on the enacted text and her pending case, which I have not seen. Believe that the AI-copyright positions of the Office will change under a new register. What would settle it: the signed text, a removal notice, or a ruling that her case is moot.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why a procedural change could matter to AI licensing</summary>
+    <div class="exp">
+      <p>The Copyright Office does not decide infringement; courts do. But the Office registers works, issues guidance on whether AI-generated material can be copyrighted, and publishes the reports judges cite on fair use. Its May 2025 position, that licensing may be required for some training, was the most visible official counterweight to the industry&rsquo;s fair-use argument. Moving the office under the executive removes that independence just as the administration, in a September brief, urged a court to reject any argument that training on copyrighted text is infringement, and Commerce Secretary Lutnick told G20 officials AI makes &ldquo;fair use&rdquo; of what it ingests.</p>
+      <p>Maria Pallante, who ran the Office from 2011 to 2016 and now leads the Association of American Publishers, said the Office must stay empowered to protect human work. The AI industry&rsquo;s own response had not been reported by the sources I read.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.investing.com/news/economy-news/in-potential-boon-for-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-office-5082617">Reuters via Investing.com</a> &middot;
+    <a href="https://dnyuz.com/2026/12/12/congress-gives-trump-power-over-copyright-office-stoking-a-i-fears/">New York Times via DNYUZ</a> &middot;
+    <a href="https://gizmodo.com/congress-votes-to-let-trump-try-to-trample-the-u-s-copyright-office-2000852049">Gizmodo</a> &middot;
+    <a href="https://www.govinfo.gov/content/pkg/BILLS-119hr1520eh/html/BILLS-119hr1520eh.htm">H.R. 1520 as passed by the House (primary; shell text)</a>
+  </p>
+  <div class="fb">
+    <p>Should I track the Copyright Office appointment?</p>
+    <label><input type="radio" name="fb-copyright-office-0" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-copyright-office-0" value="no"> No</label>
+    <p>AI and copyright as a standing beat?</p>
+    <label><input type="radio" name="fb-copyright-office-1" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-copyright-office-1" value="no"> Only on a decision</label>
+  </div>
+</article>
+
+<article id="fdic-stablecoin">
+  <h2>The FDIC finalised its stablecoin-issuer rule and cut its 2027 budget 5%, with 243 fewer posts including 90 examiners</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>At its open meeting on 10 December the FDIC board approved a final rule setting prudential requirements for stablecoin issuers it supervises, under the GENIUS Act, and a 2027 operating budget of $2.36 billion, $123 million (5%) below this year, which CU Today says passed unanimously (Banking Dive, American Banker, Bloomberg Law). The budget cuts 243 authorised positions, including 90 examiners, leaving 5,141, and more than half of the reductions come from folding the division that supervises and plans resolution for banks above $100 billion in assets into other units.</p>
+  <p>On stablecoins: issuers are limited largely to issuing, redeeming, managing reserves and some custody; they may not pay interest or yield solely for holding a coin, though the FDIC says it will look at yield-producing arrangements case by case, a small departure from the OCC&rsquo;s October rule. They need $5 million of initial capital and then a risk-adjusted buffer; reserves held at insured banks get no pass-through insurance and count as the issuer&rsquo;s own deposits under the $250,000 limit; and they must disclose that the coins are not deposits or government-backed. The rule takes effect 18 January, according to a search summary of Banking Dive; I could not open the Federal Register text.</p>
+  <p>The same day the FDIC cleared Affirm to open a Nevada industrial bank, expected to start operating in July 2027 (CNBC).</p>
+  <p><b>What to watch:</b> the Federal Register publication and effective date; the first state or federal stablecoin charters to cite the rule; and whether the FDIC&rsquo;s smaller examiner force slows approvals as bank-capital and stablecoin rules phase in together.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; how deep is the cut?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute; the numbers agree. Banking Dive stresses a 5% budget cut that is milder than the 16.4% budget cut and 20% staff cut of the year before. CU Today and Bloomberg Law put it as 20.5% below the 2025 budget and nearly 24% below 2025 authorised staffing (5,141 against 6,723).</p>
+    <p><b>Why they differ.</b> Baselines. One-year change describes this budget decision; the cumulative figure describes the agency since the administration began. The FDIC&rsquo;s own explanation for staffing, per CU Today, is efficiencies from bank consolidation and cancelled non-essential contracts and travel; American Banker reports Chairman Travis Hill saying the same. Nobody in what I read disputes the figures.</p>
+    <p><b>What it means for you.</b> Both are right and the cumulative one matters more: the agency will have nearly a quarter fewer authorised posts than in 2025 while taking on new rule-writing and supervision of stablecoin issuers. Whether that shows up as slower approvals or thinner examinations is not yet measurable. What would settle it: examiner counts, backlog data, and the failures the FDIC reports against its cut receivership funding.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what the budget and the rule share</summary>
+    <div class="exp">
+      <p>The consolidation moves oversight and resolution planning for the largest banks into one supervision division and its resolution planning into the unit that closes smaller failures. Hill said it aligns preparedness with execution and cited lessons from 2023&rsquo;s failures. Receivership funding is cut 25% to $150 million, after a year in which seven banks have failed (Banking Dive). The FDIC also approved, the same meeting, the combined capital rule and a revised CAMELS rating policy; this brief covered the capital rule on 11 December.</p>
+      <p>For a reader holding bank stock or using a payments app, the point is operational: stablecoin issuers now have a federal rulebook, and the agency that polices both them and the largest banks is smaller.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.bankingdive.com/news/fdic-budget-staff-cuts-stablecoin-hill-consolidation-large-bank-supervision/877109/">Banking Dive (our fetch got a 403; read through search)</a> &middot;
+    <a href="https://www.americanbanker.com/news/fdic-announces-cuts-to-budget-consolidation-of-supervision">American Banker</a> &middot;
+    <a href="https://news.bloomberglaw.com/banking-law/fdic-approves-more-staff-cuts-and-bank-capital-stablecoin-rules">Bloomberg Law</a> &middot;
+    <a href="https://www.cutoday.info/site/Fresh-Today/FDIC-Cuts-243-Positions-Slashes-2027-Budget-As-Regulatory-Downsizing-Continues">CU Today</a> &middot;
+    <a href="https://content.govdelivery.com/accounts/USFDIC/bulletins/435c3bb">FDIC board-meeting bulletin (primary)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html">CNBC on Affirm</a>
+  </p>
+  <div class="fb">
+    <p>Stablecoin regulation: standing thread?</p>
+    <label><input type="radio" name="fb-fdic-stablecoin-0" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-fdic-stablecoin-0" value="no"> No</label>
+    <p>Regulator staffing and capacity: useful angle?</p>
+    <label><input type="radio" name="fb-fdic-stablecoin-1" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-fdic-stablecoin-1" value="no"> No</label>
+  </div>
+</article>
+
+<article id="uap-release-09">
+  <h2>The Pentagon&rsquo;s ninth UAP release added 81 files on 11 December, including 1952 Washington radar records and a 2026 AARO memo</h2>
+  <div class="meta">
+    <span class="chip">UAP disclosure</span>
+    <span class="chip">Follow-up</span>
+    <span class="chip">Underreported</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The Department of War published Release 09 of its PURSUE programme on Friday: 81 records, 78 documents and three audio files, bringing the WAR.GOV/UFO archive to 602 files. It is the first release to include Federal Aviation Administration and National Archives records (67 files from the department, 12 from the FAA, two from the Archives). A spokesman said the next rolling batch is already being prepared. None of the roughly 70 news feeds I swept carried a word on it.</p>
+  <p>Fifty-eight files cover the July 1952 radar and visual sightings over Washington: Project Blue Book case files, intelligence reports, and the transcript and audio of the Air Force&rsquo;s 29 July 1952 press conference, where Maj. Gen. John Samford rated the temperature-inversion explanation &ldquo;about a 50-50 proposition.&rdquo; Eight Navy aviation hazard reports from 2013&ndash;2019, seven from the Virginia warning area, include squadron reports of stationary radar tracks confirmed on infrared and missile seekers; one 2019 report identifies its object as an unreported weather balloon. Twelve FAA SkyWatch reports run to 2024. A 2026 memorandum from the All-domain Anomaly Resolution Office describes a smoke-like object at an unspecified national-security site, recording a 2005 incident, and is reported to warrant further investigation.</p>
+  <p>The Department&rsquo;s own pages returned a 403 to my fetch, so the description comes from two outlets that read the index, and the department&rsquo;s release page in search results.</p>
+  <p><b>What to watch:</b> the next batch and whether the AARO memo&rsquo;s site and follow-up are ever described; whether the Navy squadrons&rsquo; reports are matched to the 2019 balloon identification; and what, if anything, the Archives&rsquo; two Bush-library emails (second-hand accounts of a body said to be guarded at Minot Air Force Base in the 1960s and of a 1947 Roswell sighting) add. They are correspondence, not investigations.</p>
+  <details>
+    <summary>Dig deeper &mdash; what is new and what is paper</summary>
+    <div class="exp">
+      <p>This is the brief&rsquo;s core UAP beat: track the paperwork. The structure of this release is the news. FAA SkyWatch and Archives material have not appeared before, and one record is a 2026 office memo, not a historical file. The 1952 material is mostly already known history, now complete in primary form with audio; the new part is the modern Navy and FAA reports and the memo.</p>
+      <p>A correction of timing, not fact: this brief&rsquo;s 9 December edition said no ninth tranche had appeared and Release 08 (20 November, 43 files) was the latest; that was true then. Release 09 landed two days later and is nearly twice the size.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://mlq.ai/news/pentagon-drops-81-uap-files-in-ninth-pursue-release-including-1952-dc-flap-audio-and-2026-aaro-memo/">MLQ.ai</a> &middot;
+    <a href="https://wherearethey.info/event/pursue-release-09-2026">Where Are They? archive</a> &middot;
+    <a href="https://www.war.gov/UFO/release/09/">War.gov release index (primary; our fetch got a 403)</a> &middot;
+    <a href="2026-12-09-grok.html#a-uap">9 December: no ninth release yet</a>
+  </p>
+  <div class="fb">
+    <p>Underreported government-record finds: right balance?</p>
+    <label><input type="radio" name="fb-uap-release-09-0" value="same"> Right balance</label>
+    <label><input type="radio" name="fb-uap-release-09-0" value="more"> More</label>
+    <label><input type="radio" name="fb-uap-release-09-0" value="less"> Less</label>
+    <p>UAP releases: lead each time or short item?</p>
+    <label><input type="radio" name="fb-uap-release-09-1" value="lead"> Lead each release</label>
+    <label><input type="radio" name="fb-uap-release-09-1" value="short"> Short item unless big</label>
+  </div>
+</article>
+
+<article id="scotus-us-attorneys">
+  <h2>The Supreme Court will decide whether Trump can keep acting US attorneys in place without Senate confirmation, in cases from Nevada and New York</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>On Friday the Court agreed to hear the administration&rsquo;s appeals in two cases over whom Trump named to run US attorney&rsquo;s offices: Sigal Chattah in Nevada and John Sarcone in the Northern District of New York (SCOTUSblog, AP, CBS). At issue is whether the Federal Vacancies Reform Act lets someone installed as &ldquo;first assistant&rdquo; after a vacancy opens serve as acting US attorney. Lower courts held it does not. A similar ruling against Alina Habba in New Jersey came from the Third Circuit (via search summaries).</p>
+  <p>Why it is bigger than two offices: if the appointments are invalid, indictments and subpoenas signed by those officials can be challenged. In New York, the state attorney general argued Sarcone had no power to issue subpoenas to her office, and a court ruled in August that he can no longer investigate her (CNN). The Court granted the same day it took a private-delegation challenge to the horseracing integrity law, which SCOTUSblog covers; no argument date has been set, and one aggregator says spring.</p>
+  <p>The administration has used these workarounds because Senate confirmation is slow; Democrats take the Senate on 3 January, which in my reading makes the fight over bypassing confirmation more consequential; no source says so.</p>
+  <p><b>What to watch:</b> the argument calendar; whether the Court lets the officials keep working while the cases are pending; and whether other districts with similar placements are challenged in the meantime.</p>
+  <details>
+    <summary>Dig deeper &mdash; what the Court is not being asked</summary>
+    <div class="exp">
+      <p>As SCOTUSblog and AP frame it, the question is which route to the acting title the statute allows once a vacancy exists, not whether the President may choose his preferred person for the job. A ruling for the administration would let a new first assistant be named and slide into the acting role; a ruling against would put those offices&rsquo; recent actions under challenge, depending on remedy.</p>
+      <p>Two of the sources I found for the argument timing are small aggregators, so I treat &ldquo;spring&rdquo; as unconfirmed; the SCOTUSblog excerpt I read does not give it.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.scotusblog.com/2026/12/court-agrees-to-hear-cases-on-governmental-power-in-horseracing-and-disputes-over-trumps-appoint/">SCOTUSblog</a> &middot;
+    <a href="https://apnews.com/article/us-attorney-sigal-chattah-supreme-court-trump-0a22621e9eb6c82488ce786a9e687fac">AP</a> &middot;
+    <a href="https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/">CBS News</a> &middot;
+    <a href="https://law.justia.com/cases/federal/district-courts/new-york/nyndce/1:2025mc00019/149556/50/">N.D.N.Y. decision (Justia)</a>
+  </p>
+  <div class="fb">
+    <p>Court grants as stories: follow to argument?</p>
+    <label><input type="radio" name="fb-scotus-us-attorneys-0" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-scotus-us-attorneys-0" value="no"> Only at decision</label>
+  </div>
+</article>
+
+<article id="iran-oil">
+  <h2>Brent fell 6% to $84.77 on a House war-powers vote while the IEA cut its 2027 supply forecast, and Iran called an American medicine offer a lie</h2>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip">Continuing: Iran and oil</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Brent settled at $84.77 on Friday, down 6.0% on the day and 7.5% on the week, the lowest since August; WTI closed at $77.20 (CNBC and Reuters). The proximate causes were political: the House passed H. Con. Res. 126, 213&ndash;208, on Thursday, directing the President to remove US forces from hostilities with Iran unless Congress authorises them (four Republicans voted yes; House Clerk roll call 354), and Israel&rsquo;s parliament approved Gadi Eisenkot&rsquo;s minority government, ending Benjamin Netanyahu&rsquo;s tenure. CNBC notes the resolution is not binding; the Senate rejected the last one in November, and Democrats take both chambers on 3 January.</p>
+  <p>Against that, the International Energy Agency&rsquo;s December report cut its 2027 supply forecast by 1.3 million barrels a day to 106.9 million on attacks on Gulf tankers and Russian infrastructure and the lack of OPEC+ targets. World supply fell 2.3 million barrels a day in November to 103.1 million, reversing almost all of October&rsquo;s gain. Demand is forecast to fall 2.7 million barrels a day in 2026 and rebound by 2.2 million in 2027, still below 2025. The IEA&rsquo;s oil head told CNBC the market could follow two paths, a return to pre-war flows or a deficit, depending on security.</p>
+  <p>On Iran, Axios reported that Washington offered to facilitate $200&ndash;300 million of Gulf-financed US medicine for a flu-driven health crisis and a 72-hour pause in attacks on Hormuz shipping, and that the Revolutionary Guard rejected it as an &ldquo;insult.&rdquo; Iran&rsquo;s Foreign Ministry says it never received an offer and called the report a &ldquo;shameful lie&rdquo; (Fox, citing Iran International). Analysts told CNBC the blockade, in place since July, will leave Tehran out of oil revenue by month-end and that escalation is likely.</p>
+  <p><b>What to watch:</b> whether the Senate takes up the war-powers measure before the year ends, whether the 72-hour proposal is acknowledged by anyone on the Iranian side, and the next Hormuz tanker strike. IEA&rsquo;s own scenario split is the useful frame: two markets, one outcome.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; is the market pricing peace, or is the supply picture tightening?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute, plus a <em>facts</em> dispute on the aid offer. Oil desks say crude fell on hopes of de-escalation from Washington and Jerusalem; the IEA says attacks are making the 2027 supply picture worse and CNBC&rsquo;s analysts expect more ship strikes. On the offer, Axios&rsquo;s officials say it was made and rejected; Tehran says it was never received.</p>
+    <p><b>Why they differ.</b> Different clocks and sources. Futures price the next weeks&rsquo; political news; the IEA is an annual-balance forecaster built on November data and security assessments. The aid story rests on anonymous US officials relaying a message through channels the Iranian ministry would not acknowledge, so each can be telling the truth about a different channel: the Guard may have rejected something the Foreign Ministry never saw. Both sides gain by a different version, the US by appearing humanitarian, Iran by denying any contact.</p>
+    <p><b>What it means for you.</b> Believe the price move is a political repricing and the IEA numbers are the physical state: both are true. Do not treat a 6% fall as evidence supply is returning; do not treat the aid offer as a back channel opening until someone on the Iranian side acknowledges it. What would settle it: tanker-loading data after the blockade, an Iranian statement on the offer, or a Senate vote.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; how the three pieces connect</summary>
+    <div class="exp">
+      <p>One causal chain: the blockade keeps Iranian barrels off the market; Iran&rsquo;s attacks on shipping (at least 66 vessels since October, per the IMO via CNBC) raise freight, which Goldman put at about $15 a barrel in November, five times the 2025 average; the Gulf supply recovery the market had counted on is therefore slower, which the IEA reflects. Prices nonetheless fell because traders priced the end of the US political mandate for the war. In that reading, Friday&rsquo;s drop is a bet on politics, and pump prices will follow it only if the physical flows do.</p>
+      <p>This brief covered the Israeli vote and oil on 11 December. The new facts are the House resolution&rsquo;s passage, the IEA report, the price settlement and the contested aid offer. CNBC notes the resolution is not binding, and CBS reports the administration regards the War Powers Resolution as unconstitutional, which is why the vote moves markets more than forces.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html">CNBC on the oil move</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html">CNBC on the IEA report</a> &middot;
+    <a href="https://clerk.house.gov/votes/2026354">House Clerk, Roll Call 354 (primary)</a> &middot;
+    <a href="https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/">CBS News</a> &middot;
+    <a href="https://www.foxnews.com/world/trump-offers-iran-300m-medical-lifeline-wartime-shortages-looming-shutdown-report">Fox News on the Axios report and Iran&rsquo;s denial</a> &middot;
+    <a href="https://www.axios.com/2026/12/11/iran-rejects-us-humanitarian-aid">Axios (our fetch got a 403)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html">CNBC on the blockade</a> &middot;
+    <a href="2026-12-11-grok.html#eisenkot-oil">11 December: Eisenkot and oil</a>
+  </p>
+  <div class="fb">
+    <p>Oil, strikes and the pump price stay one chain?</p>
+    <label><input type="radio" name="fb-iran-oil-0" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-iran-oil-0" value="no"> Split them</label>
+    <p>War-powers votes: only when the Senate acts?</p>
+    <label><input type="radio" name="fb-iran-oil-1" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-iran-oil-1" value="no"> Each House vote</label>
+  </div>
+</article>
+
+<article id="ukraine-ceasefire">
+  <h2>Russia and Ukraine each backed brief holiday ceasefires, but only two windows are in Moscow&rsquo;s own account and Kyiv has not said they are agreed</h2>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>After separate calls on Friday, President Trump said on Truth Social that Vladimir Putin had agreed to two ceasefires, from 31 December to 2 January and from 6 to 8 January, each beginning one minute past midnight, with 24&ndash;26 December &ldquo;being considered.&rdquo; He also announced a prisoner exchange of 3,404 people, 1,702 from each side, which Volodymyr Zelensky called the largest of the war. Belarus&rsquo;s security chief said exchanges will take place on its territory next week.</p>
+  <p>The Kremlin&rsquo;s own account, a statement by aide Yuri Ushakov, differs on who proposed what. He says the call was initiated by Russia, lasted 45 minutes, and that Putin proposed two ceasefires along the entire line of contact, 00:01 on 31 December to 00:01 on 2 January and 00:01 on 6 January to 00:01 on 8 January, plus a large exchange of prisoners around 15&ndash;16 December, and that Trump &ldquo;immediately supported&rdquo; it. His list does not include 24&ndash;26 December. Zelensky, after a 50-minute call joined by Witkoff, Kushner and Rubio, said Ukraine supports the ceasefires &ldquo;proposed by the American president&rdquo; and listed all three windows as still under discussion; the BBC noted he stopped short of confirming anything was agreed.</p>
+  <p>Al Jazeera&rsquo;s White House correspondent recalled that earlier pauses were each followed by claims of breaches and did not last. Earlier that day, at his annual press conference, Putin vowed to continue the war, while Russia faces fuel shortages and a central bank forecasting no growth (Semafor).</p>
+  <p><b>What to watch:</b> the two prisoner-exchange days the Kremlin gave (15&ndash;16 December) against Belarus&rsquo;s &ldquo;next week&rdquo;; whether 24&ndash;26 December is added; and whether either side reports a violation within the first 48 hours on 31 December. The exchange is the checkable part.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; what was agreed, who proposed it, and for which days?</span>
+    <p><b>What is disputed.</b> Part <em>facts</em>, part framing. Facts: Moscow lists two windows, Trump lists two agreed and one pending, Kyiv lists three under discussion. Framing: Trump says Putin &ldquo;agreed&rdquo;; the Kremlin says Putin proposed and Trump agreed.</p>
+    <p><b>Why they differ.</b> Audience and timing. Each leader is addressing a domestic and an allied audience. Trump wants a visible result and credits the deal to his call; the Kremlin wants to be seen as the initiator and not as conceding to a US demand, and the 24&ndash;26 December window falls on Ukraine&rsquo;s Christmas (it moved to 25 December), which Moscow may prefer to leave out. The Kremlin text was published that evening, after the calls, so it is the most deliberate of the three accounts. Zelensky is stating support while keeping room to negotiate the dates.</p>
+    <p><b>What it means for you.</b> Believe a two-window truce of about 48 hours each is what Moscow has actually put its name to. Treat 24&ndash;26 December as unagreed and the prisoner swap as the likelier near-term fact, because three parties have described it. What would settle it: a formal Russian or Ukrainian order text, the swap happening on 15&ndash;16 December, and monitoring reports on the first night.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what else was said the same day, and the sanctions track</summary>
+    <div class="exp">
+      <p>Ushakov&rsquo;s statement also carries a warning: that if Ukrainian drones threaten the Kaliningrad region, Russia would respond with its &ldquo;harshest&rdquo; measures. That is the other half of the call and is not in Trump&rsquo;s post. Putin told Trump, in Ushakov&rsquo;s words, that the strategic initiative lies with Russian forces.</p>
+      <p>In parallel, France 24 reported that the EU agreed a 22nd sanctions package against Russia aimed at athletes and shipping; its article returned a block page to my fetch, so I have only the headline. DW reported on Friday that the EU&rsquo;s delayed budget fight has put Ukraine support in &ldquo;limbo.&rdquo; Neither changes the ceasefire facts; both show the Western track continuing while the US brokers a pause. This brief&rsquo;s settled preference is to hold the Ukraine balance steady, so I have kept this to the one new fact.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="http://en.kremlin.ru/events/president/news/81523/print">Kremlin: Ushakov commentary (primary)</a> &middot;
+    <a href="https://www.bbc.com/news/articles/c6y80m73jd1go">BBC</a> &middot;
+    <a href="https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire">Al Jazeera</a> &middot;
+    <a href="https://www.nbcnews.com/world/russia/trump-putin-holiday-ceasefires-ukraine-prisoner-exchange-rcna614095">NBC News / AP</a> &middot;
+    <a href="https://tass.com/politics/2233929">TASS</a> &middot;
+    <a href="https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/">Kyiv Independent on the exchange</a> &middot;
+    <a href="https://kyivindependent.com/zelensky-trump-hold-phone-call-following-holiday-ceasefire-announcement/">Kyiv Independent on the call</a> &middot;
+    <a href="https://www.semafor.com/article/12/11/2026/putin-vows-to-continue-ukraine-war">Semafor</a>
+  </p>
+  <div class="fb">
+    <p>Ukraine balance: right as is?</p>
+    <label><input type="radio" name="fb-ukraine-ceasefire-0" value="same"> Right as is</label>
+    <label><input type="radio" name="fb-ukraine-ceasefire-0" value="more"> More</label>
+    <label><input type="radio" name="fb-ukraine-ceasefire-0" value="less"> Less</label>
+    <p>Brief truces: worth following to the first violation?</p>
+    <label><input type="radio" name="fb-ukraine-ceasefire-1" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-ukraine-ceasefire-1" value="no"> No</label>
+  </div>
+</article>
+
+<article id="measles-count">
+  <h2>The CDC now counts 17 measles deaths, matching the states, after an official count that left out four and a definition no one had written</h2>
+  <div class="meta">
+    <span class="chip">Science &amp; public health</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>On Friday the Centers for Disease Control and Prevention raised its count of measles-associated deaths in the current epidemic from 13 to 17, the number state health departments had been reporting, and said the outbreak has more than 7,800 confirmed cases (AP via STAT, Ars Technica). CDC Director Erica Schwartz said she adopted a standard definition from the Council of State and Territorial Epidemiologists, voted on earlier in the week, and will accept state counts and post them.</p>
+  <p>The definition counts a death as measles-associated if the person tests positive, or has symptoms and contact with a case, and dies within 30 days of infection or later from a documented complication, unless another cause supersedes. Earlier this year the CDC had stopped tallying state reports and relied on death-certificate data from the National Center for Health Statistics, which is slower and is not designed for tracking an outbreak in real time. The Pennsylvania deaths the CDC had left out included, according to search summaries of local reporting, two infants in Lancaster County.</p>
+  <p>Why it matters: this was an official statistic that diverged from the facts. The 13 was low for most of the year; the accurate number is the one the states and Johns Hopkins researchers had.</p>
+  <p><b>What to watch:</b> whether the CDC posts deaths state by state with dates; whether future counts diverge again; and the Pennsylvania cases&rsquo; handling in the next update.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; why the CDC number was wrong</span>
+    <p><b>What is disputed.</b> Both a <em>facts</em> and a <em>significance</em> dispute. Facts: 13 versus 17. Significance: Ars Technica says Health Secretary Robert F. Kennedy Jr. suggested without evidence that Pennsylvania officials &ldquo;fabricated&rdquo; deaths and then reportedly ordered some removed; Schwartz says the gap came from the absence of any national definition. AP says the CDC &ldquo;abandoned&rdquo; a policy experts called an undercount.</p>
+    <p><b>Why they differ.</b> Interest and access. Ars infers motive from the secretary&rsquo;s earlier remarks and unnamed reporting; Schwartz presents the change as a technical fix she asked for and does not address the earlier decision. The two explanations are compatible: no standard definition existed, and the choice made in its absence was to use the slower death-certificate record. I have not seen the order Ars refers to.</p>
+    <p><b>What it means for you.</b> Believe 17, because the states, Johns Hopkins and now the CDC agree. Treat the &ldquo;why&rdquo; as undetermined: the evidence supports a policy choice that removed deaths from the federal series and a later correction, not a proven intent to hide them. What would settle it: the internal directive or an inspector-general review.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what a definition changes</summary>
+    <div class="exp">
+      <p>The CSTE definition does not change any state&rsquo;s earlier count; it makes future counting consistent. Its edge cases matter: it counts deaths up to 30 days after infection, or later if tied to a documented complication, and excludes deaths with a superseding cause like a car accident.</p>
+      <p>Related: this brief reported on 11 December that the American Academy of Pediatrics now recommends an early measles dose for infants in outbreak areas. The count matters because both vaccine policy and public trust are being argued from it.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/">AP via STAT</a> &middot;
+    <a href="https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/">Ars Technica</a> &middot;
+    <a href="https://www.cdc.gov/media/releases/2026/cdc-director-dr-erica-schwartz-adopts-national-definition-for-measles-associated-deaths.html">CDC release (primary; our fetch got a 403)</a> &middot;
+    <a href="https://www.inquirer.com/health/cdc-measles-data-pennsylvania-deaths-20260924.html">Philadelphia Inquirer, September</a>
+  </p>
+  <div class="fb">
+    <p>Measles data fights: follow?</p>
+    <label><input type="radio" name="fb-measles-count-0" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-measles-count-0" value="no"> Only on a policy change</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Eleven things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="a-stopgap">
+  <summary><span class="chip">US debt &amp; fiscal</span> The stopgap cleared the Senate 82&ndash;14 on Friday night and funds most agencies to 19 March; it is not yet signed, and accounts differ on whether it gives the Pentagon extra money.</summary>
+  <div class="exp">
+    <p>H.R. 1520 passed the Senate about three hours before funding lapsed, after an 85&ndash;14 vote to end debate. It funds most agencies at current rates through 19 March 2027 and gives the Department of Veterans Affairs, military construction and the legislative branch full-year funding to 30 September 2027. Democrats&rsquo; Iran-war funding limits, including an amendment from Sen. Tammy Duckworth that leadership refused to put to a vote, are not in it. As of the shutdown tracker&rsquo;s 2 a.m. Saturday check there was no recorded signature; Trump has said he will sign.</p>
+    <p>For hemp, Roll Call notes the bill does nothing about the ban that took effect Friday night. STAT&rsquo;s headline says a &ldquo;skinny&rdquo; health package came with it; I read only the headline.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; does the stopgap give the Pentagon money for AI and ships, or not?</span>
+    <p><b>What is disputed.</b> A <em>significance</em> dispute. Breaking Defense: the bill includes &ldquo;additional funds in the billions&rdquo; for Pentagon AI and shipbuilding, and extends the Defense Production Act to 30 September 2027, but not anomalies for the Trump-class battleship or Golden Dome. Roll Call: no cash infusion for the Pentagon, which the administration and many Republicans sought.</p>
+    <p><b>Why they differ.</b> Different yardsticks and desks. Breaking Defense reads the defence-spending exemptions (&ldquo;anomalies&rdquo;) that let specific programmes grow above the prior year&rsquo;s rate. Roll Call, a Congress desk, is describing a separate, larger infusion that was dropped. Both are accurate descriptions of different parts of the same bill.</p>
+    <p><b>What it means for you.</b> Believe targeted flexibility for named programmes and no general increase. The flagship items the administration wanted (battleship, Golden Dome) are not in it. What would settle it: the enacted text and the March bill.</p>
+  </div>
+    <p class="btl"><b>Below the line because</b> it is one step in a process this brief followed all week; the live question is the 19 March cliff.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding/">Breaking Defense</a> &middot; <a href="https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown/">Roll Call</a> &middot; <a href="https://governmentshutdowntracker.com/">Government Shutdown Tracker</a> &middot; <a href="https://apnews.com/article/shutdown-senate-house-spending-trump-government-f9c60caef79b0dda325e992fea08aa74">AP</a> &middot; <a href="2026-12-11-grok.html#funding-senate">11 December: the Senate vote</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-principal">
+  <summary><span class="chip">US financials</span> Principal Financial&rsquo;s 401(k) lockout passed a week, with employer filings dating blackouts from 2 to 10 December and a proposed ERISA class action filed in Iowa; reports differ by orders of magnitude on how many people are locked out.</summary>
+  <div class="exp">
+    <p>Principal says it identified suspicious activity on 2 December, took back-end systems offline, and took customer systems offline the next day; its chief executive said on Friday savings remain invested, contact centres are open, and automated payments for pension and annuity businesses are restored. American Express (blackout from 4 December), McCormick (3 December), Casey&rsquo;s (2 December), Fidelity National Financial (3 December) and First Community Bankshares (10 December) have told employees or the SEC. Federal law requires 30 days&rsquo; notice of a blackout; Principal&rsquo;s 9 December notice said none was possible. A proposed class action alleging ERISA violations was filed on Wednesday in the Southern District of Iowa.</p>
+    <p>Principal has not said who is behind it or whether data was taken; its investigation is ongoing. Semafor lists the outage among &ldquo;AI-assisted&rdquo; attacks; no source I read quotes Principal or investigators saying so.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; thousands of people, or millions?</span>
+    <p><b>What is disputed.</b> A <em>facts</em> dispute. Semafor says thousands of clients lost access; the MarketWatch headline says the incident is locking &ldquo;thousands&rdquo; of employees out of their plans; CNBC says millions of customers can&rsquo;t reach their 401(k)s.</p>
+    <p><b>Why they differ.</b> Different units and timing. Principal&rsquo;s annual report, quoted by CNBC, says 42,000 defined-contribution plans covered about 11.3 million eligible participants and $625.3 billion at the end of 2025, and its total customer base is 83 million. &ldquo;Thousands&rdquo; may count employers or clients; &ldquo;millions&rdquo; is the plausible ceiling for participants, not a measured number of people locked out. Headlines compress a client count, an employer count and a participant count into one word.</p>
+    <p><b>What it means for you.</b> Treat 11.3 million as an upper bound on affected 401(k) participants, my arithmetic from its filing and not a company statement; the true number is not published. What would settle it: Principal&rsquo;s own count in its investigation update or a regulatory filing.</p>
+  </div>
+    <p class="btl"><b>Below the line because</b> it is a vendor outage with no stated cause or customer harm yet, and the first lead above covers the broader pattern.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html">CNBC on the employer notices</a> &middot; <a href="https://www.cnbc.com/2026/12/09/principal-outage-account-access.html">CNBC explainer</a> &middot; <a href="https://www.semafor.com/article/12/11/2026/ai-assisted-cyberattacks-continue-with-a-us-insurer-and-australian-businesses-targeted">Semafor</a> &middot; <a href="2026-12-11-grok.html#a-principal">11 December: day nine</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-mexico301">
+  <summary><span class="chip">World economy</span> USTR found Mexico&rsquo;s manufacturing practices &ldquo;unreasonable&rdquo; and actionable under Section 301, with no action yet proposed.</summary>
+  <div class="exp">
+    <p>The legal half: on Friday US Trade Representative Jamieson Greer determined under Section 301(b) that Mexico&rsquo;s policies on structural excess capacity are unreasonable and burden or restrict US commerce, citing labour protections, export-focused tax incentives and non-market-economy inputs and investment. USTR published a report and a pre-publication Federal Register notice and said it will propose a responsive action later.</p>
+    <p>The market half: nothing is priced yet, because there is no rate or product list. CNBC notes Mexico had been spared the tariffs of up to 40% placed on exporters the US judged to have excess capacity, including China, the EU, Japan and South Korea, and is negotiating an interim deal it says depends on lower Section 232 tariffs on autos and metals. Mexico&rsquo;s ambassador said in November that immunity from further Section 301 tariffs is a condition of any deal. My reading: this is leverage in that negotiation until USTR names an action.</p>
+    <p class="btl"><b>Below the line because</b> a determination without an action is a threat, not a cost; it matters if USTR names tariffs.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and">USTR press release (primary)</a> &middot; <a href="https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html">CNBC</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-soft-nationalization">
+  <summary><span class="chip">AI &amp; tech industry</span> Axios reports US officials and AI companies are discussing &ldquo;soft nationalization&rdquo; of frontier AI, and that many top researchers could not get security clearances.</summary>
+  <div class="exp">
+    <p>As summarised by TechCrunch, officials and top AI companies are discussing ways to treat frontier research as a national-security secret or to require stricter federal oversight, including embedding national-security personnel inside companies or requiring federal approval before the most advanced models are deployed. The obstacle is clearances: many leading researchers were born abroad, and most non-citizens cannot obtain a standard clearance; TechCrunch adds that private-life factors complicate vetting. Reason ran a commentary the same day on the idea.</p>
+    <p>Everything here traces to one Axios exclusive that I could not open (403), relayed by TechCrunch and Reason. No official is quoted by name in the TechCrunch summary, and no company has confirmed it. TechCrunch places it alongside the Nvidia chief executive&rsquo;s congressional troubles.</p>
+    <p class="btl"><b>Below the line because</b> it is single-sourced, anonymous and a discussion, not a decision; it becomes a lead if a document or named official appears.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">TechCrunch</a> &middot; <a href="https://reason.com/2026/12/11/washington-wants-soft-nationalization-of-ai-the-industrys-weirdos-might-be-the-key-to-stopping-it/">Reason</a> &middot; <a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">Axios (403 to our fetch)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-kelly">
+  <summary><span class="chip">US politics &amp; policy</span> A divided D.C. Circuit panel held the Pentagon cannot punish Sen. Mark Kelly for his video telling troops they may refuse unlawful orders.</summary>
+  <div class="exp">
+    <p>The 2&ndash;1 ruling upheld a lower court&rsquo;s order barring Defense Secretary Pete Hegseth from punishing Kelly, who retired from the Navy after more than 20 years. The majority called the administration&rsquo;s retaliation &ldquo;incompatible with the First Amendment&rsquo;s special protection of political speech,&rdquo; rejecting the government&rsquo;s argument that retirees who want to speak this way must give up their retirement pay. Hegseth had censured Kelly in January, a step that would reduce his rank and pension; a grand jury declined in February to indict Kelly and five other lawmakers over the video. Breitbart&rsquo;s headline has Hegseth vowing a Supreme Court appeal (I read only the headline). The Volokh Conspiracy&rsquo;s headline describes the opinion as holding that military retirees keep broad First Amendment rights.</p>
+    <p class="btl"><b>Below the line because</b> the decision is the intermediate step; the Supreme Court appeal, if filed, is the story.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147">ABC News</a> &middot; <a href="https://reason.com/volokh/2026/12/11/d-c-circuit-in-sen-mark-kelly-case-holds-military-retirees-retain-broad-first-amendment-rights/">Volokh Conspiracy</a> &middot; <a href="https://www.breitbart.com/national-security/2026/12/11/hegseth-vows-supreme-court-appeal-mark-kelly-sedition/">Breitbart (headline)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-g20">
+  <summary><span class="chip">Geopolitics</span> The G20 meets at Trump National Doral on Monday and Tuesday; Xi is confirmed, Saudi Arabia&rsquo;s crown prince is skipping, and Zelensky has not been invited.</summary>
+  <div class="exp">
+    <p>The summit runs 14&ndash;15 December in Doral, Florida (Council of the EU calendar). Beijing confirmed Xi will attend (Reuters via search; Breitbart relayed it). Semafor reports Saudi crown prince Mohammed bin Salman will skip it; Macron has publicly urged an invitation for Zelensky (Kyiv Independent), and the Ukraine ceasefire proposal above will be discussed against that backdrop. The substantive point is that China, trade and Ukraine meet in Florida, with the US-China trade truce expiring on 10 January, according to this brief&rsquo;s 11 December edition.</p>
+    <p class="btl"><b>Below the line because</b> it has not happened yet; it leads if something concrete comes out of it.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/">Council of the EU</a> &middot; <a href="https://kyivindependent.com/macron-calls-for-zelensky-to-be-invited-to-g20-summit-in-miami/">Kyiv Independent</a> &middot; <a href="https://www.semafor.com/article/12/11/2026/saudi-crown-prince-to-skip-g20">Semafor on the crown prince</a> &middot; <a href="https://www.breitbart.com/asia/2026/12/11/china-confirms-xi-jinping-will-visit-miami-g20-summit/">Breitbart on Xi</a> &middot; <a href="2026-12-11-grok.html#a-g20-truce">11 December: the trade truce</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-cfpb">
+  <summary><span class="chip">US financials</span> The CFPB finalised a loosened mortgage-servicing rule on loss mitigation, with mandatory compliance on 13 December 2027 and an estimated $2.3 billion a year in savings, mostly to servicers.</summary>
+  <div class="exp">
+    <p>The final rule, filed for public inspection on 10 December for publication on Monday 14 December, amends Regulation X in five ways: servicers may evaluate more incomplete loss-mitigation applications; safeguards against foreclosure widen to cover options offered on that basis; alternative early-intervention notices apply during forbearance; servicers must keep records showing compliance; and COVID-era language is removed. It is effective 75 days after publication, with mandatory compliance on 13 December 2027.</p>
+    <p>Much of what the bureau proposed was not finalised: a cycle-based application framework, proposed fee protections, changes to notice-of-error and appeal provisions and language-access requirements. The rule&rsquo;s own estimate is about $2.3 billion a year in savings: $216 million to borrowers from avoided foreclosure costs, $2.03 billion to servicers and $25 million from servicing non-performing loans.</p>
+    <p class="btl"><b>Below the line because</b> it is a compliance-date story with a year to run.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/public-inspection/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties">Federal Register public inspection, 2026-25387 (primary)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-tps-lebanon">
+  <summary><span class="chip">US politics &amp; policy</span> DHS will terminate Temporary Protected Status for Lebanon, effective 60 days after publication in the Federal Register on 14 December.</summary>
+  <div class="exp">
+    <p>The notice, filed 10 December, says the Secretary determined that Lebanon no longer meets the conditions for designation; its background section walks through the Israel&ndash;Hezbollah fighting and the ceasefire announced afterward. Termination takes effect at 11:59 p.m. local time 60 days after publication, which by my count is 12 February 2027; after that, holders revert to whatever other status they had. I did not find a count of beneficiaries in the parts of the notice I read.</p>
+    <p class="btl"><b>Below the line because</b> a notice with a known end date is a calendar item; it leads if litigation follows, as in other TPS terminations.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/public-inspection/2026-25329/temporary-protected-status-lebanon-termination-of-designation">Federal Register public inspection, 2026-25329 (primary)</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-medicaid">
+  <summary><span class="chip">US politics &amp; policy</span> Thirty or thirty-one jurisdictions, depending on the count, have taken the federal option to delay Medicaid work-requirement enforcement to 1 July 2027.</summary>
+  <div class="exp">
+    <p>The law requires states to start Medicaid work requirements on 1 January 2027. CMS offered a &ldquo;hold harmless&rdquo; period through 30 June 2027: states still check whether people meet the requirement or are exempt but may not deny applications or disenrol otherwise eligible people for failing it. The requirement covers adults 19&ndash;64 and the interim rule counts 80 hours a month of work, service, a work programme or half-time study, or meeting an income threshold. KFF&rsquo;s tracker puts 12 states as not adopting and two undecided; Alaska has asked for a separate good-faith waiver.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; 30 or 31?</span>
+    <p><b>What is disputed.</b> A small <em>facts</em> dispute. KFF&rsquo;s page title says 31 states including DC; the caption on the same page says 30 states including DC, with 12 not adopting, two undecided and seven not required (which sums to 51). The Hill says 30 states plus DC.</p>
+    <p><b>Why they differ.</b> Timing and wording. A caption that was not updated when a state joined, or a headline that counts differently, are the mundane explanations; KFF&rsquo;s title and The Hill agree on 31 jurisdictions counting DC.</p>
+    <p><b>What it means for you.</b> Use &ldquo;about 31 jurisdictions including DC&rdquo; and do not rely on the exact number. It would be settled by KFF&rsquo;s next update or CMS&rsquo;s own list.</p>
+  </div>
+    <p class="btl"><b>Below the line because</b> it is a state-by-state implementation detail until enforcement starts in July.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/">KFF</a> &middot; <a href="https://www.cms.gov/newsroom/press-releases/cms-announces-hold-harmless-period-strengthen-medicaid-work-requirement-systems-improve-beneficiary">CMS (primary)</a> &middot; <a href="https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/">The Hill</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-citizens">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Starting 1 January, most Citizens Property Insurance customers with wind coverage must carry separate flood insurance, even outside flood zones.</summary>
+  <div class="exp">
+    <p>Citizens, the state-run insurer of last resort, posted the requirement on 10 December and Hillsborough County and WUSF reported it earlier. Condominium unit owners and renters are exempt. Existing policyholders must comply at renewal; without proof of flood coverage, Citizens will set the policy to non-renew. The Tampa Bay Times ran the story on Saturday behind a paywall. For Tampa Bay homeowners, the likely effect is a second premium at renewal; the size of that cost is not in what I could read.</p>
+    <p class="btl"><b>Below the line because</b> it begins on 1 January and the cost to an average policyholder was not in the sources I could open.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.citizensfla.com/-/20261210-flood-coverage-required-for-policies-with-wind-coverage">Citizens notice (primary)</a> &middot; <a href="https://hcfl.gov/newsroom/2026/11/13/flood-coverage-becomes-mandatory-for-citizens-property-insurance-customers-in-2027">Hillsborough County</a> &middot; <a href="https://www.wusf.org/politics-issues/2026-12-01/citizens-policyholders-also-have-to-get-private-flood-insurance">WUSF</a> &middot; <a href="https://www.tampabay.com/news/florida-politics/2026/12/12/citizens-property-insurance-flood-insurance-policy-homeowner/">Tampa Bay Times</a></p>
+  </div>
+</details>
+
+<details class="short" id="a-ferc">
+  <summary><span class="chip">Energy &amp; grid</span> The permitting law signed on 3 December gives FERC new transmission powers and deadlines, while the agency has 1,370 employees and has hired 74 specialists this year.</summary>
+  <div class="exp">
+    <p>Utility Dive reports that President Trump signed the permitting law, BAAJA, on 3 December, expanding the Federal Energy Regulatory Commission&rsquo;s authority over transmission permitting and planning. The agency must issue several time-limited rules and handle more interstate permits; staffing losses are the concern, though it can use higher pay and incentives to recruit. FERC commissioners also told a Senate panel they defend their large-load interconnection orders. I got these figures from search summaries because Utility Dive blocked my fetch.</p>
+    <p class="btl"><b>Below the line because</b> it is implementation, not a new decision; the first deadlines are what matter.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.utilitydive.com/news/ferc-to-flex-new-transmission-powers-but-staffing-limits-pose-challenge-o/876930/">Utility Dive (read through search)</a> &middot; <a href="https://www.axios.com/2026/12/09/baaja-permitting-law-ferc-agencies">Axios</a> &middot; <a href="https://www.utilitydive.com/news/permitting-bill-heads-to-trumps-desk-as-democrats-eye-additional-reforms/876143/">Utility Dive on the signing</a></p>
+  </div>
+</details>
+
+</div>
+<div class="fb">
+  <p>Were the right things ranked below the line?</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Something below should have led</label>
+  <label><input type="radio" name="fb-also" value="demote"> Something that led should have been below</label>
+</div>
+
+
+<div class="submit"><button class="submit" id="send">Send my feedback &rarr;</button></div>
+
+<footer>
+  <h4>Sources checked this run &mdash; 91, of which 75 outside the watchlist</h4>
+  <p><b>Pointed at by a thread (16):</b> SCOTUSblog &middot; Federal Register (daily and public-inspection files) &middot; Utility Dive &middot; Tampa Bay Times &middot; WFLA &middot; WUSF &middot; Fox 13 Tampa Bay &middot; Bay News 9 &middot; Kyiv Independent &middot; Haaretz &middot; Times of Israel &middot; Al Jazeera &middot; OilPrice &middot; Treasury daily par yield curve (JSON) &middot; SEC EDGAR (Nvidia 10-Q, Nscale S-1/A) &middot; War.gov UAP archive (403).</p>
+  <p><b>Not pointed at by any thread (75):</b> ABC News &middot; ABC Australia &middot; Ars Technica &middot; Axios &middot; Banking Dive &middot; BBC (news, business, US, world) &middot; Breaking Defense &middot; Breitbart &middot; CBC &middot; CBS News &middot; CNBC (top, finance, tech) &middot; Daily Wire &middot; Defense One &middot; Deutsche Welle &middot; El Pa&iacute;s &middot; Washington Examiner &middot; Florida Phoenix &middot; Fox News (latest, politics) &middot; France 24 &middot; Financial Times &middot; The Hill &middot; Japan Times &middot; Le Monde &middot; MarketWatch &middot; NBC News &middot; NHK &middot; Nikkei Asia &middot; New York Post &middot; New York Times &middot; PBS NewsHour &middot; Politico &middot; ProPublica &middot; Reason &middot; SCMP &middot; Semafor &middot; SpaceNews &middot; STAT &middot; TechCrunch &middot; The Register &middot; The Verge &middot; Wall Street Journal (headlines) &middot; American Banker (feed empty; article read via search) &middot; USTR &middot; Kremlin (Ushakov commentary) &middot; TASS &middot; ERCOT reports &middot; House Clerk roll call 354 &middot; Congress.gov &middot; GovInfo (H.R. 1520) &middot; KFF &middot; CMS &middot; Citizens Property Insurance &middot; Hillsborough County &middot; MLQ.ai &middot; Where Are They? archive &middot; BLS (403) &middot; FDIC board bulletin (govdelivery; fdic.gov 403) &middot; CDC (403) &middot; Roll Call &middot; Reuters (via Investing.com) &middot; Gizmodo &middot; DNYUZ (New York Times copy) &middot; Bloomberg Law &middot; CU Today &middot; Associated Press (via search and via PBS and STAT) &middot; Government Shutdown Tracker &middot; Justia (N.D.N.Y.) &middot; West Virginia Public Broadcasting &middot; Fortune &middot; Philadelphia Inquirer &middot; Stars and Stripes &middot; Council of the EU &middot; Federal Register raw texts, CFPB and DHS notices &middot; Volokh Conspiracy &middot; Data Center Feed.</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The Serbian explosives-factory blast and the Milwaukee Islamic-centre shooting were the largest stories in the feeds. Both are left out under this brief&rsquo;s anti-topics (no US policy channel; an individual act of violence), and I would reverse that for the shooting if a federal hate-crime response follows. The check did reshape the list: the Pentagon&rsquo;s UAP Release 09, which no feed carried, was added as a lead, and CPI, Eisenkot and the Nvidia lease were not re-run because yesterday&rsquo;s edition already covered them with no new verifiable fact.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>Hormuz and EU energy (folded into the Iran and oil lead) &middot; Cook removal hearing (Monday; no new fact) &middot; passport-data breach (covered 11 December) &middot; Principal Financial outage (kept as a short item) &middot; the funding stopgap (short item).</p>
+
+  <h4>Could not reach</h4>
+  <p>The Guardian (three feeds), Lawfare and NPR returned 403 and Yahoo Finance 404. For primary documents: fdic.gov, bls.gov, cdc.gov, war.gov and ercot.com were reached only through search or secondary reports (the ERCOT and Utility Dive pages as indexed by search); Axios, Banking Dive, Utility Dive, The Hill, NYT and AP returned 403 to direct fetch. Where an item rests on one of those, the story says &ldquo;through search&rdquo; or &ldquo;403.&rdquo;</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Ten lead stories and eleven short items; 21 confidence markers, one on each; eleven divergence boxes (eight in leads, three in short items).</li>
+    <li>Four continuing leads, under the cap of four.</li>
+    <li>Markup built from <code>2026-09-10b.html</code> (Issue 10) with one added style rule for a corrections box; not copied from a previous Grok edition.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase. Non-English material was headline-only.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  \u2192 " + i.value);
+    });
+    if (!answered) { alert("Nothing selected yet \u2014 pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 99-grok \u2014 12 December 2026, Grok edition\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback \u2014 2026-12-12-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
