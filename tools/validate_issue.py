@@ -287,6 +287,12 @@ def main(path, log_path=None):
             warn(f"lead '{m.group(1)}' expansion is {expw} words (target ~500)")
 
     for sid, body in shorts:
+        # Strip the provenance line before counting, exactly as the lead loop
+        # above does. It was not stripped here, so every short written to spec
+        # with a full citation and its caveats measured ~60-90 words over and
+        # warned (13 Dec); the same defect as the <div class="corr"> one logged
+        # on 15 Nov. The target is narrative words, in both tiers.
+        body = re.sub(r'<p class="sources">.*', "", body, flags=re.S)
         n = len(re.sub(r"<[^>]+>", " ", body).split())
         if not (130 <= n <= 280):
             warn(f"short '{sid}' is {n} words (target ~150–250)")
