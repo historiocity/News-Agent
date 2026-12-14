@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 101 &middot; Monday, 14 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+.corr{
+  border:1px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:0 0 16px;border-radius:8px
+}
+.corr p{font-size:15.5px;margin:0}
+.corr b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head><body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 101</p>
+  <h1>The Brief &mdash; Monday, 14 December 2026</h1>
+  <p class="dateline">No. 101 &middot; seven leads, twelve below the line, three from Florida</p>
+  <p class="standfirst">The Social Security Administration has <b>severed its connections to state unemployment systems</b> to stop the cyberattack wave spreading into the federal database of deaths &mdash; a defensive cut that also removes the verification states use for about 192,000 new jobless claims a week; the Commerce Secretary faces the Senate on Thursday under a pre-emptive subpoena while trying to shift the blame to the Treasury Secretary; a 21-year-old volunteer who had swapped shifts so an older man could pray was killed confronting a gunman at a Milwaukee mosque; Republicans won both Louisiana runoffs, finishing a redistricting campaign that targeted fifteen seats and gained three; and an earthquake of magnitude 5.4 has killed at least 61 people in Gansu in sub-zero cold.</p>
+  <p class="prov"><b>Provenance.</b> <b>60 sources checked, 30 of them outside the watchlist</b>; 57 answered. The standing morning set was opened first: <b>CNN Lite</b>, <b>NPR's text edition</b>, <b>the BBC's world and business feeds</b>, <b>Al Jazeera</b>, <b>Arab News</b>, <b>Channel News Asia</b>, <b>the Guardian</b>, <b>CBC</b>, <b>the South China Morning Post</b>, <b>the Jerusalem Post</b>, <b>gCaptain</b>, <b>Splash247</b>, <b>Rigzone</b>, <b>OilPrice</b>, <b>Hellenic Shipping News</b>, <b>Deutsche Welle</b> and <b>WUSF</b>, with <b>Treasury's daily curve</b>, <b>the Federal Register</b>, <b>the EIA's weekly and retail series</b>, the <b>SEC</b>, <b>Justice</b>, <b>GAO</b> and <b>Federal Reserve</b> feeds, <b>whitehouse.gov</b>, <b>supremecourt.gov</b>, <b>TRAC at Syracuse</b>, <b>earthquake.usgs.gov</b> and <b>api.weather.gov</b>. Story-led, and chosen from the leads rather than after the ratio was counted: <b>StateScoop</b>, <b>CyberScoop</b>, <b>Nextgov</b>, <b>The Record</b>, <b>GovTech</b>, <b>BleepingComputer</b>, <b>Krebs on Security</b> and <b>the Register</b> for the attacks; <b>The Hill</b>, <b>Roll Call</b> and <b>Govexec</b> for Washington; <b>the Wisconsin Examiner</b> for Milwaukee and <b>the Louisiana Illuminator</b> for the runoffs, both state non-profit newsrooms covering their own ground; <b>Ynet</b>, <b>i24</b>, <b>JNS</b>, <b>Al-Monitor</b>, <b>Middle East Eye</b> and <b>Iran International</b> for Israel; <b>Defense One</b> and <b>Breaking Defense</b> for drones; and <b>Digitimes</b>, <b>the Straits Times</b>, <b>MarketWatch</b>, <b>the FT</b>, <b>Courthouse News</b>, <b>the Sydney Morning Herald</b> and <b>The Hindu</b>. <b>The USGS feed independently confirmed the Chinese earthquake's magnitude and location</b>, which is why the seventh lead does not depend on state media for either. Of the seven leads, <b>three are new subjects</b> and <b>four are continuations</b>. <em>Negative check</em> &mdash; the thing not in the American headlines is that this is not an American story: <b>the Czech government shut down its IT systems</b>, <b>Britain blamed Russia for a cyberattack on its energy sector and sanctioned a spy unit</b>, and <b>an Australian supermarket chain is moving food into stores by manual procedures</b>, all in the same week. Found and declined: <b>the death of Paul Martin, the former Canadian prime minister called the father of the G20, on the eve of a G20 summit</b> &mdash; which runs below the line; <b>the world's oldest person dying at 117</b>; and <b>a Catalan separatist returning from exile</b>. <b>Owed and still refused: bls.gov, 403 for the twenty-ninth consecutive day.</b> <b>Scorecard, carried in the body: the first lead reports what happened to the attack this file led on 10 December, and the fourth closes the House-arithmetic thread opened on 4 December with the runoff result it named as the trigger.</b></p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#cyber">Social Security cut the states off to protect the database of the dead</a></li>
+    <li><a href="#lutnick">The Commerce Secretary testifies Thursday, under subpoena, blaming the Treasury Secretary</a></li>
+    <li><a href="#milwaukee">He took another man's shift so the older man could pray</a></li>
+    <li><a href="#louisiana">Fifteen seats targeted, three gained: the redistricting campaign ends 260&ndash;175</a></li>
+    <li><a href="#israel">A new Israeli government promises a reset, and strikes Gaza in its first days</a></li>
+    <li><a href="#drones">One in six people were exposed to conflict this year, and drone incidents rose 72%</a></li>
+    <li><a href="#china">Magnitude 5.4, at least 61 dead, and the cold is the second disaster</a></li>
+    <li><a href="#also">Also today (12)</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (3)</a></li>
+  </ol>
+</nav>
+
+<article id="cyber">
+  <h2>Social Security cut the states off to protect the database of the dead</h2>
+  <p class="meta"><span class="beat">Security &amp; infrastructure</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>On Saturday the Social Security Administration <b>suspended its computer connections to state unemployment insurance programmes</b>. Its spokesperson: &ldquo;<i>To safeguard Americans' data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.</i>&rdquo; The agency said it is looking for ways to restore access for states that were not hit or are &ldquo;confirmed secure&rdquo;. It did not answer how long that would take, or what it means for benefits.</p>
+  <p>Understand what was disconnected. The SSA holds data on everyone with a Social Security number and <b>maintains the country's main database of deaths</b>. When this brief led on these attacks on 10 December, the reported signature was a spike in unemployment claims <b>filed in the names of deceased people</b> and mass changes to claimants' email and banking details. The federal system states use to check whether an applicant is alive is the system that has now been unplugged.</p>
+  <p><b>Michele Evermore</b>, a former Labor Department official now at the National Employment Law Project, put the practical effect precisely: the cut is most likely to stop states <b>verifying new claims</b> and less likely to interrupt continuing ones. The scale: about <b>192,000 new claims a week</b> and nearly <b>1.7 million continuing claims</b> nationally. Some states may have other means of verification. Her other remark is the one worth keeping: &ldquo;<i>If the SSA thinks that they're somehow going to get contaminated by touching these systems, the hack must have been pretty enormous.</i>&rdquo;</p>
+  <p>The week's other developments, each corroborated separately. <b>More than a dozen states</b> have told the Associated Press at least one portal was hit; experts believe the true number is higher. Unemployment systems were still offline on Saturday in <b>Kansas, Maryland, Missouri and Texas</b>; New Jersey and Wisconsin have returned to service, Wisconsin having shifted claims to telephone. Beyond unemployment, <b>some state payment operations and health insurance exchanges</b> were struck. <b>Maryland's governor declared a state of emergency</b> and mobilised National Guard cybersecurity specialists &mdash; the first state to do so. <b>The federal government has opened a criminal investigation.</b> On Friday the President ordered a federal cybersecurity review and directed that states follow certain security protocols to keep receiving some grants.</p>
+  <p>And it is not an American story. In the same week <b>the Czech government shut down its IT systems</b> to contain an attack; <b>Britain blamed Russia for a cyberattack on its energy sector and sanctioned a spy unit</b>; and <b>Woolworths, an Australian supermarket chain, is moving food into stores using &ldquo;manual procedures&rdquo;</b>. Australia's prime minister has called for human oversight as AI-enabled attacks escalate; one of his ministers likened them to wildfires &mdash; manageable but inevitable.</p>
+  <div class="div">
+    <b class="lbl">Divergence: the disconnection is the defence, or the disconnection is the damage</b>
+    <p><b>The point in dispute is whether severing the link helps.</b> The agency's position is containment: an intrusion that has reached state systems must not be allowed to traverse into the federal one, and the cheapest guaranteed control is to cut the wire. The contrary position is that the federal database was the control, not the target &mdash; states use it to check that a claimant is not dead &mdash; and that removing it leaves every state to verify 192,000 new claims a week by whatever local means it has, which is the condition the fraud was exploiting in the first place.</p>
+    <p><b>Why they land where they do.</b> Both are correct about different risks, and the agency is choosing between them under uncertainty, which is what makes this a real decision rather than a blunder. The containment case is strong when you do not yet know how the attackers moved: a trusted federal-to-state interface is exactly the path a sophisticated intruder would want, and once the death master file is corrupted rather than merely queried, the damage is national and permanent. The damage case is strong on the arithmetic: the control removed is the one that detects the specific fraud being committed. Note what the agency's own language concedes &mdash; it is looking for ways to restore access to states &ldquo;confirmed secure&rdquo;, which is an admission that the cut is indiscriminate and that it knows it.</p>
+    <p><b>What it means for you.</b> If you are filing a new unemployment claim this month in any state, expect verification to take longer, expect to be asked for documents a database would normally have confirmed, and check that the email address and bank account on your claim are the ones you put there &mdash; that field is what the attackers have been rewriting. If your state's portal is down, the posted instruction is to telephone. The broader point, which this brief made on 10 December and now restates with more evidence behind it: unemployment insurance has the thinnest identity verification in American government <i>by design</i>, because it was built to pay quickly in a downturn, and it is therefore the first place a cheap scalable identity attack appears. The federal response so far &mdash; a review, grant conditions on states, and a severed connection &mdash; does not add verification capacity anywhere. One detail that deserves more attention than it is getting: Congress and this administration have <b>cut federal funding for state and local cyber defence in recent years</b>, and the states now being told to meet new protocols are the ones that lost that money.</p>
+  </div>
+  <p>Watch: whether SSA restores any state connection and on what test; whether the criminal investigation names anyone; and whether the count of affected states rises past the dozen-plus states have themselves confirmed.</p>
+  <details>
+    <summary>Dig deeper &mdash; why the death master file is the asset, and what &ldquo;AI-enabled&rdquo; means here that it did not mean last month</summary>
+    <p>The Death Master File is one of the least glamorous and most load-bearing datasets the federal government holds. Banks, pension funds, insurers, state benefit agencies and credit bureaux all check against it. Its integrity has two directions and they fail differently. A false negative &mdash; a dead person not recorded &mdash; lets a fraudulent claim through, which is the failure mode currently being exploited at the state level. A false positive &mdash; a living person recorded as dead &mdash; is catastrophic for that individual, cutting off bank accounts, benefits and credit, and is notoriously difficult to reverse. An attacker with write access rather than read access could do the second at scale. That asymmetry, rather than ordinary data theft, is the best explanation for why an agency would accept the operational cost of disconnecting every state at once.</p>
+    <p>On the AI question, this brief has spent several weeks objecting that &ldquo;AI-assisted&rdquo; in a breach notice usually describes a communications strategy rather than an attack. The reported detail here is more specific than that and consistent across outlets: the tools are described as letting attackers <b>move faster and in more places</b> at once. That is a claim about parallelism and tempo, not about novel capability, and it is the version of the AI-security argument that has always been the most credible. The binding constraint on identity fraud has never been knowing what to do; it has been how many forms a human ring can fill in and how many challenge-response checks it can clear. Removing that constraint does not require a model that can hack anything. It requires a model that can do a tedious thing a hundred thousand times without getting bored, which is the one thing these systems are unambiguously good at.</p>
+    <p>The international cases in the same week are worth holding separately rather than folding into one narrative. The British attribution is to a Russian state unit and concerns energy infrastructure &mdash; espionage or pre-positioning, not fraud. The Czech shutdown and the Australian retail disruption are operational outages whose causes have not been established here. Nothing in the public record ties them to the American benefits attacks, and this brief is not asserting a connection. What can be said is narrower and still significant: four governments and a major retailer took systems offline defensively in a single week, which is a statement about how little confidence operators currently have in their ability to contain an intrusion while staying up.</p>
+  </details>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states">CNN carrying the Associated Press, 12 December 2026</a>, for the SSA statement, the Evermore interview, the claim volumes, the criminal investigation, the Maryland emergency and the list of states &middot; <a href="https://statescoop.com/maryland-gov-wes-moore-declares-state-of-emergency-following-cyberattack-on-states-unemployment-system/">StateScoop</a> and <a href="https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/">StateScoop on the offline count</a> &middot; <a href="https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/">Nextgov</a> &middot; <a href="https://wisconsinexaminer.com/2026/12/10/hack-leads-wisconsin-to-shut-online-unemployment-claims-portal-shift-to-taking-calls/">the Wisconsin Examiner</a> on the Wisconsin portal &middot; <a href="https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures/">the Register on Woolworths</a> and <a href="https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires/">on the Australian minister</a> &middot; <a href="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/">BleepingComputer on the Czech shutdown</a> &middot; <a href="https://www.dw.com/en/uk-blames-russia-for-energy-sector-cyberattack-sanctions-spy-unit/a-80214001">Deutsche Welle</a> and <a href="https://www.scmp.com/news/world/europe/article/3377990/british-leader-accuses-russia-cyberattack-energy-sector">the South China Morning Post</a> on the British attribution &middot; <a href="https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate">Al Jazeera</a>. Earlier: <a href="2026-12-10.html#unemployment">10 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This brief has tracked these attacks since 10 December. Cadence?</p>
+      <label><input type="radio" name="q_cy_1" value="daily"> Daily while systems are down</label>
+      <label><input type="radio" name="q_cy_1" value="events"> Only on new facts</label></div>
+    <div class="q"><p>Should the international cases be folded in or kept separate?</p>
+      <label><input type="radio" name="q_cy_2" value="separate"> Separate, as here</label>
+      <label><input type="radio" name="q_cy_2" value="together"> One global story</label></div>
+  </fieldset>
+</article>
+
+<article id="lutnick">
+  <h2>The Commerce Secretary testifies Thursday, under subpoena, blaming the Treasury Secretary</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>Commerce Secretary <b>Howard Lutnick</b> appears before the Senate Banking Committee on <b>Thursday</b>, his attendance already secured by a <b>pre-emptive subpoena vote</b> taken in case he did not show. This is the week the Nvidia investigation stops being about a company.</p>
+  <p>The new fact, reported Saturday, is that Lutnick is trying to move the blame sideways: he is <b>seeking to deflect responsibility onto Treasury Secretary Scott Bessent</b> for any illicit transfer of advanced chips to China. Two cabinet officers are now publicly contesting which of them owns a national security failure. &ldquo;<i>I've given an exclusive to the Senate</i>,&rdquo; Lutnick said on Thursday, in what CNN described as a slightly bizarre appearance alongside Attorney General Todd Blanche on the White House driveway.</p>
+  <p>His own party is not covering for him. <b>Thom Tillis</b>, the North Carolina Republican who moved the subpoena, on Sunday: &ldquo;<i>The problem I have with Commerce and Lutnick is it seems to be a series of bad decisions, and that's what we have to get to this week. It looks like all leads or all roads lead to Lutnick, but I'll entertain any meaningful discussion where somebody made a bad decision.</i>&rdquo; And his predecessor has gone public: <b>Gina Raimondo</b>, who ran Commerce before him, has attacked his handling of chip export controls in terms that leave no room &mdash; <i>China's laughing at us</i>.</p>
+  <p>This brief said on 10 December that the question worth asking was not whether Lutnick is combative, which everyone expects, but whether any senator puts the <b>dates</b> to him: when the first referral about Megaspeed reached Commerce, and what the department did in each month afterwards. Investigations into the company's suspected chip smuggling began <b>more than a year</b> before Commerce placed it on the entity list in <b>November 2026</b>. That interval is the whole case, and it is answerable from departmental records rather than from anyone's demeanour.</p>
+  <div class="div">
+    <b class="lbl">Divergence: a decision failure or a jurisdiction failure</b>
+    <p><b>The point in dispute is where the responsibility sat.</b> Tillis's framing is a series of bad decisions at Commerce &mdash; the department holds the export-control authority, it had the referrals, it took more than a year to act, and the chain begins and ends with the secretary. Lutnick's emerging framing is that Treasury's authorities and Treasury's judgements were in the path, and that responsibility is shared or misassigned. The two accounts are not reconcilable by argument; they are reconcilable by documents.</p>
+    <p><b>Why they land where they do.</b> Export control is genuinely split across departments: Commerce administers the Entity List and the licensing regime, Treasury runs sanctions and the investment-screening apparatus, and a transaction can touch both. A secretary who wants to share blame therefore has real material to work with, which is exactly why the defence is being tried. But the specific instrument at issue here &mdash; adding a company to the Entity List so it cannot buy American chips &mdash; is a Commerce instrument. The question of why it took more than a year is not a question about Treasury's authorities, and Lutnick's answer to it will have to stand on its own whatever he says about Bessent.</p>
+    <p><b>What it means for you.</b> The forward-looking stake is not whether a cabinet officer keeps his job. It is whether the export-control system functioned, because every American restriction on advanced chips reaching China is built on it, and a year-long gap between suspicion and action tells you how fast that system can move when it is working normally. Read Thursday for one thing: a timeline. If senators extract the month-by-month record, the hearing was about controls and the finding will outlast everyone in the room. If it produces clips of two rich men blaming each other, it was about jobs. The brief will report which it was.</p>
+  </div>
+  <p>Watch: Thursday's hearing and whether dates are put on the record; whether Bessent responds or is called; and whether the President takes a side.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/14/politics/howard-lutnick-trump-nvidia-jensen-huang">CNN, 14 December 2026</a>, for the hearing date, the subpoena vote, the Bessent deflection, the driveway appearance and the Tillis quotation &middot; <a href="https://thehill.com/homenews/administration/6277837-raimondo-lutnick-nvidia-chips/">The Hill</a> for Raimondo &middot; <a href="https://rollcall.com/feed/">Roll Call</a> and <a href="https://www.defenseone.com/rss/all/">Defense One</a> read this morning for the surrounding export-control argument. <b>Marked independent corroboration for the hearing mechanics, which are a matter of record; the Bessent deflection rests on one newsroom's sourcing and is attributed as such.</b> Earlier: <a href="2026-12-10.html#nvidia">10 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Cover Thursday's hearing live, or wait for the transcript as with the Huang interview?</p>
+      <label><input type="radio" name="q_lu_1" value="live"> The next morning</label>
+      <label><input type="radio" name="q_lu_1" value="transcript"> Wait for the transcript</label></div>
+  </fieldset>
+</article>
+
+<article id="milwaukee">
+  <h2>He took another man's shift so the older man could pray</h2>
+  <p class="meta"><span class="beat">US domestic</span><span class="conf-c">Independent corroboration</span><span>New</span></p>
+  <p>On Friday &mdash; Jummah, the congregational prayer and the most important gathering of the Muslim week &mdash; <b>Will Perry</b> was due to stand guard outside the <b>Milwaukee Islamic Dawah Center</b> on the city's north side. After praying together, <b>David (Dawud) Alston</b>, 21, offered to take the older man's post so Perry could go inside.</p>
+  <p>A 19-year-old drove to the centre, got out of his vehicle in tactical gear and immediately opened fire, <b>livestreaming himself</b> as he did it. Alston engaged him first and was killed. A second volunteer security guard, a longtime member of the mosque whose identity has not been released, shot the attacker dead. <b>Antonio McGee</b>, 40, a member of the community for ten years, was wounded and has been in &ldquo;excruciating pain&rdquo; since. Police Chief <b>Jeffrey B. Norman</b> said investigators believe it was <b>&ldquo;a targeted attack&rdquo;</b> on the area's Muslim community. The shooter had <b>shared white supremacist views</b> before the attack.</p>
+  <p>Inside, worshippers heard the bangs and the chaos; one described it as &ldquo;<i>being at war</i>&rdquo;. Some ducked where they were; others barricaded themselves in the bathroom and the basement.</p>
+  <p>Alston's mother, <b>Kenya Scarborough</b>, at an interfaith solidarity rally on Sunday: &ldquo;<i>For him to go out the way he did to defend the masjid, I'm not surprised, because he loved that place with his entire heart.</i>&rdquo; And: &ldquo;<i>It's a true testament to what I've always instilled in my son: that you be brave, you be in the service of people, you don't back down from fear or fault.</i>&rdquo; <b>Jaylani Hussein</b> of CAIR Minnesota: &ldquo;<i>What Dawud did was a symbol for all of us. Not only did he defend the Dawah masjid, he defended all of our masjids, all of our synagogues, all of our churches.</i>&rdquo;</p>
+  <div class="div">
+    <b class="lbl">Divergence: whether the livestream is the story or the distribution of the story</b>
+    <p><b>The point in dispute is how to handle the broadcast.</b> One position: the livestream is a material fact about the attack &mdash; it tells you the act was designed for an audience, which is a finding about motive and about the subculture the shooter came from, and reporting it accurately is how that subculture is understood. The other: the broadcast was the point, the attacker's object was reach, and every description of it completes the transaction he died to make. Both are held in good faith by people who have thought about it longer than a morning brief has.</p>
+    <p><b>Why they land where they do.</b> The disagreement is really about what a reader does with the information. Naming the platform, describing the footage, quoting the manifesto-adjacent material and counting the views all serve the attacker's design and have been shown to correlate with imitation. Reporting <i>that</i> it was livestreamed, and that the shooter held white supremacist views, serves the reader's understanding and costs the attacker nothing he has not already obtained. This brief has taken the second line: the fact is reported, nothing is quoted from him, he is not named, and his age is given only because it is material to how he was radicalised and how fast.</p>
+    <p><b>What it means for you.</b> The part that is not contested, and that this brief would ask readers to hold onto, is the shift swap. A 21-year-old volunteer took an older man's post so that man could pray, and that decision is why Alston was outside and Perry was not. Mosque security volunteers are a feature of American Muslim congregational life for a reason, and they are overwhelmingly unpaid members of the congregation rather than professionals. The practical question any congregation of any faith will now be asking its own board is whether its volunteers are armed, trained, insured, and whether the answer to the first two is the same. There is no national standard, and there is no federal programme that funds one at the scale of the number of congregations that want it.</p>
+  </div>
+  <p>Watch: the charging decisions, if any, around the attacker's online activity; whether federal hate-crime authorities take the case; and the funeral arrangements the community has asked for privacy around.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/12/us/milwaukee-mosque-shooting-hnk">CNN, 13 December 2026</a>, for the sequence, the two guards, the police chief, the mother's remarks and the surviving victim &middot; <a href="https://lite.cnn.com/2026/12/13/us/milwaukee-mosque-shooting-david-alston">CNN on Alston and the shift swap</a> &middot; <a href="https://lite.cnn.com/2026/12/12/us/milwaukee-mosque-shooter-white-supremacist-views">CNN on the shooter's views</a> &middot; <a href="https://wisconsinexaminer.com/2026/12/11/two-dead-after-milwaukee-mosque-attacked-by-gunman-in-tactical-gear/">the Wisconsin Examiner</a>, independently and locally, for the tactical gear and the two deaths.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This lead declines to name the attacker or quote him.</p>
+      <label><input type="radio" name="q_mw_1" value="right"> Right &mdash; keep doing that</label>
+      <label><input type="radio" name="q_mw_1" value="name"> Name him; readers can judge</label></div>
+  </fieldset>
+</article>
+
+<article id="louisiana">
+  <h2>Fifteen seats targeted, three gained: the redistricting campaign ends 260&ndash;175</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>Republicans won both Louisiana runoffs on Saturday, the last House races of 2026. <b>Blake Miguez</b>, a state senator, takes the <b>6th Congressional District</b> &mdash; redrawn this year by the Republican-controlled legislature for partisan advantage &mdash; and <b>Gabe Firment</b> takes the other. The incoming House is therefore <b>260 Democrats to 175 Republicans</b>.</p>
+  <p>On 4 December this brief put the 12 December runoffs on its watchlist as the trigger that would settle the final arithmetic. They have, and the number worth carrying away is not 260. It is this: <b>the Republican mid-decade redistricting campaign targeted fifteen House seats, and Miguez is only the third Republican to pick up a seat as a result of it.</b></p>
+  <p>Those two Louisiana wins are, in the reporting's own words, a rare victory in a season of historic losses for the party across the South, and they slowed Democratic momentum in the region. They did not change who controls the chamber.</p>
+  <p>The second number worth keeping is the shape of the chamber rather than its size. A 260-seat majority is the largest either party has held since 1990, and this brief set out on 4 December why that is less than it sounds: without 290 in the House and 60 in the Senate, a large majority and a narrow one have identical power against a veto, which is none. What a majority that size does change is everything that needs no signature &mdash; appropriations leverage, oversight capacity, the ability to lose members on a vote and still pass it, and committee resources. It also comes with a caution the arithmetic hides: a caucus of 260 necessarily contains dozens of members sitting in districts that voted the other way at presidential level, and a caucus that large is less disciplined, not more.</p>
+
+  <div class="div">
+    <b class="lbl">Divergence: did the maps fail, or did the environment swamp them</b>
+    <p><b>The point in dispute is what a 3-for-15 record proves.</b> Reading one: mid-decade redistricting is a weaker instrument than its advocates and its critics both believed. Drawing a map that elects your candidate requires predicting how people will vote two years out, and a map optimised for the last election's turnout is fragile when the next one moves against you &mdash; you have spread your own voters thinner across more districts, which converts a safe seat into several vulnerable ones. Reading two: the maps worked as designed and the national environment was simply bad enough to overwhelm them, in which case the instrument is fine and the year was not.</p>
+    <p><b>Why they land where they do.</b> These are distinguishable with the precinct data, and this brief has not read it. What can be said from the published result is that the one clear pickup, Miguez's, came in a district explicitly redrawn for the purpose, in a deep-red state, in a runoff held six weeks after the general &mdash; the most favourable possible combination. Three out of fifteen under those conditions is weak evidence for the second reading. The strongest version of the second reading is that several of the twelve misses were close, and closeness is exactly what an aggressive map produces: more districts that are winnable and fewer that are safe.</p>
+    <p><b>What it means for you.</b> The durable consequence is for the next round rather than this one. Legislatures contemplating mid-decade redraws now have a worked example of the downside, and the courts that have been asked to referee these maps now have a record showing the partisan gain was modest. For a reader the practical change is the one already reported here: a 260-seat majority with no veto-proof margin controls appropriations leverage, oversight capacity and committee staffing, and nothing that needs a signature. The runoffs do not alter that; they close the ledger on how it was arrived at.</p>
+  </div>
+  <p>Watch: the committee ratios and staffing budgets agreed at organisation in January, which decide whether an investigation has staff behind it, and which are almost never reported.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/12/politics/louisiana-house-runoffs">CNN's Decision Desk projection, 13 December 2026</a>, for both races, the 260&ndash;175 split, the redrawn 6th District and the fifteen-seat target &middot; <a href="https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment/">Roll Call</a> &middot; <a href="https://lailluminator.com/2026/12/12/firment-miguez/">the Louisiana Illuminator</a>, the state's non-profit newsroom, independently. Earlier: <a href="2026-12-04.html#house">4 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Follow the January organisation fight &mdash; committee ratios and staffing?</p>
+      <label><input type="radio" name="q_la_1" value="yes"> Yes, nobody else covers it</label>
+      <label><input type="radio" name="q_la_1" value="no"> No, too inside</label></div>
+  </fieldset>
+</article>
+
+<article id="israel">
+  <h2>A new Israeli government promises a reset, and strikes Gaza in its first days</h2>
+  <p class="meta"><span class="beat">Israel</span><span class="conf-c">Independent corroboration</span><span>Follow-up</span></p>
+  <p>The government this brief previewed on 10 December, while saying it did not know the outcome of the confidence vote, was sworn in on <b>Thursday</b>. Gadi Eisenkot is prime minister; Benjamin Netanyahu is out after the longest premiership in Israel's history. At Hostages Square in Tel Aviv, crowds called it a miracle.</p>
+  <p>The new foreign minister is <b>Yair Lapid</b>, himself a former prime minister, and his first address to his ministry's staff was a programme. &ldquo;<i>Israel's international standing is not a lost cause.</i>&rdquo; The first concrete steps: <b>returning Israeli ambassadors to Spain and Ireland</b>, two governments the ministry had boycotted under Netanyahu. &ldquo;<i>We are not a people destined to dwell alone.</i>&rdquo; On diaspora criticism: &ldquo;<i>They have every right to express it. They are our family. They are waiting for change. Well, now change has arrived.</i>&rdquo; On Washington, the sentence that matters most to an American reader: &ldquo;<i>We are no longer betting on just one side. Not on one political party in America, and not on one leader in Europe.</i>&rdquo; And a test he set himself: &ldquo;<i>I am not asking for your blind trust nor for carte blanche. I am simply asking you to observe. Judge us by what we accomplish in these first 12 months.</i>&rdquo; He has spoken with nearly thirty foreign ministers since Thursday, Marco Rubio among them on day one, and has met bipartisan American lawmakers.</p>
+  <p>Eisenkot has named <b>Nitzan Alon</b> to head the National Security Council and has committed to an <b>independent state inquiry into the 7 October 2023 attacks</b> &mdash; the investigation Netanyahu resisted for three years. Von der Leyen has congratulated him and said Europe is ready to reset. He is expected at <b>Mar-a-Lago next week</b>, having spoken with the President at least twice, and has pledged to work toward expanding the Abraham Accords.</p>
+  <p>Two things cut against the reset. The military carried out <b>a series of strikes in Gaza in the government's first days</b>. And Netanyahu, now leader of the opposition, has endorsed an anti-government protest that turned violent, with chants of &ldquo;death to Arabs&rdquo;, saying afterwards: &ldquo;<i>We've only just begun.</i>&rdquo; Likud has attacked the planned 7 October inquiry. The Israeli right has promised sustained protests.</p>
+  <div class="div">
+    <b class="lbl">Divergence: a change of policy or a change of manner</b>
+    <p><b>The point in dispute is whether anything operational has changed.</b> The reset case is concrete and checkable: ambassadors returning to two capitals, thirty foreign ministers called in four days, an independent inquiry into the founding catastrophe of this period, a declared end to treating American support as a partisan asset, and a new national security adviser. The continuity case is equally concrete: the strikes in Gaza continued through the handover, the new prime minister is a former chief of the general staff, his new ambassador to Washington is described in the Iranian press as an advocate of regime change in Tehran, and Israel is reported to be planning production of a million attack drones.</p>
+    <p><b>Why they land where they do.</b> Both are true because they are about different instruments. Diplomatic posture is set by a foreign minister and can change in a week; military operations are set by a cabinet with a security establishment behind it and change on a different clock, if at all. The honest reading of Lapid's own framing is that he knows this &mdash; &ldquo;not everything will change in two weeks&rdquo; and &ldquo;judge us by what we accomplish in these first 12 months&rdquo; are the words of a minister buying time against exactly this objection. The genuinely new element is not restraint; it is that this government holds 47 of 120 seats and therefore cannot authorise anything large without a parliamentary test. That is a structural constraint Netanyahu did not have.</p>
+    <p><b>What it means for you.</b> The variable that reaches an American reader is Iran, because the war in the strait sets freight and fuel costs and the risk of American escalation. The Iranian press is reading Eisenkot warily rather than hopefully: reporting there has him seeing <i>no urgent need</i> to strike Iran while keeping strikes on the table, and possibly open to a deal removing Iran's enriched uranium. That is a wider negotiating range than existed a month ago and it is not the same as restraint. The observables are dated and few: what comes out of Mar-a-Lago next week; whether the 7 October inquiry is actually constituted with subpoena power; and whether the ambassadors to Madrid and Dublin physically arrive.</p>
+  </div>
+  <p>Watch: the Mar-a-Lago meeting; the terms of reference of the 7 October inquiry; and whether Netanyahu's street campaign grows or fades.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/13/middleeast/israel-foreign-minister-gaza-intl">CNN, 13 December 2026</a>, for Lapid's address and every quotation from it, and for the Gaza strikes &middot; <a href="https://lite.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago">CNN on the Mar-a-Lago meeting</a> &middot; <a href="https://lite.cnn.com/2026/12/12/middleeast/israel-hostages-square-eisenkot-celebrations-latam-intl">CNN from Hostages Square</a> &middot; <a href="https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213001">Deutsche Welle on the inquiry</a> &middot; <a href="https://www.jns.org/news/israel-news/eisenkot-names-nitzan-alon-to-head-national-security-council/">JNS on Nitzan Alon</a>, <a href="https://www.jns.org/news/israel-news/israeli-right-vows-sustained-protests-against-eisenkot-government/">on the protests</a> and <a href="https://www.jns.org/news/israel-news/israel-plans-production-of-a-million-attack-drones/">on the drone plan</a> &middot; <a href="https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest-netanyahu">the Guardian</a> and <a href="https://www.al-monitor.com/originals/2026/12/netanyahu-says-weve-only-just-begun-after-protest-ends-violence">Al-Monitor</a> on Netanyahu and the protest &middot; <a href="https://www.iranintl.com/en/202612112068">Iran International</a> and <a href="https://www.iranintl.com/en/202612125211">its reporting on the uranium question</a> &middot; <a href="https://www.al-monitor.com/originals/2026/12/eus-von-der-leyen-congratulates-israels-eisenkot-says-europe-ready-reset-ties">Al-Monitor on von der Leyen</a>, with <a href="https://www.ynetnews.com/Integration/StoryRss3082.xml">Ynet</a> and <a href="https://www.i24news.tv/en/rss">i24</a> read this morning. Earlier: <a href="2026-12-10.html#israel">10 December</a>.</p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Lapid asked to be judged on twelve months. Should the brief hold him to it?</p>
+      <label><input type="radio" name="q_il_1" value="yes"> Yes &mdash; set the markers now</label>
+      <label><input type="radio" name="q_il_1" value="no"> No &mdash; report events as they come</label></div>
+  </fieldset>
+</article>
+
+<article id="drones">
+  <h2>One in six people were exposed to conflict this year, and drone incidents rose 72%</h2>
+  <p class="meta"><span class="beat">Global conflict</span><span class="conf-c">Independent corroboration</span><span>New</span></p>
+  <p><b>One in six people worldwide was exposed to conflict in 2026</b>, according to the Armed Conflict Location and Event Data project. Drone strikes were recorded in <b>52 countries</b> &mdash; more than a quarter of the world's states. A CNN analysis of ACLED's data found the number of drone-related incidents globally rose <b>72% this year through November</b> against 2025, driven largely by the war in Ukraine.</p>
+  <p>The number that should stop a reader is 52. A capability that in 2015 belonged to perhaps a dozen states is now in use in more than a quarter of them, and the reason given is not technological breakthrough but price: cheap, mass-produced airframes.</p>
+  <p>The week supplied an illustration. <b>Iran claimed a drone attack on a Kuwaiti airbase used by American forces</b>, and Kuwait condemned what it called a dangerous escalation. Elsewhere, Britain's Anduril contract for an Apache drone wingman and Airbus's push to re-role the Tiger helicopter as a drone-killer are both responses to the same arithmetic from the defending end, and Israel is reported to be planning production of a million attack drones.</p>
+  <p>Two things about the methodology are worth holding. &ldquo;Exposed to conflict&rdquo; in this kind of dataset means living within a defined distance of a recorded political-violence event over the year, not being injured or displaced by one; it is a measure of proximity. And an incident count treats a single loitering munition and a sustained barrage alike, so a figure that rises 72% is telling you about frequency and spread, not about tonnage or casualties. Both caveats cut against alarm and neither undoes the finding, because the thing that changed is precisely how many separate actors in how many separate places can now reach out and strike something.</p>
+
+  <div class="div">
+    <b class="lbl">Divergence: more conflict, or more counting</b>
+    <p><b>The point in dispute is whether a 72% rise in recorded incidents means a 72% rise in events.</b> The conflict reading is straightforward: cheap drones lower the cost of attacking, so more actors attack more often, and the exposure figure of one in six people follows. The measurement reading is that drone strikes are unusually <i>visible</i> &mdash; they are filmed by their own operators, claimed on social media, and reported by targets who want them known &mdash; so a monitoring project's count rises faster than reality as coverage and attribution improve.</p>
+    <p><b>Why they land where they do.</b> Both effects are certainly present and the honest answer is that nobody can cleanly separate them from the published figures. What tilts the balance toward the first is the breadth number rather than the volume number: 52 countries is a count of places, not of incidents, and a monitoring artefact inflates incident counts far more easily than it invents new countries. The Ukraine attribution also cuts against the pure-measurement reading, because Ukrainian and Russian drone use is a documented order-of-magnitude expansion in production and sortie rates, not a change in how it is observed. ACLED's own methodology depends on reported events, and this brief has read the coverage of the report rather than the report itself &mdash; acleddata.com's feed returned 404 this morning, which is noted rather than worked around.</p>
+    <p><b>What it means for you.</b> The structural point is about defence economics and it is already visible in procurement. When the attacking unit costs hundreds or low thousands of dollars and the intercepting unit costs hundreds of thousands, the exchange ratio favours the attacker even when every single shot is defeated, and that is why the responses now appearing &mdash; gun-armed helicopters, drone wingmen, electronic attack &mdash; are all attempts to find a cheaper interceptor rather than a better one. It is also the condition behind the fratricide this brief reported from the Strait of Hormuz on 10 December: counter-drone work means closing with small fast objects in crowded airspace, and identification is the thing that fails. Expect the exposure figure to be cited in the G20 week; treat it as a measure of how many people live near a conflict, not of how many are being bombed.</p>
+  </div>
+  <p>Watch: whether ACLED's own report, when read, supports the CNN-derived 72%; and whether the Kuwait strike draws an American response.</p>
+  <p class="sources">Sources: <a href="https://lite.cnn.com/2026/12/14/world/global-conflict-acled-report-drone-strikes-intl-vis">CNN, 14 December 2026</a>, for the ACLED findings and CNN's own analysis of the underlying data &middot; <a href="https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase">Al Jazeera</a> and <a href="https://www.scmp.com/news/world/middle-east/article/3377976/kuwait-condemns-dangerous-escalation-after-iranian-drones-target-base-used-us">the South China Morning Post</a> on the Kuwait strike &middot; <a href="https://breakingdefense.com/2026/12/uk-selects-anduril-for-apache-drone-wingman-project/">Breaking Defense</a> and <a href="https://breakingdefense.com/2026/12/airbus-pushes-drone-killer-role-for-tiger-helo-after-french-success-in-middle-east/">on the Tiger re-role</a>. <b>acleddata.com's feed returned 404, so the report itself was not read at source and every figure here is as reported by CNN.</b></p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Worth a standing thread on drone proliferation?</p>
+      <label><input type="radio" name="q_dr_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_dr_1" value="no"> No &mdash; cover it inside the wars</label></div>
+  </fieldset>
+</article>
+
+<article id="china">
+  <h2>Magnitude 5.4, at least 61 dead, and the cold is the second disaster</h2>
+  <p class="meta"><span class="beat">World</span><span class="conf-p">Primary source</span><span>New</span></p>
+  <p>An earthquake struck <b>Gansu province</b> in north-west China early on Monday. At least <b>61 people are dead</b> and dozens are trapped under collapsed structures. The temperature is below freezing, which is hampering the rescue and has prompted Xi Jinping to instruct local authorities to keep people warm <b>to prevent a secondary disaster</b>.</p>
+  <p>The United States Geological Survey's own feed, read here this morning, puts it at <b>magnitude 5.4, 73 kilometres east-north-east of Dingxi</b>. That matters for reading the story: a 5.4 is a moderate earthquake. In most of the world it damages weak buildings and kills few people. A death toll above sixty from a 5.4 is a statement about building stock and about where the shaking happened, not about the energy released.</p>
+  <p>Gansu is among the most seismically dangerous provinces in China and has a long record of catastrophic earthquakes, including one of the deadliest in recorded history. Much of its rural housing is unreinforced masonry or earthen construction &mdash; the building type that performs worst in shaking and that kills by collapsing inward on occupants rather than by burning or falling over. The province is also high, dry and cold in December, which is why the official instruction on Monday was about warmth rather than about rubble: people pulled alive from a collapse into sub-zero air, and people whose homes are no longer habitable, both need heat within hours.</p>
+
+  <div class="div">
+    <b class="lbl">Divergence: the earthquake killed them, or the buildings and the cold did</b>
+    <p><b>The point in dispute is causal attribution, and it is not pedantry.</b> The conventional framing is a natural disaster of a given size. The alternative is that a 5.4 is a stress test, and what is being measured is construction quality, enforcement of building codes, and the state's ability to deliver heat and shelter within hours in sub-zero conditions &mdash; with the earthquake as the trigger rather than the cause. Xi's own instruction, warning of a <i>secondary</i> disaster, concedes the second framing.</p>
+    <p><b>Why they land where they do.</b> The seismological record settles part of it. Gansu is a high-hazard province with a long history of destructive earthquakes, much of its rural housing is unreinforced masonry or earthen construction, and that building type fails catastrophically at shaking intensities a steel or reinforced-concrete frame shrugs off. Depth and local soil amplification also matter enormously at this magnitude and are not yet established here. What cannot yet be said &mdash; and this brief will not guess &mdash; is how much of the toll came from collapse and how much will come from exposure, because the people now trapped are trapped in freezing weather and the hours matter more than the structures.</p>
+    <p><b>What it means for you.</b> The transferable lesson is the one earthquake engineers repeat and almost nobody acts on: lethality is set by what is standing, not by what the fault does. For American readers the comparison is uncomfortable rather than reassuring. This brief has noted a small sequence offshore of the Los Angeles South Bay over the past ten days &mdash; a magnitude 4.0 and two smaller events, one again this week near Hermosa Beach. Those are not forecasts of anything. They are a reminder that the variable under human control is the building, and that the time to act on it is when nothing is happening.</p>
+  </div>
+  <p>Watch: the depth and intensity data as they are published; the shift from rescue to shelter, which is when the cold becomes the binding constraint; and the final toll against the initial one.</p>
+  <p class="sources">Sources: <a href="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson">the USGS significant-earthquake feed</a>, read this morning, for magnitude and location independently of Chinese state sources &middot; <a href="https://lite.cnn.com/2026/12/14/china/china-earthquake-scores-killed-intl-hnk">CNN, 14 December 2026</a>, for the toll, the trapped, the temperature and Xi's instruction &middot; <a href="https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors">the Guardian</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39">Al Jazeera</a> &middot; <a href="https://www.dw.com/en/deadly-earthquake-jolts-northwest-china/a-80214901">Deutsche Welle</a>. <b>Tolls in the first hours of an earthquake rise; the figure here is the one reported this morning and will be wrong by tomorrow.</b></p>
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Follow this to a final toll, or report it once?</p>
+      <label><input type="radio" name="q_cn_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_cn_1" value="once"> Once is enough</label></div>
+  </fieldset>
+</article>
+
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Twelve things found in this morning's source checks that did not clear the lead bar. The visible line is the judgement; the expansion is the substance, written here rather than linked away. Each ends with why it sits below the line.</p>
+
+<details class="short" id="s-g20">
+  <summary><b>World economy &middot; </b>The G20 opens today at the President's own resort, and the man called the father of the G20 died on its eve.</summary>
+  <div>
+    <p>The summit convenes <b>14&ndash;15 December at Trump National Doral</b> in Miami &mdash; the first G20 the United States has hosted since Pittsburgh in 2009, at a property the President owns. Xi Jinping is reported to have flown Beijing to Miami non-stop; Modi has arrived; the British delegation hopes to confront Putin over Ukraine, which means Putin is expected; and the EU's Kaz Kallas has argued Zelensky should be there. The President says he will meet the Saudi defence minister and the leaders of France and Italy.</p>
+    <p>The Vice President set the tone on Saturday, telling business leaders at Doral that the <b>&ldquo;era of globalism is over&rdquo;</b> and calling for an &ldquo;economic patriotism&rdquo; that embraces AI, curtails H-1B visas and treats manufacturing, biotechnology and energy as the growth sectors. He warned that anger over income disparity could fuel support for socialist ideas, compared the President's effect on American political debate to Reagan's, and said Trump had &ldquo;won the argument&rdquo;. It read less like a summit curtain-raiser than an economic platform for a candidate.</p>
+    <p>And <b>Paul Martin died on Sunday, aged 88</b>. As Canada's finance minister he convened the first G20 meeting in 1999 and is widely called the organisation's father; he later served as prime minister. A forum created to coordinate finance ministers after the Asian financial crisis opens its American summit the day after its founder's death, with its host's deputy declaring the project it embodies finished.</p>
+    <p><b>Below the line because the summit has not happened; a communiqué, a bilateral readout or a walkout would promote it.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b>. Sources: <a href="https://lite.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral">CNN</a> &middot; <a href="https://lite.cnn.com/2026/12/12/politics/vance-declares-era-of-globalism-is-over-ahead-of-g20-summit">CNN on the Vance speech</a> &middot; <a href="https://www.scmp.com/news/china/diplomacy/article/3377968/inside-xi-jinpings-non-stop-beijing-miami-flight-g20-summit-talks-trump">the South China Morning Post</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda">Al Jazeera</a> &middot; <a href="https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies">the Guardian on Paul Martin</a> &middot; <a href="https://thehill.com/homenews/administration/6278015-trump-saudi-defense-minister-meeting/">The Hill</a>. Earlier: <a href="2026-12-13.html#g20">13 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-curve">
+  <summary><b>US economy &middot; </b>Long yields have kept falling since the Fed raised rates, which strengthens the reading this brief gave on Thursday.</summary>
+  <div>
+    <p>Treasury's daily par yield curve, read this morning, now runs to <b>11 December</b>. On 8 December, before the increase, the ten-year was <b>5.01%</b>. On the day of the quarter-point rise it closed at <b>4.92%</b>. It has since fallen further, to <b>4.93%</b> on the 10th and <b>4.88%</b> on the 11th. The two-year is <b>4.74%</b> and the thirty-year <b>5.26%</b>, both below where they stood before the Committee moved.</p>
+    <figure>
+<svg viewBox="0 0 700 272" role="img" aria-label="10 Yr Treasury par yield">
+<title>10 Yr Treasury par yield</title>
+<line x1="46.0" y1="217.9" x2="686.0" y2="217.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="220.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.00</text>
+<line x1="46.0" y1="182.5" x2="686.0" y2="182.5" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="185.5" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.25</text>
+<line x1="46.0" y1="147.2" x2="686.0" y2="147.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="150.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.50</text>
+<line x1="46.0" y1="111.9" x2="686.0" y2="111.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="114.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.75</text>
+<line x1="46.0" y1="76.5" x2="686.0" y2="76.5" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="79.5" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.00</text>
+<line x1="46.0" y1="41.2" x2="686.0" y2="41.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="44.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.25</text>
+<line x1="46.0" y1="232.0" x2="686.0" y2="232.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<line x1="46.0" y1="232.0" x2="46.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="46.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jan</text>
+<line x1="100.2" y1="232.0" x2="100.2" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="100.2" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Feb</text>
+<line x1="151.8" y1="232.0" x2="151.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="151.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Mar</text>
+<line x1="211.4" y1="232.0" x2="211.4" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="211.4" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Apr</text>
+<line x1="271.1" y1="232.0" x2="271.1" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="271.1" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">May</text>
+<line x1="325.3" y1="232.0" x2="325.3" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="325.3" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jun</text>
+<line x1="382.3" y1="232.0" x2="382.3" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="382.3" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jul</text>
+<line x1="441.9" y1="232.0" x2="441.9" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="441.9" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Aug</text>
+<line x1="498.9" y1="232.0" x2="498.9" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="498.9" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Sep</text>
+<line x1="555.8" y1="232.0" x2="555.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="555.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Oct</text>
+<line x1="612.8" y1="232.0" x2="612.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="612.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Nov</text>
+<line x1="664.3" y1="232.0" x2="664.3" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="664.3" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Dec</text>
+<path d="M46.0 191.0 L48.7 193.8 L51.4 192.4 L54.1 196.7 L56.8 191.0 L59.6 192.4 L62.3 191.0 L65.0 192.4 L67.7 196.7 L70.4 193.8 L73.1 183.9 L75.8 175.5 L78.5 181.1 L81.3 181.1 L84.0 183.9 L86.7 186.8 L89.4 183.9 L92.1 181.1 L94.8 183.9 L97.5 181.1 L100.2 176.9 L102.9 178.3 L105.7 176.9 L108.4 188.2 L111.1 186.8 L113.8 186.8 L116.5 195.3 L119.2 192.4 L121.9 205.1 L124.6 212.2 L127.4 210.8 L130.1 205.1 L132.8 206.6 L135.5 206.6 L138.2 213.6 L140.9 212.2 L143.6 210.8 L146.3 215.0 L149.1 222.1 L151.8 210.8 L154.5 209.4 L157.2 205.1 L159.9 199.5 L162.6 196.7 L165.3 200.9 L168.0 196.7 L170.7 188.2 L173.5 179.7 L176.2 178.3 L178.9 185.4 L181.6 189.6 L184.3 181.1 L187.0 182.5 L189.7 162.7 L192.4 169.8 L195.2 162.7 L197.9 171.2 L200.6 158.5 L203.3 155.7 L206.0 168.4 L208.7 175.5 L211.4 171.2 L214.1 174.1 L216.8 168.4 L219.6 169.8 L222.3 171.2 L225.0 176.9 L227.7 176.9 L230.4 174.1 L233.1 175.5 L235.8 181.1 L238.5 176.9 L241.3 172.6 L244.0 181.1 L246.7 181.1 L249.4 175.5 L252.1 175.5 L254.8 169.8 L257.5 174.1 L260.2 168.4 L262.9 167.0 L265.7 158.5 L268.4 161.3 L271.1 162.7 L273.8 154.3 L276.5 157.1 L279.2 167.0 L281.9 159.9 L284.6 164.2 L287.4 158.5 L290.1 152.9 L292.8 152.9 L295.5 151.4 L298.2 134.5 L300.9 131.7 L303.6 123.2 L306.3 137.3 L309.1 137.3 L311.8 138.7 L314.5 147.2 L317.2 150.0 L319.9 154.3 L322.6 154.3 L325.3 151.4 L328.0 152.9 L330.7 148.6 L333.5 151.4 L336.2 140.1 L338.9 138.7 L341.6 143.0 L344.3 140.1 L347.0 154.3 L349.7 150.0 L352.4 151.4 L355.2 157.1 L357.9 148.6 L360.6 152.9 L363.3 145.8 L366.0 147.2 L368.7 159.9 L371.4 161.3 L374.1 164.2 L376.8 164.2 L379.6 155.7 L382.3 150.0 L385.0 148.6 L387.7 150.0 L390.4 140.1 L393.1 138.7 L395.8 141.5 L398.5 138.7 L401.3 130.2 L404.0 135.9 L406.7 140.1 L409.4 137.3 L412.1 140.1 L414.8 133.1 L417.5 128.8 L420.2 123.2 L422.9 117.5 L425.7 120.3 L428.4 126.0 L431.1 131.7 L433.8 123.2 L436.5 121.8 L439.2 111.9 L441.9 118.9 L444.6 128.8 L447.4 128.8 L450.1 120.3 L452.8 126.0 L455.5 116.1 L458.2 118.9 L460.9 121.8 L463.6 128.8 L466.3 121.8 L469.1 116.1 L471.8 117.5 L474.5 126.0 L477.2 120.3 L479.9 113.3 L482.6 118.9 L485.3 127.4 L488.0 124.6 L490.7 123.2 L493.5 114.7 L496.2 111.9 L498.9 106.2 L501.6 106.2 L504.3 109.0 L507.0 107.6 L509.7 104.8 L512.4 100.6 L515.2 83.6 L517.9 82.2 L520.6 80.8 L523.3 76.5 L526.0 75.1 L528.7 85.0 L531.4 75.1 L534.1 82.2 L536.8 82.2 L539.6 61.0 L542.3 51.1 L545.0 52.5 L547.7 42.6 L550.4 39.8 L553.1 35.5 L555.8 42.6 L558.5 37.0 L561.3 32.7 L564.0 38.4 L566.7 37.0 L569.4 45.4 L572.1 42.6 L574.8 46.9 L577.5 49.7 L580.2 62.4 L582.9 63.8 L585.7 55.3 L588.4 59.6 L591.1 58.2 L593.8 82.2 L596.5 76.5 L599.2 76.5 L601.9 77.9 L604.6 69.5 L607.4 79.4 L610.1 85.0 L612.8 89.3 L615.5 83.6 L618.2 90.7 L620.9 99.1 L623.6 96.3 L626.3 93.5 L629.1 79.4 L631.8 62.4 L634.5 55.3 L637.2 59.6 L639.9 62.4 L642.6 66.6 L645.3 70.9 L648.0 87.8 L650.7 87.8 L653.5 89.3 L656.2 97.7 L658.9 85.0 L661.6 86.4 L664.3 68.1 L667.0 66.6 L669.7 65.2 L672.4 75.1 L675.2 75.1 L677.9 75.1 L680.6 87.8 L683.3 86.4 L686.0 93.5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="561.3" cy="32.7" r="3.1" fill="currentColor"/>
+<text x="561.3" y="22.7" font-size="10.5" fill="currentColor" text-anchor="middle">5 Oct &#183; 5.31 high</text>
+<circle cx="686.0" cy="93.5" r="3.1" fill="currentColor"/>
+<text x="42.0" y="12.0" font-size="10" fill="currentColor" opacity="0.6">%</text>
+</svg>
+<figcaption>The ten-year Treasury par yield across 2026, 237 sessions read from Treasury's own CSV this morning. It bottomed at <b>3.97% on 27 February</b> and peaked at <b>5.31% on 5 October</b>. The right-hand end is the part this item is about: <b>5.01% on 8 December</b>, the session before the increase; <b>4.92% on the day of it</b>; <b>4.93%</b> and then <b>4.88% on 11 December</b>. The final session is deliberately unlabelled &mdash; the point is the direction after the hike, not the last tick.</figcaption>
+    </figure>
+    <p>This brief set out the alternatives on 10 December. A hike that lowers long yields is either the market lowering the inflation compensation it demands &mdash; believing the central bank &mdash; or the market pricing a policy error that will have to be unwound. The two produce identical first-day price action and diverge afterwards. <b>Three further sessions of falling long yields, with no equity dislocation reported, favours the first.</b> A market expecting a forced reversal does not usually let the thirty-year keep grinding lower in an orderly way for a week.</p>
+    <p>The honest caveat stands: the clean test is breakevens against real yields, and this brief has not read the inflation-protected curve. It is on the owed list.</p>
+    <p><b>Below the line because three sessions is a short series and the decisive series has not been read.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; every figure computed from the file read this morning. Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">Treasury's daily par yield curve CSV</a>. Earlier: <a href="2026-12-10.html#fed">10 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-doj">
+  <summary><b>US politics &amp; policy &middot; </b>An executive order published today rewrites who runs the Justice Department if the Attorney General cannot.</summary>
+  <div>
+    <p>Today's Federal Register carries a presidential document, <b>&ldquo;Providing an Order of Succession Within the Department of Justice&rdquo;</b>. Succession orders are routine housekeeping in ordinary times and are not routine when a department is in the middle of contested matters, because the order decides who exercises the Attorney General's authority if the office is vacant or its holder unavailable &mdash; including authority over particular investigations.</p>
+    <p>The standard order runs Deputy Attorney General, then Associate Attorney General, then named United States Attorneys in a specified sequence; the detail that matters in any revision is which offices are inserted, which are removed, and where the senior political appointees sit relative to the career ones. <b>This brief has not read the operative text</b>, only the entry in today's table of contents, and will not characterise the change until it has. It is flagged now because succession orders are the kind of document that is noticed only in retrospect.</p>
+    <p><b>Below the line because the order itself has not been read, and an unread document is not a finding.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; the index entry, not the text. Source: <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-14">Federal Register for 14 December 2026</a>, 120 documents, FR Doc 2026-25444.</p>
+  </div>
+</details>
+
+<details class="short" id="s-cfpb">
+  <summary><b>Consumer finance &middot; </b>A final rule published today rewrites what a mortgage servicer must do when you cannot pay.</summary>
+  <div>
+    <p>The Consumer Financial Protection Bureau has published a final rule, <b>&ldquo;Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties&rdquo;</b>, amending Regulation X. The existing framework, built after the 2008 foreclosure crisis, requires a servicer to collect a complete loss-mitigation application before evaluating a borrower for any option, to evaluate for all options at once, and to observe foreclosure protections while an application is pending.</p>
+    <p>&ldquo;Streamlining&rdquo; in this context can mean two very different things and the direction is the whole content: a rule that lets a servicer offer a borrower help faster, without the full documentation round, is a genuine improvement for someone three payments behind; a rule that narrows the protections attaching to an incomplete application is a reduction in the time a borrower has before a foreclosure can proceed. Both have been proposed under that word in the past decade. <b>This brief has not read the rule</b> and is not characterising it; it is noted because mortgage servicing rules reach more households than almost anything else published in a given week, and because the effective date and the transition period are what determine whether anyone currently in difficulty is affected.</p>
+    <p><b>Below the line because the rule has not been read, and its direction is the only thing about it that matters.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; index entry only. Source: <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-14">Federal Register, 14 December 2026</a>, FR Doc 2026-25387.</p>
+  </div>
+</details>
+
+<details class="short" id="s-stablecoin">
+  <summary><b>Finance &middot; </b>The FDIC has finalised the approval requirements for banks' subsidiaries to issue payment stablecoins.</summary>
+  <div>
+    <p>Also in today's Federal Register: a final FDIC rule on <b>approval requirements for the issuance of payment stablecoins by subsidiaries of FDIC-supervised institutions</b>. This brief led on the stablecoin framework on 12 December; the piece arriving now is the supervisory gate &mdash; what a supervised bank must obtain before a subsidiary may issue.</p>
+    <p>The structural question this answers is the one that decides whether stablecoins become part of the banking system or a parallel to it. If issuance sits inside a bank holding structure under a supervisor's approval, the instrument inherits examination, capital consequences and resolution planning. If it sits outside, it does not. A rule specifying approval requirements for bank subsidiaries is the regulator choosing the first path for the institutions it supervises, which tells you nothing about the issuers it does not supervise &mdash; and those are the larger ones.</p>
+    <p><b>Below the line because the rule text has not been read here and this brief gave the framework a full lead two days ago.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; index entry only. Source: <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-14">Federal Register, 14 December 2026</a>, FR Doc 2026-25361. Earlier: <a href="2026-12-12.html#stablecoin">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-offchannel">
+  <summary><b>Markets regulation &middot; </b>The SEC has proposed a safe harbour for the off-channel communications it spent years fining banks over.</summary>
+  <div>
+    <p>The Commission has published a proposed rule establishing an <b>off-channel communications safe harbour</b> for investment advisers, broker-dealers and security-based swap entities. This brief led on the subject on 12 December. The enforcement campaign it would retire produced billions of dollars in penalties against firms whose staff used personal messaging applications for business, on the theory that the records could not be preserved as the books-and-records rules require.</p>
+    <p>A safe harbour does not repeal the recordkeeping obligation; it specifies conditions under which a firm that meets them will not be charged. The content is therefore entirely in the conditions &mdash; what policies, what attestations, what surveillance, and what happens when a firm meets the conditions and a message is still lost. A generous safe harbour ends the campaign; a demanding one formalises it. The proposal is out for comment and the comment period is where the industry will push.</p>
+    <p><b>Below the line because it is a proposal, the text has not been read here, and this brief led on the subject two days ago.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; index entry only. Source: <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-14">Federal Register, 14 December 2026</a>, FR Doc 2026-25395. Earlier: <a href="2026-12-12.html#offchannel">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-mangione">
+  <summary><b>Law &amp; courts &middot; </b>Federal prosecutors have likened the killing of a health insurance chief executive to terrorism and asked for life.</summary>
+  <div>
+    <p>Ahead of sentencing, federal prosecutors have compared Luigi Mangione's killing of UnitedHealthcare chief executive Brian Thompson to an act of terrorism and requested a life sentence. Thompson's family has submitted emotional victim impact letters urging the same. Mangione wrote to the judge last week apologising, saying he is <b>not a hero</b>, and asking for no more than twenty-five years.</p>
+    <p>The terrorism comparison is doing specific legal work and is worth separating from rhetoric. Under the federal sentencing guidelines a terrorism enhancement applies to an offence calculated to influence or affect the conduct of government by intimidation or coercion; the state charge in New York also carries a terrorism count. Whether a killing intended to make a political point about an industry meets that definition is a genuine question and courts have divided on analogous facts. The practical effect of the characterisation, if accepted, is to move the guideline range to the top and make a life sentence the expected outcome rather than an available one.</p>
+    <p><b>Below the line because the sentencing has not happened and prosecutors' sentencing memoranda are advocacy, not findings.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b>. Sources: <a href="https://lite.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk">CNN</a> &middot; <a href="https://lite.cnn.com/2026/12/13/us/magione-sentencing-thompson-family-impact-statements">CNN on the family letters</a>. Earlier: <a href="2026-12-06.html#s-mangione">6 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-golf">
+  <summary><b>Law &amp; courts &middot; </b>A third judge has blocked a third Washington construction project.</summary>
+  <div>
+    <p>A federal judge has issued a preliminary injunction blocking the redevelopment of a Washington golf course, the latest setback to the President's programme of works in the capital. It joins the two injunctions against the triumphal arch &mdash; Judge Brinkema's in Alexandria on 20 November, which called the project a &ldquo;rushed job&rdquo; lacking a legal basis, and Judge Chutkan's two preliminary injunctions on 3 December.</p>
+    <p>The pattern is now the story rather than any single ruling. Three separate federal judges have found that three separate projects could not proceed as planned, on grounds that in each reported case turn on process &mdash; planning, authority, and whether the statutory steps were taken &mdash; rather than on taste or politics. Set that beside this brief's reporting of 7 and 10 December on the <b>$300 million of TikTok settlement money</b> routed toward the arch, and the common thread is an executive branch moving quickly on construction using money and authorities that were not appropriated for it, and courts repeatedly finding the shortcut.</p>
+    <p><b>Below the line because the opinion has not been read here and a preliminary injunction is not a final judgment.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://lite.cnn.com/2026/12/13/politics/trump-golf-course-renovation-preliminary-injunction-hnk">CNN</a>. Earlier: <a href="2026-12-05.html#s-arch">5 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-airlines">
+  <summary><b>Security &amp; infrastructure &middot; </b>Airlines say data on more than half a million customers was compromised.</summary>
+  <div>
+    <p>European airlines have disclosed that data belonging to <b>more than 500,000 customers</b> has been compromised. No technique, intrusion date or attribution has been read here, and the disclosure is reported as made.</p>
+    <p>It is included because of what it sits next to. In a single week: seventeen or more American state benefit systems, a federal agency severing its connections to them, a national government in central Europe taking its systems offline, a British attribution of an energy-sector attack to a Russian unit, an Australian grocery chain reverting to manual processes, and half a million airline records. These are almost certainly not one campaign and this brief is not suggesting they are. What they jointly indicate is a week in which the defender's standard response &mdash; disconnect and operate manually &mdash; was chosen by five unrelated organisations on three continents, which is a statement about confidence in containment rather than about any one attacker.</p>
+    <p><b>Below the line because nothing about the breach itself is established here beyond the number.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://lite.cnn.com/2026/12/12/business/european-airlines-data-compromised">CNN</a>. Related: the <a href="#cyber">first lead</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-statedept">
+  <summary><b>US politics &amp; policy &middot; </b>A former State Department official has been charged with stealing government data.</summary>
+  <div>
+    <p>Joseph Rittenhouse, a former State Department official, has been charged with stealing government data. The charging document has not been read here, so the nature of the data, the alleged method and the statute charged are all unestablished.</p>
+    <p>It is noted rather than expanded because of a pattern this brief has been tracking from the other direction. Three of the past fortnight's stories &mdash; a chip executive's unreported relationships, a cabinet department's year-long delay in restricting a suspected diversion channel, and now an insider data theft charge &mdash; are all failures of the same control, which is knowing what your own people are doing with information you are responsible for. That control is the one every organisation says it has and the one that the Nvidia filing explicitly conceded had failed.</p>
+    <p><b>Below the line because the charging document has not been read and nothing beyond the fact of the charge is established.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://lite.cnn.com/2026/12/12/politics/joseph-rittenhouse-state-department-charged-stealing-government-data">CNN</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-meta">
+  <summary><b>Technology &middot; </b>Instagram, WhatsApp and other Meta products reported outages this morning.</summary>
+  <div>
+    <p>An internet monitoring organisation reported outages across Instagram, WhatsApp and other Meta products this morning. No cause has been given and none should be assumed; the overwhelmingly most common cause of an outage at a company of that size is a configuration or routing change made by the company itself.</p>
+    <p>The reason it is worth a paragraph in a week like this one is the opposite of the obvious reason. When attacks are in the news, every outage is read as an attack, and that reflex is itself a vulnerability: it is cheap for an adversary to produce the <i>appearance</i> of disruption and expensive for a company to disprove it. Readers will see confident claims about this one within hours on the platforms that are still working. The responsible position until the company says otherwise is that a large distributed system failed, which they do.</p>
+    <p><b>Below the line because the cause is unknown, the duration is unknown, and an outage is not an event until one of those is established.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://lite.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk">CNN</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-hazard">
+  <summary><b>Energy &amp; hazards &middot; </b>No new EIA numbers until Wednesday, 641 weather alerts, and a third small earthquake off the same Los Angeles beach.</summary>
+  <div>
+    <p>The EIA's weekly series were read again and have not moved: the week to <b>4 December</b> remains the latest, with spot West Texas Intermediate at <b>$85.35 a barrel</b> and New York Harbour ultra-low-sulphur diesel at <b>$3.717 a gallon</b>, giving a distillate crack of <b>$70.76</b>. Next release <b>16 December</b>. Repeating those as though they were new would be dishonest; they are restated so the absence is on the record.</p>
+    <p>The National Weather Service had <b>641 active alerts</b> nationally when read this morning. The USGS significant-earthquake feed lists three events for the past week: the <b>magnitude 5.4 in Gansu</b> that leads this issue, a <b>magnitude 5.2 near Minto, Alaska</b>, and a <b>magnitude 3.7 nine kilometres west-south-west of Hermosa Beach, California</b> &mdash; the third small event in that patch of the Los Angeles basin in ten days, after the magnitude 4.0 off Manhattan Beach this brief noted on 6 and 10 December. As said then: sequences do not forecast. The probability that a small earthquake is followed by a larger one does not rise because several have happened. It is a prompt to know where the gas shutoff is, nothing more.</p>
+    <p><b>Below the line because nothing in it is an event; it is the baseline against which a future morning's reading will mean something.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Sources: <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=rwtc&amp;f=w">EIA weekly WTI</a> &middot; <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=eer_epd2dxl0_pf4_y35ny_dpg&amp;f=w">EIA weekly ULSD</a> &middot; <a href="https://api.weather.gov/alerts/active/count">api.weather.gov</a> &middot; <a href="https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson">earthquake.usgs.gov</a>, all read this morning. Earlier: <a href="2026-12-10.html#s-hazard">10 December</a>.</p>
+  </div>
+</details>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against Pinellas, Pasco and Hillsborough rather than against Washington. Three items cleared this morning.</p>
+
+<details class="short" id="fl-death">
+  <summary><b>Florida &middot; </b>Prosecutors in Jacksonville will be the first to use the state's mandatory death sentence for undocumented immigrants, and one defendant did not fire a shot.</summary>
+  <div>
+    <p>Florida's new statute makes a death sentence <b>mandatory</b> on conviction for certain crimes where the defendant is in the country unlawfully. It removes from prosecutors, judges and juries the discretion to decide the severity of the punishment. <b>Fourth Judicial Circuit State Attorney Melissa Nelson</b> has filed to prosecute <b>Russell Geovani Olivia Reyes</b>, 21, of Honduras, and <b>Daniel Mato Ramirez</b>, 18, of Cuba, under it, in the death of 18-year-old Marvin Opor Garcia. Per a police report, Ramirez was trying to sell Garcia a gun; Garcia planned to rob him in the course of the sale; Ramirez, Reyes and two younger teenagers learned of the plan and decided to rob him first. Garcia was found dead of multiple gunshot wounds.</p>
+    <p><b>Prosecutors acknowledge one of the defendants did not pull the trigger. Both would receive a death sentence if convicted.</b></p>
+    <p>That is the constitutional problem, and it is a well-charted one. &ldquo;<i>When the government is putting someone to death, ending a life, the Supreme Court has been pretty clear that it needs to be an individualized decision for that particular person, for that particular crime</i>,&rdquo; said <b>Aaron Wayt</b>, president of the Florida Association of Criminal Defense Lawyers. Mandatory capital statutes have repeatedly failed in the Supreme Court for exactly that reason: individualised sentencing, with the chance to present mitigation, has been required in capital cases since the 1970s. <b>Hannah Gorman</b> of the ACLU of Florida's Balanced Justice Project adds the other dimension: &ldquo;<i>it's a message from the U.S. to the rest of the world on how this country is going to treat their citizens. Will we afford them lesser rights than an American?</i>&rdquo;</p>
+    <p><b>Below the line because no conviction has occurred, no court has yet ruled on the statute, and the case is at the charging stage.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom, quoting named practitioners and the charging filing. Source: <a href="https://www.wusf.org/courts-law/2026-12-13/floridas-mandatory-death-sentence-for-undocumented-immigrants-faces-new-challenge">WUSF, 13 December 2026</a>, carrying Florida Trident reporting, read in full.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-sarasota">
+  <summary><b>Florida &middot; </b>Amendment 3 is about to collide with the law requiring armed security at every Florida school, and Sarasota is the county that will not feel it.</summary>
+  <div>
+    <p>Florida has required armed security at every public and charter school for eight years, since Parkland. <b>Amendment 3's property tax cuts spare school funding but squeeze local law enforcement budgets</b> &mdash; and in most districts it is the sheriff who supplies the school resource officers. The Sarasota County sheriff's office, bracing for the amendment, <b>cut all thirteen of its school safety deputy positions this year</b>, saving more than $1 million and leaving eight private and charter schools to find their own security. Five of the eight turned to the <b>Sarasota County Schools Police Department</b>.</p>
+    <p>That department exists because the district built its own force after Parkland &mdash; the third in the state to do so, after Miami-Dade and Palm Beach. It began with fewer than thirty staff and now has <b>96 employees covering more than 44,000 students across 59 schools</b>. It was expensive to establish and district leaders argued it would save money over time. The amendment has turned that bet into an advantage few other districts can copy quickly, because standing up a police department takes years and the budget pressure arrives in 2027.</p>
+    <p>This brief has followed Amendment 3's effect on the public hospital districts since 6 December. Schools are the second instance of the same mechanism: a tax cut that spares an institution's own funding while removing the local-government service that institution depends on.</p>
+    <p><b>Below the line because the 2027 budgets have not been written and no district has yet reported losing coverage it is legally required to have.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://www.wusf.org/education/2026-12-13/sarasota-county-schools-built-its-own-police-force-now-it-may-have-an-edge">WUSF, 13 December 2026</a>, read in full. Earlier: <a href="2026-12-06.html#fl-djj">6 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-g20">
+  <summary><b>Florida &middot; </b>The G20 is visible in today's Federal Register as Coast Guard security zones and an airspace amendment at a renamed airport.</summary>
+  <div>
+    <p>Three Coast Guard rules published today describe the summit from the inside: a <b>security zone for a VIP visit to the Vizcaya Museum in Miami</b>, a <b>temporary modification of the security zone in the West Zone at Palm Beach</b>, and a <b>drawbridge operation regulation on the Canaveral Barge Canal at Port Canaveral</b>. Security zones are the physical footprint of a summit &mdash; the water a vessel may not enter and the hours it may not enter it &mdash; and they are published because mariners must be able to read them.</p>
+    <p>Alongside them, the Federal Aviation Administration has proposed an <b>amendment of Class C airspace at President Donald J. Trump International Airport, Florida</b>. Class C is the controlled airspace around a moderately busy airport, and amending it is routine. The name is not: the airport serving Palm Beach now carries the sitting President's name in the Federal Register's own table of contents, which is the kind of change that is noticed later rather than when it happens.</p>
+    <p>For a Tampa Bay reader none of this is disruptive &mdash; the zones are on the other coast and at Canaveral. It is included because this is what a summit at a privately owned resort looks like in the administrative record, and because the record is the only place some of it appears.</p>
+    <p><b>Below the line because security zones around a scheduled event are routine and none of these rules has any effect outside its stated dates and coordinates.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; index entries read this morning. Source: <a href="https://www.federalregister.gov/api/v1/documents.json?conditions%5Bpublication_date%5D%5Bis%5D=2026-12-14">Federal Register, 14 December 2026</a>, 120 documents; FR Docs 2026-25351, 2026-25352, 2026-25355 and 2026-25326. Related: the <a href="#s-g20">G20 item above</a>.</p>
+  </div>
+</details>
+
+<h2 class="section" id="sources">Sources, and what refused</h2>
+<footer>
+  <p><b>Checked and read this morning &mdash; 60 hosts, of which 57 answered.</b> Standing set: <b>lite.cnn.com</b>, <b>text.npr.org</b>, <b>feeds.bbci.co.uk</b>, <b>aljazeera.com</b>, <b>arabnews.com</b>, <b>channelnewsasia.com</b>, <b>theguardian.com</b>, <b>cbc.ca</b>, <b>scmp.com</b>, <b>jpost.com</b>, <b>gcaptain.com</b>, <b>splash247.com</b>, <b>rigzone.com</b>, <b>oilprice.com</b>, <b>hellenicshippingnews.com</b>, <b>rss.dw.com</b> and <b>wusf.org</b>; with <b>home.treasury.gov</b>, <b>federalregister.gov</b>, <b>eia.gov</b>, <b>sec.gov</b>, <b>justice.gov</b>, <b>gao.gov</b>, <b>federalreserve.gov</b>, <b>whitehouse.gov</b>, <b>supremecourt.gov</b>, <b>tracreports.org</b>, <b>earthquake.usgs.gov</b> and <b>api.weather.gov</b>. Opened because a story led there: <b>statescoop.com</b>, <b>cyberscoop.com</b>, <b>nextgov.com</b>, <b>therecord.media</b>, <b>govtech.com</b>, <b>bleepingcomputer.com</b>, <b>krebsonsecurity.com</b> and <b>theregister.com</b>; <b>thehill.com</b>, <b>rollcall.com</b>, <b>govexec.com</b> and <b>courthousenews.com</b>; <b>wisconsinexaminer.com</b> and <b>lailluminator.com</b>; <b>ynetnews.com</b>, <b>i24news.tv</b>, <b>jns.org</b>, <b>al-monitor.com</b>, <b>middleeasteye.net</b> and <b>iranintl.com</b>; <b>defenseone.com</b> and <b>breakingdefense.com</b>; and <b>digitimes.com</b>, <b>straitstimes.com</b>, <b>marketwatch.com</b>, <b>ft.com</b>, <b>smh.com.au</b> and <b>thehindu.com</b>.</p>
+
+  <p><b>Notes on several of those.</b> The two state non-profit newsrooms earned their place today rather than padding the count: <b>wisconsinexaminer.com</b> supplied the tactical-gear detail and the local account of the Wisconsin portal shutdown, and <b>lailluminator.com</b> covered the runoffs its own state decided. <b>krebsonsecurity.com</b>, <b>therecord.media</b>, <b>govtech.com</b> and <b>cyberscoop.com</b> were opened for the benefits attacks and carried nothing new on them beyond what StateScoop had; the absence of a technical write-up a week in is itself reported in the first lead. <b>digitimes.com</b>, <b>straitstimes.com</b>, <b>marketwatch.com</b>, <b>ft.com</b>, <b>thehindu.com</b>, <b>courthousenews.com</b>, <b>govexec.com</b>, <b>text.npr.org</b>, <b>splash247.com</b>, <b>gcaptain.com</b>, <b>rigzone.com</b>, <b>oilprice.com</b>, <b>hellenicshippingnews.com</b>, <b>cbc.ca</b>, <b>sec.gov</b>, <b>justice.gov</b>, <b>gao.gov</b>, <b>federalreserve.gov</b>, <b>whitehouse.gov</b>, <b>supremecourt.gov</b> and <b>tracreports.org</b> were each opened and read and carried nothing today that a named source here does not carry better. <b>federalregister.gov</b>'s API returned <b>120 documents</b>, from which four shorts and one Florida item are taken.</p>
+
+  <p><b>Refused or unusable.</b> <b>bls.gov</b>, 403 for the twenty-ninth consecutive day and still the longest-running refusal in this file's history. <b>acleddata.com</b>'s feed returned 404, which cost something specific: the drone report that leads sixth was read only as reported, not at source, and the sixth lead says so. <b>jsonline.com</b> returned 402 &mdash; payment required, which is a paywall answering as a status code rather than a block; the Wisconsin Examiner covered the same ground and was used instead.</p>
+
+  <p><b>Scorecard.</b> Two threads this file opened resolved into today's issue. <b>On 10 December</b> this brief led on the attacks against state unemployment systems, wrote that unemployment insurance is the programme with the thinnest identity verification in American government by design, and said it would not be the last place to be hit. Within four days the attacks had reached state payment operations and health insurance exchanges, a governor had declared an emergency, and the federal government had severed the interface rather than defend it &mdash; which the first lead reports. <b>On 4 December</b> this brief put the 12 December Louisiana runoffs on its watchlist as the trigger that would settle the House arithmetic; they were held, Republicans won both, and the fourth lead closes that thread at 260&ndash;175 with the number that matters, which is three pickups from fifteen targeted seats. No reading published here has been overtaken since Thursday.</p>
+
+  <p><b>Owed, highest value first.</b> The inflation-protected curve, which is the clean test of whether last week's rally was credibility or a priced policy error. The ACLED report at source. The Justice Department succession order, the CFPB mortgage servicing rule, the FDIC stablecoin rule and the SEC off-channel proposal, all published today and read only as index entries. A technical account of the benefits attacks from any state or the Labor Department. Whether SSA restores any state connection and on what test. The 26 Education Department findings against the American Bar Association. Whether Commerce opens a formal proceeding on Nvidia's Taiwan shipments, and who the unnamed customer is. The month-by-month record of what Commerce knew about Megaspeed, which is the only question worth asking on Thursday. The Shuwei Shao indictment. A CENTCOM finding on the F-16 sensor question. The terms of reference of Israel's 7 October inquiry. The Gansu depth and intensity data. The Milwaukee charging decisions. The Reko Diq post-mortem findings. The Indian delimitation commission's composition. The FAA investigators' report. The Iowa soil and dust results. The operative text of the section 401 rule against the version it replaces. The factual basis for the FinCEN finding against United Bank Limited UAE. The Brookings population study. The SNAP proposed rule. The FCC's Starmind order. Argument dates for the other two Supreme Court immigration cases. The Anthropic cryptography paper and the NSA statement at source. The Alabama prisons settlement text. WHO Ebola situation reports. A parser for NHK World, and working addresses for ftc.gov, epa.gov, tampabay.com, occ.gov, stripes.com, focustaiwan.tw, fdic.gov, abajournal.com and now acleddata.com. The NTSB's Houston Ship Channel report. Any CISA advisory. The US Space Academy commission's report, due 26 December. And the Broward certification audit.</p>
+
+  <p class="meta">The Brief &middot; Issue No. 101 &middot; Monday, 14 December 2026 &middot; written and checked between 04:30 and 08:00 Eastern. Everything above was fetched this morning unless dated otherwise. Where a document was read at source it says so; where it was not, it says that too.</p>
+</footer>
+
+</div>
+</body>
+</html>
