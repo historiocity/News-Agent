@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 102 &middot; Tuesday, 15 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head><body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 102</p>
+  <h1>The Brief &mdash; Tuesday, 15 December 2026</h1>
+  <p class="dateline">No. 102 &middot; ten leads, fifteen below the line, three from Florida</p>
+  <p class="standfirst">The Financial Stability Oversight Council has <b>thrown out the framework it wrote in 2023</b> for putting a nonbank financial company under Federal Reserve supervision, restoring the 2019 version in which designation requires a cost-benefit analysis and comes only after an activities-based route has failed; Nvidia's own filing shows it is <b>owed $81.0 billion</b> against a quarter's revenue of $115.8 billion, and the <i>Financial Times</i> reports Amazon has 364 days to pay; Nvidia has separately stopped selling China four chips it is lawfully permitted to sell; the Reserve Bank of Australia has sold <b>36 tonnes of gold</b>, a little under half its holdings, and says the reason is liquidity rather than price; a federal judge has called the government's third charging document against James Comey a legal nullity; and eight states are suing over the use of the federal Judgment Fund to pay a developer $1.1 billion to abandon an offshore wind lease.</p>
+  <p class="prov"><b>Provenance.</b> <b>56 sources checked, 34 of them outside the watchlist</b> &mdash; nine answered with an error code and are named in the footer. Of ten leads, <b>six are new subjects and four are continuations</b> of threads this file already keeps; four leads rest on a primary document read at source. <b>The negative check</b> &mdash; what is the biggest story today that is not on this list, and why &mdash; returns the <b>Gansu earthquake</b>, now 61 to 62 dead in sub-zero cold, which is absent because this file's own rules exclude natural-disaster disruption with no US channel and none was found. The check's useful find was the eighth lead: a multi-state suit over an appropriations mechanism, carried in this sweep by a maritime trade publication and by no wire at all.</p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#fsoc">The council built to spot the next AIG has stopped looking at companies</a></li>
+    <li><a href="#receivables">Nvidia is owed $81 billion, and Amazon reportedly has 364 days to pay</a></li>
+    <li><a href="#nvda-china">Nvidia has stopped selling China the chips it is allowed to sell China</a></li>
+    <li><a href="#gold">A central bank sold half its gold and said the reason was liquidity, not price</a></li>
+    <li><a href="#comey">A judge calls the government's third charging document against Comey a legal nullity</a></li>
+    <li><a href="#india">The India deal was signed, and takes effect when it is signed again</a></li>
+    <li><a href="#usps">One error in a batch and the batch does not move: the watchdog confirmed it</a></li>
+    <li><a href="#wind">Eight states say wind leases are being bought out of a fund meant for court judgments</a></li>
+    <li><a href="#towerdump">Two judges refused to let police vacuum four cell towers, and Justice walked away</a></li>
+    <li><a href="#buffett">Buffett's will creates a seller of $157 billion of Berkshire, with a 2034 deadline</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (3)</a></li>
+    <li><a href="#also">Also today (15)</a></li>
+  </ol>
+</nav>
+
+<article id="fsoc">
+  <h2>The council built to spot the next AIG has stopped looking at companies</h2>
+  <p class="meta"><span class="beat">US financials</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The Financial Stability Oversight Council published final interpretive guidance today replacing the guidance it adopted in November 2023, and rescinded the analytic framework that went with it. The new document restores, in substance, the guidance the Council wrote in December 2019 and the 2023 version had displaced.</p>
+  <p>Four changes carry it. First, the Council will prioritise an <b>activities-based approach</b>: a two-step process that identifies a risk across the system and then recommends action to the relevant primary regulators, rather than examining one company at a time. Designation under section 113 of Dodd-Frank survives only as a residual, available where a risk &ldquo;<i>is not adequately addressed through an activities-based approach</i>&rdquo;. Second, a <b>cost-benefit analysis</b> is required before any designation &mdash; eliminated in 2023, reinstated now &mdash; and the Council will designate only if the expected financial-stability benefits of Federal Reserve supervision justify the expected costs. Third, the Council will ask the Federal Reserve, in advance, to describe the prudential standards it would expect to impose, so the costs being weighed are specific. Fourth, the Council will assess the <b>likelihood</b> that a company becomes materially financially distressed, quantitatively where it can.</p>
+  <p>The two-stage process returns with it: notice to a company no later than 60 days before the Council votes on moving it to Stage 2, and no data demands on the company in Stage 1. One new consideration appears that was in neither prior version &mdash; the Council will weigh &ldquo;<i>impediments to economic growth and economic security</i>&rdquo; when identifying risks to financial stability.</p>
+  <p>No nonbank is designated today, and the guidance changes no capital requirement. What it changes is the speed and difficulty of designating one, which matters only at the moment it matters. The effective date is 30 days after publication, so mid-January.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute, from the document's own record.</b> The Council received 26 comment letters, of which 13 came from companies or trade associations; nineteen were generally supportive. The disagreement is not about the activities-based approach &mdash; that was broadly welcomed. It is about the new requirement to assess the <i>likelihood</i> of material financial distress. Supporters say it improves &ldquo;<i>transparency and analytical rigor</i>&rdquo; and helps avoid inappropriate designations. Opponents say assessing that likelihood is &ldquo;<i>impractical and contrary to the purpose of designation</i>&rdquo;. This is a dispute about facts: either a regulator can estimate a specific firm's probability of distress usefully, or it cannot.</p>
+    <p><b>Why each side lands there.</b> The firms writing in are the ones who would be assessed, and a test they can contest in court is worth more to them than a test they cannot. The opposing commenters are making a technical point with history behind it: the purpose of designation is to catch the firm whose failure is unforeseen, and a probability estimate of an unforeseen failure is close to a contradiction. Neither position needs bad faith to explain it &mdash; the 2008 cases turned on institutions whose distress nobody had scored.</p>
+    <p><b>What it means, and what would settle it.</b> The Council answered the objection by writing in an escape hatch rather than resolving it: where quantification is not possible for a specific firm, it will fall back on market-based and accounting-based measures and on &ldquo;<i>historical examples</i>&rdquo; of firms that have experienced distress. That is a qualitative judgement wearing a quantitative label, and it is the paragraph a litigant will attack first. The test is empirical and dated: the first time the Council opens a Stage 1 review, whether it publishes a likelihood number or the historical-analogy fallback will tell you which reading of this guidance is operative.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; the fourteen-year argument this ends for now, and the one tradeoff the Council admits</summary>
+    <div>
+      <p>The sequence is worth having in order, because the pattern is a regulatory instrument being rewritten by each administration without a statutory change beneath it. The Council issued its procedural rule and first interpretive guidance in April 2012, at 12 CFR 1310, and added supplemental procedures in February 2015. In March 2019 it amended the rule; in December 2019 it replaced the 2012 guidance with the activities-first, cost-benefit version and rescinded the 2015 procedures. In November 2023 it replaced that with guidance removing the cost-benefit requirement and the activities-first ordering, and published a separate analytic framework. In March 2026 it proposed going back. Today it has. Nothing in section 113 of Dodd-Frank changed across any of it. The statute grants the Council what the document itself calls &ldquo;<i>broad discretion</i>&rdquo;, and broad discretion is exactly what oscillates.</p>
+      <p>What designation has actually done is a short list. AIG, GE Capital, Prudential and MetLife were designated in the years after 2012; all have since been de-designated or had the designation vacated, MetLife's in court. In other words the tool has never survived contact with a full cycle, and both camps read that fact as supporting their own position &mdash; one as proof the tool was misused, the other as proof it was never allowed to work.</p>
+      <p>The Council does not hide the cost of its choice, and that candour is the most useful line in the document. It writes that &ldquo;<i>if efforts to address a potential risk would involve coordination among multiple agencies, prioritizing an activities-based approach may be less targeted than an entity-specific approach</i>&rdquo;. That is the whole tradeoff in one sentence. An activities-based recommendation has to be picked up by the SEC, the CFTC, the banking agencies or the state insurance regulators, each on its own timetable and with its own discretion to decline. An entity designation needs only the Council and the Federal Reserve. The first is more respectful of regulatory boundaries and slower; the second is faster and blunter.</p>
+      <p>Two live questions sit directly on this. Payment stablecoins: the FDIC finalised its approval requirements for bank subsidiaries issuing them <a href="2026-12-14.html#s-stablecoin">yesterday</a>, and the FDIC's own 650 pages plus the OCC's parallel rule cover banks. A large nonbank stablecoin issuer sits outside all of it, and section 113 was the instrument that could have reached one. Private credit is the other: a sector that has grown through the exact channel &mdash; nonbank, leveraged, opaque to the supervisory perimeter &mdash; that the Council was created to watch. Under today's guidance both get addressed, if at all, by recommendations to other agencies first.</p>
+      <p>One thing this brief did not establish: the document does not state the vote, and no member statements were reachable. A unanimous adoption and a split one have different odds of surviving the next administration, and the version history above is the reason that matters.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the 52-page guidance read in full at source. Source: <a href="https://www.federalregister.gov/d/2026-25524">FSOC, &ldquo;Authority to Require Supervision and Regulation of Certain Nonbank Financial Companies&rdquo;</a>, FR Doc. 2026-25524, 12 CFR parts 1301 and 1310, published 15 December 2026. Related: <a href="2026-12-14.html#s-stablecoin">FDIC stablecoin rule, 14 December</a>; <a href="2026-12-09.html#camels">the CAMELS rewrite, 9 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>This is a rule that changes nothing today and much later. Is that worth a lead?</p>
+      <label><input type="radio" name="q_fsoc_1" value="yes"> Yes, lead it</label>
+      <label><input type="radio" name="q_fsoc_1" value="short"> Short item is enough</label>
+      <label><input type="radio" name="q_fsoc_1" value="no"> Not interested</label></div>
+    <div class="q"><p>Follow the nonbank designation perimeter as a standing thread?</p>
+      <label><input type="radio" name="q_fsoc_2" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_fsoc_2" value="stop"> Don't</label></div>
+    <div class="q"><p>Was the version history in the expansion useful, or filler?</p>
+      <label><input type="radio" name="q_fsoc_3" value="useful"> Useful</label>
+      <label><input type="radio" name="q_fsoc_3" value="filler"> Filler</label></div>
+  </fieldset>
+</article>
+
+<article id="receivables">
+  <h2>Nvidia is owed $81 billion, and Amazon reportedly has 364 days to pay</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>Nvidia's quarterly report for the three months to 25 October 2026, filed on 9 December, shows <b>accounts receivable, net, of $81,033 million</b> against <b>revenue of $115,844 million</b> for the quarter. On a thirteen-week quarter that is about <b>64 days of sales outstanding</b> &mdash; roughly two months of revenue sitting unpaid.</p>
+  <p>The filing explains why in its own words. Its baseline is that &ldquo;<i>payment from customers is generally due shortly after delivery of our products</i>&rdquo;. Against that baseline it discloses that &ldquo;<i>in certain cases, for investment-grade customer purchases, we have provided and may in the future provide longer payment terms</i>&rdquo; &mdash; specifically &ldquo;<i>longer payment terms ranging from 90 days up to one year</i>&rdquo;. It does not name the customers. It does disclose that two direct customers account for 18 per cent and 17 per cent of the receivables balance.</p>
+  <p>The <i>Financial Times</i> reported this morning that <b>Amazon has 364 days to pay</b> for deliveries of Nvidia's most advanced accelerators, under a contract signed earlier this year, and that <b>Meta was given 90 days</b>. The report cites unnamed sources; neither company commented.</p>
+  <p>The thing to take from this is not a scandal. It is a financing fact. Nvidia recognises the revenue on delivery and carries the credit until the customer pays, which makes the chip vendor a lender to the data-centre build-out. For a reader who has been asking all year how the AI capital expenditure is being funded, part of the answer is now visible in the seller's balance sheet rather than in the buyers'. The risk being transferred is small while the buyers are Amazon and Meta. It is not small as a template.</p>
+  <p>What to watch is the next filing, for the quarter ending in late January, and whether days-sales-outstanding keeps climbing.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute.</b> Not the practice &mdash; the names. Nvidia's filing establishes that extended terms of up to one year exist and are offered to investment-grade customers; the <i>Financial Times</i> supplies the identification, Amazon at 364 days and Meta at 90, and a scale of &ldquo;tens of billions&rdquo;. One is an issuer disclosure; the other is a single newsroom's unnamed sources. This is a dispute about facts, and it is only half a dispute: the filing neither confirms nor contradicts the names.</p>
+    <p><b>Why the sources sit where they do.</b> The asymmetry is structural rather than motivated. A registrant must describe a practice that is material to its receivables; it is under no obligation to name counterparties, and naming them would hand competitors the terms sheet. The <i>FT</i>'s sources are presumably parties to, or advisers on, one side of a contract, which is the only place that information lives. Both behaviours are what you would expect if the report is accurate. The 364-day figure is itself a tell of authenticity rather than invention &mdash; it is one day short of a year, which is where a receivable stops being short-term for several purposes at once.</p>
+    <p><b>What to believe, and what would settle it.</b> Treat the practice as established and the identifications as probable but uncorroborated. A clean test is dated and public: Amazon's annual report, for a year ending 31 December and normally filed in the first days of February, must disclose supplier-finance arrangements and will show accounts payable and its own payment terms. If a year-long term to its largest chip supplier exists at that scale, that filing is where it has to surface. Until then the names carry one newsroom's weight and the $81.0 billion carries Nvidia's.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why a trade receivable is the cheapest possible way to finance a boom, and what it looks like if it goes wrong</summary>
+    <div>
+      <p>Start with the arithmetic, because the ratio is the story and the ratio is checkable. Receivables of $81.0 billion on quarterly revenue of $115.8 billion is 70 per cent of a quarter's sales uncollected at the quarter's end. For a company whose stated norm is payment &ldquo;shortly after delivery&rdquo;, that is a long way from the norm. Reported comparisons put the figure in the mid-forties of days two quarters earlier, and the trajectory is the part worth tracking rather than the level &mdash; though this brief has verified only the current figures at source and treats the historical ones as reported.</p>
+      <p>Why would a seller do this? Because it is the cheapest financing in the stack for everyone involved. A hyperscaler building a data centre has to pay for land, power, shells, cooling and silicon in roughly that order, and the silicon arrives last and costs the most. Deferring the silicon payment by a year moves the single largest line to after the facility is energised and, in principle, earning. For Nvidia the cost is working capital it has in abundance, and the benefit is that an order it might otherwise lose to a customer's own capital constraint becomes an order booked this quarter. Nobody has to raise debt, issue equity, or disclose a new financing facility. The transaction is invisible except as a number in the receivables line, which is exactly where it showed up.</p>
+      <p>The structural point is that this converts a chip supplier into a concentrated credit institution without any of the apparatus of one. Two customers are a third of the receivables balance. There is no capital requirement against that exposure, no supervisory review of the underwriting, and no public rating of the book. The company is not doing anything improper &mdash; extended terms to investment-grade buyers are ordinary commercial practice, and the disclosure is in the filing where it belongs. But it is worth noticing in the same week that the Financial Stability Oversight Council narrowed the route by which a large nonbank extender of credit comes under supervision at all. The two stories are not connected by any intent. They are connected by the fact that credit keeps appearing in places the supervisory perimeter was not drawn around.</p>
+      <p>What failure would look like, concretely: not a default by Amazon or Meta, which is remote. It would look like the terms migrating down the customer list &mdash; from investment-grade hyperscalers to the neoclouds and the sovereign-backed build-outs that have been this year's marginal buyers. The filing's protection is the phrase &ldquo;investment-grade&rdquo;, and the thing to watch is whether that phrase stays in the next one. A second signal would be Nvidia selling or factoring receivables, which converts a disclosure question into a market one.</p>
+      <p>One caveat on the day-count. The 64-day figure is this brief's own calculation from the filing's balance sheet and income statement over a thirteen-week quarter, not a number Nvidia publishes. The inputs are the filing's; the division is ours.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Primary source</b> for the balance-sheet figures and the payment-terms language, read in the filing; <b>Single-sourced</b> for the Amazon and Meta identifications. Sources: <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA Corporation, Form 10-Q for the quarter ended 25 October 2026</a>, filed 9 December 2026, read at source; <a href="https://www.ft.com/">Financial Times</a>, 15 December 2026, as reported. Related: <a href="2026-12-11.html#nvidia">11 December</a>, <a href="2026-12-10.html#nvidia">10 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Vendor financing of the AI build-out &mdash; open this as a standing thread?</p>
+      <label><input type="radio" name="q_recv_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_recv_2" value="stop"> Don't</label></div>
+    <div class="q"><p>This issue runs two separate Nvidia leads. Too much of one company?</p>
+      <label><input type="radio" name="q_recv_3" value="fine"> Fine, they're different stories</label>
+      <label><input type="radio" name="q_recv_3" value="merge"> Merge them next time</label>
+      <label><input type="radio" name="q_recv_3" value="less"> Less Nvidia overall</label></div>
+    <div class="q"><p>Reading numbers out of filings rather than out of coverage &mdash; more of it?</p>
+      <label><input type="radio" name="q_recv_4" value="more"> More</label>
+      <label><input type="radio" name="q_recv_4" value="right"> Current balance is right</label></div>
+  </fieldset>
+</article>
+
+<article id="nvda-china">
+  <h2>Nvidia has stopped selling China the chips it is allowed to sell China</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Single-sourced</span><span>Follow-up</span></p>
+  <p>Nvidia has told Chinese customers it is suspending shipments of four artificial-intelligence chips that <b>comply with United States export controls</b>, according to two people familiar with the matter who spoke to Reuters and asked not to be named. Three of the four are named in the reporting: the <b>L20</b>, the <b>RTX Pro 5000</b> and the <b>RTX Pro 6000D</b>. The company also cancelled small December shipments of the newly developed <b>RTX Pro 5500</b>, whose commercial deliveries had been expected to begin in the first quarter of 2027. ByteDance, Alibaba and Tencent had ordered more than three million RTX Pro 5500 cards, per earlier Reuters reporting in October.</p>
+  <p>No reason is given and the sources did not say how long the pause lasts. Nvidia did not immediately respond to a request for comment, and no Commerce Department comment is reported.</p>
+  <p>What makes this worth a lead rather than a line is that these are the permitted products. Washington's export-control architecture is a set of performance ceilings; chips designed to sit under those ceilings are the lawful China business, and the lawful China business had just become large again. Revenue from customers in China and Hong Kong was <b>$11.05 billion</b> in the quarter to 25 October, against <b>$2.97 billion</b> a year earlier. A company voluntarily declining to ship what it is licensed to ship is doing one of three things: anticipating a rule change, managing legal exposure it has already told shareholders about, or responding to pressure that has not been made public.</p>
+  <p>This brief has followed the exposure since 4 December. The 10-Q filed on 9 December states that fines and penalties on the export-control matter are &ldquo;<i>reasonably possible and could be material</i>&rdquo;, which is a specific accounting band &mdash; disclosure without a reserve. The named wake trigger for this thread was Thursday: the Commerce Secretary testifies on <b>17 December</b> under subpoena. A suspension of compliant shipments two days before that hearing is not a coincidence a reader should have to be told about.</p>
+  <details>
+    <summary>Dig deeper &mdash; three explanations, and the observation that separates them</summary>
+    <div>
+      <p>First, the chips themselves. The L20 and the RTX Pro line are inference parts and workstation-class accelerators, not the top-end training silicon. They are built to sit below the control thresholds, and in China they are used mainly to run models rather than train them &mdash; though Chinese firms have also used them to train smaller models, because the hardware they would prefer is unavailable. The RTX Pro 5500 is the newest and the one with the three-million-card order book behind it. Cancelling December deliveries of a part whose commercial launch is a quarter away is a decision about a product line, not a logistics hiccup.</p>
+      <p><b>Explanation one: anticipation.</b> Commerce is in the middle of an unusually active fortnight &mdash; a worldwide licence requirement on quantum and backside-power-delivery technology took effect today, company-specific tariff agreements for drone makers opened today, and a section 232 investigation into batteries is in its comment window. A firm with counsel watching that cadence might stop shipping a borderline product rather than ship it into a rule change and have to unwind the sale. Observable that would confirm it: a new or amended ECCN, a change to the performance thresholds, or an is-informed letter becoming public.</p>
+      <p><b>Explanation two: exposure management.</b> The company has told shareholders that penalties are reasonably possible and could be material, with investigations open at the SEC, the Justice Department, Commerce and multiple state authorities, and a Taiwan review of shipments to an unnamed customer still live. Stopping shipments does not undo past conduct, but it stops the clock on any pattern a regulator might characterise as continuing. Observable: a formal Commerce proceeding, or the Taiwan customer being identified.</p>
+      <p><b>Explanation three: pressure.</b> The reporting places the move in the context of bipartisan scrutiny and the Megaspeed matter &mdash; a Singapore-based cloud company investigated over potential export-control violations, whose former executive some US officials have accused of links to Chinese intelligence, which China denies. Pressure of this kind rarely leaves a document. Observable: whether a member of Congress claims credit on Thursday, which is the cheapest possible confirmation and therefore the weakest.</p>
+      <p>There is no divergence box on this story because there is nothing to adjudicate: one newsroom has it, with two unnamed sources, and no second account exists to weigh against it. The honest position is that the fact is probably right and the explanation is unknown. If a reader takes one thing from it, let it be the $11.05 billion against $2.97 billion &mdash; the China business had quadrupled year on year, and this is the company interrupting its own best-performing line.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Single-sourced</b> &mdash; Reuters exclusive, two unnamed people, carried here via CNBC and read in full; the China revenue figures are from Nvidia's own filing. Sources: <a href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html">CNBC, 15 December 2026</a>, carrying Reuters; <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">Form 10-Q, quarter ended 25 October 2026</a>. Earlier: <a href="2026-12-14.html#lutnick">14 December</a>, <a href="2026-12-10.html#nvidia">10 December</a>, <a href="2026-12-09.html#megaspeed">9 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>This runs on two unnamed sources at one newsroom. Right call to lead with it?</p>
+      <label><input type="radio" name="q_nvc_1" value="yes"> Yes, labelled as it is</label>
+      <label><input type="radio" name="q_nvc_1" value="short"> Should have been a short</label>
+      <label><input type="radio" name="q_nvc_1" value="hold"> Should have been held</label></div>
+    <div class="q"><p>The cadence on this thread &mdash; it has appeared most days since 4 December.</p>
+      <label><input type="radio" name="q_nvc_2" value="right"> About right</label>
+      <label><input type="radio" name="q_nvc_2" value="less"> Only on real movement</label></div>
+  </fieldset>
+</article>
+
+<article id="gold">
+  <h2>A central bank sold half its gold and said the reason was liquidity, not price</h2>
+  <p class="meta"><span class="beat">Macro &amp; markets</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+  <p>The Reserve Bank of Australia disclosed this morning, in a speech by Assistant Governor Christopher Kent in Sydney, that it has <b>sold around 36 tonnes of gold &mdash; a little under half its holdings &mdash; at an average price of US$4,140 an ounce</b>, realising about <b>A$7.2 billion</b>, and kept every dollar of the proceeds in foreign currency. Sales ran from late September with deliveries earlier this month, and were completed, Kent said, before the market volatility of mid-November.</p>
+  <p>The mechanism is the interesting part and it is mundane. The RBA's gold holdings had been <b>constant at 80 tonnes since 1997</b> and were managed <i>outside</i> the bank's benchmark framework, meaning they were never rebalanced when prices moved. As the gold price rose, gold's share of the unhedged portfolio rose with it, reaching <b>22 per cent</b> at 31 July 2026. Gold has now been brought inside the benchmark and given a target share of <b>10 per cent</b>, roughly where it sat before the pandemic, and will be bought and sold routinely to hold that share. The bank also sold its Canadian dollar holdings.</p>
+  <p>Kent's stated reason is liquidity, not valuation: the gold price is more volatile than the currencies the bank invests in, the gold market is less liquid than the major currency markets, and a rising gold share &ldquo;<i>would have reduced our ability to quickly and effectively draw on our reserves</i>&rdquo;. Australia has not intervened in the foreign exchange market since 2008.</p>
+  <p>The line that matters most to an American reader is about the dollar rather than the metal. On whether the dollar's role is shifting, Kent's verdict from inside a reserve-management desk is blunt: &ldquo;<i>there does not appear to have been any meaningful shift in its importance</i>&rdquo;. He attributes gold's rising share of global reserves largely to price, noting that very few advanced-economy managers have added materially to gold <i>volumes</i>, while official purchases have been significant elsewhere since 2022, probably in part for geopolitical reasons.</p>
+  <figure>
+    <svg viewBox="0 0 580 320" role="img" aria-label="Bar chart of Australia's unhedged reserve portfolio shares at 31 July 2026: US dollar 35 per cent, euro 23 per cent, gold 22 per cent, and yen, Canadian dollar, sterling, renminbi and won at 4 per cent each, with gold's new 10 per cent benchmark marked.">
+      <g fill="currentColor" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">
+        <text x="0" y="14" font-size="12.5" font-weight="600">Australia&rsquo;s unhedged reserves, share of foreign currency plus gold (%), 31 July 2026</text>
+        <g stroke="currentColor" stroke-opacity="0.18">
+          <line x1="130" y1="30" x2="130" y2="286"/>
+          <line x1="250" y1="30" x2="250" y2="286"/>
+          <line x1="370" y1="30" x2="370" y2="286"/>
+          <line x1="490" y1="30" x2="490" y2="286"/>
+        </g>
+        <g fill="currentColor" fill-opacity="0.75">
+          <rect x="130" y="38" width="420" height="20"/>
+          <rect x="130" y="70" width="276" height="20"/>
+          <rect x="130" y="134" width="48" height="20"/>
+          <rect x="130" y="166" width="48" height="20"/>
+          <rect x="130" y="198" width="48" height="20"/>
+          <rect x="130" y="230" width="48" height="20"/>
+          <rect x="130" y="262" width="48" height="20"/>
+        </g>
+        <rect x="130" y="102" width="264" height="20" fill="#8a6d12"/>
+        <g text-anchor="end">
+          <text x="122" y="53">US dollar</text>
+          <text x="122" y="85">Euro</text>
+          <text x="122" y="117" font-weight="600">Gold</text>
+          <text x="122" y="149">Yen</text>
+          <text x="122" y="181">Canadian dollar</text>
+          <text x="122" y="213">Sterling</text>
+          <text x="122" y="245">Renminbi</text>
+          <text x="122" y="277">Won</text>
+        </g>
+        <g font-size="11.5">
+          <text x="558" y="53">35</text>
+          <text x="414" y="85">23</text>
+          <text x="402" y="117" font-weight="600">22</text>
+          <text x="186" y="149">4</text>
+          <text x="186" y="181">4</text>
+          <text x="186" y="213">4</text>
+          <text x="186" y="245">4</text>
+          <text x="186" y="277">4</text>
+        </g>
+        <line x1="250" y1="96" x2="250" y2="128" stroke="#8a6d12" stroke-width="2.5" stroke-dasharray="4 3"/>
+        <text x="256" y="94" font-size="11" font-weight="600" fill="#8a6d12">new 10% gold benchmark</text>
+        <g font-size="11" fill-opacity="0.65">
+          <text x="130" y="302" text-anchor="middle">0</text>
+          <text x="250" y="302" text-anchor="middle">10</text>
+          <text x="370" y="302" text-anchor="middle">20</text>
+          <text x="490" y="302" text-anchor="middle">30</text>
+        </g>
+      </g>
+    </svg>
+    <figcaption>Source: Reserve Bank of Australia, Table 2 of &ldquo;Managing Australia's Official Reserve Assets&rdquo;, 15 December 2026, the &ldquo;foreign currency plus gold&rdquo; share column. Shares are as at 31 July 2026, before the sales described; the dashed line is the new benchmark allocation announced today, not an observed share. Columns sum to 100.</figcaption>
+  </figure>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute.</b> Whether this is a call on the gold price. The RBA's own words: &ldquo;<i>Our gold sales did not reflect a view on the prevailing gold price nor its future direction</i>&rdquo;. Press framing on the day reached for a different one &mdash; a &ldquo;gold fire sale&rdquo; set against an Australian dollar at its weakest since May 2025. Both accounts describe the same transaction and weight it differently, so this is a dispute about significance rather than fact.</p>
+    <p><b>Why each lands there.</b> A reserve manager has a strong institutional interest in never appearing to forecast an asset price, because a central bank that is understood to take views becomes a market participant others trade against; the denial is close to compulsory whether or not it is also true. Newspapers, for their part, have a timing story sitting right there: a weak currency and a big gold sale on the same page. But the timing does not actually line up. The sales ran from late September and were complete before mid-November; the currency's recent low and the mid-November volatility both come <i>after</i> the decision was executed. What coincides is the disclosure date, not the trading. This is the ordinary explanation and it should be reached for before the motivated one.</p>
+    <p><b>What to believe, and what would settle it.</b> The liquidity account is the one the evidence supports, because the mechanism is documented and dated: gold sat outside the rebalancing framework since 1997, drifted to 22 per cent of the unhedged book on price alone, and has been pulled back to a 10 per cent benchmark that applies in both directions. The clean test is in the promise itself. The bank says it will now &ldquo;<i>buy and sell gold regularly</i>&rdquo; to hold the share. If gold falls and the RBA is seen buying it back, the liquidity account is confirmed in the only way that counts. If the holding is allowed to drift down instead, the sceptics were right.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what this says about reserve demand for Treasuries, and why 1997 is in the story twice</summary>
+    <div>
+      <p>The de-dollarisation argument has had a good two years on the strength of one observation: gold's share of global reserve assets has climbed sharply. Kent's speech takes that observation apart from the inside. Gold's share rose &ldquo;<i>largely reflecting the rise in the price of gold</i>&rdquo;, he says &mdash; a valuation effect, not an allocation decision &mdash; and &ldquo;<i>very few advanced economy reserve managers have added materially to the volumes of gold they hold</i>&rdquo;. Official purchases have been significant in a number of other countries since 2022, probably in part for geopolitical reasons, and those are real; but the aggregate share number conflates a handful of sovereigns buying with a price that trebled, and attributes the whole thing to intent.</p>
+      <p>The RBA has now done the arithmetic that follows from that view and acted on it, and the direction of the action is the news. Faced with a portfolio where gold had become the second-largest single asset, a middle-sized advanced-economy reserve manager sold the gold and kept the proceeds in currency. Its benchmark for the foreign currency sleeve is 45 per cent US dollars, 30 per cent euro, and 5 per cent each in yen, Canadian dollar, sterling, renminbi and won, with the dollar holdings invested mainly in government bonds. The reason given is the depth and liquidity of the US Treasury market, which it calls &ldquo;<i>that most liquid of currencies</i>&rdquo;. Every argument this brief has run about Treasury issuance, debt service and the long end has an implicit assumption about official demand underneath it. This is one official buyer, on the record, saying the assumption holds &mdash; and backing it with A$7.2 billion of actual transactions rather than a survey response.</p>
+      <p>The caveats are real and should be stated. Australia is a small holder: total official reserve assets of just under A$100 billion, of which gold was A$14.7 billion at 31 July. One bank's rebalancing moves nothing. And a reserve manager's view of the dollar is not disinterested either &mdash; it is long the dollar, and has just added to that position. What makes the testimony worth something is that it is costly: Kent disclosed a transaction that is easy to attack as selling gold before it went higher, and explained it anyway.</p>
+      <p>1997 appears twice in this story and the coincidence is not one. The RBA's gold holdings have been constant at 80 tonnes since 1997 because that was the year it sold 167 tonnes, in the episode that became the textbook case for central banks selling gold badly &mdash; near a generational low, and remembered in Australia for a decade afterwards. Today's sale is a little under half of what was left, at a price many multiples of the 1997 one. The institution that was burned by selling gold cheap has sold gold again, and has taken care to publish the price it got.</p>
+      <p>One thread note. This file has carried &ldquo;central bank gold custody&rdquo; as an active thread since September with a wake trigger set on relocation disclosures and Bundesbank or Banca d'Italia comment. The trigger that actually fired was a different one &mdash; a sale, not a move &mdash; and it fired because a source check reached the RBA's speech page rather than because the thread sent anyone there. The thread's trigger is being rewritten tonight to include benchmark and allocation changes, not just custody.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the speech, its key points and Tables 1 and 2 read in full at source. Source: <a href="https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html">Christopher Kent, Assistant Governor (Financial Markets), &ldquo;Managing Australia's Official Reserve Assets&rdquo;, Reserve Bank of Australia, 15 December 2026</a>. The 1997 sale of 167 tonnes is stated here from the public record and was not re-verified at source today.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>A foreign central bank's reserve management, framed through US Treasury demand. Clears the altitude bar?</p>
+      <label><input type="radio" name="q_gold_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_gold_1" value="marginal"> Marginal &mdash; short next time</label>
+      <label><input type="radio" name="q_gold_1" value="no"> No US channel</label></div>
+    <div class="q"><p>The chart: official series, benchmark marked. Useful or decorative?</p>
+      <label><input type="radio" name="q_gold_2" value="useful"> Useful</label>
+      <label><input type="radio" name="q_gold_2" value="dec"> Decorative</label></div>
+    <div class="q"><p>Widen this thread from gold custody to reserve allocation generally?</p>
+      <label><input type="radio" name="q_gold_3" value="widen"> Widen it</label>
+      <label><input type="radio" name="q_gold_3" value="keep"> Keep it narrow</label></div>
+  </fieldset>
+</article>
+
+<article id="comey">
+  <h2>A judge calls the government's third charging document against Comey a legal nullity</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Independent corroboration</span><span>New subject</span></p>
+  <p>Judge <b>Trevor McFadden</b> dismissed the Justice Department's classified-information case against former FBI director James Comey on Monday, 14 December. The charge concerned encouraging a disclosure of classified information to a <i>New York Times</i> reporter in 2016. The government had filed it in October through a <b>criminal information</b> &mdash; a charging instrument that does not require a grand jury &mdash; and the ruling turns entirely on that choice.</p>
+  <p>McFadden held that the ten-year limitation period the government relied on applies only to a <b>grand jury indictment</b>, not to an information, which carries five years for this conduct. The alleged acts are a decade old. The information, he wrote, is a <b>legal nullity</b> that cannot serve as the basis for prosecuting Comey. He noted that more than two months after it was filed, no grand jury had returned anything.</p>
+  <p>The dismissal is not a bar on trying again. McFadden wrote that it &ldquo;<i>does not bar a grand jury from investigating Comey or a timely indictment against him</i>&rdquo;, and pointed to the possibility of charges resting on newly discovered overt acts that might extend the limitation period. A Justice Department spokesperson said the ruling was not on the merits. Comey's lawyer, Patrick Fitzgerald, said a case that should never have been brought had been dismissed.</p>
+  <p>This is the <b>second criminal prosecution of Comey dismissed by a judge in thirteen months</b>; a separate case over a seashell photograph remains pending. Separately, on 13 December Judge Colleen Kollar-Kotelly ruled that prosecutors must return files seized from Daniel Richman, with a copy to be deposited with the court in case a new warrant is sought.</p>
+  <p>The durable point is about the instrument, not the defendant. A waiver-less criminal information is how a prosecutor charges someone without putting the case to a grand jury first. A court has now held that the device cannot be used to reach back ten years. That holding applies to everyone.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute.</b> Whether this dismissal is procedural housekeeping or fatal to the charge. The Justice Department says the ruling &ldquo;<i>wasn't on the merits</i>&rdquo; and holds only that the allegations fall outside the limitation period as a standalone charge. Comey's counsel describes a case that should never have been brought. The dispute is about significance: both descriptions are accurate about different parts of the same order.</p>
+    <p><b>Why each lands there.</b> Each side needs the ruling to be the size it says it is. The department needs it narrow to keep the option of going to a grand jury, and &ldquo;not on the merits&rdquo; is literally true &mdash; no court has weighed the evidence against Comey on this charge. The defence needs it broad because a third dismissal on a charging defect, after two months without an indictment, reads as an inability to assemble a case rather than a technicality. The vantage difference is not spin so much as which half of the order each is standing on.</p>
+    <p><b>What to believe, and what would settle it.</b> The evidence supports the narrow reading as a matter of law and the broad reading as a matter of practice. The order forecloses re-charging this conduct by information, and the judge's own observation &mdash; that no grand jury has acted in more than two months, a decade after the alleged crime &mdash; is the part that bites. The settling observation is dated and binary: whether a grand jury returns an indictment, and if it does, whether it rests on the &ldquo;newly discovered overt acts&rdquo; the judge left room for. If a new indictment arrives and simply re-pleads the 2016 conduct, the department has not answered the ruling; it has ignored it.</p>
+  </div>
+  <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; the ruling, the judge, the ground and the quoted language are consistent across multiple unrelated newsrooms including CNBC, CBS News, PBS NewsHour and the <i>Philadelphia Inquirer</i>. <b>The opinion itself was not read at source:</b> CourtListener's API required authentication and the RECAP document path returned 404, so the quoted phrases are taken from reporting and the opinion is on this brief's owed list. Sources: <a href="https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html">CNBC</a>; <a href="https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey">PBS NewsHour</a>; <a href="https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/">CBS News</a>; <a href="https://floridaphoenix.com/feed/">Florida Phoenix</a>, 14 December 2026.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Follow the charging-instrument question &mdash; informations without grand juries &mdash; as its own thread?</p>
+      <label><input type="radio" name="q_comey_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_comey_1" value="stop"> Don't</label></div>
+    <div class="q"><p>A lead on a court ruling where the opinion could not be read. Run it or hold it?</p>
+      <label><input type="radio" name="q_comey_2" value="run"> Run it, labelled</label>
+      <label><input type="radio" name="q_comey_2" value="hold"> Hold until the opinion is read</label></div>
+  </fieldset>
+</article>
+
+<article id="india">
+  <h2>The India deal was signed, and takes effect when it is signed again</h2>
+  <p class="meta"><span class="beat">World economy</span><span class="conf-p">Independent corroboration</span><span>New subject</span></p>
+  <p>The United States and India signed an <b>Interim Bilateral Trade Agreement</b> on Monday, 14 December, on the sidelines of the G20 summit at Doral, with both the President and Prime Minister Modi present. It is the first formal instrument out of a negotiation that has run since the US tariff on Indian goods was doubled to <b>50 per cent</b> in 2025 over India's purchases of Russian oil.</p>
+  <p>The headline number is a reduction of that tariff to <b>18 per cent</b>, a rate first announced in February. In exchange, India is to buy <b>$500 billion of American goods over five years</b> &mdash; energy, aircraft, aircraft engines, graphics processing units and other data-centre equipment. Indian toys and leather get a concessional tariff pathway into the US market; Indian diamonds and jewellery get preferential access. The US Trade Representative frames it as opening a market of 1.4 billion consumers.</p>
+  <p>The sentence that governs all of it is further down: the agreement <b>takes effect only after the final text is signed and India completes its domestic legal procedures</b>. What was signed on Monday is an interim instrument committing both sides to produce the operative one. Separately, US section 301 investigations into alleged Indian overcapacity remain open, and how the Graham Act's tariff authorities over Russian-oil purchasers apply to India is unresolved.</p>
+  <p>For this reader the live line is the GPU and data-centre clause, which is this brief's own beat arriving inside a trade agreement: a purchase commitment denominated partly in AI hardware, from a country that is simultaneously a destination for export-controlled chips. Whether those shipments are licensable is a separate question from whether they are purchasable, and the agreement does not answer it.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute.</b> The word &ldquo;signed&rdquo;. Headlines on both sides report a trade deal concluded at the G20; the reporting underneath reports an interim agreement conditional on a later signature and on Indian ratification. This is a dispute about significance with a factual core, and it is resolvable rather than open.</p>
+    <p><b>Why the accounts split.</b> A summit needs deliverables with dates, and a signing ceremony is the only trade event that photographs. The legal instrument, by contrast, is a text plus a domestic procedure, neither of which has a convenient date. There is also a documented precedent inside this very negotiation: in February the White House published a fact sheet saying India had committed to purchase over $500 billion of US goods, then revised its own text so that India &ldquo;intends&rdquo; to buy, and dropped a reference to pulses. The gap between announcement and instrument is not an artefact of today's coverage; it is a feature of this file.</p>
+    <p><b>What to believe, and what would settle it.</b> Treat the 18 per cent as the intended rate and not yet the operative one, and the $500 billion as a five-year intention &mdash; roughly $100 billion a year against total current two-way trade of a similar order, which is why analysts have questioned where the figure comes from. Two observations settle it, both public: publication of the final text, and the Indian domestic step. A third is worth watching for its own sake &mdash; whether today's US documents get quietly revised the way February's were. This brief could not locate a White House fact sheet for the 14 December signing at all; only the February one is retrievable, which is itself a small piece of evidence about what stage this is at.</p>
+  </div>
+  <p class="sources">Confidence: <b>Independent corroboration</b> of the signing and the terms across Al Jazeera (carrying Reuters) and the BBC; the <b>agreement text was not read</b> and no 14 December US government document was located. Sources: <a href="https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit">Al Jazeera, 14 December 2026</a>, read in full; <a href="https://feeds.bbci.co.uk/news/world/rss.xml">BBC World</a>, 15 December 2026; <a href="https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal">White House fact sheet, February 2026</a>, for the earlier framework and the revision history. Related: <a href="2026-12-13.html#g20">the G20 preview, 13 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Trade stories here run as legal mechanism plus market effect. Did this one carry enough of the second half?</p>
+      <label><input type="radio" name="q_india_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_india_1" value="more"> Needs more market effect</label>
+      <label><input type="radio" name="q_india_1" value="less"> Too much mechanism</label></div>
+    <div class="q"><p>Track the India interim agreement to its final text as a thread?</p>
+      <label><input type="radio" name="q_india_2" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_india_2" value="stop"> Don't</label></div>
+  </fieldset>
+</article>
+
+<article id="usps">
+  <h2>One error in a batch and the batch does not move: the watchdog confirmed it</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>Follow-up</span></p>
+  <p>The Postal Service's Office of Inspector General released a report on <b>9 December</b> finding that postal management intended to apply a <b>zero-per-cent failure policy</b> to outgoing ballot mail. In the report's words, management &ldquo;<i>stated that it intended to implement a zero-percent failure policy to comply with the EO, which prohibits the Postal Service from transmitting any Federal Ballot mail to any individual not enrolled on the state list</i>&rdquo;, adding that it wanted to keep non-compliant mail out of the system &ldquo;<i>with minimal impact on the Postal Service or mailers</i>&rdquo;.</p>
+  <p>That substantiates the core of a whistleblower complaint Senator Richard Blumenthal published in September, which alleged that a zero-per-cent failure rate would stop batches of tens of thousands of ballots if a single error were found in one of them. The OIG <b>partially substantiated</b> the complaint overall, validated concerns about the development and testing of the online portal through which states would have uploaded voter and ballot data, and identified risks relating to access to that portal. The whistleblower described a portal of a size that would normally take a year or more being built in months.</p>
+  <p>The March executive order requires states to submit lists of eligible mail voters to the Postal Service; where a state withholds the names, its ballots are not delivered. This brief has followed the resulting litigation since September, when the application now docketed as <b>No. 26A305</b> was fully briefed. The Supreme Court blocked the requirements for the midterms. <b>The executive order and the USPS rule implementing it both remain in place</b>, which means the question is live for 2028 rather than closed.</p>
+  <p>Eight states &mdash; California, Colorado, Hawaii, Nevada, Oregon, Utah, Vermont and Washington &mdash; plus the District of Columbia run elections entirely by mail, and most other states allow no-excuse mail voting. What the report supplies that was previously missing is the implementation detail: not whether the rule is lawful, but what compliance would have looked like operationally. The answer is a batch-level cutoff.</p>
+  <p>What to watch: whether USPS rescinds or amends the rule now that its own watchdog has described the implementation, and whether any state's list submission becomes a test case before 2028.</p>
+  <p class="sources">Confidence: <b>Primary source</b> for the quoted findings, which are from the OIG report; <b>the report itself was not read at source</b> and is on the owed list &mdash; it is quoted here as carried by States Newsroom, whose article was read in full from the syndicated feed after the publisher's article pages returned 403. Source: <a href="https://floridaphoenix.com/2026/12/14/usps-planned-to-comply-with-trump-order-to-withhold-ballots-over-errors-watchdog-finds/">Florida Phoenix / States Newsroom, 14 December 2026</a>. Earlier on this thread: the brief has carried the Supreme Court application since 7 September.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>This thread's standing instruction is movement only. Was a six-day-old watchdog report movement?</p>
+      <label><input type="radio" name="q_usps_1" value="yes"> Yes &mdash; new verifiable fact</label>
+      <label><input type="radio" name="q_usps_1" value="no"> No &mdash; should have waited</label></div>
+    <div class="q"><p>This was carried by no wire in today's sweep. Want more finds like it?</p>
+      <label><input type="radio" name="q_usps_2" value="more"> More</label>
+      <label><input type="radio" name="q_usps_2" value="right"> Current balance is right</label></div>
+    <div class="q"><p>Keep running this thread between now and 2028, or park it until a court acts?</p>
+      <label><input type="radio" name="q_usps_3" value="run"> Keep it active</label>
+      <label><input type="radio" name="q_usps_3" value="park"> Park it</label></div>
+  </fieldset>
+</article>
+
+<article id="wind">
+  <h2>Eight states say wind leases are being bought out of a fund meant for court judgments</h2>
+  <p class="meta"><span class="beat">Energy &amp; grid</span><span class="conf-p">Independent corroboration</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>New York and seven other states &mdash; New Jersey, Connecticut, Delaware, Maine, Massachusetts, Rhode Island and Vermont &mdash; sued the administration on Monday in the Eastern District of New York to overturn a <b>$1.1 billion agreement cancelling RWE's Community Offshore Wind lease</b> in the New York Bight. The Attorney General and the Governor announced it jointly the same day.</p>
+  <p>The claim this brief did not expect is the second one. The states challenge not only the cancellation but the <b>use of the federal Judgment Fund to pay for it</b>. The Judgment Fund exists to satisfy judgments and legitimate settlements against the United States. The states argue it cannot be used to finance an energy-policy agreement that settles no actual legal dispute. They also allege the administration bypassed required lease-cancellation procedures and failed to explain its decision or weigh the states' reliance on the project.</p>
+  <p>The scale: the lease covered roughly <b>126,000 acres</b> off New York and New Jersey and, per New York officials, would have supplied <b>2.8 gigawatts</b> to New York City and the surrounding region. The payment is part of a broader <b>$1.22 billion RWE settlement announced in August</b>, covering leases off New York, California and Louisiana; alongside it RWE announced $900 million for an indirect 16 per cent stake in Louisiana LNG and a $300 million gas-turbine reservation. Earlier New York-led suits over agreements with TotalEnergies, Bluepoint Wind and Invenergy are pending; California separately challenged a $120 million Golden State Wind buyout.</p>
+  <p>Two channels reach this reader. The first is electricity: 2.8 gigawatts removed from the Northeast at the moment when large new loads are the binding constraint on every grid in the country, and when retail power prices are where AI capital expenditure becomes a household bill. The second is fiscal, and it is the bigger one. The Judgment Fund is a <b>permanent, indefinite appropriation</b>. If it can finance policy, then policy is being funded outside the appropriations process &mdash; which is the same question this brief raised on 12 December about the Exchange Stabilization Fund, now appearing in a second place within four days.</p>
+  <details>
+    <summary>Dig deeper &mdash; why a permanent indefinite appropriation is the most attractive money in Washington</summary>
+    <div>
+      <p>Almost all federal spending runs through an annual cycle: an authorisation, an appropriation, a specific amount for a specific purpose for a specific year, and a committee that can decline to repeat it. The Judgment Fund, at 31 U.S.C. 1304, is the standing exception for a narrow and sensible reason. When the United States loses a case or settles one, the money has to be there &mdash; a government that could only pay judgments if Congress happened to appropriate for them would be a government whose promises were not enforceable. So the fund is permanent, which means it never expires, and indefinite, which means it has no ceiling. No annual vote, no line item, no cap.</p>
+      <p>Which makes it the most attractive money in Washington for anything that can be characterised as a settlement. The structural question the states are raising is where the characterisation stops. A settlement of litigation is clearly in. A negotiated exit from a lease, where the counterparty had claims it might have brought, is the hard case &mdash; and reading the public record, RWE did have claims, since it said at the time it saw no foreseeable route to securing permits. A payment to induce a company to abandon a project the government no longer wants, dressed as a settlement, would be out. The states say this is the third thing. The court will decide which it is, and may well not have to reach the question at all if the procedural claims about lease cancellation dispose of the case first.</p>
+      <p>The precedent value runs in both directions and that is what makes it worth a reader's attention. If the fund can pay to cancel an offshore wind lease, it can pay to cancel anything the government has leased, licensed or permitted and now regrets. That is a tool available to every future administration regardless of its energy policy, and the eight states bringing this suit should expect it to be pointed the other way eventually. Conversely, a ruling that fences the fund tightly would constrain the government's ability to settle quickly in ordinary cases, which is a real cost that the states' briefing will have to deal with.</p>
+      <p>On the electricity side, the RWE transaction is the clearest statement of the policy's actual mechanism. The company did not simply walk away: it took the settlement, bought 16 per cent of a Louisiana LNG project and reserved $300 million of gas turbines. The capital did not leave energy. It moved from offshore wind to gas, which is what the administration says it wants and what the states say they were not consulted about. For anyone modelling Northeast power prices into the 2030s, the mechanism matters more than the megawatts: generation that was going to be built under state mandate is being bought out federally, and the replacement is a gas fleet competing for the same turbine order book that data-centre developers are already queuing for.</p>
+      <p>What was not read here: the complaint. The Attorney General's press release headline was confirmed at source but the release body was not reachable, and the filing itself is on the owed list. Everything above describing the states' claims comes from reporting of the complaint, not the complaint.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; the existence, date, court and parties are confirmed by the New York Attorney General's own press-release listing for 14 December 2026 and by maritime trade reporting read in full; <b>the complaint and the release body were not read</b>. Sources: <a href="https://gcaptain.com/eight-states-challenge-trumps-1-1-billion-deal-to-cancel-new-york-offshore-wind-project/">gCaptain, 14 December 2026</a>; <a href="https://ag.ny.gov/press-releases">New York Attorney General, press releases</a>, headline of 14 December 2026. Related: <a href="2026-12-12.html#venezuela">the Exchange Stabilization Fund question, 12 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Appropriations mechanics &mdash; the Judgment Fund, the Exchange Stabilization Fund &mdash; as a standing thread?</p>
+      <label><input type="radio" name="q_wind_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_wind_1" value="stop"> Don't</label></div>
+    <div class="q"><p>This came from a maritime trade publication, not a wire. Want the negative check to keep reaching that far?</p>
+      <label><input type="radio" name="q_wind_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_wind_2" value="no"> Stay closer to the beats</label></div>
+    <div class="q"><p>Offshore wind cancellations: one running story, or a story per suit?</p>
+      <label><input type="radio" name="q_wind_3" value="one"> One running story</label>
+      <label><input type="radio" name="q_wind_3" value="each"> Each suit on its merits</label></div>
+  </fieldset>
+</article>
+
+<article id="towerdump">
+  <h2>Two judges refused to let police vacuum four cell towers, and Justice walked away</h2>
+  <p class="meta"><span class="beat">Law &amp; courts</span><span class="conf-p">Single-sourced</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>During a fourteen-month run of violent crime around Jackson, Mississippi, that investigators suspected was gang-related, federal agents applied in early 2025 for warrants seeking time-and-location data from <b>four cell towers near nine crime scenes</b> &mdash; a search known as a <b>tower dump</b>. Nearly two years later, <b>two federal judges have refused the warrants, and the Justice Department has stopped fighting the decisions.</b></p>
+  <p>A tower dump returns every handset that connected to a tower during a window. In a city, that is thousands of people with no connection to any investigation. The district judge who rejected the Mississippi applications this autumn cited the Supreme Court's June opinion in <i>Chatrie</i> <b>a dozen times across a thirty-page decision</b>. <i>Chatrie</i>, decided 6&ndash;3, held that law-enforcement searches for the location history of cellphones near a crime scene fall within the Fourth Amendment and require a warrant; the case concerned geofence warrants served on providers such as Google. Other courts are now weighing tower dumps in its light.</p>
+  <p>Jake Laperruque of the Center for Democracy &amp; Technology, which has raised concerns about the practice, framed the exposure plainly: the best case is &ldquo;<i>a lot of collateral damage to privacy</i>&rdquo; for people swept in by proximity, and the risk of abuse rises where the tower covers a house of worship, a political rally or a protest. Law enforcement and some state and local officials argue tower dumps produce important evidence and that judicial warrant review is itself the check.</p>
+  <p>The reason this is here rather than in the shorts is the Justice Department's decision not to appeal. A loss a government accepts is a different signal from a loss it contests &mdash; it is the closest thing to a concession that a technique is not defensible on this record. What to watch is whether that becomes policy or stays confined to these warrants, and whether a court of appeals takes the question up.</p>
+  <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom, quoting a named expert and describing the decisions. <b>Neither the district court decision nor the <i>Chatrie</i> opinion was read at source</b>; the 6&ndash;3 vote and the dozen citations are as reported, and both opinions are on the owed list. Source: <a href="https://floridaphoenix.com/2026/12/15/skepticism-of-tower-dump-warrants-grows-after-us-supreme-court-privacy-ruling/">Florida Phoenix / States Newsroom, 15 December 2026</a>, read in full from the syndicated feed after the article page returned 403.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Fourth Amendment and digital surveillance &mdash; open as a standing thread?</p>
+      <label><input type="radio" name="q_td_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_td_1" value="stop"> Don't</label></div>
+    <div class="q"><p>An underreported find that rests on one newsroom and two unread opinions. Right to lead it?</p>
+      <label><input type="radio" name="q_td_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_td_2" value="short"> Short item</label>
+      <label><input type="radio" name="q_td_2" value="hold"> Hold for the documents</label></div>
+  </fieldset>
+</article>
+
+<article id="buffett">
+  <h2>Buffett's will creates a seller of $157 billion of Berkshire, with a 2034 deadline</h2>
+  <p class="meta"><span class="beat">US financials</span><span class="conf-p">Independent corroboration</span><span>Follow-up</span></p>
+  <p>Warren Buffett's will, filed in a Nebraska court following his death on <b>1 December</b> at 96, has been published. His Berkshire Hathaway stake &mdash; reported at roughly <b>$157 to $160 billion</b> &mdash; passes to a newly created <b>Buffett Family Foundation</b>, and his three children must distribute the shares to charitable causes by the <b>end of 2034</b>, with reporting indicating that all three must agree on every charitable dollar.</p>
+  <p>The individual bequests have carried the coverage: <b>$100 million</b> to his wife Astrid Menks Buffett; <b>$20 million</b> to each of the three children; a <b>$20 million</b> trust covering medical expenses and financial emergencies for 28 people, mostly family; <b>$3 million</b> to his longtime assistant Debbie Bosanek; <b>$2 million</b> to former chief financial officer Marc Hamburg; <b>$25 million</b> to the foundation established by vice chairman Ajit Jain; and at least <b>$100,000</b> to each Omaha headquarters employee with six months' service who was working at least three days a week at his death. The residue of the estate goes to the Susan Thompson Buffett Foundation.</p>
+  <p>The consequence for anyone who owns Berkshire, or who owns the S&amp;P 500 and therefore owns Berkshire, is the deadline rather than the bequests. Distributing roughly $157 billion of a single stock inside eight years implies on the order of <b>$20 billion a year of shares leaving family control</b> &mdash; a known, dated schedule of supply and a predictable migration of voting power out of the hands that have held it since 1965. Buffett had long said the shares would go to charity; what the will adds is the clock.</p>
+  <p>The thing a reader should want to know next, and which the coverage does not answer, is whether the foundation distributes <b>shares in kind</b> to recipient charities or <b>sells them into the market</b>. In-kind distribution moves the seller rather than creating one, and spreads the decision across hundreds of recipients on their own timetables. Market sales concentrate it. The difference is the whole question for the share price and none of it for the charities.</p>
+  <p class="sources">Confidence: <b>Independent corroboration</b> of the bequests and the 2034 deadline across Al Jazeera, KTLA and other unrelated outlets; <b>the probate filing was not read</b> and the dollar figures are reported rather than verified &mdash; one outlet printed the charitable total in millions where the others give billions, which is a units error but a reminder of the sourcing. Berkshire's own newsroom returned 404 on the path tried. Sources: <a href="https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed">Al Jazeera, 15 December 2026</a>; <a href="https://feeds.bbci.co.uk/news/world/rss.xml">BBC</a>, 14 December 2026.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Framed as a supply-and-voting-power story rather than a bequest story. Right framing?</p>
+      <label><input type="radio" name="q_brk_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_brk_1" value="no"> Over-financialised</label></div>
+    <div class="q"><p>Keep the Berkshire succession thread running into 2027?</p>
+      <label><input type="radio" name="q_brk_2" value="run"> Keep it</label>
+      <label><input type="radio" name="q_brk_2" value="retire"> Retire it</label></div>
+  </fieldset>
+</article>
+
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Fifteen items that were seen, checked and ranked below the lead bar. Each expands to about two hundred words written now, with the reason it is here rather than above. Nothing in this section needed research of its own &mdash; it is the surplus of the same source checks the leads came out of.</p>
+
+<details class="short" id="s-quantum">
+  <summary><b>AI &amp; tech industry &middot; </b>The worldwide licence on backside power delivery and three quantum technologies took effect today, exactly as filed on Friday.</summary>
+  <div>
+    <p>The Bureau of Industry and Security's interim final rule, <b>RIN 0694-AK17</b>, docket 260918-0010, published today and is <b>effective on publication</b>. Comments are due 60 days after publication. It creates four new export control classification numbers &mdash; <b>3A004</b> for large-scale helium refrigeration, <b>3D007</b> for backside power delivery design software, <b>3D008</b> for cryogenic design automation software, <b>3E005</b> for BSPD technology including process recipes &mdash; and revises four existing ones.</p>
+    <p>Two operative details this brief did not have on Friday and has now read. The licence review policy is <b>case-by-case</b> under a new paragraph at 15 CFR 742.6(b)(16), not presumption of denial. And the licence exceptions are narrowed almost to nothing: a new 740.2(a)(27) makes <b>no exception available</b> for these items other than GOV, restricted to the United States Government provision at 740.11(b), and STA under 740.20(c)(1). There is a savings clause for shipments already en route on the publication date. BIS invoked the Export Control Reform Act to skip notice and comment and the delay in effective date.</p>
+    <p><b>Below the line because it is the publication of a rule this brief led on three days ago; the only new facts are the review standard and the exception list, which is a paragraph, not a story.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; rule text read in full. Source: <a href="https://www.federalregister.gov/d/2026-25447">FR Doc. 2026-25447</a>. Led on <a href="2026-12-12.html#quantum">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-uas">
+  <summary><b>US politics &amp; policy &middot; </b>Drone makers can start negotiating their own tariff rates this morning; the inbox is open.</summary>
+  <div>
+    <p>The procedures for <b>company-specific onshoring agreements</b> under Proclamation 11055 published today, and applications open on publication. They go to a single address, <code>UAS232@bis.doc.gov</code>, with forms at bis.gov/232, under docket 261210-0011. A manufacturer that commits to onshore production can negotiate a reduction of the 100 per cent section 232 tariff that Proclamation 11055 imposed on 13 August on unmanned aircraft over 25 kilograms maximum take-off weight, on any drone with thermal imaging, on their parts and components, and on docking stations.</p>
+    <p>This brief covered the substance on Friday, including the unusually invasive disclosure schedule an applicant must file &mdash; beneficial ownership to 25 per cent, every facility and its tenure, projected capital expenditure, and the local incentives and permits already obtained. What today adds is only that the window is open and the clock on the 9 February 2027 grace period for Blue UAS and FCC-listed firms is now running against a live process rather than a promised one.</p>
+    <p><b>Below the line because the publication of procedures already read and reported is a step in a process, not a development in it; the first signed agreement will be the story.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Source: <a href="https://www.federalregister.gov/d/2026-25491">FR Doc. 2026-25491</a>, read in full. Led on <a href="2026-12-12.html#uas">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-batteries">
+  <summary><b>Energy &amp; grid &middot; </b>The section 232 investigation covering grid batteries and inverters publishes tomorrow, not today, which moves the comment deadline by a day.</summary>
+  <div>
+    <p>The public-comment notice for the section 232 national security investigation into <b>batteries and their derivatives</b>, initiated by the Secretary on 3 November, is scheduled for publication on <b>16 December</b>, with comments due 21 days after &mdash; so the window closes in the first week of January, over the holidays. This brief said Friday that publication was the 16th and that remains correct; it is recorded here because today's public-inspection list carried the document and a reader checking the Federal Register for it this morning would not have found it.</p>
+    <p>The scope is the reason it matters to a household electricity bill rather than to a car buyer. It is not electric vehicles. It covers grid-scale, commercial and industrial battery energy storage; anodes, cathodes, electrolytes and cells; and explicitly the interconnection kit &mdash; inverters and other power conversion systems, capacitors, battery management systems and their software. That list is what every utility-scale storage project in development needs, including the projects being built to firm data-centre load and to get ahead of interconnection queues.</p>
+    <p><b>Below the line because nothing has happened to it since Friday except a publication date being confirmed as the later of two possibilities.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Source: <a href="https://www.federalregister.gov/d/2026-25552">FR Doc. 2026-25552</a>, scheduled for 16 December 2026. Led on <a href="2026-12-12.html#batteries">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-ufirs">
+  <summary><b>US financials &middot; </b>The FDIC has adopted the rewritten bank grading system as its own policy, effective 15 February 2027.</summary>
+  <div>
+    <p>The FDIC published a policy statement today adopting the revised <b>Uniform Financial Institutions Rating System</b> &mdash; CAMELS &mdash; that the Federal Financial Institutions Examination Council finalised on <b>4 December</b>, and rescinding the 1996 UFIRS policy statement published in January 1997. The FDIC board adopted it on <b>10 December</b>. It takes effect <b>15 February 2027</b>.</p>
+    <p>The substance was covered here on 9 December when the FFIEC published: the special weight the Management component received in composite ratings is removed; management's evaluation factors are cut back, with standalone factors for management depth and succession, responsiveness to examiners and willingness to serve community banking needs deleted; a material-financial-risk threshold must be met before a Management rating of 3 or worse can rest on risk-management weaknesses; and specialty-review findings, including Bank Secrecy Act and anti-money-laundering, consumer compliance and CRA, now affect ratings only where they bear on financial condition or show significant non-compliance.</p>
+    <p>What today supplies is the implementation date and the identity of the adopter. The FFIEC recommends; the member agencies adopt. The FDIC is the first of them on this brief's record to do so, and now there is a date on which examiners change what they count.</p>
+    <p><b>Below the line because it is the adoption step of a rewrite already reported in full, and the other agencies have yet to follow.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b>. Source: <a href="https://www.federalregister.gov/d/2026-25434">FR Doc. 2026-25434</a>, read in full. Earlier: <a href="2026-12-09.html#camels">9 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-gsib">
+  <summary><b>US financials &middot; </b>The Federal Reserve has published the denominators that decide which American banks are globally systemic.</summary>
+  <div>
+    <p>A Board notice published today, docket <b>OP-1884</b>, gives the <b>2026 aggregate global indicator amounts</b> required under the GSIB surcharge rule. These are the denominators: a firm divides its own measure of each of twelve systemic indicators by the corresponding global aggregate, weights them across five equally weighted categories &mdash; size, interconnectedness, cross-jurisdictional activity, substitutability and complexity &mdash; and sums the result in basis points. A method 1 score of <b>130 basis points or more</b> identifies a firm as a global systemically important bank. The surcharge applied is the higher of method 1 and method 2, the latter substituting reliance on short-term wholesale funding for substitutability.</p>
+    <p>The amounts come from Basel Committee data, which is why they arrive in December each year. The mechanical point worth holding is that a bank's score can rise without the bank doing anything, because the denominator is the rest of the world: if global aggregate activity shrinks while a firm's holds steady, its score goes up and so can its capital surcharge. For JPMorgan and its direct competitors this notice is the annual input to that calculation.</p>
+    <p><b>Below the line because the notice publishes inputs, not outcomes &mdash; the surcharges themselves are calculated by the firms and confirmed later, and no bank's requirement changes today.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; notice read at source; <b>the indicator amounts themselves are in a table this brief did not transcribe</b>. Source: <a href="https://www.federalregister.gov/d/2026-25473">FR Doc. 2026-25473</a>, 12 CFR 217.402 and 217.404.</p>
+  </div>
+</details>
+
+<details class="short" id="s-eo14442">
+  <summary><b>US politics &amp; policy &middot; </b>A visa officer must now consider whether an applicant believes people in the United States are entitled to government support.</summary>
+  <div>
+    <p>Executive Order 14442, &ldquo;Protecting Americans From Foreign Extremism&rdquo;, signed <b>9 December</b>, published in the Federal Register today. It delegates the President's authority under section 215(a) of the Immigration and Nationality Act to the Secretary of State and directs consular officers, when adjudicating visa applications, to consider whether an applicant has engaged in, incited, solicited, threatened, encouraged, advocated, endorsed, promoted or expressed support for eight listed things.</p>
+    <p>Six are conduct: sex crimes against women or children, human or sex trafficking, violence against women, violence against law enforcement or other public officials, chemical or surgical mutilation of children, and false statements to obtain government benefits or otherwise defraud the government. Two are not conduct. The seventh is &ldquo;<i>the belief that they or other persons present in the United States, regardless of their legal status, are entitled to financial support from the United States Government or taxpayers</i>&rdquo;. The eighth is &ldquo;<i>hostility to Americans as a group, nationality, or historical people</i>&rdquo;. For immigrant visas specifically, officers must also consider whether an applicant &ldquo;<i>bears any animus towards the citizens, culture, Government, institutions, or founding principles</i>&rdquo; of the country. USCIS is directed to adjust its guidance to match.</p>
+    <p><b>Below the line because the order creates no rule, publishes no standard for how a belief is to be established, and its effect will be visible only in adjudication outcomes and in the State Department guidance it authorises.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; full text read at source. Source: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/">The White House, 9 December 2026</a>; published as FR Doc. 2026-25588.</p>
+  </div>
+</details>
+
+<details class="short" id="s-cook">
+  <summary><b>Macro &amp; markets &middot; </b>The White House held its hearing on firing a Fed governor without the governor present.</summary>
+  <div>
+    <p>A three-person committee created in the autumn to advise the President on whether he has cause to dismiss Federal Reserve Governor <b>Lisa Cook</b> over mortgage-application allegations she denies held a closed-door hearing on <b>Monday, 14 December</b>. Cook did not attend. Her lawyers, including Abbe Lowell, said the proceeding appeared to be an &ldquo;<i>ambush</i>&rdquo; that could lay groundwork for a criminal prosecution, and that she would participate in a legitimate fact-finding hearing but does not regard this as one. A White House spokesman said the President went beyond what the Supreme Court required by offering an in-person hearing. Cook has not been charged with a crime. No outcome or recommendation has been reported.</p>
+    <p>The Supreme Court ruled in June that she stays in post while the question of whether cause was established is litigated. So a renewed removal attempt returns to the district court and the appeals that follow, and it also forces a decision on Chair Kevin Warsh &mdash; whether to give effect to a removal or follow the prior chair's practice of leaving a governor in office during litigation.</p>
+    <p><b>Below the line because no decision was announced, the subject did not appear, and the hearing's only certain consequence is more litigation on a question the Supreme Court has already stayed.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; NPR, ABC News, Axios and US News, consistent on the date, the committee and Cook's non-attendance; no participant was reached here and the committee's proceedings are closed. Sources: <a href="https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook">NPR</a>; <a href="https://www.axios.com/2026/12/14/lisa-cook-hearing-ambush-mortgage-fraud">Axios</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-curve">
+  <summary><b>US debt &amp; fiscal &middot; </b>The long end has fallen 15 basis points since the Fed raised rates, and the front end has risen; the official series now says it four days running.</summary>
+  <div>
+    <p>From Treasury's own Daily Par Yield Curve, the series of record, read this morning for the full month to date. On <b>8 December</b>, the first day of the FOMC meeting, the <b>10-year was 5.01</b> and the <b>3-month 4.37</b>. On <b>14 December</b>, the latest published date, the <b>10-year is 4.86</b> and the <b>3-month 4.39</b>. Across the same span the 30-year went from 5.38 to <b>5.24</b>, the 20-year from 5.42 to <b>5.28</b>, the 5-year from 4.85 to <b>4.70</b> and the 2-year from 4.83 to <b>4.72</b>.</p>
+    <p>So: the policy rate went up and everything from two years out went down, with the five-year falling furthest. The 2s10s spread has compressed from 18 basis points to <b>14</b>. That is a bull flattening after a hike, and it is the market saying the tightening will be effective, or short-lived, or both &mdash; those are not distinguishable from nominal yields alone. The instrument that would separate them is the inflation-protected curve, which this brief has owed its reader since Thursday and still owes.</p>
+    <p><b>Below the line because it restates a reading this brief already gave on Thursday and again on Monday; four more days of the same direction strengthens it without changing it.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; Treasury's December XML feed parsed in full, ten dates, every tenor. Per this file's standing rule since 18 September, a level to the basis point comes from the issuer's series and nowhere else. Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">Daily Treasury Par Yield Curve Rates, December 2026</a>. Earlier: <a href="2026-12-14.html#s-curve">14 December</a>, <a href="2026-12-11.html#s-curve">11 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-marad">
+  <summary><b>Geopolitics &middot; </b>The Maritime Administration has tightened tanker security rules and barred new Chinese-built vessels from the programme.</summary>
+  <div>
+    <p>Trade reporting on 14 December says MARAD has tightened its tanker security requirements and will bar new Chinese-built entries to the programme. The Tanker Security Program pays a stipend to US-flag commercial tankers in exchange for a commitment to make them available to the Defense Department in a contingency; the eligibility rules are therefore where sealift capacity and shipbuilding origin meet. Excluding Chinese-built hulls narrows an already small pool, because the world's product-tanker orderbook is concentrated in exactly three countries and one of them is now out.</p>
+    <p>This brief covered MARAD's tanker eligibility and the arms-embargo policy on 12 December. The connection worth holding is that the same vessels sit inside two other live stories: the physical crude premium and tanker freight rates, which have been high enough that the administration's interest in restarting US oil shipments to China reportedly runs into the cost of moving the barrels.</p>
+    <p><b>Below the line because the notice itself was not read at source and the practical effect depends on how many existing programme vessels are affected, which the reporting does not establish.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one trade publication; <b>the MARAD notice was not read</b> and is on the owed list. Source: <a href="https://gcaptain.com/feed/">gCaptain, 14 December 2026</a>. Earlier: <a href="2026-12-12.html#s-marad">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-ukraine">
+  <summary><b>Geopolitics &middot; </b>Russia has confirmed Christmas and New Year ceasefires, Putin addressed the G20 by his own account of the war, and the President says it takes two to tango.</summary>
+  <div>
+    <p>Russia confirmed <b>Christmas and New Year ceasefires</b> in Ukraine on 14 December. President Zelensky said on the same day that Kyiv is prepared for a complete ceasefire over the holidays. Putin addressed the G20 at Doral, telling the summit the war was not an &ldquo;invasion&rdquo;; Al Jazeera published the full speech. The President responded that &ldquo;<i>it takes two to tango</i>&rdquo; to end the war.</p>
+    <p>The substance here is thinner than the volume suggests, and the distinction this brief drew on 13 December still holds: a truce announced in one capital and proposed in another, verifiable by nobody. Two dated holiday windows are easier to verify than an open-ended one, because a ceasefire with an end date can be checked against strike reporting on specific days. That is the only real advance. A head of state's characterisation of his own war is not a fact about the war.</p>
+    <p><b>Below the line because the reader's instruction on Ukraine is to hold the current balance for a US-centred brief, and nothing in this changes a US policy, price or obligation; the holiday windows are a dated observation to check rather than a development.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> of the ceasefire confirmation and the G20 remarks across the BBC and Al Jazeera. Sources: <a href="https://feeds.bbci.co.uk/news/world/rss.xml">BBC World</a>; <a href="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera</a>, both 15 December 2026. Earlier: <a href="2026-12-13.html#truce">13 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-colombia">
+  <summary><b>Geopolitics &middot; </b>Colombia has severed relations with Cuba and Nicaragua and plans to extradite four men to the United States over a plot against its own president.</summary>
+  <div>
+    <p>Colombia cut diplomatic ties with <b>Cuba and Nicaragua</b> and ordered their diplomats to leave, and separately said it plans to <b>extradite four suspects to the United States</b> over a plot against President Petro. Both items carry 15 December datelines.</p>
+    <p>The US channel is the second one and it is unusual enough to record. Extradition to a third country of suspects in a plot against the extraditing country's own head of state implies that the evidence, the charges or the conspirators sit substantially in American jurisdiction. Which of those it is determines whether this is a favour, a necessity or a venue choice, and the reporting does not say. The diplomatic ruptures are the more consequential item regionally &mdash; Colombia has been the hinge of US counter-narcotics policy in the Andes for thirty years and a Colombian government breaking with Havana and Managua changes the geometry of that &mdash; but neither rupture alters a US obligation this week.</p>
+    <p><b>Below the line because the extradition is announced rather than executed, the charging jurisdiction is unstated, and no US agency has commented in anything read here.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; one newsroom for both items, no US government source reached. Source: <a href="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera</a>, 15 December 2026.</p>
+  </div>
+</details>
+
+<details class="short" id="s-cyber">
+  <summary><b>Security &amp; infrastructure &middot; </b>More states have been hit, and the disruption has moved past unemployment insurance into other services.</summary>
+  <div>
+    <p>States Newsroom reported on 14 December that the cyberattack wave has reached further states and is disrupting services beyond the unemployment systems where it began. At least seventeen state unemployment systems had been hit as of 11 December. Yesterday's lead here reported the Social Security Administration severing its interface to the states to protect the federal death records, and the attacks reaching state payment operations and health insurance exchanges, a governor's emergency declaration and a federal criminal investigation.</p>
+    <p>The absence worth naming again is technical. A week into a multi-state incident there is still no published technical account from any state, from the Labor Department, or from CISA in anything reached here. Without one, the <b>mechanism</b> is unestablished, and the mechanism is what determines whether the remaining systems are exposed. The brief's 10 December reading &mdash; that unemployment insurance has the thinnest identity verification by design and would not be the last system hit &mdash; has held for five days; it does not become more informative by holding for a sixth.</p>
+    <p><b>Below the line because it is an extension of the same incident on the same reading, with no new mechanism, no attribution and no technical write-up.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>. Source: <a href="https://floridaphoenix.com/feed/">Florida Phoenix / States Newsroom</a>, 14 December 2026. Earlier: <a href="2026-12-14.html#cyber">14 December</a>, <a href="2026-12-10.html#unemployment">10 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-dhs">
+  <summary><b>US politics &amp; policy &middot; </b>Homeland Security has proposed changing the premium processing timeframe, which is the clock immigration applicants pay extra to start.</summary>
+  <div>
+    <p>A DHS proposed rule on the <b>premium processing timeframe</b> appeared on today's public-inspection list, FR Doc. 2026-25482. Premium processing is the service by which a petitioner pays a statutory fee for a guaranteed adjudication window; the timeframe is the length of that guarantee, and it is set by regulation rather than by statute within limits Congress fixed. Changing it changes what the fee buys, for employers filing worker petitions and for the applicants whose status depends on them.</p>
+    <p>This brief has followed nonimmigrant status defaults and the related fee and timing mechanics since the autumn, because the pattern across this administration's immigration rulemaking has been to work through processing mechanics rather than eligibility. A timeframe extension and a timeframe reduction are opposite stories, and this item cannot tell you which this is.</p>
+    <p><b>Below the line because only the index entry was read: the direction of the change, the proposed number of days and the comment deadline are all unestablished here, and a proposed rule whose content is unknown is a pointer, not an item.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> for the existence and docket of the proposal; <b>the rule text was not read</b> and is on the owed list. Source: <a href="https://www.federalregister.gov/api/v1/public-inspection-documents/current.json">Federal Register public inspection, 15 December 2026</a>, FR Doc. 2026-25482.</p>
+  </div>
+</details>
+
+<details class="short" id="s-ferc">
+  <summary><b>Energy &amp; grid &middot; </b>FERC has issued a rule implementing zero-based regulatory budgeting, which is a sunset clock for its own regulations.</summary>
+  <div>
+    <p>A FERC rule implementing the <b>zero-based regulatory budgeting</b> executive order appeared on today's public-inspection list, FR Doc. 2026-25535. Zero-based regulatory budgeting is the practice of attaching expiry dates to existing regulations so that they lapse unless affirmatively renewed &mdash; the regulatory analogue of zero-based budgeting, in which a programme must justify its whole appropriation each cycle rather than its increment.</p>
+    <p>At an energy regulator this is a more consequential technique than it sounds. FERC's rules govern interconnection, transmission planning, cost allocation and wholesale market design, and the industries they govern make twenty- and thirty-year capital commitments against them. A sunset date on a tariff or interconnection rule is a new source of regulatory risk for exactly the long-lived assets &mdash; transmission, generation, the queue reforms the data-centre build-out depends on &mdash; this brief has been tracking all year.</p>
+    <p><b>Below the line because only the index entry was read: which regulations get expiry dates, how long they are, and the renewal mechanism are all unknown here, and the whole weight of this rule is in those details.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> for the existence and docket; <b>the rule text was not read</b>. FERC's own site has returned 403 to this brief since 12 December. Source: <a href="https://www.federalregister.gov/api/v1/public-inspection-documents/current.json">Federal Register public inspection, 15 December 2026</a>, FR Doc. 2026-25535.</p>
+  </div>
+</details>
+
+<details class="short" id="s-gansu">
+  <summary><b>The negative check &middot; </b>The biggest story in the world today is not in this issue, and the reason is a rule the reader set.</summary>
+  <div>
+    <p>A magnitude 5.4 earthquake in <b>Gansu</b>, northwest China, has killed <b>at least 61 to 62 people</b>, with rescue work largely complete and sub-zero temperatures the second hazard. It led the BBC, NPR, the Guardian and Al Jazeera. It is the largest loss of life in any story reached in this morning's sweep.</p>
+    <p>It is absent from the leads because this file's own anti-topics exclude natural-disaster disruption with no US effect, and the altitude bar asks what changes for this reader &mdash; a price they pay, a rate they borrow at, a policy their government must answer. No US channel was found: no American assistance has been requested or offered in anything read here, no disaster declaration touches it, and the affected region has no identified industrial link to a US supply chain. It is recorded rather than omitted silently, because a brief that quietly drops the day's biggest story is making a judgement the reader cannot audit. Yesterday's issue ran it as a lead when the toll was rising and the search was live; today it is a completed count.</p>
+    <p><b>Below the line because the brief's own rules put it there, not because it does not matter.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> of the toll across the BBC, NPR and the Guardian; the USGS and CENC parameters were not read today. Sources: <a href="https://feeds.bbci.co.uk/news/world/rss.xml">BBC</a>; <a href="https://feeds.npr.org/1004/rss.xml">NPR</a>; <a href="https://www.theguardian.com/world/rss">Guardian</a>. Earlier: <a href="2026-12-14.html#drones">14 December</a>.</p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>About this whole section</legend>
+  <div class="q"><p>Fifteen items ranked below the line today. Were the right things down here?</p>
+    <label><input type="radio" name="q_also" value="right"> Right call</label>
+    <label><input type="radio" name="q_also" value="promote"> Something should have been a lead</label>
+    <label><input type="radio" name="q_also" value="demote"> Something up top belonged here</label>
+    <label><input type="radio" name="q_also" value="fewer"> Too many shorts</label></div>
+</fieldset>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against Pasco, Pinellas and Hillsborough rather than against Washington. Three items cleared this morning.</p>
+
+<details class="short" id="fl-depot">
+  <summary><b>Florida &middot; </b>Detainees at the state's &ldquo;Deportation Depot&rdquo; were gassed after refusing to eat dinner in their cellblocks, and the state agency confirms it.</summary>
+  <div>
+    <p>Detainees at the state-run immigration detention facility in <b>Sanderson, Baker County</b> &mdash; the former Baker Correctional Institution, known as &ldquo;Deportation Depot&rdquo; &mdash; were sprayed with a chemical agent on <b>Saturday</b> after an attempted hunger strike. Clara Sowers of the Micah Solidarity Project of Northeast Florida says she began receiving calls shortly after 5pm: detainees were told to eat in their cellblocks rather than the cafeteria, refused, were threatened with tear gas and then gassed. Witnesses told her 12 to 14 were put in solitary confinement afterwards.</p>
+    <p><b>The state does not dispute that chemical agents were used.</b> Stephanie Hartman, communications director of the <b>Florida Division of Emergency Management</b>, which runs the facility, said a group of detainees &ldquo;<i>initiated a disruption and began damaging the cafeteria</i>&rdquo; and that staff &ldquo;<i>deployed chemical agents to restore order</i>&rdquo;. She said no detainee was injured. The two accounts agree on the gas and disagree on what preceded it &mdash; refusing to eat, or damaging the room.</p>
+    <p>This is the second documented complaint about the facility. In October a coalition including the ACLU of Florida, the Southern Poverty Law Center and Americans for Immigrant Justice sent authorities a 21-page letter alleging medical neglect, extreme weight loss, dehydration and sleep deprivation, and urging its closure.</p>
+    <p><b>Below the line because the factual dispute about what triggered the response is unresolved, no investigation has been opened in anything read here, and the facility's operations are not otherwise changed.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> &mdash; two unrelated Florida newsrooms, and the operating agency's own on-record acknowledgement. Sources: <a href="https://floridaphoenix.com/2026/12/14/chemical-agent-deployed-against-detainees-housed-at-deportation-depot/">Florida Phoenix, 14 December 2026</a>, read in full from the feed; <a href="https://www.wusf.org/news.rss">WUSF</a>, 14 December 2026, carrying the ACLU account.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-tgh">
+  <summary><b>Florida &middot; </b>Tampa General has refiled against Eli Lilly over withdrawn drug discounts, and puts its losses at $11,876,298.</summary>
+  <div>
+    <p>Tampa General Hospital filed an <b>amended complaint on 11 December</b> against Eli Lilly, reviving a suit a federal judge dismissed in November. The claim is a single count under <b>Florida's Deceptive and Unfair Trade Practices Act</b>. The dispute is over <b>340B</b>, the federal programme requiring drug manufacturers to sell at discounted prices to hospitals serving large numbers of low-income patients. Lilly cut off the hospital's 340B pricing on <b>18 June</b>, and Tampa General says it has lost <b>$11,876,298</b> on purchases made at higher prices since.</p>
+    <p>The amended complaint narrows to the terms of the portal, run by Second Sight Solutions, that Lilly requires covered entities to use, and argues that a 2021 court order Lilly obtained blocked the federal health department from enforcing the 340B dispute rules against the company. It seeks damages, a declaration that the practice violates Florida law, and an injunction. The original dismissal was <b>without prejudice</b> &mdash; the judge held that Florida consumer-protection claims would effectively enforce the federal programme's rules &mdash; which is why refiling was available.</p>
+    <p>For a Tampa Bay reader the number is the point. Nearly twelve million dollars of drug-cost exposure at the region's largest safety-net hospital is a real operating hole, and it arrives in the same budget cycle as the Amendment 3 property-tax squeeze on the public hospital districts this brief has followed since 6 December.</p>
+    <p><b>Below the line because an amended complaint is a pleading, the same legal theory has already been dismissed once, and no court has ruled on the new framing.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> for the filing's contents, with the dollar figure from the hospital's own claim; <b>the complaint was not read</b>. The WUSF article page returned 404 on the path tried and the item is taken from its feed headline plus trade reporting. Sources: <a href="https://www.wusf.org/news.rss">WUSF</a>, 15 December 2026; <a href="https://www.beckershospitalreview.com/pharmacy/tampa-general-revives-340b-suit-against-lilly/">Becker's Hospital Review</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-amend3">
+  <summary><b>Florida &middot; </b>Amendment 3 arrives in county budgets this week: Manatee weighs widespread cuts, Broward is swamped with exemption filings, and lawmakers may be able to block the workaround.</summary>
+  <div>
+    <p>Three separate reports in 24 hours show the property-tax amendment reaching the places that have to absorb it. <b>Manatee County</b> officials are weighing widespread cuts. <b>Broward County</b> reports a surge in homestead exemption applications since the amendment passed &mdash; the predictable behavioural response, and one that compounds the revenue loss beyond the static estimate, because every newly filed exemption removes base that was assumed to stay. And PolitiFact Florida has taken up the question that decides how much of this is actually fixable locally: if Florida cities raise new taxes or fees in response, can state lawmakers block them?</p>
+    <p>That last question is the one worth holding, because it determines whether Amendment 3 is a transfer of revenue or a transfer of authority. A county that loses property-tax base but may levy other charges has a hard budget; a county that loses the base and is pre-empted from replacing it has no budget lever at all. The 2027 session begins in January, and pre-emption bills are among the cheapest things a legislature can pass.</p>
+    <p>This brief has followed the amendment's collision with the public hospital districts since 6 December and with school resource officers in Sarasota since 14 December. Manatee and Broward are the third and fourth instances of the same mechanism.</p>
+    <p><b>Below the line because no 2027 county budget has been adopted, no pre-emption bill has been filed in anything read here, and the exemption surge is a filing count rather than a certified roll.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> per item, across two newsrooms; no county budget document or property appraiser filing was read. Sources: <a href="https://www.tampabay.com/arc/outboundfeeds/rss/category/news/?outputType=xml">Tampa Bay Times</a> and <a href="https://www.wusf.org/news.rss">WUSF</a>, both 14 December 2026. Earlier: <a href="2026-12-14.html#fl-sarasota">14 December</a>, <a href="2026-12-08.html#fl-amend3">8 December</a>.</p>
+  </div>
+</details>
+
+<button id="send">Send this feedback as a GitHub issue</button>
+
+<h2 class="section" id="sources">Sources, and what refused</h2>
+<footer>
+  <p><b>Checked this morning &mdash; 56 sources checked, 34 of them outside the watchlist; 47 answered.</b> <b>The document channel:</b> <b>federalregister.gov</b>'s public-inspection endpoint, which returned <b>131 documents</b> and from which six were pulled and read in full as PDFs &mdash; the FSOC guidance, the BIS quantum rule, the BIS drone-onshoring procedures, the section 232 battery notice, the Federal Reserve's GSIB indicator notice and the FDIC rating-system policy statement &mdash; plus its documents API on two date queries; <b>home.treasury.gov</b>'s December yield-curve XML feed, parsed in full; <b>federalreserve.gov</b>'s FOMC calendar; <b>supremecourt.gov</b>'s orders page; <b>data.sec.gov</b>'s submissions index for Nvidia and <b>sec.gov</b>'s 10-Q for the quarter to 25 October; <b>whitehouse.gov</b>'s presidential-actions index and the full text of Executive Order 14442; <b>rba.gov.au</b>'s speeches index, 2026 media releases and today's Kent speech; <b>stb.gov</b>, <b>eia.gov</b>, <b>cftc.gov</b>, <b>ntsb.gov</b>, <b>ag.ny.gov</b> and <b>floridadisaster.org</b>.</p>
+
+  <p><b>The sweep, all outside the watchlist.</b> <b>feeds.bbci.co.uk</b>, <b>aljazeera.com</b>, <b>feeds.npr.org</b>, <b>theguardian.com</b> and <b>ft.com</b> as general wires; <b>lemonde.fr</b>'s economy feed and <b>handelsblatt.com</b>'s headlines, both read in the original; <b>asia.nikkei.com</b>, which answered with an empty feed. For a sector off the beat list, <b>gcaptain.com</b> &mdash; which produced the eighth lead, the MARAD item and the detail that high tanker rates are the obstacle to restarting US oil shipments to China, and was the single highest-yield check of the morning. <b>floridaphoenix.com</b>'s feed, a States Newsroom affiliate, which produced the seventh and ninth leads and two further items; <b>wusf.org</b> and <b>tampabay.com</b> for Florida; <b>cnbc.com</b> for the Reuters exclusive; <b>beckershospitalreview.com</b> for the 340B filing.</p>
+
+  <p><b>Refused, with codes.</b> <b>bls.gov</b> 403, the thirtieth consecutive day and still the longest-running refusal in this file. <b>fdic.gov</b> 403 and <b>gao.gov</b> 403, both continuing. <b>aaro.mil</b> 403 &mdash; which cost this issue its UAP disclosure check entirely, and that is a core beat going unchecked, not an inconvenience. <b>sec.gov</b>'s archive and browse-edgar paths both 403 to a scripted agent, though the same 10-Q was readable through the fetch proxy, which is a workaround worth recording. <b>railwayage.com</b>, <b>agriculture.com</b> and <b>fiercepharma.com</b> all 403 &mdash; three attempts at a specialist publication for a sector off the beat list, all refused, with gCaptain the only one that answered. <b>courtlistener.com</b>'s API returned 401 and its RECAP path 404, which is why the Comey opinion is reported rather than read. <b>berkshirehathaway.com</b> 404 on the newsroom path tried. <b>ustr.gov</b>'s press office 404, which is why no US government document for the India signing was located. <b>reuters.com</b>, <b>apnews.com</b>, <b>bbc.com</b> article pages and <b>lemonde.fr/en</b> are all unfetchable from this container, so those outlets were read through feeds or not at all.</p>
+
+  <p><b>What this sweep got right and what it got lucky on.</b> The 14 December note said to choose story-led sources while selecting the leads rather than after counting, and that held for a third issue: gCaptain and Florida Phoenix were opened because the beat set has a maritime and a state-politics hole in it, and between them they produced four of ten leads. The note also said to add States Newsroom affiliates by state whenever a lead is local to one &mdash; today the affiliate carried two <i>national</i> stories no wire had, which is a stronger claim than the note made and should be recorded as such. What was luck: the RBA speech was found by checking a central bank nobody's thread points at, on a day it happened to publish a disclosure. That is the half-outside rule working, but it works by volume, not by aim.</p>
+
+  <p><b>Corrections to this file's own records.</b> The <b>central bank gold custody</b> thread has carried a wake trigger about custody relocations and Bundesbank or Banca d'Italia comment since September and recorded &ldquo;no movement&rdquo; for fourteen weeks. It was the wrong trigger: the thing that moved was a benchmark allocation, not a vault. The trigger is being rewritten tonight to cover allocation and benchmark changes at any advanced-economy reserve manager. No published reading was wrong &mdash; the thread simply would not have woken on its own.</p>
+
+  <p><b>Dormant threads, one line each.</b> <b>Gulf states &amp; Article 51</b> &mdash; no trigger since 20 October. <b>Autonomous weapons regulation</b> &mdash; superseded by the live autonomous-weapons thread. <b>Indonesia free-meals programme</b> and <b>Anak Krakatau</b> &mdash; nothing since September, both still proposed for retirement. <b>Nepal&ndash;Tibet glacial flood</b>, <b>Israel&ndash;Lebanon June framework</b> and <b>EU&ndash;Greenland partnership</b> &mdash; dormant since September; the Lebanon framework remains the likeliest to wake and today's strike under the new Israeli government is not that trigger either.</p>
+
+  <p><b>Threads opened today.</b> Nonbank designation and the supervisory perimeter, waking on the first Stage 1 review or any legal challenge to the new guidance. Vendor financing of AI capital expenditure, waking on the next Nvidia 10-Q's receivables and days-sales-outstanding, or on Amazon's annual report in early February. Federal appropriations mechanisms used as policy instruments &mdash; the Judgment Fund and the Exchange Stabilization Fund together, pending the reader's answer on whether that is one thread or two. Fourth Amendment limits on bulk location searches, waking on a circuit taking up tower dumps. <b>Triggers dated inside two weeks:</b> the Commerce Secretary's testimony on <b>17 December</b>; the section 232 battery comment close in the first week of January; the FSOC guidance taking effect around <b>14 January</b>; and the FDIC's CAMELS adoption on 15 February, which is outside the fortnight but is the only hard date on that thread.</p>
+
+  <p><b>Owed, highest value first.</b> Judge McFadden's opinion dismissing the Comey information, and the <i>Chatrie</i> opinion, which two of today's leads lean on and neither read. The USPS Inspector General's report of 9 December at source. The eight states' complaint in the Eastern District of New York. The FSOC vote and any member statements. The Federal Reserve's GSIB aggregate indicator table, transcribed. The DHS premium-processing proposed rule and the FERC zero-based budgeting rule, both read only as index entries today, and the MARAD tanker notice. The inflation-protected curve, owed since Thursday and still the clean test of whether the long end's rally is credibility or a priced policy error. Berkshire's probate filing. A White House or USTR document for the India signing. Any technical account of the state benefits attacks from a state, the Labor Department or CISA. Whether Commerce opens a formal proceeding on Nvidia's Taiwan shipments and who the unnamed customer is. The Nvidia 10-Q's risk-factor section, which was truncated in the fetch and may discuss the credit risk the receivables create. Working addresses for <b>aaro.mil</b>, <b>bls.gov</b>, <b>fdic.gov</b>, <b>gao.gov</b>, <b>ferc.gov</b>, <b>congress.gov</b>, <b>railwayage.com</b> and <b>wusf.org</b>'s article pages. And a second specialist publication that answers, since three of four tried today did not.</p>
+
+  <p><b>Disclosure.</b> This brief is written by Claude, made by Anthropic. Two of today's leads concern Nvidia, whose chips train and serve models including this one, and one concerns the financing of the data-centre build-out that Anthropic's own capacity depends on. The standing rule is to disclose and run it; neither item was softened, and the second lead says plainly that the chip vendor has become a concentrated lender without the apparatus of one.</p>
+
+  <p><b>Standing question to the reader, unanswered since 11 September.</b> Oil strikes and the pump price run as one causal chain here, by your instruction. The question asked again in September was whether that still holds when the strait is the Bab el-Mandeb rather than Hormuz, because they are different waters with different war-risk listings and different products moving through them. Still unanswered, and it still changes how two threads are written.</p>
+
+  <p class="meta">The Brief &middot; Issue No. 102 &middot; Tuesday, 15 December 2026 &middot; written and checked between 02:55 and 05:40 Eastern. Everything above was fetched this morning unless dated otherwise. Where a document was read at source it says so; where it was not, it says that too.</p>
+</footer>
+
+</div>
+<script>
+document.getElementById('send').addEventListener('click', function () {
+  var out = [];
+  document.querySelectorAll('article, h2.section').forEach(function (el) {
+    var id = el.getAttribute('id') || 'section';
+    var sets = el.tagName === 'ARTICLE' ? el.querySelectorAll('fieldset') : [];
+    var lines = [];
+    sets.forEach(function (fs) {
+      fs.querySelectorAll('input[type=radio]:checked').forEach(function (r) {
+        lines.push('- ' + r.name + ': ' + r.value + ' (' + r.parentNode.textContent.trim() + ')');
+      });
+    });
+    if (lines.length) { out.push('## ' + id + '\n' + lines.join('\n')); }
+  });
+  var tier = [];
+  document.querySelectorAll('input[name=q_also]:checked').forEach(function (r) {
+    tier.push('- q_also: ' + r.value + ' (' + r.parentNode.textContent.trim() + ')');
+  });
+  if (tier.length) { out.push('## also-today\n' + tier.join('\n')); }
+  if (!out.length) { out.push('(no answers selected)'); }
+  var body = 'Feedback on issue No. 102, 15 December 2026.\n\n' + out.join('\n\n');
+  var url = 'https://github.com/historiocity/News-Agent/issues/new?labels=brief-feedback'
+    + '&title=' + encodeURIComponent('Brief feedback: 2026-12-15')
+    + '&body=' + encodeURIComponent(body);
+  window.open(url, '_blank');
+});
+</script>
+</body>
+</html>
