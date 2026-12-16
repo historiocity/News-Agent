@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 103 &middot; Wednesday, 16 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head><body><div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 103</p>
+  <h1>The Brief &mdash; Wednesday, 16 December 2026</h1>
+  <p class="dateline">No. 103 &middot; eleven leads, fourteen below the line, three from Florida</p>
+  <p class="standfirst">The Nasdaq Composite closed last night <b>below where it started the year</b>, and Nvidia has lost <b>half its market value</b> since 6 October; producer prices fell on the month and the core measure rose, with circuit boards up 31 per cent; the President has given the Attorney General <b>45 days</b> to draft model state legislation carrying a 30-year mandatory minimum and civil penalties for lenient judges; the SEC proposes to stop publishing securities loans one by one, three months before publication was due to start; the G20's closing declaration omits Ukraine, climate change and the words &ldquo;artificial intelligence&rdquo;, and two of the twenty-one members did not sign it; twenty-four states have sued the CFTC; and the Pentagon has taken a Chinese genomics company off its military-companies list because an appeals court told it the process was unconstitutional.</p>
+  <p class="prov"><b>Provenance.</b> <b>19 sources checked, 11 of them outside the watchlist</b> &mdash; four answered with an error code and are named in the footer. Of eleven leads, <b>eight are new subjects and three are continuations</b> of threads this file already keeps; eight rest on a primary document read at source. <b>The negative check</b> &mdash; what is the biggest story today that is not on this list, and why &mdash; returned the <b>G20 closing declaration</b>, which was not on any thread's trigger because this file was watching the summit's bilaterals rather than its text. It is now the fifth lead, and reading the document rather than the coverage changed the story: two members are missing from the signature block, not one.</p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#nasdaq">The Nasdaq gave back its year, and Nvidia gave back half of itself</a></li>
+    <li><a href="#ppi">Producer prices fell. The number that matters went the other way</a></li>
+    <li><a href="#compact">Forty-five days to write a 30-year mandatory minimum into model state law</a></li>
+    <li><a href="#lending">The SEC wants to stop publishing stock loans, three months before it starts</a></li>
+    <li><a href="#doral">Nineteen of twenty-one: the declaration that left out Ukraine, the climate and the phrase &ldquo;artificial intelligence&rdquo;</a></li>
+    <li><a href="#cftc">Twenty-four states sue over a rule whose default setting is yes</a></li>
+    <li><a href="#novogene">A court made the Pentagon show its work, and a genomics company came off the list</a></li>
+    <li><a href="#medicaid">Thirty of forty-four states asked for more time on Medicaid work rules, and got it</a></li>
+    <li><a href="#allstate">Allstate filed its cyberattack under &ldquo;Other Events&rdquo;</a></li>
+    <li><a href="#mexico">Mexico is now actionable under section 301. What happens to it comes later</a></li>
+    <li><a href="#commandments">The Ten Commandments stay on the classroom wall, and the Court did not say why</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (3)</a></li>
+    <li><a href="#also">Also today (14)</a></li>
+  </ol>
+</nav>
+<article id="nasdaq">
+  <h2>The Nasdaq gave back its year, and Nvidia gave back half of itself</h2>
+  <p class="meta"><span class="beat">Macro &amp; markets</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The Nasdaq Composite closed on Tuesday at <b>23,106.43</b>, against a close of <b>23,241.99</b> on the last session of 2025. The index is <b>0.58 per cent below where it began the year</b>, and <b>16.3 per cent below its peak</b> of 27,599.89, set on 6 October. Both figures are from the exchange's own daily series, not a vendor quote.</p>
+  <p>Nvidia set its own closing high the same day, 6 October, at <b>$239.24</b>. On Tuesday it closed at <b>$119.22</b>, down $4.40 on the session, on volume of 304 million shares. That is a fall of <b>50.2 per cent in ten weeks</b>. Its most recent quarterly report, filed on 9 December, puts shares outstanding at 24.0 billion as of 7 December; on that count the market value is about <b>$2.86 trillion</b> against about <b>$5.74 trillion</b> at the October close &mdash; roughly <b>$2.88 trillion</b> of market capitalisation extinguished in a single company.</p>
+  <p>Two points about what this is and is not. It is not a crash: the index is flat on the year, and a 16 per cent drawdown is ordinary by the standards of the last three decades. It is a very large repricing of one thing, which happens to be the thing the index was carrying. The Nasdaq and its largest constituent peaked on the same session and have fallen together since, and no broad macro shock explains the date &mdash; the Federal Reserve raised in September and met again on 8&ndash;9 December, and the inflation and employment prints landed where they landed.</p>
+  <p>For this reader the live question is not the price. It is whether the fall reaches the capital expenditure. A chip vendor financing its own customers, which this brief read out of Nvidia's own balance sheet <a href="2026-12-15.html#receivables">yesterday</a>, is a structure that works while the equity is strong and the buyers are investment-grade. What to watch is the next 10-Q, due in late February for the quarter ending in January, and whether days-sales-outstanding keeps climbing while the share price falls.</p>
+  <figure>
+<svg viewBox="0 0 700 272" role="img" aria-label="Nasdaq Composite, 2026 (thousands of index points)">
+<title>Nasdaq Composite, 2026 (thousands of index points)</title>
+<line x1="46.0" y1="222.9" x2="686.0" y2="222.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="225.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">21.00</text>
+<line x1="46.0" y1="207.8" x2="686.0" y2="207.8" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="210.8" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">21.50</text>
+<line x1="46.0" y1="192.6" x2="686.0" y2="192.6" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="195.6" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">22.00</text>
+<line x1="46.0" y1="177.5" x2="686.0" y2="177.5" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="180.5" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">22.50</text>
+<line x1="46.0" y1="162.3" x2="686.0" y2="162.3" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="165.3" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">23.00</text>
+<line x1="46.0" y1="147.2" x2="686.0" y2="147.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="150.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">23.50</text>
+<line x1="46.0" y1="132.1" x2="686.0" y2="132.1" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="135.1" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">24.00</text>
+<line x1="46.0" y1="116.9" x2="686.0" y2="116.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="119.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">24.50</text>
+<line x1="46.0" y1="101.8" x2="686.0" y2="101.8" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="104.8" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">25.00</text>
+<line x1="46.0" y1="86.6" x2="686.0" y2="86.6" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="89.6" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">25.50</text>
+<line x1="46.0" y1="71.5" x2="686.0" y2="71.5" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="74.5" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">26.00</text>
+<line x1="46.0" y1="56.3" x2="686.0" y2="56.3" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="59.3" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">26.50</text>
+<line x1="46.0" y1="41.2" x2="686.0" y2="41.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="44.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">27.00</text>
+<line x1="46.0" y1="26.1" x2="686.0" y2="26.1" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="29.1" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">27.50</text>
+<line x1="46.0" y1="232.0" x2="686.0" y2="232.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<line x1="46.0" y1="232.0" x2="46.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="46.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jan</text>
+<line x1="99.6" y1="232.0" x2="99.6" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="99.6" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Feb</text>
+<line x1="150.4" y1="232.0" x2="150.4" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="150.4" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Mar</text>
+<line x1="209.3" y1="232.0" x2="209.3" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="209.3" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Apr</text>
+<line x1="265.6" y1="232.0" x2="265.6" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="265.6" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">May</text>
+<line x1="319.1" y1="232.0" x2="319.1" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="319.1" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jun</text>
+<line x1="375.4" y1="232.0" x2="375.4" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="375.4" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jul</text>
+<line x1="434.3" y1="232.0" x2="434.3" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="434.3" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Aug</text>
+<line x1="490.5" y1="232.0" x2="490.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="490.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Sep</text>
+<line x1="546.8" y1="232.0" x2="546.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="546.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Oct</text>
+<line x1="605.7" y1="232.0" x2="605.7" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="605.7" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Nov</text>
+<line x1="659.2" y1="232.0" x2="659.2" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="659.2" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Dec</text>
+<line x1="46.0" y1="155.0" x2="686.0" y2="155.0" stroke="currentColor" stroke-width="1.1" stroke-dasharray="5 4"/><text x="690.0" y="151.0" font-size="10" fill="currentColor" opacity="0.95" text-anchor="end">2025 close 23.24</text>
+<path d="M46.0 155.2 L48.7 150.4 L51.4 145.8 L54.0 144.6 L56.7 147.8 L59.4 142.0 L62.1 140.1 L64.7 140.8 L67.4 148.1 L70.1 146.3 L72.8 146.7 L75.5 163.7 L78.1 155.5 L80.8 149.1 L83.5 147.2 L86.2 144.1 L88.8 137.6 L91.5 136.4 L94.2 141.6 L96.9 148.4 L99.6 144.4 L102.2 154.6 L104.9 165.2 L107.6 176.3 L110.3 161.4 L112.9 155.1 L115.6 159.2 L118.3 160.3 L121.0 174.5 L123.7 176.1 L126.3 175.1 L129.0 169.8 L131.7 172.0 L134.4 165.8 L137.0 173.6 L139.7 166.5 L142.4 157.7 L145.1 166.0 L147.8 172.4 L150.4 169.9 L153.1 177.0 L155.8 168.2 L158.5 169.9 L161.1 180.9 L163.8 171.6 L166.5 171.5 L169.2 170.9 L171.9 183.2 L174.5 189.4 L177.2 181.3 L179.9 178.1 L182.6 188.0 L185.2 189.9 L187.9 203.3 L190.6 194.2 L193.3 199.8 L196.0 194.8 L198.6 210.6 L201.3 224.5 L204.0 229.1 L206.7 205.0 L209.3 197.4 L212.0 196.3 L214.7 192.7 L217.4 192.1 L220.1 173.4 L222.7 167.7 L225.4 165.3 L228.1 156.8 L230.8 143.0 L233.4 131.6 L236.1 128.9 L238.8 117.9 L241.5 119.8 L244.2 124.2 L246.8 112.1 L249.5 118.8 L252.2 106.7 L254.9 105.2 L257.5 112.0 L260.2 111.7 L262.9 105.0 L265.6 98.3 L268.3 99.7 L270.9 91.9 L273.6 76.4 L276.3 77.4 L279.0 64.0 L281.6 63.2 L284.3 68.8 L287.0 59.3 L289.7 52.2 L292.4 64.7 L295.0 68.7 L297.7 75.4 L300.4 63.3 L303.1 62.6 L305.7 61.1 L308.4 51.6 L311.1 51.1 L313.8 43.7 L316.5 42.0 L319.1 38.6 L321.8 38.4 L324.5 45.6 L327.2 46.3 L329.8 80.3 L332.5 73.6 L335.2 81.2 L337.9 96.6 L340.6 77.2 L343.2 74.9 L345.9 50.8 L348.6 60.1 L351.3 70.8 L353.9 55.8 L356.6 66.4 L359.3 84.0 L362.0 87.3 L364.7 90.9 L367.3 92.8 L370.0 76.9 L372.7 65.0 L375.4 70.3 L378.1 76.6 L380.7 67.8 L383.4 77.0 L386.1 75.4 L388.8 65.2 L391.4 63.0 L394.1 75.3 L396.8 68.2 L399.5 63.3 L402.2 75.1 L404.8 86.0 L407.5 86.4 L410.2 76.4 L412.9 80.8 L415.5 97.6 L418.2 102.5 L420.9 103.8 L423.6 105.5 L426.3 118.6 L428.9 98.1 L431.6 90.5 L434.3 74.1 L437.0 53.8 L439.6 60.5 L442.3 60.9 L445.0 50.6 L447.7 53.2 L450.4 58.0 L453.0 53.7 L455.7 47.2 L458.4 49.4 L461.1 52.0 L463.7 62.7 L466.4 61.5 L469.1 69.5 L471.8 66.0 L474.5 72.1 L477.1 66.9 L479.8 67.5 L482.5 55.1 L485.2 59.3 L487.8 60.3 L490.5 68.5 L493.2 64.9 L495.9 53.8 L498.6 56.1 L501.2 58.7 L503.9 63.8 L506.6 69.0 L509.3 61.4 L511.9 65.8 L514.6 72.0 L517.3 72.1 L520.0 58.8 L522.7 55.7 L525.3 37.5 L528.0 33.8 L530.7 43.1 L533.4 43.0 L536.0 39.1 L538.7 46.6 L541.4 47.3 L544.1 45.4 L546.8 45.1 L549.4 35.4 L552.1 26.7 L554.8 23.0 L557.5 24.9 L560.1 35.3 L562.8 30.1 L565.5 33.8 L568.2 35.0 L570.9 50.5 L573.5 49.9 L576.2 67.2 L578.9 58.4 L581.6 58.6 L584.2 50.2 L586.9 71.2 L589.6 72.8 L592.3 66.4 L595.0 57.0 L597.6 54.8 L600.3 65.9 L603.0 88.5 L605.7 96.8 L608.3 90.5 L611.0 79.5 L613.7 122.5 L616.4 114.5 L619.1 94.1 L621.7 99.8 L624.4 87.7 L627.1 90.7 L629.8 97.6 L632.4 116.6 L635.1 122.1 L637.8 119.0 L640.5 135.7 L643.2 173.9 L645.8 129.3 L648.5 140.1 L651.2 144.6 L653.9 128.1 L656.5 117.5 L659.2 107.8 L661.9 111.2 L664.6 108.6 L667.3 126.4 L669.9 137.3 L672.6 131.3 L675.3 130.1 L678.0 152.2 L680.6 144.5 L683.3 153.0 L686.0 159.1" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="554.8" cy="23.0" r="3.1" fill="currentColor"/>
+<text x="554.8" y="13.0" font-size="10.5" fill="currentColor" text-anchor="middle">6 Oct &#183; 27.60 high</text>
+<circle cx="686.0" cy="159.1" r="3.1" fill="currentColor"/>
+<text x="42.0" y="12.0" font-size="10" fill="currentColor" opacity="0.6">thousand index points</text>
+</svg>
+    <figcaption>Nasdaq Composite daily closes, 2 January to 15 December 2026, in thousands of index points, from Nasdaq's own historical series (240 sessions). The dashed line is the 31 December 2025 close of 23,241.99. The marked high is 6 October. The index closed Tuesday below the dashed line.</figcaption>
+  </figure>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute: the size of the company, to the nearest hundred billion dollars.</b> Asked on the same morning, one data vendor puts Nvidia's market capitalisation at $2.82 trillion, another at $2.86 trillion, another at $2.97 trillion and another at $3.04 trillion. That is a spread of $220 billion &mdash; larger than most companies in the index &mdash; on a quantity that is simply a price multiplied by a share count. This is a dispute about facts, and it resolves cleanly.</p>
+    <p><b>Why the accounts split.</b> Three mundane causes, in order of size. The share count: Nvidia has been buying back stock, and the count has fallen from 24.3 billion in February to 24.0 billion on 7 December. A vendor using the February cover-page figure overstates the company by about 1 per cent. The price: some vendors mark to the last extended-hours trade rather than the 4pm close, and the stock traded up overnight. And the as-of date: the stock fell 3.6 per cent on Tuesday, so a figure computed at Monday's close is $100 billion higher by arithmetic alone. None of this requires anyone to be careless; it requires them to be answering slightly different questions.</p>
+    <p><b>What to believe, and the rule that follows from it.</b> Use the exchange's close and the latest filed cover-page share count, which is what this story does: 24.0 billion at $119.22 is $2.861 trillion. This brief printed a wrong Treasury yield for four consecutive days in September by taking a market level from a summary of a vendor page instead of the issuer's own series, and the rule written then applies unchanged to equities &mdash; the exchange publishes the close, so there is no reason to use anybody's summary of it. Where a figure here is this file's own arithmetic rather than a published number, it says so.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; what a 16 per cent index drawdown looks like when one stock did most of it, and the three dates that would turn this from a repricing into something else</summary>
+    <div>
+      <p>Start with the decomposition, because it is the part that makes the two numbers in the headline fit together. Nvidia lost roughly $2.88 trillion of market value between 6 October and 15 December. Over the same window the Nasdaq Composite fell 16.3 per cent. The Composite is capitalisation-weighted and covers some three thousand listings, so a single constituent cannot mechanically produce the whole move; but a constituent that was the largest in the index, and that halved, can produce a large fraction of it. The useful way to hold this is that the index decline is a modest one that would have been a good deal more modest without its biggest member, and that the rest of the market has therefore been roughly flat to slightly down since October rather than collapsing. Handelsblatt's Wednesday-morning market page reports the same pattern across Asia, with the Nikkei, the Topix and the CSI 300 all unsettled by a combination of rate worries and AI doubts &mdash; which is a description of sentiment, not a measurement, and is offered here as corroboration of direction only.</p>
+      <p>The second thing worth separating is the path. Nvidia did not slide evenly. The series contains a session on 20 November when it closed at $125.53 and another on 23 November when it closed at $165.05, on volumes of 633 million and 783 million shares respectively &mdash; a 31 per cent move between two consecutive sessions, in a company then worth several trillion dollars. This brief has not established what happened in those two sessions and is not going to guess; it records them because a reader looking at the chart will see the notch and because the existence of moves that size is itself information about how thin the pricing of this asset has become. Everything else in the quoted figures above is a plain close.</p>
+      <p>What would turn a repricing into a problem has three dated tests, and none of them is a price. The first is Nvidia's next quarterly report, for the quarter ending late January, filed in late February. The figure to read is accounts receivable against revenue. At the last filing it was $81.0 billion against $115.8 billion, about 64 days of sales outstanding on a thirteen-week quarter, and the filing disclosed payment terms of up to one year for investment-grade customers. If that number keeps rising while the equity falls, the vendor is lending more against a smaller balance sheet. The second is Amazon's annual report, due in the first days of February, which has to disclose supplier-finance arrangements and is where a year-long payment term to a chip supplier would have to surface. The third is the hyperscalers' own capital-expenditure guidance in their January and February results: a company that cuts planned data-centre spending is the mechanism by which an equity move becomes an order-book move, and nothing before that point is.</p>
+      <p>One thing this brief deliberately is not doing: calling a turn. The standing discipline here, written after a wrong call on diesel in September, is not to read direction off the fastest-moving instrument. A stock price is the fastest-moving instrument there is. The index being below its 2025 close is a fact as of Tuesday's session and nothing more; it tells you where the year ended up, not where the next one goes.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; index and equity closes from <a href="https://api.nasdaq.com/api/quote/COMP/historical?assetclass=index">Nasdaq's own historical series</a> for the Composite and <a href="https://api.nasdaq.com/api/quote/NVDA/historical?assetclass=stocks">for NVDA</a>, 240 and 57 sessions respectively, parsed in full; share count from <a href="https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/dei/EntityCommonStockSharesOutstanding.json">the cover page of the 10-Q filed 9 December</a>. Market-capitalisation figures are this file's arithmetic. Asia corroboration: <a href="https://www.handelsblatt.com/contentexport/feed/schlagzeilen">Handelsblatt</a>. Related: <a href="2026-12-15.html#receivables">the receivables, 15 December</a>; <a href="2026-12-15.html#nvda-china">the China sales halt, 15 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Should a market level lead the brief when nothing policy-related caused it?</p>
+      <label><input type="radio" name="q_nasdaq_1" value="yes"> Yes, lead it</label>
+      <label><input type="radio" name="q_nasdaq_1" value="short"> Short item is enough</label>
+      <label><input type="radio" name="q_nasdaq_1" value="no"> Not interested</label></div>
+    <div class="q"><p>Follow the AI equity drawdown as its own thread, separate from the Nvidia filings?</p>
+      <label><input type="radio" name="q_nasdaq_2" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_nasdaq_2" value="merge"> Keep it inside the Nvidia threads</label>
+      <label><input type="radio" name="q_nasdaq_2" value="stop"> Don't</label></div>
+    <div class="q"><p>The chart: index level with the prior year-end marked. Right chart for this?</p>
+      <label><input type="radio" name="q_nasdaq_3" value="yes"> Yes</label>
+      <label><input type="radio" name="q_nasdaq_3" value="other"> Would rather see Nvidia alone</label></div>
+  </fieldset>
+</article>
+<article id="ppi">
+  <h2>Producer prices fell. The number that matters went the other way</h2>
+  <p class="meta"><span class="beat">Macro &amp; markets</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The Bureau of Labor Statistics published the Producer Price Index for November on Tuesday morning. Final demand fell <b>0.1 per cent</b> on the month, seasonally adjusted. Over twelve months, unadjusted, it rose <b>5.7 per cent</b>.</p>
+  <p>The monthly decline is almost entirely one thing. Final demand goods fell 1.4 per cent, the largest drop since June, and energy within it fell 6.8 per cent; BLS states that <b>over 80 per cent of the goods decline traces to gasoline, which fell 15.6 per cent</b>. Strip food, energy and trade margins and the measure rose <b>0.4 per cent</b>, the same as October, and is up <b>4.9 per cent</b> over twelve months. Services rose 0.5 per cent after falling 0.2 per cent in October; more than 40 per cent of that increase came from fuels-and-lubricants retailing margins, up 27.4 per cent &mdash; which is to say the pump price fell faster than the wholesale price and the retailer kept the difference.</p>
+  <p>One component is on this brief's own beat. Prices for <b>printed circuit assemblies, boards, modules and modems rose 31.2 per cent in a single month</b>. That is a producer-price series registering the data-centre build-out directly, in the cost of the boards the accelerators sit on. Unprocessed goods for intermediate demand fell 6.2 per cent while intermediate services rose 1.0 per cent and are up 7.5 per cent on the year.</p>
+  <p>Why this matters to a household rather than a trading desk: producer prices at 5.7 per cent over a year, with a core at 4.9 per cent that has not decelerated, is a pipeline that is still filling. The gasoline relief is real and it is visible at the pump &mdash; the Energy Information Administration's weekly survey has the national regular average down to $3.393 a gallon for the week to 14 December, a third consecutive weekly fall. It is also, on the record above, the entire reason the headline was negative. The next test is dated: import and export price indexes for November on Thursday 17 December, and the December CPI in mid-January, before the Federal Reserve meets on 26&ndash;27 January.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute is not a number, it is which number is the story.</b> A release where the headline is &minus;0.1 per cent and the core is +0.4 per cent will be reported both as disinflation and as persistence, and both reports will be accurate about the figure they chose. This is a dispute about significance, not facts, and it is adjudicable rather than open.</p>
+    <p><b>Why the accounts land where they do.</b> The headline is the number with a date and a sign, and it is what a one-paragraph market report needs. The core measure requires a sentence of explanation about why food, energy and trade margins are excluded, and that sentence does not fit a headline. There is also a vantage difference that is not about motive: for a trading desk pricing the January meeting, the headline is what moves the front end today; for a household, the core is what shows up in prices over the next two quarters. Both are answering real questions.</p>
+    <p><b>What the evidence supports.</b> The core reading is the one to carry, for a reason internal to this release rather than a preference between measures: the headline's negative sign is produced by a single 15.6 per cent move in gasoline, and BLS says so in its own text. A one-month move of that size in one commodity is not a trend in the price level, and the same component has reversed before &mdash; this brief called a diesel turn off three shrinking daily increments in September and was wrong within a day. The observation that would settle it is the next two prints: if goods ex-energy and the ex-trade core both hold near 0.4 per cent while energy stops falling, the headline converges upward on the core and the disinflation reading retires. Revisions matter here too; BLS revised July through October in this release.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the BLS release read at source, with the component sentences quoted from its own text. Source: <a href="https://www.bls.gov/news.release/ppi.nr0.htm">BLS, Producer Price Index &mdash; November 2026</a>, released 08:30 ET, 15 December 2026. Pump prices: <a href="https://www.eia.gov/petroleum/gasdiesel/">EIA weekly retail gasoline survey</a>, week ending 14 December. Related: <a href="2026-12-11.html#cpi">November CPI, 11 December</a>; <a href="2026-12-10.html#fed">the December decision, 10 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Your standing instruction is Fed prints and decisions only. Does a PPI release qualify?</p>
+      <label><input type="radio" name="q_ppi_1" value="yes"> Yes, run every print</label>
+      <label><input type="radio" name="q_ppi_1" value="core"> Only when the core and headline disagree</label>
+      <label><input type="radio" name="q_ppi_1" value="no"> CPI only</label></div>
+    <div class="q"><p>The circuit-board component: worth pulling out of the release every month?</p>
+      <label><input type="radio" name="q_ppi_2" value="yes"> Yes, track it</label>
+      <label><input type="radio" name="q_ppi_2" value="no"> One-off is fine</label></div>
+  </fieldset>
+</article>
+<article id="compact">
+  <h2>Forty-five days to write a 30-year mandatory minimum into model state law</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>Executive Order 14443, signed on <b>10 December</b> and published in the Federal Register today, establishes a <b>National Compact to Defeat Violent Crime</b> between the federal government and individual states. Within <b>45 days</b> &mdash; by about <b>24 January 2027</b> &mdash; the Attorney General must produce model state legislation. The order specifies what has to be in it.</p>
+  <p>Seven provisions, as written. A <b>mandatory minimum of 30 years</b> for an adult convicted of, or knowingly participating in, a drive-by shooting, armed robbery, armed carjacking, violent or armed home invasion, attempted murder, or aggravated physical or sexual assault. <b>Life without parole</b> on a third serious felony from a separate incident. Mandatory pretrial detention for defendants charged with serious offences who have prior multiple felony convictions. Authorities &ldquo;<i>sufficient to eradicate every criminal gang</i>&rdquo; operating in the state. <b>Substantial civil penalties against state and local elected officials and judges</b> who knowingly show &ldquo;<i>excessive leniency with repeat offenders</i>&rdquo; or knowingly harbour illegal aliens. Minors who commit serious violent offences tried as adults. Expulsion from school for minors who commit violent offences on school grounds.</p>
+  <p>Two clauses do more work than their length suggests. Section 3(b) authorises the Attorney General to identify provisions of <b>state constitutions</b> that may impede this legislation and to &ldquo;<i>develop model constitutional amendments</i>&rdquo;. And section 2(c) states that nothing in the order is intended to establish an interstate compact under Article I, section 10 &mdash; the clause that would require congressional consent. The compact is framed as a bilateral arrangement between Washington and each state individually, which is what keeps it out of that requirement.</p>
+  <p>What a participating state gets is in section 5: preferential consideration in discretionary federal grants, deployment of federal law enforcement personnel and joint task forces, and training. There is no appropriation; section 6(b) subjects the whole order to available appropriations, and section 6(c) forecloses any enforceable right.</p>
+  <p>Nothing has changed in any state's law today. What exists is a 45-day deadline and a list of what Washington will reward. The dated thing to watch is the model legislation itself in late January, and then which legislatures introduce it when sessions open in the new year.</p>
+  <details>
+    <summary>Dig deeper &mdash; the two provisions most likely to be litigated, and why the compact is structured as twenty-five bilateral deals instead of one agreement</summary>
+    <div>
+      <p>Take the structural choice first, because it is deliberate and it is the part a reader is least likely to see reported. Article I, section 10, clause 3 of the Constitution provides that no state shall, without the consent of Congress, enter into any agreement or compact with another state. The Supreme Court has read that narrowly &mdash; the consent requirement bites where a compact increases state political power at the expense of federal supremacy &mdash; but the safest way to stay outside it entirely is not to have states agree with each other at all. Section 2(c) does exactly that, and says so in terms: the arrangement is between the federal government and each participating state individually. The practical consequence is that there is no joint instrument, no common text binding the signatories to one another, and no congressional vote. Fifty separate understandings with the Department of Justice are not a compact in the constitutional sense, whatever the order calls itself in its title.</p>
+      <p>The provision most exposed to challenge is the civil penalties on judges. Section 3(a)(v) directs the model legislation to authorise substantial civil penalties against state or local elected officials and judges who knowingly engage in excessive leniency with repeat offenders. Judicial immunity in most states is a matter of state common law and state constitutional structure, and a statute penalising a judge for the content of a sentencing decision runs into separation-of-powers doctrine at the state level before it ever reaches a federal court. It is worth being precise about the mechanism: the order does not impose this on anyone. It instructs the Attorney General to write it into a model, and a state legislature would have to enact it. The constitutional fight, if it comes, is a state constitutional fight in whichever state goes first. That is also why section 3(b)'s model constitutional amendments exist &mdash; the drafters appear to have anticipated the obstacle.</p>
+      <p>The second exposure reaches into federal law: the same clause penalises officials who knowingly harbour illegal aliens. Harbouring is criminalised federally at 8 U.S.C. 1324, and a parallel state civil-penalty regime for the same conduct raises a preemption question in the opposite direction from the usual one. Florida has a live version already &mdash; see the Florida section below, where the state's Chief Financial Officer asked on Tuesday for a rule requiring cities to repay enforcement grants if they terminate their ICE agreements. No document connects the two. They are the same instrument reached for independently: conditioned money as the lever on local discretion.</p>
+      <p>On the 30-year minimum, the breadth of the triggering conduct matters more than the length of the term. Armed robbery, armed carjacking and aggravated assault are high-volume charges in state systems, routinely resolved by plea. A mandatory 30 years with no parole discretion, reaching the knowing participant as well as the principal, removes the plea-bargaining space those systems run on. Section 4(d) requires each participating state to assess the correctional resources needed; the cost lands on the state, and the grant preference coming back is discretionary and unquantified. Not established: whether any governor has agreed to participate. No state is named in the order.</p>
+    </div>
+  </details>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the order read in full from the Federal Register's public-inspection PDF before publication; all quoted phrases are from its text. Source: <a href="https://www.federalregister.gov/d/2026-25680">Executive Order 14443, &ldquo;Establishing the National Compact to Defeat Violent Crime&rdquo;</a>, FR Doc. 2026-25680, signed 10 December 2026, published 16 December 2026.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Follow the model legislation as a standing thread into the state sessions?</p>
+      <label><input type="radio" name="q_compact_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_compact_1" value="fl"> Only where Florida is involved</label>
+      <label><input type="radio" name="q_compact_1" value="stop"> Don't</label></div>
+    <div class="q"><p>This order creates no law today. Does an instruction-to-draft belong at the top of the issue?</p>
+      <label><input type="radio" name="q_compact_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_compact_2" value="wait"> Wait for the model text in January</label></div>
+    <div class="q"><p>Was the constitutional-structure explanation in the expansion useful?</p>
+      <label><input type="radio" name="q_compact_3" value="useful"> Useful</label>
+      <label><input type="radio" name="q_compact_3" value="filler"> Filler</label></div>
+  </fieldset>
+</article>
+<article id="lending">
+  <h2>The SEC wants to stop publishing stock loans, three months before it starts</h2>
+  <p class="meta"><span class="beat">US financials</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The Securities and Exchange Commission published a proposed rule today that would substantially narrow <b>Rule 10c-1a</b>, the securities-lending reporting rule it adopted in 2023 under a mandate in <b>section 984(b) of Dodd-Frank</b>. The release is No. 34-107136, file <b>S7-2026-44</b>; comments close 60 days after publication, so about <b>16 February 2027</b>.</p>
+  <p>The central change is what the public sees. Today's rule requires a registered national securities association &mdash; FINRA is the only one &mdash; to publish certain data elements for <b>each individual loan</b>, on the morning after it is struck. The proposal would end that. In its place, proposed paragraph (e)(1)(ii) would require publication of a <b>high, mid and low volume-weighted metric across all loans outstanding</b> in each reportable security, grouped by borrower type. Alongside that, the proposal narrows who must report, narrows which securities count, phases them in, removes data elements, extends reporting deadlines and <b>eliminates reporting agents</b> entirely.</p>
+  <p>The timing is the part to hold on to. FINRA built the reporting system, called SLATE; the Commission approved its rules in January 2025. Reporting by covered persons began on <b>28 September 2026</b> after an extension. Public dissemination was due to begin on <b>29 March 2027</b>. The data is already being collected. The proposal would change what is published before anything has been published once.</p>
+  <p>The Commission puts a number on the saving: roughly <b>$1.2 billion</b> in initial compliance costs and <b>$550 million</b> a year, a present value of about <b>$6 billion</b> over ten years at a 3 per cent discount rate. For each of an estimated 706 reporting broker-dealers, about $821,000 initially and $370,000 a year, a 60 per cent reduction against the 2023 estimates.</p>
+  <p>Why it matters to anyone who does not lend securities: loan-level data is how a borrower finds out whether the rate it is being quoted is the market rate. The 2023 release said so, and so does this one in its background section. Aggregate statistics tell a lender roughly where the market is; they do not let a small borrower check a specific quote. What to watch is whether the Commission extends the 29 March dissemination date again while this proposal is pending, which would make the old rule a dead letter without anyone voting it down.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute sits inside the Commission's own document, not between outlets.</b> The economic analysis monetises the benefits of the proposal &mdash; $1.2 billion initially, $550 million annually &mdash; and then states that it is &ldquo;<i>not able to monetize the costs of reduced transparency</i>&rdquo; and therefore &ldquo;<i>cannot calculate</i>&rdquo; a net figure. So the release presents a large quantified benefit against an acknowledged and explicitly unquantified cost. This is a dispute about facts: either the transparency loss is small, or it is unmeasured, and the document asserts the second while the headline number implies the first.</p>
+    <p><b>Why it reads this way, without needing bad faith.</b> Compliance costs are measurable because they are hours and systems, and the 2023 adopting release already built the model; the value of a price signal that has never been published cannot be estimated from data that does not yet exist. There is also a procedural driver with a date on it. In August 2025 the Fifth Circuit, on a petition from the National Association of Private Fund Managers, the Managed Funds Association and the Alternative Investment Management Association, remanded this rule and Rule 13f-2 <i>without vacatur</i> so the Commission could quantify effects it had not. A remand that says &ldquo;quantify&rdquo; produces a release that quantifies what it can and says so where it cannot. Executive Order 14192's requirement to report costs and savings for every repealed regulation points the same way.</p>
+    <p><b>What the evidence supports, and what would settle it.</b> Read the $6 billion as a compliance-cost estimate and not as a net benefit, because the document says it is not one. The honest position is that the transparency side is unknown, and the reason it is unknown is that dissemination was deferred twice before it could generate evidence. There is a clean test available and the Commission could order it: let the 29 March dissemination date stand for two or three quarters, measure whether loan-level publication narrows the spread between quoted and realised rebate rates, and then decide. Comments close around 16 February, six weeks before that date &mdash; so the sequencing is a choice the Commission still has.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the proposing release read at source from the Federal Register's public-inspection PDF; figures and quoted phrases are from its text. Source: <a href="https://www.federalregister.gov/d/2026-25606">SEC, &ldquo;Reporting of Securities Loans&rdquo;</a>, Release No. 34-107136, File No. S7-2026-44, RIN 3235-AN73, 17 CFR part 240, published 16 December 2026. Related: <a href="2026-12-15.html#fsoc">the FSOC guidance, 15 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Proposed rules with a 60-day comment window: lead them, or wait for adoption?</p>
+      <label><input type="radio" name="q_lending_1" value="lead"> Lead at proposal</label>
+      <label><input type="radio" name="q_lending_1" value="adopt"> Wait for the final rule</label></div>
+    <div class="q"><p>Follow the securities-lending transparency rule as a standing thread?</p>
+      <label><input type="radio" name="q_lending_2" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_lending_2" value="stop"> Don't</label></div>
+    <div class="q"><p>More like this &mdash; reading a regulator's own cost-benefit analysis against itself?</p>
+      <label><input type="radio" name="q_lending_3" value="more"> More of it</label>
+      <label><input type="radio" name="q_lending_3" value="same"> Balance is right</label>
+      <label><input type="radio" name="q_lending_3" value="less"> Less of it</label></div>
+  </fieldset>
+</article>
+<article id="doral">
+  <h2>Nineteen of twenty-one: the declaration that left out Ukraine, the climate and the phrase &ldquo;artificial intelligence&rdquo;</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span class="conf-p">Primary source</span><span>Continuation</span></p>
+  <p>The G20 leaders' summit at Trump National Doral closed on Tuesday and the White House published the <b>Doral Declaration</b>. This brief read the text. Three things in it are worth a reader's time, and one of them is in the signature block.</p>
+  <p>The declaration opens &ldquo;<i>We, the Leaders of the African Union, Argentina, Australia, Canada, China, the European Union, France</i>&rdquo; and continues through <b>nineteen</b> of the G20's twenty-one members. <b>Brazil and South Africa do not appear</b>, and neither word appears anywhere on the page. Seventeen guest observer nations are listed as endorsing it alongside: Armenia, Azerbaijan, Egypt, Finland, Ireland, Kazakhstan, Kenya, the Netherlands, Nigeria, Norway, Poland, Qatar, Singapore, Spain, the United Arab Emirates, Uzbekistan and Vietnam. A G20 declaration ordinarily issues by consensus of all members; this one did not.</p>
+  <p>Second, the vocabulary. The text does not use the term artificial intelligence in its body. It refers throughout to <b>&ldquo;Super Intelligence (SI)&rdquo;</b>, with a single footnote reading: &ldquo;<i>this statement refers to Super Intelligence (SI), which some countries refer to as Artificial Intelligence (AI)</i>&rdquo;. On governance it keeps authority with national capitals, endorses voluntary international cooperation &mdash; sharing best practices, capacity building &mdash; and encourages nations to use the <b>Carolina Principles for Emerging Technologies</b>, endorsed earlier at the G20 innovation ministerial.</p>
+  <p>Third, the omissions. <b>Ukraine is not named.</b> The text refers to &ldquo;ongoing wars and conflicts&rdquo; and to the Black Sea. The phrase <b>climate change does not appear</b>; the document uses &ldquo;extreme weather events&rdquo; and &ldquo;environmental protections&rdquo; instead. Mexico is named as 2029 host.</p>
+  <p>What this is worth to a US reader: the declaration is the only collective instrument the summit produced, and it commits nobody to anything enforceable. Its value is as a measurement of where the multilateral AI-governance track now sits &mdash; voluntary, national, and conducted in a vocabulary set by the host. What to watch is whether the Carolina Principles acquire any implementing text, and whether Brazil or South Africa publishes its own statement explaining the absence.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>Two specific points where the coverage and the document do not match.</b> First, the count: multiple reports attributed the missing signature to Brazil alone, with one wire service noting that Brazil's refusal prevented the unanimity a consensus communiqu&eacute; requires. The document omits <b>both Brazil and South Africa</b>. Second, the footnote: several outlets reported that the text renames artificial intelligence out of deference or &ldquo;respect&rdquo; for the US presidency. The footnote contains no such clause &mdash; it says only that some countries use the other term. Both are disputes about facts, and both resolve against the coverage.</p>
+    <p><b>Why the accounts split, and the mundane explanation first.</b> Reporters working off a briefing before publication will have had the Brazilian delegation's position, which was newsworthy and sourced, and will not have had a signature block to count. The &ldquo;respect for the US presidency&rdquo; line reads like a characterisation offered in a briefing that then travelled as if it were in the text; once one outlet printed it as a footnote's content, others reproduced it. Timing is the whole of it: the declaration was published as the summit closed, after the first round of copy was filed. None of this requires anyone to have been careless with a document they had not yet seen.</p>
+    <p><b>What to believe, and what would settle it.</b> Take the signature block as authoritative: nineteen members endorsed, two did not, and South Africa's absence is as much a fact as Brazil's. Treat &ldquo;out of respect for the US presidency&rdquo; as uncorroborated by the text, whatever was said about it in a briefing room. What would settle the reason for the renaming is a statement from any delegation explaining it, or an earlier draft; the Carolina Principles document from the innovation ministerial would also show whether &ldquo;Super Intelligence&rdquo; predates this week. This brief has not read that document and says so.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> for the text, signature block and footnote, read at <a href="https://www.whitehouse.gov/briefings-statements/2026/12/doral-declaration/">whitehouse.gov</a>. The reported attributions it corrects were found in search aggregation of wire coverage rather than on the wires' own pages, which are not fetchable from here &mdash; so those are reported, not read. Related: <a href="2026-12-13.html#g20">the summit opening, 13 December</a>; <a href="2026-12-14.html#s-g20">14 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>This brief found two errors in the coverage by reading the document. Worth the space?</p>
+      <label><input type="radio" name="q_doral_1" value="yes"> Yes, do this whenever possible</label>
+      <label><input type="radio" name="q_doral_1" value="brief"> Note it, don't lead on it</label></div>
+    <div class="q"><p>The G20 thread now has its instrument. Retire it, or keep it open for the Carolina Principles?</p>
+      <label><input type="radio" name="q_doral_2" value="keep"> Keep it open</label>
+      <label><input type="radio" name="q_doral_2" value="retire"> Retire it</label></div>
+  </fieldset>
+</article>
+<article id="cftc">
+  <h2>Twenty-four states sue over a rule whose default setting is yes</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Independent corroboration</span><span>Continuation</span></p>
+  <p>A bipartisan group of <b>24 states</b>, led by the attorneys general of <b>Ohio, New York and Tennessee</b>, sued the Commodity Futures Trading Commission and its chairman, <b>Michael Selig</b>, on <b>Monday 14 December</b> in federal court in Columbus. They are challenging the final rule this brief covered on <a href="2026-12-09.html#cftc">9 December</a>: <b>&ldquo;Prediction Markets; Public Interest Determinations&rdquo;</b>, 91 FR 80646, published 9 December and <b>effective 8 February 2027</b>. They want the effective date postponed while the case runs and the rule struck down.</p>
+  <p>The rule's own text, read at source, explains what they are objecting to better than the pleadings do. It amends 17 CFR part 40 to set out how the Commission decides whether an event contract is contrary to the public interest, and it defines <b>&ldquo;gaming&rdquo;</b> for the first time, at Rule 40.11(b): any activity that participants &ldquo;<i>typically engage in for purposes of recreation or to entertain others</i>&rdquo;, is governed by rules, and whose outcomes depend on &ldquo;<i>participants' luck, skill, or athletic ability during the activity</i>&rdquo;. An athletic contest is gaming under that test. The Commission adds that the definition is &ldquo;<i>limited to the Special Rule context and does not purport to interpret or displace any other federal or State statutory regime</i>&rdquo;.</p>
+  <p>The operative mechanism is a default. The statutory Special Rule gives the Commission 90 days from the start of a review to take final action. The rule retains a <b>&ldquo;deemed-concluded&rdquo;</b> provision at 40.11(c)(4): if the Commission does not determine within that window that a contract is contrary to the public interest, &ldquo;<i>the contract must be made available to trade</i>&rdquo;. The Commission says the 90 days is &ldquo;<i>a hard limit on how long the Commission can take to act&mdash;not a license for unending Commission deliberation</i>&rdquo;. The consequence is that federal silence licenses a product a state has outlawed.</p>
+  <p>For this reader the consequence is concrete and dated. Sports event contracts are already trading on CFTC-registered venues in states whose own law prohibits sports wagering outright or confines it to licensed operators who pay state tax. In September a federal appeals court held that Ohio and Tennessee could apply their gambling laws to Kalshi's contracts. The rule takes effect 8 February; the states have asked for a postponement before then. Watch for a ruling on that motion in January, which is the only thing that determines whether the rule is live in February.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute is whether this rule expands federal power over sports betting or restricts prediction markets.</b> Trade coverage described it as giving the Commission more authority over sports wagering; the Commission's own text brings athletic competition inside the definition of gaming, which is the category that can be found contrary to the public interest and blocked. Those read as opposite effects. This is a dispute about significance, and both characterisations are drawn from the same document.</p>
+    <p><b>Why both are defensible, and which vantage produces which.</b> The gaming definition is restrictive in substance and jurisdictional in form, and those come apart. By defining gaming and claiming the determination for itself, the Commission asserts that it, not a state gaming board, decides whether a contract on a football game may be listed &mdash; and the Commodity Exchange Act's exclusive-jurisdiction provision, which the rule's own footnote 24 describes as having had &ldquo;<i>complete</i>&rdquo; federal preemption as its purpose, is the authority for that. A state attorney general reads the jurisdictional claim; an industry publication reads the substantive test. Neither is spinning.</p>
+    <p><b>What the evidence supports.</b> The states have the better of the structural argument and the Commission has the better of the textual one, and the deemed-concluded default is why. A regime that both claims exclusive authority to decide and provides that failing to decide means yes does displace state prohibition, regardless of the disclaimer at 40.11(b) that the definition does not displace other statutory regimes. The disclaimer governs the <i>meaning of a word</i>; the default governs <i>what happens</i>. The observation that would settle this is the first review the Commission opens on a sports contract after 8 February: if it issues a determination inside 90 days, the substantive reading is operative, and if a contract reaches the market because the clock ran out, the states' reading is.</p>
+  </div>
+  <p class="sources">Confidence: <b>Independent corroboration</b> for the filing &mdash; the complaint itself was not reached, and the suit is reported by several trade outlets consistently as to parties, court and relief. The rule is <b>primary source</b>: <a href="https://www.federalregister.gov/documents/full_text/text/2026/12/09/2026-25000.txt">full text read at source</a>, 91 FR 80646. Suit reported by <a href="https://www.insurancejournal.com/news/national/2026/12/15/895880.htm">Insurance Journal</a>. Earlier: <a href="2026-12-09.html#cftc">9 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Is the cadence on this thread right? It has now run three times in eight days.</p>
+      <label><input type="radio" name="q_cftc_1" value="right"> Right</label>
+      <label><input type="radio" name="q_cftc_1" value="less"> Less often</label>
+      <label><input type="radio" name="q_cftc_1" value="more"> More often</label></div>
+    <div class="q"><p>Hold this until the complaint itself can be read, or run it on trade-press corroboration?</p>
+      <label><input type="radio" name="q_cftc_2" value="run"> Run it</label>
+      <label><input type="radio" name="q_cftc_2" value="hold"> Hold for the document</label></div>
+  </fieldset>
+</article>
+<article id="novogene">
+  <h2>A court made the Pentagon show its work, and a genomics company came off the list</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>The Department of Defense published a notice today removing <b>Novogene Co., Ltd.</b> from the <b>section 1260H list</b> of Chinese military companies operating in the United States. The notice states the reason plainly: the Deputy Secretary of Defense determined that Novogene should come off the list announced on 10 June 2026 &ldquo;<i>in compliance with the August 18, 2026, decision issued by the United States Court of Appeals for the District of Columbia in</i> Hesai Technology Co., Ltd. v. Department of Defense&rdquo;. The delisting is <b>without prejudice to relisting on additional or supplementary grounds</b>.</p>
+  <p>Section 1260H of the FY2021 National Defense Authorization Act requires the Secretary to publish the list annually until 2030. Listing is not a sanction and imposes no export controls by itself. What it does is make the company ineligible for certain federal contracts, grants and loans &mdash; and, the part that matters here, a 1260H listing is the route by which a biotechnology firm becomes a presumptive &ldquo;company of concern&rdquo; under the BIOSECURE framework.</p>
+  <p>Novogene is a Beijing-based gene-sequencing services provider with a US subsidiary. It was added to the list in the June 2026 revision, said it had been listed in error, and <b>sued the Department in November</b> in federal court in Washington. Nothing in today's notice says Novogene won that case. It says the Department is applying the remedy another company obtained.</p>
+  <p>The <i>Hesai</i> decision is the consequential part. A D.C. Circuit panel held unanimously &mdash; on reporting this brief has read, not on the opinion &mdash; that designating without notice violated the company's Fifth Amendment due-process rights: public labelling inflicts reputational harm, and the statute automatically changes eligibility for federal money, so designation requires notice, disclosure of the unclassified material relied on, and a chance to respond in writing. The case was remanded rather than vacated, and Hesai itself remained listed.</p>
+  <p>What this means for a US reader is a procedural cost on an instrument used heavily in the past three years: every 1260H designation now needs a record capable of surviving that test, or it comes off. What to watch is the next annual revision, due before 31 December 2030 but in practice each summer, and whether the Department relists Novogene on the supplementary grounds its own notice reserves.</p>
+  <p class="sources">Confidence: <b>Primary source</b> for the delisting &mdash; the notice read in full from the Federal Register's public-inspection PDF; the quoted sentences are its own. Source: <a href="https://www.federalregister.gov/d/2026-25537">DoD, &ldquo;Notice of Removal of Designated Chinese Military Company&rdquo;</a>, Docket DOD-2026-OS-2642, FR Doc. 2026-25537, published 16 December 2026. The <i>Hesai</i> holding is reported, not read: the opinion was not reached from this container. <b>Underreported</b>: no outlet in this sweep carried the delisting, and the most recent reporting found still describes Novogene as listed and litigating.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Follow the 1260H list and its due-process problem as a standing thread?</p>
+      <label><input type="radio" name="q_novogene_1" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_novogene_1" value="stop"> Don't</label></div>
+    <div class="q"><p>This is a find nobody else carried. More of that kind, even on narrow subjects?</p>
+      <label><input type="radio" name="q_novogene_2" value="more"> More</label>
+      <label><input type="radio" name="q_novogene_2" value="same"> Balance is right</label>
+      <label><input type="radio" name="q_novogene_2" value="less"> Less</label></div>
+  </fieldset>
+</article>
+<article id="medicaid">
+  <h2>Thirty of forty-four states asked for more time on Medicaid work rules, and got it</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Single-sourced</span><span>New subject</span></p>
+  <p>Work requirements for Medicaid expansion enrollees are mandated to begin on <b>1 January</b>. At least <b>30 of the 44 states and jurisdictions</b> under that mandate have taken up a six-month enforcement reprieve from the Centers for Medicare &amp; Medicaid Services running to <b>30 June 2027</b>.</p>
+  <p>The states taking it, by the count assembled from state announcements and from responses to Stateline and KFF: Arizona, California, Colorado, Connecticut, Delaware, Georgia, Hawaii, Illinois, Kentucky, Louisiana, Massachusetts, Maryland, Maine, Michigan, Minnesota, North Carolina, New Hampshire, New Jersey, New Mexico, Nevada, New York, Ohio, Oregon, Pennsylvania, Rhode Island, Virginia, Vermont, Washington, Wisconsin, West Virginia and the District of Columbia. <b>Montana and Nebraska have already implemented.</b> Ten opted out: Arkansas, Iowa, Indiana, Idaho, Missouri, North Dakota, Oklahoma, South Dakota, Tennessee and Utah. Alaska has not said.</p>
+  <p>The requirement itself comes from last year's tax and spending law: states that expanded Medicaid to low-income adults must require enrollees to earn at least <b>$580 a month</b>, volunteer, study, or qualify for an exemption. The reprieve, which CMS calls a &ldquo;hold harmless&rdquo; period, does not suspend the requirement. States still have to stand up the systems; they are not penalised for gaps in them. The practical effect an advocate identified is narrower and more useful than the headline: during the period, states can hold off disenrolling people for paperwork failures.</p>
+  <p>Florida is not in the list of 44 and has no obligation here, because it never expanded Medicaid &mdash; so for a reader in Pasco or Pinellas this is a story about the federal machinery rather than about their own coverage. What it says about that machinery is the point. Thirty of forty-four states, red and blue alike, told CMS they could not rebuild eligibility systems by 1 January. The deadline did not move; the penalty did. What to watch is 30 June 2027, and in the meantime whether the ten opt-out states start producing disenrollment numbers that the other thirty do not.</p>
+  <p class="sources">Confidence: <b>Single-sourced</b> &mdash; the state-by-state count is Stateline's, assembled from state announcements and from KFF, and this brief reached it through the Florida Phoenix syndication rather than from any state or CMS document. The statutory requirement and the hold-harmless period are described consistently but were not read in a CMS document today. Source: <a href="https://floridaphoenix.com/2026/12/15/repub/majority-of-states-need-to-delay-enforcing-work-requirements-on-medicaid-populations/">Stateline via Florida Phoenix</a>, 15 December 2026.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Run a single-sourced state-by-state count, or wait for a CMS document?</p>
+      <label><input type="radio" name="q_medicaid_1" value="run"> Run it labelled</label>
+      <label><input type="radio" name="q_medicaid_1" value="hold"> Hold it</label></div>
+    <div class="q"><p>Follow Medicaid work requirements as a standing thread to 30 June?</p>
+      <label><input type="radio" name="q_medicaid_2" value="follow"> Follow it</label>
+      <label><input type="radio" name="q_medicaid_2" value="stop"> Don't</label></div>
+  </fieldset>
+</article>
+<article id="allstate">
+  <h2>Allstate filed its cyberattack under &ldquo;Other Events&rdquo;</h2>
+  <p class="meta"><span class="beat">US financials</span><span class="conf-p">Primary source</span><span>Continuation</span></p>
+  <p>Allstate filed an <b>8-K on 15 December</b> disclosing that, beginning <b>18 November 2026</b>, it identified periods of suspicious activity in its technology environment. It took applications offline and suspended access to certain systems. The filing says the disruption reached customer service, agent support, new business sales, claims handling, roadside assistance and its property-liability and protection services, and that contingency plans were put in place. It uses the phrase <b>&ldquo;artificial intelligence-driven cyberattacks&rdquo;</b> once.</p>
+  <p>Two things about that filing are the story. The investigation is &ldquo;<i>ongoing, and the full scope, nature and impact of the incident are not yet known</i>&rdquo; &mdash; four weeks after it started, and the company does not say what data was accessed. And Allstate states that it &ldquo;<i>does not believe the incident has had, or is reasonably likely to have, a material impact</i>&rdquo; on its financial condition or results. It filed under <b>Item 8.01, Other Events</b> &mdash; not Item 1.05, the line item the SEC created in 2023 specifically for material cybersecurity incidents.</p>
+  <p>Allstate is not alone and that is the part that makes this a sector story rather than a company one. <b>MetLife</b> disclosed a data breach this week. <b>Principal Financial</b> restored systems after a disruption of nearly two weeks that locked participants out of retirement plans at several employers &mdash; this brief covered the start of it on <a href="2026-12-09.html#s-principal">9 December</a>. The Social Security Administration cut some state computer connections, which <a href="2026-12-14.html#cyber">led this brief on 14 December</a>, and at least 17 state unemployment systems have been hit. TRM puts crypto theft at a record near $9 billion for the year.</p>
+  <p>Against that, federal financial regulators told Congress on Tuesday that Americans' money is safe. Jonathan Gould is quoted saying of consumers: &ldquo;<i>They should not be worried</i>&rdquo;.</p>
+  <p>The thing a reader should take from this is not alarm about deposits, which are insured and are not what is being attacked. It is that the customer-facing layer of large US financial institutions has been offline repeatedly in five weeks, and the disclosure regime is recording those outages as something other than material. Dated test: Allstate's annual report, due in February, has to carry a risk-factor and cybersecurity-governance discussion, and whether the incident is described there as material will say more than the 8-K did.</p>
+  <div class="div">
+    <b class="lbl">Where the sources diverge</b>
+    <p><b>The point in dispute is the word &ldquo;material&rdquo;.</b> Regulators told Congress on Tuesday that consumers should not be worried. Allstate's own filing says the incident is not reasonably likely to be material, while also saying its full scope is not yet known. Those two sentences sit in the same paragraph of the same document. This is a dispute about significance with a factual core: either a company can assess materiality before it knows what happened, or the assessment is provisional and the filing is saying so in the only language available to it.</p>
+    <p><b>Why each party lands where it does, and the structural reason before the motivated one.</b> Materiality under the securities laws is about the financial statements and the reasonable investor, not about inconvenience. An outage that disrupts claims for days and costs tens of millions is genuinely immaterial to a company with Allstate's revenue, and saying so is accurate. Item 1.05 versus Item 8.01 is the live question: the SEC's 2023 rule requires 1.05 within four business days of determining materiality, and filing under 8.01 is the recognised route for disclosing an incident <i>without</i> making that determination. Regulators testifying to Congress are answering a different question again &mdash; whether the payments and deposit systems are at risk &mdash; and on that narrow question the answer is defensible. Three accurate statements, three different subjects.</p>
+    <p><b>What to believe, and what would settle it.</b> Read &ldquo;not material&rdquo; as a statement about the income statement and nothing else, and do not read it as a statement about whether customer data left the building, because the filing explicitly does not know. The pattern across Allstate, MetLife, Principal and the state systems is the thing to hold, and it is not visible in any single filing. What would settle it is specific and obtainable: a count of 8-K filings under Item 1.05 versus Item 8.01 across financial-sector registrants for November and December. If the sector is disclosing incidents of this size exclusively under 8.01, the materiality line is being drawn by practice rather than by rule, and that is a finding a reader can act on.</p>
+  </div>
+  <p class="sources">Confidence: <b>Primary source</b> for Allstate &mdash; the 8-K of 15 December read at source, with the item number and quoted sentences taken from it; <a href="https://www.sec.gov/Archives/edgar/data/899051/000089905126000166/all-20261215.htm">filing</a>, located via <a href="https://data.sec.gov/submissions/CIK0000899051.json">EDGAR submissions</a>. The MetLife, Principal, regulator-testimony and TRM items are reported by <a href="https://www.insurancejournal.com/news/national/2026/12/16/895980.htm">Insurance Journal</a> and were not independently verified today. Related: <a href="2026-12-14.html#cyber">SSA, 14 December</a>; <a href="2026-12-09.html#s-principal">Principal, 9 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Is the cadence right on the AI-attributed attacks thread? Four appearances in eight days.</p>
+      <label><input type="radio" name="q_allstate_1" value="right"> Right</label>
+      <label><input type="radio" name="q_allstate_1" value="less"> Less often</label>
+      <label><input type="radio" name="q_allstate_1" value="more"> More often</label></div>
+    <div class="q"><p>Worth counting Item 1.05 versus Item 8.01 filings across the sector for a future issue?</p>
+      <label><input type="radio" name="q_allstate_2" value="yes"> Yes, do that work</label>
+      <label><input type="radio" name="q_allstate_2" value="no"> Not worth it</label></div>
+  </fieldset>
+</article>
+<article id="mexico">
+  <h2>Mexico is now actionable under section 301. What happens to it comes later</h2>
+  <p class="meta"><span class="beat">World economy</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The United States Trade Representative published a determination today, dated <b>11 December</b>, that Mexico's acts, policies and practices relating to <b>structural excess capacity and production in manufacturing</b> are &ldquo;<i>unreasonable</i>&rdquo; and burden or restrict US commerce, and are therefore <b>actionable under section 301</b> of the Trade Act of 1974.</p>
+  <p>The investigation opened on <b>11 March 2026</b>, one of sixteen launched the same day into China, the EU, Singapore, Switzerland, Norway, Indonesia, Malaysia, Cambodia, Thailand, Korea, Vietnam, Taiwan, Bangladesh, Mexico, Japan and India. It drew over <b>1,070 comments</b> and hearings in May at which nearly 140 witnesses testified. Consultations with Mexico were held on 22 May and, in USTR's words, &ldquo;<i>did not resolve U.S. concerns</i>&rdquo;.</p>
+  <p>What the determination finds actionable is unusually broad. Seven practices are named: wage-suppressing policies and wage stagnation; lack of protection for labour rights; high labour informality; industrial plans; duty-deferral and reduction programmes for imported inputs used in export manufacturing; export-focused tax incentives; and failure to address imports and investment from non-market economies. The named programmes are the <b>IMMEX</b> maquiladora regime &mdash; over 12.5 per cent of Mexico's formal employment as of 2023 &mdash; plus PROSEC, Regla Octava, VAT rebates and the new <b>Plan M&eacute;xico</b>. The sectors are autos, information and communications technology, electrical, metals and health.</p>
+  <p>Mexico argued that the two economies function as a single integrated market with bidirectional trade. USTR rejected the argument on one number: the US goods deficit with Mexico has gone from <b>&minus;$105.4 billion in 2021 to &minus;$197.0 billion in 2025</b>, nearly doubling in five years.</p>
+  <p>The legal mechanism and the market effect, which is how this reader asked for trade stories, come apart here. Legally, the finding is the predicate and nothing more: section V says what action to take &ldquo;<i>will be addressed in subsequent proceedings</i>&rdquo;. No tariff exists today, no product list, no rate, no date. In market terms a finding against the country that supplies the largest share of US manufactured imports, aimed at the duty-deferral programme that makes cross-border assembly work at all, is a standing option on North American supply chains. What to watch is the Federal Register for a proposed action notice and a comment period, which is how section 301 tariffs have arrived every time.</p>
+  <p class="sources">Confidence: <b>Primary source</b> &mdash; the determination read in full from the Federal Register's public-inspection PDF; all figures and quoted phrases are from its text. The underlying USTR report, incorporated by reference, was not read. Source: <a href="https://www.federalregister.gov/d/2026-25558">USTR, Notice of Determination in the Section 301 Investigation of Mexico</a>, FR Doc. 2026-25558, published 16 December 2026. Related: <a href="2026-12-15.html#india">the India agreement, 15 December</a>.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>Fifteen more of these determinations are pending. Run each one, or wait for actions?</p>
+      <label><input type="radio" name="q_mexico_1" value="each"> Run each determination</label>
+      <label><input type="radio" name="q_mexico_1" value="major"> Only the major trading partners</label>
+      <label><input type="radio" name="q_mexico_1" value="action"> Only when an action is proposed</label></div>
+    <div class="q"><p>Both halves &mdash; legal mechanism and market effect &mdash; are here by your standing instruction. Still right?</p>
+      <label><input type="radio" name="q_mexico_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_mexico_2" value="legal"> Mechanism only</label>
+      <label><input type="radio" name="q_mexico_2" value="market"> Market effect only</label></div>
+  </fieldset>
+</article>
+<article id="commandments">
+  <h2>The Ten Commandments stay on the classroom wall, and the Court did not say why</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>The Supreme Court's order list of <b>Monday 14 December</b> &mdash; Order List 610 U.S. &mdash; denies certiorari in three cases about laws requiring the Ten Commandments to be displayed in public school classrooms. This brief read the list. The three are <b>25-1360, Brumley, Superintendent, Louisiana Education, et al. v. Roake, Darcy, et al.</b>; <b>26-256, Dier, Christopher v. Landry, Governor of Louisiana, et al.</b>; and <b>26-257, Nathan, Mara, et al. v. Alamo Heights School District, et al.</b>, the Texas case. All appear in the CERTIORARI DENIED block. No dissent or separate statement is noted.</p>
+  <p>The effect is that a <b>Fifth Circuit</b> decision from April narrowly upholding <b>Texas Senate Bill 10</b>, which applies to K-12 classrooms, stands. The same court in February lifted an injunction against Louisiana's 2024 law &mdash; which reaches every K-12, college and university classroom at an institution taking state money &mdash; without ruling on the merits, and posters went up across Louisiana over the summer. A denial of certiorari is not a ruling on the constitutional question and sets no precedent. It does end these cases.</p>
+  <p>The law being left undisturbed sits against a direct precedent pointing the other way. In <i>Stone v. Graham</i> (1980) the Court struck down a Kentucky statute requiring the same display, in a short unsigned opinion, as having no secular legislative purpose. That decision has not been overruled. What the Fifth Circuit did in April was distinguish it; what the Court did on Monday was decline to review whether the distinction holds.</p>
+  <p>The named plaintiffs are worth recording because the composition is part of the story: the Reverend Darcy Roake, a Unitarian minister in New Orleans, joined by parents of nine children across five parishes, a group including Christian, Jewish and non-religious families; and Chris Dier, Louisiana's 2020 Teacher of the Year, in the separate suit. Louisiana's Attorney General Liz Murrill said the state's laws &ldquo;<i>continue to remain in effect</i>&rdquo;.</p>
+  <p>For a reader in Florida the proximity is a legislature that convenes in January with a new governor. Nothing in Monday's order obliges any state to do anything. What it removes is the deterrent of a likely federal injunction, in the circuit covering Texas, Louisiana and Mississippi, and the signal a cert denial sends to legislatures outside it. What to watch is bill filings in the state sessions opening next month.</p>
+  <p class="sources">Confidence: <b>Primary source</b> for the dispositions &mdash; captions and docket numbers transcribed from <a href="https://www.supremecourt.gov/orders/courtorders/121426zor_h3cj.pdf">the Court's own order list of 14 December 2026</a>. The Fifth Circuit's April and February decisions, and the quoted statements, are reported by <a href="https://floridaphoenix.com/2026/12/15/repub/supreme-court-declines-to-hear-ten-commandments-cases-from-louisiana-texas/">States Newsroom via Florida Phoenix</a> and were not read today.</p>
+  <fieldset>
+    <legend>Tune this</legend>
+    <div class="q"><p>A cert denial creates no precedent. Does it belong in the lead tier?</p>
+      <label><input type="radio" name="q_commandments_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_commandments_1" value="short"> Short item is enough</label></div>
+    <div class="q"><p>Establishment Clause cases: follow as a thread, or take them one at a time?</p>
+      <label><input type="radio" name="q_commandments_2" value="follow"> Follow as a thread</label>
+      <label><input type="radio" name="q_commandments_2" value="oneoff"> One at a time</label>
+      <label><input type="radio" name="q_commandments_2" value="stop"> Not a beat for me</label></div>
+  </fieldset>
+</article>
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against Pasco, Pinellas and Hillsborough rather than against Washington. Three items cleared this morning.</p>
+
+<details class="short" id="fl-hemp">
+  <summary><b>Florida &middot; </b>The federal THC cap took effect on Friday and ten states say their own hemp laws still stand; Florida is not one of them, and the Governor has three weeks left.</summary>
+  <div>
+    <p>The federal restriction on hemp-derived THC products took effect <b>Friday 11 December</b>, capping total THC at <b>0.4 milligrams per package</b>. The prior Florida standard was 0.3 per cent of total weight. The US Hemp Roundtable estimates the change eliminates <b>95 per cent of existing products</b>. Officials in at least ten states &mdash; Colorado, Georgia, Indiana, Kentucky, Minnesota, New York, North Carolina, Oregon, Tennessee and Texas &mdash; say their own hemp laws remain in effect notwithstanding. Florida has not said so.</p>
+    <p>Speaking in Clearwater on Tuesday afternoon, Governor DeSantis was sympathetic without committing. &ldquo;<i>My guys are looking at it</i>&rdquo;, he said, noting that people &ldquo;<i>put capital at risk because the government told them that this hemp industry was something that they wanted to see legal</i>&rdquo;. He also said that while it is easy to say states will not abide by the federal ban, businesses facing federal restrictions would probably proceed cautiously. He vetoed SB 1698 in June 2024 on the ground that it would impose debilitating regulatory burdens on small businesses. He is term-limited out on <b>5 January</b>, when Governor-elect Byron Donalds takes office.</p>
+    <p><b>Below the line because the federal rule is already in force and the state has taken no action: this is a deadline and a non-answer, and the decision &mdash; whether Florida asserts its own law &mdash; belongs to an administration that takes office in three weeks.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; the DeSantis remarks and the ten-state count are Florida Phoenix's; the federal cap was not read in a rule today. Source: <a href="https://floridaphoenix.com/2026/12/15/a-growing-number-of-states-are-keeping-their-hemp-laws-in-place-but-florida-isnt-one-of-them/">Florida Phoenix</a>. Earlier: <a href="2026-12-12.html#fl-hemp">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-287g">
+  <summary><b>Florida &middot; </b>The state's Chief Financial Officer wants a rule forcing cities to repay immigration-enforcement grants if they cancel their agreements with ICE.</summary>
+  <div>
+    <p>At Tuesday's meeting of the Governor and Cabinet sitting as the <b>State Board of Immigration Enforcement</b>, Chief Financial Officer <b>Blaise Ingoglia</b> asked state law enforcement to look at rulemaking that would require local governments to return grant money if they withdraw from <b>section 287(g)</b> agreements with Immigration and Customs Enforcement. He said it was &ldquo;<i>super concerning</i>&rdquo; that several local governments have been posturing about backing out. <b>Tallahassee and Doral</b> are the two weighing it; Cabinet records suggest neither has received grant money.</p>
+    <p>The grant programme pays for officer training in federal immigration law, subletting jail beds to ICE, transporting detainees, bonus payments for designated officers, equipment and software. A 2025 state law requires counties, but not cities, to enter 287(g) agreements. A recent opinion from Attorney General James Uthmeier's office holds that while a city that never signed does not by itself violate the state's sanctuary ban, terminating one &ldquo;<i>without sufficient justification</i>&rdquo; would &mdash; exposing local elected officials to removal from office. The board awarded <b>$2.6 million</b> to the Gulf County Sheriff's Office on Tuesday.</p>
+    <p><b>Below the line because it is a request to begin rulemaking, not a rule: nothing binds a city today, and the cities reportedly contemplating withdrawal have no grant money to return.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; Florida Phoenix was present at the Cabinet meeting; the Uthmeier opinion and the Cabinet records were not read today. Source: <a href="https://floridaphoenix.com/2026/12/15/cfo-cities-that-renege-on-federal-immigration-enforcement-should-pay-state-back/">Florida Phoenix</a>. Related: <a href="#compact">the first lead's civil-penalty provision</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-hurricane">
+  <summary><b>Florida &middot; </b>Colorado State's forecasters have issued an unusually early warning for the 2027 Atlantic season, after a historically quiet 2026.</summary>
+  <div>
+    <p>Hurricane researchers at <b>Colorado State University</b> issued a special early look at the 2027 Atlantic season last week, ahead of their usual April first forecast. Their framing is that the 2026 season was historically quiet but that the climate signals they are now seeing point the other way. The specific numbers in that outlook were not reached by this brief today; what was established is that the early call exists and that its direction is toward an active season.</p>
+    <p>Why it matters here rather than as weather trivia: Florida property insurance pricing runs on the seasonal outlook as much as on the prior year's losses, and a quiet 2026 is the input that would otherwise have argued for rate relief in 2027 filings. An early active-season signal is the counterweight, and it arrives while the Office of Insurance Regulation is in its filing season. The dated things to watch are CSU's regular first forecast in early April and the rate filings between now and then.</p>
+    <p><b>Below the line because the forecast numbers themselves were not obtained and a December outlook six months before the season is the least reliable one CSU publishes &mdash; its value is as an early input to pricing, not as a prediction.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> and partially unread &mdash; reported by <a href="https://www.insurancejournal.com/news/national/2026/12/14/895727.htm">Insurance Journal</a>; the CSU outlook itself was not fetched. Related: <a href="2026-12-09.html#fl-ins">Florida insurance, 9 December</a>.</p>
+  </div>
+</details>
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Fourteen items that were seen, checked and ranked below the lead bar. Each expands to about two hundred words written now, with the reason it is here rather than above. Nothing in this section needed research of its own &mdash; it is the surplus of the same source checks the leads came out of.</p>
+
+<details class="short" id="s-trumpira">
+  <summary><b>US financials &middot; </b>Treasury is writing the criteria by which it will decide whose retirement account gets listed on a government website.</summary>
+  <div>
+    <p>Treasury published a Paperwork Reduction Act notice today for the <b>TrumpIRA.gov Provider Data Collection</b>, OMB control number 1505-NEW, implementing <b>Executive Order 14403</b>. Comments go to TrumpIRAFeedback@treasury.gov within 60 days of publication.</p>
+    <p>The substance is in the description. Treasury is &ldquo;<i>proposing criteria for financial institutions seeking to be listed</i>&rdquo; on a platform meant to raise retirement-savings participation, publicise the <b>Federal Savers Match</b>, and promote private-sector IRAs &ldquo;<i>that meet objective standards of cost, transparency, and quality</i>&rdquo;. Providers will submit data on qualifications, regulatory standing, operational capabilities, investment options, fees and account features, and Treasury will separately identify offerings meeting <i>additional</i> standards. Participating providers will also file <b>periodic aggregated participant data</b> &mdash; participation, account activity, contributions &mdash; so Treasury can monitor the site's success. Estimated respondents: <b>200</b>. Annual responses: <b>2,400</b>, monthly, annually and on change. Burden: two hours each, 4,800 hours a year.</p>
+    <p>The mechanism worth noticing is that a federal department will set cost and quality thresholds for retail retirement products and publish a list of which products clear them. That is a form of product regulation effected through a website rather than a rule, and the criteria themselves are what the comment period is about.</p>
+    <p><b>Below the line because this is a burden estimate, not the criteria: the actual standards of cost, transparency and quality are not in the notice, and the story is those standards.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; notice read in full from the public-inspection PDF. Source: <a href="https://www.federalregister.gov/d/2026-25620">FR Doc. 2026-25620</a>, published 16 December 2026.</p>
+  </div>
+</details>
+
+<details class="short" id="s-batteries">
+  <summary><b>Energy &amp; grid &middot; </b>The section 232 investigation into batteries and inverters opened its comment window today, and it is 21 days long.</summary>
+  <div>
+    <p>The Bureau of Industry and Security's request for public comments in the <b>section 232 national security investigation of imports of batteries and their derivatives</b> published today, exactly as this file predicted on Monday. Comments must be received within <b>21 days of publication</b> &mdash; about <b>6 January 2027</b>, across the holidays. Docket 261210-0014, X-RIN 0694-XC148, regulations.gov ID BIS-2026-0199.</p>
+    <p>The scope is the part to read. It covers batteries and their parts and components, battery energy storage systems, and &mdash; expressly &mdash; &ldquo;<i>items used to connect batteries and battery energy storage systems to end-use electrical systems or the electrical grid such as inverters or other power conversion systems, capacitors, and battery management systems</i>&rdquo;. The investigation was initiated by the Secretary of Commerce on <b>3 November 2026</b>.</p>
+    <p>Inverters inside the scope is what makes this a grid story rather than an electric-vehicle story. Grid-scale storage and utility solar both depend on imported power conversion equipment, and storage is the technology being built to firm the load that data centres are adding. A tariff on inverters raises the cost of the only fast-deployable capacity on the system.</p>
+    <p><b>Below the line because it is the comment notice for an investigation this brief led on when it was initiated; the only new facts are the docket number and a 21-day deadline.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; notice read in full from the public-inspection PDF. Source: <a href="https://www.federalregister.gov/d/2026-25552">FR Doc. 2026-25552</a>. Led on <a href="2026-12-12.html#batteries">12 December</a>; noted <a href="2026-12-15.html#s-batteries">15 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-gas">
+  <summary><b>Energy &amp; grid &middot; </b>Pump prices fell for a third straight week, and are still 50 cents a gallon above last December.</summary>
+  <div>
+    <p>The Energy Information Administration's weekly retail survey for the week ending <b>14 December</b> puts the US average regular gasoline price at <b>$3.393 a gallon</b>, down <b>7.1 cents</b> on the week. The three most recent weekly readings run <b>$3.505, $3.464, $3.393</b> &mdash; declines of 4.1 and then 7.1 cents, so the fall is accelerating rather than fading. Against a year ago the average is still up <b>49.8 cents</b>, and against two years ago up 37.7 cents.</p>
+    <p>By region: Gulf Coast $2.944, Midwest $3.130, Lower Atlantic $3.172 &mdash; the relevant one for Florida &mdash; Rocky Mountain $3.098 after a 16.2-cent weekly drop, New England $3.411 and Central Atlantic $3.603. The Lower Atlantic is up 45.6 cents on the year.</p>
+    <p>This is the household end of the producer-price story above: BLS recorded gasoline down 15.6 per cent at the producer level in November, and the weekly survey shows the pump following it into December. The standing discipline here is to read direction off the weekly official series rather than daily card averages, which is what these figures are.</p>
+    <p><b>Below the line because it is a weekly series moving in the direction it moved last week, and the consequential version of this is the second lead, where the same gasoline move accounts for the entire negative headline.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; <a href="https://www.eia.gov/petroleum/gasdiesel/">EIA weekly retail gasoline and diesel prices</a>, table read at source. Earlier: <a href="2026-12-12.html#s-diesel">12 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-curve">
+  <summary><b>US debt &amp; fiscal &middot; </b>The 20-year still yields more than the 30-year, and the two-year and the ten-year have almost no gap between them.</summary>
+  <div>
+    <p>Treasury's own par yield curve for <b>Monday 15 December</b>, published at 20:46 UTC: one-month <b>4.30</b>, three-month 4.39, six-month 4.58, one-year 4.67, two-year <b>4.67</b>, three-year 4.66, five-year 4.66, seven-year 4.73, ten-year <b>4.84</b>, twenty-year <b>5.27</b>, thirty-year <b>5.24</b>.</p>
+    <p>Two features. The <b>two-to-ten spread is 17 basis points</b>, which is close to flat, and the belly of the curve from one to five years is within a basis point of itself &mdash; the market is pricing essentially no change in the policy rate across that horizon. And the <b>twenty-year yields three basis points more than the thirty-year</b>, an inversion at the very long end that has persisted in this file's readings for weeks. The twenty-year point is the least liquid on the curve and carries a structural concession; an inversion there is a supply-and-demand artefact of issuance patterns rather than a growth signal, which is why it is reported here as a curve feature and not as a forecast.</p>
+    <p>The ten-year at 4.84 is 16 basis points below 5.00, the level this brief wrongly reported as crossed in September and corrected on 18 September.</p>
+    <p><b>Below the line because nothing moved: these are readings, taken daily because the debt-service arithmetic depends on the long end and because this file owes its own corrected record a daily check against the issuer's series.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> &mdash; <a href="https://home.treasury.gov/api/rates/current.json">Treasury's current-rates JSON</a>, effective date 15 December 2026, all fourteen tenors. Earlier: <a href="2026-12-15.html#s-curve">15 December</a>.</p>
+  </div>
+</details>
+<details class="short" id="s-exim">
+  <summary><b>AI &amp; tech industry &middot; </b>The US export credit agency has signalled willingness to put up to $3.5 billion behind an AI computing campus in Argentine shale country.</summary>
+  <div>
+    <p>Announced on the sidelines of the Doral summit: the Export-Import Bank of the United States has issued a <b>non-binding letter of interest</b> for up to <b>$3.5 billion</b> toward the first phase of an AI computing campus in the <b>Vaca Muerta</b> shale basin. The developers are <b>Pampa Energ&iacute;a</b> and <b>Firebird</b>, with a first phase of <b>35 megawatts</b> at Pampa's Loma de la Lata site, Firebird designing and operating, targeting a 2027 start; reporting puts the campus at up to <b>780 megawatts</b> by the end of 2027 and total investment potentially at $10 billion. The financing channel named is ExportSI, an initiative supporting exports of US technology.</p>
+    <p>Two cautions carried deliberately. A letter of interest creates no obligation &mdash; EXIM says it signals willingness to consider financing subject to review and a formal application &mdash; and at least one Spanish-language headline described the arrangement as signed, which overstates it. No anchor tenant has been disclosed.</p>
+    <p>The US channel is direct and is the reason this is here: a federal credit agency, backed by the full faith and credit of the United States, considering several billion dollars of exposure to an offshore data centre whose power comes from stranded Argentine gas.</p>
+    <p><b>Below the line because a non-binding letter of interest is one step in a process with several more, and the decision point &mdash; a binding commitment and a board vote &mdash; has no date.</b></p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> of the amount and structure across trade and wire-derived reporting; neither the EXIM letter nor a company release was read. Sources: <a href="https://www.batimes.com.ar/news/economy/united-states-backs-us35-billion-ai-push-in-argentinas-vast-shale-region.phtml">Buenos Aires Times</a>; <a href="https://latinfinance.com/daily-brief/2026/12/15/pampa-firebird-get-nod-for-argentine-data-center-funding/">LatinFinance</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-argentina">
+  <summary><b>US debt &amp; fiscal &middot; </b>The Treasury Secretary confirmed the Argentina swap line runs into 2027, the same week the IMF waived a missed fiscal target.</summary>
+  <div>
+    <p>Two items from Buenos Aires that belong together. Treasury Secretary <b>Scott Bessent</b> met Economy Minister <b>Luis Caputo</b> at the summit and reaffirmed US support, with the currency swap line <b>available into 2027</b>; the readout describes discussion of financing needs and debt-management options, with Washington stressing reserve accumulation and market access. Separately, the <b>IMF Executive Board granted a waiver</b> for Argentina's failure to meet its end-June 2026 primary fiscal balance target, completing the third review and releasing about <b>$900 million</b>.</p>
+    <p>Argentine November inflation came in at <b>1.5 per cent</b> on the month, the lowest monthly reading of the Milei period, with 28.3 per cent over the first eleven months.</p>
+    <p>The reason this is a US fiscal item rather than a foreign one: the swap line is an <b>Exchange Stabilization Fund</b> instrument, which is Treasury money deployed without an appropriation, and this file opened a thread on the ESF as a policy instrument on 12 December. A swap extended into 2027 alongside an IMF waiver for a missed target is the ESF supporting a programme that its own conditionality did not hold.</p>
+    <p><b>Below the line because the swap's existence and size were already known and no new facility was announced; what is new is a date, 2027, and a waiver granted by a different institution.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; both items from <a href="https://www.batimes.com.ar/feed">Buenos Aires Times</a>'s feed, read at headline-and-standfirst level; no Treasury or IMF document was reached today.</p>
+  </div>
+</details>
+
+<details class="short" id="s-hud">
+  <summary><b>US politics &amp; policy &middot; </b>The formula that raises federally assisted rents next year takes one of its six private inputs from RealPage.</summary>
+  <div>
+    <p>HUD published the <b>FY2027 Annual Adjustment Factors</b> today, effective on publication, docket FR-6558-N-02. The AAFs adjust contract rents and required replacement-reserve deposits at units under certain Section 8 assistance contracts.</p>
+    <p>The formula, as the notice describes it: a private-sector shelter rent inflation factor weighted at about <b>55 per cent</b> against the CPI rent-of-primary-residence measure at about <b>45 per cent</b>. The six private sources are the <b>Apartment List</b> rent estimate, <b>CoStar</b> average effective rent, <b>Cotality</b> single-family three-bedroom median, <b>Moody's</b> average market rent, <b>RealPage</b> average effective rent per unit, and the <b>Zillow</b> Observed Rent Index. A local private measure is used where at least three of the six cover the market. Two tables are published: Table 1 for units that have turned over, Table 2 &mdash; always 0.01 lower &mdash; for units with the same family in place. Where a factor would fall below 1.0 it is set to 1.0 by statute, so assisted contract rents cannot fall.</p>
+    <p>The notice does not state a national average, and the tables sit on HUD User rather than in the Federal Register.</p>
+    <p><b>Below the line because the numbers are not in the document: without the tables there is no figure to report, and the methodology alone is a mechanism rather than an event.</b></p>
+    <p class="sources">Confidence: <b>Primary source</b> for the methodology &mdash; notice read from the public-inspection PDF. Source: <a href="https://www.federalregister.gov/d/2026-25534">FR Doc. 2026-25534</a>, published 16 December 2026.</p>
+  </div>
+</details>
+
+<details class="short" id="s-hormuz">
+  <summary><b>Geopolitics &middot; </b>A Qatari LNG carrier was damaged in a fresh round of attacks on Hormuz shipping, and a bulk carrier was boarded off Yemen.</summary>
+  <div>
+    <p>Two maritime security items from Tuesday. A <b>Qatari LNG tanker was damaged</b> as fresh attacks hit shipping in the Strait of Hormuz. Separately a <b>bulk carrier was boarded off Yemen</b>, with the crew sheltering in the vessel's citadel. Neither vessel was named in the reporting reached this morning, and no casualty figures were given.</p>
+    <p>Against that, Qatar &ldquo;appears to have resumed nearly all operable LNG production units&rdquo;, which is the supply-side fact and points the other way from the security one.</p>
+    <p>The US channel is the one this file has tracked since October: Hormuz carries a fifth of global LNG, and the price channel into US household energy bills runs through the European spot market rather than through direct US imports. A damaged carrier is not a closed strait, and the attack tempo is the variable that matters rather than any single hull.</p>
+    <p><b>Below the line because no vessel name, flag, cargo or operator was obtainable from the reporting available this morning, and an unnamed damaged ship in a strait where ships have been hit for two months is a continuation of a tempo, not a new fact about it.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> and thin &mdash; both items are gCaptain headlines whose article pages were not fetched; no vessel identification was available. Source: <a href="https://gcaptain.com/feed/">gCaptain</a>, 15 December 2026.</p>
+  </div>
+</details>
+<details class="short" id="s-spoofing">
+  <summary><b>Geopolitics &middot; </b>Satellite tracking has found hundreds of tankers broadcasting false positions, which is a sanctions-enforcement problem rather than a navigation one.</summary>
+  <div>
+    <p>Reported Tuesday: satellite tracking has exposed <b>hundreds of tankers transmitting locations that do not match where they are</b>. The technique is to compare a vessel's self-reported AIS broadcast against independent radio-frequency and optical satellite detection; where the two disagree, the broadcast is being manipulated.</p>
+    <p>Why this matters to a US reader rather than to a shipping desk: every sanctions regime that operates on vessels &mdash; the Russian oil price cap, the Iranian and Venezuelan licensing regimes this file tracks &mdash; depends on knowing where a ship was and what it did there. A port-state inspector, an insurer and the Office of Foreign Assets Control all work from the same AIS record. Hundreds of vessels falsifying it is a measurement of how much of that enforcement architecture is resting on self-reported data, and the scale is the news rather than the practice, which has been documented for years.</p>
+    <p><b>Below the line because the count, the methodology and the vessel list were not obtained: &ldquo;hundreds&rdquo; from a headline is not a number this file can stand behind, and without the methodology there is no way to assess what counts as a discrepancy.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; gCaptain headline; the underlying study or tracking provider was not identified and the article page was not fetched. Source: <a href="https://gcaptain.com/feed/">gCaptain</a>, 15 December 2026.</p>
+  </div>
+</details>
+
+<details class="short" id="s-panama">
+  <summary><b>World economy &middot; </b>The Panama Canal has sold out its long-term transit slots through early April while drought risk builds again.</summary>
+  <div>
+    <p>Reported Tuesday as an exclusive: the Panama Canal Authority has <b>sold out its long-term booking slots through early April</b>, with drought risks mounting. Long-term slot allocation is the mechanism the Authority introduced after the 2023&ndash;24 drought, auctioning guaranteed transits months ahead so that shippers can plan and the Authority can manage draft restrictions.</p>
+    <p>The US channel is container and LPG freight. A sold-out slot book means marginal cargo either waits, bids in the daily auction at whatever that clears at, or routes around &mdash; and the two alternative routes, Suez and the Cape, are respectively a war-risk transit and a three-week detour. For a US importer the effect shows up as a freight surcharge rather than as an empty shelf.</p>
+    <p>Drought risk is the compounding variable: the Authority reduces daily transits and vessel draft when Gatun Lake falls, which turns a full book into a cancelled booking.</p>
+    <p><b>Below the line because no transit count, draft restriction or auction price was available, and a sold-out forward book in December is a normal seasonal condition until a draft restriction is actually imposed.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; gCaptain exclusive; the Panama Canal Authority's own advisories were not checked today. Source: <a href="https://gcaptain.com/feed/">gCaptain</a>, 15 December 2026.</p>
+  </div>
+</details>
+
+<details class="short" id="s-gaoai">
+  <summary><b>AI &amp; tech industry &middot; </b>Congress's audit agency has published a technology briefing on the agent harness &mdash; the scaffolding that turns a model into something that acts.</summary>
+  <div>
+    <p>The Government Accountability Office published a <b>Science &amp; Technology Spotlight on the AI agent harness</b> on 11 December. The Spotlight series is GAO's short-form technology assessment, written for members and staff rather than for engineers, and the subject is the layer that sits between a language model and the world: the tool definitions, the loop that decides when to call them, the permissions, the memory and the controls on what the agent may do without a human in the path.</p>
+    <p>Why this is worth a reader's attention and not just a filing reference: the harness is where the safety and liability questions actually live. A model's capabilities are tested in isolation; the harness determines what those capabilities can reach. This file has carried an AI coding-agent trust-boundary thread since September on exactly that distinction, and a GAO Spotlight means the vocabulary has arrived in the body that writes oversight questions for agencies.</p>
+    <p><b>Below the line because the document itself was not read &mdash; only the title and date were taken from GAO's feed, which answered this morning for the first time in weeks &mdash; so this is a pointer to a primary source rather than a reading of one.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b>, and the document is unread: title and date from <a href="https://www.gao.gov/rss/reports.xml">GAO's reports feed</a>, which returned 200 after months of 403s on the reports index. Owed: the Spotlight itself.</p>
+  </div>
+</details>
+
+<details class="short" id="s-catbonds">
+  <summary><b>Energy &amp; grid &middot; </b>Insurers are considering catastrophe bonds to offload data-centre risk, because they have run out of capacity to write more of it.</summary>
+  <div>
+    <p>Reported Monday: insurers are weighing <b>catastrophe bond issuance to transfer data-centre risk</b> to capital markets, in order to free up capacity to cover more projects. About half a dozen brokers are said to be working on it, with a first transaction possible by the middle of 2027.</p>
+    <p>The mechanism is worth stating because it is the same one that handles Florida hurricanes. A cat bond moves a defined peril off an insurer's balance sheet and onto investors who take the premium and lose principal if the trigger is hit. Using it for data centres means the industry has concluded that the concentration &mdash; billions of dollars of equipment in single buildings, in clusters, exposed to the same windstorm, wildfire, flood or grid event &mdash; is too correlated to hold in a conventional reinsurance tower.</p>
+    <p>For this reader the connection is to the capital-expenditure question running through the top of this issue: insurance capacity is one of the physical constraints on how fast the build-out can go, alongside transformers and interconnection queues.</p>
+    <p><b>Below the line because nothing has been issued: this is brokers thinking about a structure, with a first deal six months away at the earliest and no sponsor, size or trigger named.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; <a href="https://www.insurancejournal.com/news/international/2026/12/14/895711.htm">Insurance Journal</a>, 14 December 2026; no broker or sponsor was named and no offering document exists.</p>
+  </div>
+</details>
+
+<details class="short" id="s-pow">
+  <summary><b>Geopolitics &middot; </b>Russia and Ukraine exchanged 500 prisoners each in Belarus, and US envoys were due there the same day.</summary>
+  <div>
+    <p>Russia and Ukraine exchanged <b>500 prisoners of war each</b> in Belarus, per Wednesday-morning wire briefings. Separately, US envoys were reported as travelling to Belarus on <b>16 December</b> for a Russia-Ukraine prisoner swap. Whether those are the same event reported at different points in its sequence, or two exchanges, is not resolvable from what was reachable this morning &mdash; the Indian wire reported the travel as prospective on Wednesday while the Turkish wire reported the exchange as completed.</p>
+    <p>Also Wednesday: a Russian missile attack on Kyiv killed <b>seven</b>, per Mayor Vitali Klitschko. At the summit, the President pressed for elections in Ukraine and defended his Russia position, saying he is &ldquo;<i>here to make peace</i>&rdquo;; President Macron said France would work to turn the ceasefire into an armistice. The Doral Declaration, the fifth lead above, does not mention Ukraine.</p>
+    <p><b>Below the line because a prisoner exchange is a humanitarian event rather than a change in the war's trajectory, and because this brief cannot presently say whether it has happened or is scheduled &mdash; which is itself the reason not to put it above the line.</b></p>
+    <p class="sources">Confidence: <b>Unconfirmed</b> as to sequence; the exchange itself is reported consistently as to size and location. Sources: <a href="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu</a>; <a href="https://aa.com.tr/en/world/morning-briefing-dec-16-2026/4160772">Anadolu morning briefing</a>. Earlier: <a href="2026-12-15.html#s-ukraine">15 December</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="s-huang">
+  <summary><b>AI &amp; tech industry &middot; </b>Nvidia's chief executive is reported to have acknowledged further relationships with foreign nationals, which is a security-clearance question and not a gossip one.</summary>
+  <div>
+    <p>Reported Wednesday morning in both the Indian and German press, sourced to insiders: Jensen Huang has acknowledged <b>further affairs with foreign nationals</b>. This brief would not normally carry it &mdash; personal conduct with no policy consequence is on this file's anti-topics list &mdash; and it is here for one reason: this file has carried a thread on <b>Huang's security clearance</b> since 4 December.</p>
+    <p>The relevance is mechanical rather than moralising. Under the federal adjudicative guidelines, foreign contacts and foreign preference are enumerated concerns, and undisclosed or newly disclosed relationships with foreign nationals are precisely the category that triggers reinvestigation. For the chief executive of a company whose export licences, government clearances and classified briefings are live policy questions, whether a clearance survives is a business fact.</p>
+    <p>What is not established: whether Huang holds a clearance at present, whether any of these relationships were disclosed on an SF-86, or whether any reinvestigation has been opened. None of that is in the reporting.</p>
+    <p><b>Below the line because the policy consequence is entirely conditional &mdash; it matters only if a clearance exists and only if an adjudication follows &mdash; and because the reporting is anonymous-sourced characterisation with no document behind it.</b></p>
+    <p class="sources">Confidence: <b>Single-sourced</b> in substance, carried by two outlets from the same underlying report. Sources: <a href="https://www.thehindu.com/news/international/feeder/default.rss">The Hindu</a>; <a href="https://www.handelsblatt.com/contentexport/feed/schlagzeilen">Handelsblatt</a>.</p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>About this whole section</legend>
+  <div class="q"><p>Fourteen items ranked below the line today. Were the right things down here?</p>
+    <label><input type="radio" name="q_also" value="right"> Right call</label>
+    <label><input type="radio" name="q_also" value="promote"> Something should have been a lead</label>
+    <label><input type="radio" name="q_also" value="demote"> Something up top belonged here</label>
+    <label><input type="radio" name="q_also" value="fewer"> Too many shorts</label></div>
+</fieldset>
+
+<button id="send">Send this feedback as a GitHub issue</button>
+
+<h2 class="section" id="sources">Sources, and what refused</h2>
+<footer>
+  <p><b>Checked this morning &mdash; 19 sources checked, 11 of them outside the watchlist; 15 answered.</b> <b>The document channel:</b> <b>federalregister.gov</b>'s public-inspection endpoint, which returned <b>94 documents</b> scheduled for today and from which six were pulled and read in full as PDFs &mdash; Executive Order 14443, the DoD delisting notice, the USTR section 301 determination on Mexico, the SEC securities-lending proposal, the Treasury TrumpIRA notice and the HUD adjustment factors &mdash; plus its documents API on three queries and the full text of the CFTC prediction-markets rule; <b>home.treasury.gov</b>'s current-rates JSON, all fourteen tenors; <b>api.nasdaq.com</b> for the Composite's 240 sessions this year and NVDA's last 57, plus the 2025 year-end closes; <b>data.sec.gov</b> for Nvidia's cover-page share count and Allstate's submissions index, and <b>sec.gov</b> for the Allstate 8-K; <b>supremecourt.gov</b>'s order list of 14 December, transcribed; <b>whitehouse.gov</b> for the Doral Declaration; <b>eia.gov</b>'s weekly retail gasoline survey; and <b>federalreserve.gov</b>'s FOMC calendar, which confirms the next meeting is 26&ndash;27 January and is why there is no Fed item today.</p>
+
+  <p><b>The sweep, all outside the watchlist.</b> <b>insurancejournal.com</b>, opened because the beat set has an insurance-sector hole in it and because a second specialist publication has been owed since three were tried and refused on Monday &mdash; it answered, and produced the ninth lead, the catastrophe-bond item and the Florida hurricane item, making it the highest-yield single check of the morning. <b>gcaptain.com</b>, three items. <b>floridaphoenix.com</b>'s feed, a States Newsroom affiliate, which produced the eighth and eleventh leads and both national Florida items &mdash; the standing-general-source treatment adopted yesterday held for a second day. <b>thehindu.com</b>'s international feed and <b>batimes.com.ar</b>, the South Asian and Latin American sources added on 9 December, which between them produced three items. <b>handelsblatt.com</b>'s headlines, read in German. <b>spacenews.com</b>, checked as a rotation into a sector off the beat list and carrying nothing newer than 12 December; nothing from it cleared the bar and it is recorded here so the check is auditable rather than silent. Wire front pages were reached through search aggregation only.</p>
+
+  <p><b>Refused, with codes.</b> <b>bls.gov</b> 403 to a scripted fetch, now the thirty-first consecutive day &mdash; but the Producer Price Index release was read in full through the fetch proxy, which is the workaround and should be recorded as one: the host refuses the agent, not the document. <b>aaro.mil</b> 403 and <b>media.defense.gov</b> 403, so <b>UAP disclosure is a core beat that went unchecked for the second consecutive day</b>; that is not an inconvenience, it is a hole, and a working address or a substitute primary channel is now the highest-value owed item in this file. <b>cpsc.gov</b> 403 on its news-release feed, a first attempt. <b>federalregister.gov</b>'s documents API returned <b>zero results</b> for a publication-date query on today's date at 06:45 UTC, exactly as it did yesterday &mdash; the public-inspection endpoint is the only way to read the day's documents before mid-morning, and each PDF's own scheduled-publication line has to be read rather than assumed.</p>
+
+  <p><b>What this sweep got right and what it got lucky on.</b> Right: the owed item from yesterday &mdash; a second specialist publication that answers &mdash; was discharged on the first attempt, and it immediately paid for itself. Also right: reading the Doral Declaration instead of the coverage of it, which changed the story in two particulars and is the reason the negative check's find leads at number five rather than appearing as a short. Luck: the Nasdaq Composite and Nvidia peaked on the same session, which made the first lead's arithmetic clean; had they peaked a month apart the story would have needed twice the words and been half as legible. And a near-miss worth recording: the first attempt at the chart emitted a 2.8-megabyte SVG with 13,623 gridlines, because the repository's chart tool steps its gridlines in half-units for yields in per cent and the index range is 6,800 points. Plotting in thousands fixed it. The tool should take a step argument; it does not.</p>
+
+  <p><b>Corrections to this file's own records.</b> None today. Yesterday's rewrite of the <b>central bank gold custody</b> trigger stands.</p>
+
+  <p><b>Dormant threads, one line each.</b> <b>Gulf states &amp; Article 51</b> &mdash; no trigger since 20 October. <b>Autonomous weapons regulation</b> &mdash; superseded by the live autonomous-weapons thread. <b>Indonesia free-meals programme</b> and <b>Anak Krakatau</b> &mdash; nothing since September, both still proposed for retirement. <b>Nepal&ndash;Tibet glacial flood</b>, <b>Israel&ndash;Lebanon June framework</b> and <b>EU&ndash;Greenland partnership</b> &mdash; dormant since September. The <b>G20 Miami</b> thread, opened on 13 December, has now had its instrument and moves to a single dated trigger rather than retiring.</p>
+
+  <p><b>Threads opened today.</b> The AI equity drawdown, waking on Nvidia's next 10-Q receivables line in late February, on Amazon's annual report in early February, or on any hyperscaler cutting capital-expenditure guidance. Securities-lending transparency, waking on the 16 February comment close or on any further extension of the 29 March dissemination date. The national crime compact, waking on the model legislation due about 24 January. Section 1260H due process after <i>Hesai</i>, waking on the next delisting or a relisting of Novogene. Medicaid work requirements, waking on 30 June 2027 or on the first disenrollment counts from the ten opt-out states. Section 301 structural overcapacity, waking on a proposed action notice for any of the sixteen economies. <b>Triggers dated inside two weeks:</b> the section 232 battery comment close about <b>6 January</b>; the Medicaid mandate date of <b>1 January</b>; import and export price indexes on <b>17 December</b>; and the Ten Commandments item's real deadline, which is the opening of state legislative sessions in January.</p>
+
+  <p><b>Owed, highest value first.</b> A working AARO address or a substitute disclosure channel, two days running. The <i>Hesai</i> opinion itself, which the seventh lead leans on and did not read. Novogene's own complaint in the District of Columbia. The twenty-four states' complaint against the CFTC. The GAO Spotlight on the AI agent harness. HUD's FY2027 adjustment factor tables, which are on HUD User and not in the notice. The USTR report on Mexico, incorporated by reference into today's determination and not read. CSU's actual 2027 hurricane numbers. A vessel identification for the damaged Qatari carrier. Whether any governor has signed on to the crime compact. A count of Item 1.05 versus Item 8.01 cybersecurity filings across financial-sector registrants for November and December, which is the test the ninth lead names. And a step argument for <code>tools/chart_yield.py</code>, so the next index chart does not need a unit change to render.</p>
+
+  <p><b>Disclosure.</b> This brief is written by Claude, made by Anthropic. The first lead concerns the market value of Nvidia, whose chips train and serve models including this one, and the capital expenditure it discusses is the same build-out Anthropic's own capacity depends on. The standing rule is to disclose and run it; the lead says plainly that the equity has halved and names the three dated tests by which a reader would know whether the spending follows.</p>
+
+  <p><b>Standing question to the reader, unanswered since 11 September.</b> Oil strikes and the pump price run as one causal chain here, by your instruction. The question asked again in September was whether that still holds when the strait is the Bab el-Mandeb rather than Hormuz, because they are different waters with different war-risk listings and different products moving through them. Still unanswered, and it still changes how two threads are written.</p>
+
+  <p class="meta">The Brief &middot; Issue No. 103 &middot; Wednesday, 16 December 2026 &middot; written and checked between 01:44 and 03:10 Eastern. Everything above was fetched this morning unless dated otherwise. Where a document was read at source it says so; where it was not, it says that too.</p>
+</footer>
+
+</div>
+<script>
+document.getElementById('send').addEventListener('click', function () {
+  var out = [];
+  document.querySelectorAll('article, h2.section').forEach(function (el) {
+    var id = el.getAttribute('id') || 'section';
+    var sets = el.tagName === 'ARTICLE' ? el.querySelectorAll('fieldset') : [];
+    var lines = [];
+    sets.forEach(function (fs) {
+      fs.querySelectorAll('input[type=radio]:checked').forEach(function (r) {
+        lines.push('- ' + r.name + ': ' + r.value + ' (' + r.parentNode.textContent.trim() + ')');
+      });
+    });
+    if (lines.length) { out.push('## ' + id + '\n' + lines.join('\n')); }
+  });
+  var tier = [];
+  document.querySelectorAll('input[name=q_also]:checked').forEach(function (r) {
+    tier.push('- q_also: ' + r.value + ' (' + r.parentNode.textContent.trim() + ')');
+  });
+  if (tier.length) { out.push('## also-today\n' + tier.join('\n')); }
+  if (!out.length) { out.push('(no answers selected)'); }
+  var body = 'Feedback on issue No. 103, 16 December 2026.\n\n' + out.join('\n\n');
+  var url = 'https://github.com/historiocity/News-Agent/issues/new?labels=brief-feedback'
+    + '&title=' + encodeURIComponent('Brief feedback: 2026-12-16')
+    + '&body=' + encodeURIComponent(body);
+  window.open(url, '_blank');
+});
+</script>
+</body>
+</html>
