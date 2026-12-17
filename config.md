@@ -2916,6 +2916,49 @@ disclosure is marked Core in this file and has now gone two days entirely unchec
 highest-value owed item in the file.
 
 
+### 17 December 2026 — operational notes
+
+**`axios.com` 403, and it had been answering.** This is a new refusal, not a standing one. The
+pattern this file has recorded twice before — AAA from 5 December, bls.gov from 15 November — is
+that a host which starts refusing does not come back on its own and the cost is paid every morning
+until a substitute is found. Axios was a general-politics check rather than a unique source, so the
+cost today was zero. Recorded so that the first day is dated when it matters.
+
+**`mprnews.org` 404 on the feed address this file holds, on the one day it would have earned its
+place.** The third lead is a Minnesota story and Minnesota Public Radio was unreachable for it. Three
+substitutes carried it instead — `minnesotareformer.com`, `sahanjournal.com` and `startribune.com` —
+and all three are now on the watchlist as named sources rather than as emergency substitutes. A
+working MPR address goes on the owed list. The general rule stands: the day a source is needed is not
+the day to discover its address is wrong, so addresses are worth testing on quiet mornings.
+
+**The Federal Register API returns `{"count":0}` before the daily edition posts.** Queried at about
+04:00 Eastern with `conditions[publication_date][is]=2026-12-17`, the documents API returned a count
+of zero — not an error, not an empty page, a valid response meaning the edition is not up yet.
+Yesterday's edition carried 94 documents and was used instead, with the substitution stated in the
+masthead as a negative check. **Rule: a zero count from this API before about 06:00 Eastern means
+"not yet", never "nothing". Fall back to the previous day and say so in the issue.**
+
+**`federalregister.gov/documents/full_text/text/...` now serves a reCAPTCHA; `govinfo.gov` does not.**
+Confirmed again today on two documents. The working form is
+`https://www.govinfo.gov/content/pkg/FR-YYYY-MM-DD/html/<docnum>.htm`, which returns the full text as
+plain HTML with no challenge. Both of today's primary-source reads went through it.
+
+**An index entry is not a document, and today that was worth the fetch.** FR Doc 2026-25681 is titled
+"Authorizing the General Services Administration To Construct, Maintain, and Operate" — which, given
+this file's running coverage of the Washington construction programme, read like the triumphal arch.
+It is a presidential permit for the Douglas Commercial Land Port of Entry in Arizona. The brief
+reports the correction to its own expectation below the line and flags it in the masthead. This is the
+second time in eight days a Federal Register title has pointed one way and the document has gone
+another, and both times the only thing that caught it was reading the text.
+
+**Story-led sourcing chosen during lead selection, not after counting — second clean run.** The first
+sweep came in at 56 hosts with 26 outside the watchlist, which fails the half-outside rule. Per the
+standing rule the sweep was widened at the items marked unread rather than the count re-cut, giving
+65 / 35 / 62 answered. The widening added the three Minnesota outlets, the three Golan-adjacent
+sources and the four law blogs — every one of which is cited in the issue, none of them padding. The
+method is working but the first pass still under-reaches; the thing to try next is picking the
+story-led list before the standing set is opened at all.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3356,3 +3399,10 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | Section 301 structural overcapacity determinations | active | OPENED 16 DEC, LED THE ISSUE (10th). New subject, primary source. **USTR determination dated 11 DEC, published 16 DEC, FR Doc. 2026-25558: MEXICO's practices on structural excess capacity and production in manufacturing are "unreasonable" and burden or restrict US commerce, and are ACTIONABLE under section 301(b).** Investigation opened 11 MARCH 2026 (91 FR 12886) as ONE OF SIXTEEN — China, EU, Singapore, Switzerland, Norway, Indonesia, Malaysia, Cambodia, Thailand, Korea, Vietnam, Taiwan, Bangladesh, Mexico, Japan, India. Over 1,070 comments; hearings 5-8 MAY with ~140 witnesses; consultations 22 MAY "did not resolve U.S. concerns". Practices named: wage suppression and stagnation, labour-rights protection, informality, industrial plans, duty deferral/reduction for export inputs, export-focused tax incentives, failure to address NME imports and FDI. Programmes: IMMEX (>12.5 per cent of Mexican formal employment as of 2023), PROSEC, Regla Octava, VAT rebates, Plan Mexico. Sectors: autos, ICT, electrical, metals, health. Mexico's single-market argument rejected on the goods deficit going from -$105.4bn (2021) to -$197.0bn (2025). **NO ACTION YET — section V defers it to "subsequent proceedings".** **Wake trigger: a proposed action notice and comment period for ANY of the sixteen; or a second determination publishing. Owed: the USTR report on Mexico, incorporated by reference.** | 2026-12-16 (opened, led 10th) |
 | Ten Commandments displays and the Establishment Clause | active | OPENED 16 DEC, LED THE ISSUE (11th). New subject, primary source. **Supreme Court Order List 610 U.S., MONDAY 14 DECEMBER, CERTIORARI DENIED in three cases, captions and dockets transcribed from the list: 25-1360 BRUMLEY, SUPT., LA ED., ET AL. v. ROAKE, DARCY, ET AL.; 26-256 DIER, CHRISTOPHER v. LANDRY, GOV. OF LA, ET AL.; 26-257 NATHAN, MARA, ET AL. v. ALAMO HEIGHTS SCH. DIST., ET AL. (Texas). NO DISSENT OR STATEMENT NOTED.** Leaves standing a Fifth Circuit decision of APRIL narrowly upholding TEXAS SB 10 (K-12 only); the same court lifted the injunction on Louisiana's 2024 law (every K-12, college and university classroom at an institution taking state money) in FEBRUARY without reaching the merits, and posters went up over the summer. Stone v. Graham (1980), striking a materially identical Kentucky statute for want of a secular purpose, has NOT been overruled — the Fifth Circuit distinguished it and the Court declined to review the distinction. Louisiana AG Liz Murrill: the laws "continue to remain in effect". **Wake trigger: a bill filing in a state legislature outside the Fifth Circuit when sessions open in January — including FLORIDA, which convenes in January with a new governor — or a circuit split. Fifth Circuit opinions not read.** | 2026-12-16 (opened, led 11th) |
 | TrumpIRA.gov and federal listing criteria for retirement products | active | OPENED 16 DEC as a short. Primary source. **Treasury PRA notice, "TrumpIRA.gov Provider Data Collection", OMB control 1505-NEW, FR Doc. 2026-25620, published 16 DEC; comments to TrumpIRAFeedback@treasury.gov within 60 days.** Implements EXECUTIVE ORDER 14403. Treasury is "proposing criteria for financial institutions seeking to be listed" on a platform promoting the FEDERAL SAVERS MATCH and private-sector IRAs "that meet objective standards of cost, transparency, and quality", and will separately identify offerings meeting ADDITIONAL standards. Collects provider qualifications, regulatory standing, operational capabilities, offerings, investment options, fees, account features; participating providers also file PERIODIC AGGREGATED PARTICIPANT DATA (participation, account activity, contributions). 200 respondents, 2,400 annual responses, 2 hours each, 4,800 burden hours. **The mechanism: a federal department setting cost and quality thresholds for retail retirement products and publishing which ones clear them — product regulation via website rather than rule.** **Wake trigger: publication of the actual criteria, which are NOT in this notice and are the story.** Related: Retirement security and defined-benefit coverage. | 2026-12-16 (short) |
+| Nepal's contribution to UN peacekeeping and the UNDOF mandate | active | OPENED 17 DEC, LED THE ISSUE (7th). New subject. **Four Nepalese peacekeepers killed by Israeli artillery 16 Dec; Nepal the largest UNDOF contributor at 247 of >1,000; deadliest UNDOF year in more than four decades.** Watch: whether any investigation is agreed, and the mandate renewal. | 17 Dec 2026 |
+| The Greenacres Learjet crash and the NTSB final report | active | OPENED 17 DEC as a Florida item. **Preliminary report 16 Dec: two weather warnings unheeded, in-flight breakup, wreckage in eight locations, ventral fin 4.2 miles out, CVR unreadable so far, no FDR fitted.** Watch: whether the CVR is recovered; the final report, a year or more out. | 17 Dec 2026 |
+| Anti-Muslim attacks and the CAIR Florida designation | active | OPENED 17 DEC as a Florida item, continuing the 14 DEC Milwaukee lead. **Thonotosassa mosque threat 6 Dec; Rio Grande Valley arsons; Wheaton Quran burning; CAIR Florida ceased operations 5 Nov after the state designated it a domestic terrorist organisation and is suing.** Watch: the CAIR suit; any charge in Hillsborough. | 17 Dec 2026 |
+| 'Alligator Alcatraz' and the unreimbursed FEMA grant | active | OPENED 17 DEC as a Florida item. **Ossoff report 15 Dec alleges a pattern of abuse; DHS OIG confirmed cramped conditions and the caged enclosures in September; >$1bn spent, >$600m FEMA grant approved, state not fully reimbursed; 'Deportation Depot' still open.** Watch: the reimbursement; the Sanderson facility. | 17 Dec 2026 |
+| The Sentinel ICBM programme | active | OPENED 17 DEC as a short. **Cost and schedule slipping again; already past the statutory thresholds forcing restructure and recertification. The hard part is the 1960s silos, control centres and buried cable across five states, not the missile.** Watch: the cost report; the Minuteman III service-life decision. | 17 Dec 2026 |
+| Trump v. Carroll at the Supreme Court | active | OPENED 17 DEC as a short. **Certiorari granted on the $83.3m defamation judgment.** Watch: the questions presented — a narrow damages question leaves the verdict standing; a presidential-liability or public-figure question is a different case entirely. | 17 Dec 2026 |
+| House Ethics: Cuellar censure and $600,000 fine | active | OPENED 17 DEC as a short. **Committee recommends censure plus a fine of about $600,000 — a six-figure monetary penalty is unusual and implies a quantified improper benefit.** Watch: the report, which is where the figure comes from; whether the full House votes before the session ends. | 17 Dec 2026 |
