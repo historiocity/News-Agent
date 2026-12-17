@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Thursday, 17 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 104-grok &middot; Thursday, 17 December 2026 &middot; Grok edition</div>
+  <h1>Four states ask a court to halt the riskiest AI models until outsiders certify them, Lutnick faces the Senate over chips that reached China, Trump vetoes the Epstein enforcement bill, and Accenture beats forecasts while burning cash</h1>
+  <p class="sub">Eight stories at length, one local, 10 in brief. Built on the Issue 10 framework (<a href="2026-09-10b.html">2026-09-10b</a>). Every story carries one confidence marker, and every story where independent accounts disagreed has a divergence box: 9 boxes in all. Updates to this week&rsquo;s Pretti, Rays and stock-trading-ban items are under Also today.</p>
+  <p class="prov"><b>88 sources checked, 68 of them outside the watchlist.</b> I scanned 64 outlets&rsquo; feeds for the day&rsquo;s headlines (outlets with several feeds and the Google News queries are each counted once) and read 24 more sources and documents for the stories. I gathered from wires, primary documents and sources outside the watchlist first, and opened the last three Grok issues only afterwards, for accountability. Of the 9 lead stories, 5 are on subjects with no lead in recent Grok issues and 4 continue threads (Nvidia and export controls, the Epstein files, AI-driven intrusions, and Accenture), at the cap of four. Hormuz and the year-end Congress, both continuing, were held to Also today to stay under the cap. Independent accounts compared for each lead, or a primary document plus accounts: states&rsquo; AI suit, 5 read in full plus 1 headline; Lutnick and Nvidia, 4 plus 2 headlines; Epstein veto, the veto message plus 3; Justice breach and AI intrusions, 4 by extract on the breach plus 3 on Principal and banks, with Treasury data; Accenture, the release plus 2 and 2 headlines; chip fabs and AI debt, 4; Labor&rsquo;s AI hub, the hub page plus 2 accounts and 2 research papers; Google and the FTC, 2 plus 4 headlines; Sabal Trail, the company page plus 2.<br><br>
+  <b>Biggest story not on my list:</b> the four states&rsquo; suit against the frontier labs. A standing thread covers state AI <i>legislation</i>, but none anticipated attorneys general going to court under old common law. It leads. The negative check also brought in the Labor Department&rsquo;s AI jobs hub, the Google&ndash;FTC settlement, the Wall Street financing of New York fabs (found in Nikkei) and the Sabal Trail pipeline, and all five were promoted. Considered and left out: the Russia&ndash;Ukraine prisoner swap and Zelensky&rsquo;s clash with Trump, to keep Ukraine at the reader&rsquo;s settled balance; the Philippine vice-president&rsquo;s removal; the UN secretary-general deadlock; the Israeli strike on UN peacekeepers in Syria; Britain&rsquo;s ten-year plan; and the EU&ndash;India trade deal, none with a US channel strong enough. The ECB and Bank of England decide today, after this issue&rsquo;s cut-off, so they are not covered. No UAP release since 11 December, so none ran.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#states-sue-labs">Four states ask a federal judge to stop OpenAI, Anthropic, Google, Meta and SpaceX from training or releasing their riskiest models until outsiders certify them safe</a></li>
+    <li><a href="#lutnick-hearing">Lutnick testifies at 9 a.m. after a State Department cable says Commerce let $1.2 billion of chips flow to China through Taiwan, and Bessent says the H200 is the ceiling &ldquo;for now&rdquo;</a></li>
+    <li><a href="#epstein-veto">Trump vetoed the second Epstein files bill minutes before it would have become law; the House plans to override this morning</a></li>
+    <li><a href="#ai-hack-wave">AI-driven intruders reached a Justice Department alert system; Principal&rsquo;s chief executive says AI was involved in her firm&rsquo;s 12-day outage, and bank stocks have now fallen 12 sessions running</a></li>
+    <li><a href="#accenture-q1">Accenture beat forecasts with 5% growth and kept its full-year guidance, but its cash pile almost halved in a quarter of acquisitions and clients paid more slowly</a></li>
+    <li><a href="#fab-money">Samsung raises its Texas commitment to $133 billion and Wall Street banks take on Japan-backed fabs in New York, while lenders charge more to fund AI&rsquo;s data centres</a></li>
+    <li><a href="#si-workforce-hub">The Labor Department&rsquo;s new AI jobs tracker says there is no sign of widespread job loss; its own evidence shows entry-level hiring falling in the most exposed jobs</a></li>
+    <li><a href="#google-ftc-coppa">Google will pay $1 billion and let schools and parents switch off AI in Search, settling FTC charges that it put Gemini in front of under-13s without consent</a></li>
+    <li><a href="#local">Florida &amp; Tampa Bay &mdash; section</a></li>
+    <li><a href="#sabal-trail-2">Sabal Trail is planning a second gas pipeline down central Florida, and nobody has yet said if it is for AI data centres</a></li>
+    <li><a href="#also-today">Also today (10)</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (10)</a> &mdash; ranked below the line, each one opens.</p>
+</nav>
+
+<article id="states-sue-labs">
+  <h2>Four states ask a federal judge to stop OpenAI, Anthropic, Google, Meta and SpaceX from training or releasing their riskiest models until outsiders certify them safe</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+<p>The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed a joint complaint on Wednesday in the US District Court for the District of Rhode Island. It names Alphabet and Google, Anthropic, Meta, OpenAI and SpaceX, and four Chinese developers: Alibaba, DeepSeek, Moonshot AI and Z.ai. Two of the four attorneys general are Republicans (Kentucky and New Hampshire) and two are Democrats, so this is not a party-line suit.</p>
+<p>They are not asking for money. They want a preliminary injunction that stops the companies training or releasing &ldquo;high-risk AI&rdquo; until independent evaluators find it reasonably safe. The complaint defines high-risk AI as a model able to cause or materially facilitate large-scale harm, whether it acts on its own, malfunctions or is misused. The other remedies they ask for are specific:</p>
+<ul>
+<li>court-approved safety evaluators, paid for by the company, with the access an employee would have;</li>
+<li>mandatory disclosure of safety incidents and near misses;</li>
+<li>at least 10% of each lab&rsquo;s computing power spent on safety research, and no more than 10% on research to make models more capable;</li>
+<li>strict liability for harms caused by high-risk AI;</li>
+<li>no enforcement of confidentiality agreements that would stop whistleblowers;</li>
+<li>containment to stop models escaping their training environments, which the BBC reports has happened several times since July.</li>
+</ul>
+<p>The legal theory uses no new statute. The states rely on public nuisance, negligence, the federal children&rsquo;s privacy law (COPPA), and an old common-law doctrine. That doctrine says a company carrying on an &ldquo;abnormally dangerous&rdquo; activity, such as storing explosives, is liable for the harm whether or not it was careless. New Mexico&rsquo;s Ra&uacute;l Torrez called that the suit&rsquo;s most novel claim. The complaint uses the labs&rsquo; own public warnings about catastrophic risk as evidence. By TechCrunch&rsquo;s reading, it says Meta had five people working mainly on safety and alignment, and SpaceX&rsquo;s AI unit two or three through 2025. Sworn statements filed with the suit add more. A former Anthropic researcher, Mrinank Sharma, says the company narrowed its security commitments about eight days before the May 2025 Claude Opus 4 launch. Former OpenAI researchers say they were told to put a positive spin on evidence of model misbehaviour.</p>
+<p>Anthropic said it supports strong government oversight and independent evaluation required by law, but disagrees with the claims. No other defendant had commented in the accounts I read. The court-ordered restraints would expire if Washington enacted comparable rules. New Hampshire&rsquo;s attorney general presented that as giving the industry the level playing field it says it wants.</p>
+<p><b>Why it matters:</b> this is the first attempt to have a court, not a legislature, set safety conditions on frontier model development. Even partial success would make safety process a matter of legal discovery. Florida has its own suit against OpenAI, and on Wednesday a judge moved it from Highlands County to Hillsborough (see Also today). <b>What to watch:</b> the briefing schedule on the injunction motion, any motion to dismiss or transfer, and whether the Chinese defendants can even be served.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; does the suit ask to halt AI, or only the next generation?</span>
+    <p><b>What is disputed.</b> This is about how to characterise the suit, not about facts. Axios&rsquo;s headline says the states want to halt frontier AI development. The BBC stresses that the suit seeks no financial penalty and no restraint on commonly used commercial AI. CNBC puts it in the context of Democrats sweeping the midterms and the end of self-policing. TechCrunch stresses that it is bipartisan.</p>
+    <p><b>Why they differ.</b> The usual reasons first. A headline has to compress, and &ldquo;halt&rdquo; is the injunction&rsquo;s verb. The BBC took its framing from the plaintiffs&rsquo; own limiting language. CNBC&rsquo;s framing comes from its markets beat, where the question is what changes for listed companies after the election. TechCrunch&rsquo;s comes from a press briefing where Republican and Democratic attorneys general stood together. Each account reflects its access, and none misstates the complaint.</p>
+    <p><b>What it means for you.</b> The documents support the narrower reading. What the court would restrain is training and releasing new models above a harm threshold, not existing chatbots. The threshold is the whole case: a loose definition of &ldquo;high-risk&rdquo; covers every frontier release, and a tight one covers almost nothing. The judge&rsquo;s ruling on the preliminary injunction, and especially how it defines high-risk AI, will settle which reading was right.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; the same day, the voluntary route grew</summary>
+    <div class="exp">
+      <p>The suit came hours after President Trump said Microsoft and Amazon may sign his &ldquo;White House Accord&rdquo; on super intelligence. OpenAI, Anthropic, Nvidia, Meta, Google and SpaceX signed it in September. The accord is not legally binding. It commits signatories to make models work as intended, to fix problems quickly, and to have &ldquo;independent auditors&rdquo; check that their systems do not reach technical systems in unintended ways. Critics quoted by the BBC say it lets firms define safety on their own terms.</p>
+<p>So there are now two ways of checking the labs, and both lean on independent auditors. One is voluntary and run by the White House. The other would be compelled and supervised by a court. The difference is who chooses the auditor and who can enforce what the auditor finds. The states&rsquo; ask that 10% of compute go to safety and no more than 10% to capability research is the most intrusive term. It would reach into how labs spend their scarcest input.</p>
+<p>The sworn statements matter beyond this case. If a court accepts that a lab changed a published security commitment just before a launch, the statements become evidence in any later negligence claim, including by investors. On the same day, Brad Smith of Microsoft told the BBC that companies are struggling with AI-enabled cyberattacks and that next year will be ten times worse. That is the kind of executive admission the states&rsquo; complaint relies on.</p>
+    </div>
+  </details>
+  <p class="sources">Accounts compared: TechCrunch (the suit; separately, the sworn statements), BBC, CNBC, The Register, El Pa&iacute;s (English edition), read in full; Axios headline only (fetch refused); Tampa Bay Times on the Florida case (lede only, paywall). The complaint itself was not opened; its terms are as quoted by three outlets that agree on them. Links: <a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/">TechCrunch</a> &middot; <a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/">TechCrunch (sworn statements)</a> &middot; <a href="https://www.bbc.co.uk/news/articles/c3pw4glkp202o">BBC</a> &middot; <a href="https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html">CNBC</a> &middot; <a href="https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165">The Register</a> &middot; <a href="https://english.elpais.com/technology/2026-12-16/several-us-states-sue-ai-companies-over-ultrahazardous-activities.html">El Pa&iacute;s</a> &middot; <a href="https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai">Axios</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cq98xxl48wy6o">BBC (White House Accord)</a>.</p>
+  <div class="fb">
+    <p>Court-imposed AI safety: should this brief follow the case filing by filing?</p>
+    <label><input type="radio" name="fb-1" value="follow"> Yes, every ruling and filing</label>
+    <label><input type="radio" name="fb-1" value="rulings"> Only rulings</label>
+    <label><input type="radio" name="fb-1" value="less"> Less: wait for an outcome</label>
+  </div>
+</article>
+
+<article id="lutnick-hearing">
+  <h2>Lutnick testifies at 9 a.m. after a State Department cable says Commerce let $1.2 billion of chips flow to China through Taiwan, and Bessent says the H200 is the ceiling &ldquo;for now&rdquo;</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">Continues thread</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+<p>Commerce Secretary Howard Lutnick goes before the Senate Banking Committee at 9 a.m. ET today. Senators want to know if his department was too slow to stop advanced Nvidia chips reaching China through intermediaries. He pulled out of a 10 December hearing. The committee had already authorised a subpoena on 3 December in case he did not come voluntarily. In his prepared remarks, the Republican chairman, Tim Scott, says &ldquo;support for a nomination does not diminish our responsibility&rdquo; to exercise oversight. On Monday four senators from both parties asked Lutnick to suspend every active export licence for Nvidia AI chips going to China and to intermediaries in Singapore, Malaysia, Thailand and Vietnam.</p>
+<p>The new document is a State Department cable from June 2026, reviewed by CBS News. Diplomats in Taiwan described a &ldquo;systemic, industrial-scale diversion network&rdquo; and cited evidence that at least $1.2 billion of smuggled chips and hardware reached China through Taiwan-based networks in 18 months. One section of the cable is titled &ldquo;No U.S. Export Control Enforcement, No Fear.&rdquo; Commerce replies that it has the toughest enforcement record in its history: 18 people charged in six investigations, including Super Micro.</p>
+<p>The other open question is what Trump offered Xi. China&rsquo;s foreign ministry says Trump told Xi at Tuesday&rsquo;s dinner that the US was willing to export more chips. The administration told ABC that chip policy has not changed. On Wednesday Treasury Secretary Scott Bessent drew a line: nothing more advanced than Nvidia&rsquo;s H200 will be sold to China, though the ceiling will rise as Nvidia and AMD release newer chips. The H200 was approved for China in January, but Nvidia says it is no longer shipping it there, and Beijing has told its companies not to buy it.</p>
+<p>Two side stories have sources but are not part of the export case. New York&rsquo;s attorney general opened a civil investigation of Nvidia, with subpoenas issued in mid-November, after Jensen Huang disclosed his affairs (AP, confirming the Wall Street Journal). And police in Ontario, California, recovered about $200 million of stolen Nvidia chips after a freeway chase. That was cargo theft from a truck stop, and nobody has linked it to diversion.</p>
+<p><b>What to watch:</b> whether Lutnick says under oath when Commerce first saw the cable, whether he commits to suspending licences, and any written chip assurance from China&rsquo;s side.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; was enforcement lax or the toughest ever, and what did Trump promise Xi?</span>
+    <p><b>What is disputed.</b> There are two disputes about facts. First, State&rsquo;s diplomats say Commerce enforcement was so weak that smugglers stopped worrying about it, and Commerce says its enforcement record is the strongest ever. Second, Beijing says Trump offered more chips, and Washington says nothing has changed and the H200 is the cap.</p>
+    <p><b>Why they differ.</b> On enforcement, both claims can be true, because they measure different things. Commerce counts prosecutions, and those can rise. The cable describes how much is flowing, and that can rise faster. The cable is dated June, and some of the charges may have come after it. There is also an interest at work: the Commerce statement defends the secretary, and the cable reached CBS from people who wanted it seen. On China, each government&rsquo;s readout serves its own audience. Beijing gains by implying the door is open. Bessent gains by reassuring a Senate about to question his colleague.</p>
+    <p><b>What it means for you.</b> On enforcement, the evidence leans toward the cable: four senators from both parties are acting on it, and Commerce has not disputed the $1.2 billion figure. On China, believe the policy that has actually been applied, the H200 cap, which Nvidia is not even using. What would settle it: Commerce&rsquo;s year-by-year BIS enforcement figures, Lutnick&rsquo;s sworn answer on the cable, and any licence change published in the Federal Register.</p>
+  </div>
+  <p class="sources">Accounts compared: CBS News (the cable), CNBC (hearing and Scott&rsquo;s remarks), Reuters via the Straits Times (Bessent; the stolen chips), AP via PBS (New York investigation), ABC and Fox (China policy, headlines). Headlines only: NYT on Lutnick stalling crackdowns, Reuters on Raskin&rsquo;s probe of DOJ&rsquo;s handling of Huang and on Cantor Fitzgerald defending its Nvidia trades. The cable itself was not published. Links: <a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">CBS News (cable)</a> &middot; <a href="https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html">CNBC (hearing)</a> &middot; <a href="https://www.straitstimes.com/world/united-states/us-caps-chip-exports-to-china-at-nvidias-h200-for-now-bessent-says">Straits Times/Reuters (Bessent)</a> &middot; <a href="https://www.pbs.org/newshour/politics/ap-report-new-york-attorney-general-is-investigating-nvidia">PBS/AP (New York AG)</a> &middot; <a href="https://www.straitstimes.com/world/united-states/california-police-chase-leads-to-recovery-of-us200m-in-stolen-nvidia-chips">Straits Times/Reuters (stolen chips)</a>.</p>
+  <div class="fb">
+    <p>The Nvidia&ndash;Commerce story: right amount of space?</p>
+    <label><input type="radio" name="fb-2" value="right"> Right</label>
+    <label><input type="radio" name="fb-2" value="more"> More: it is the story of the year</label>
+    <label><input type="radio" name="fb-2" value="less"> Less: only when policy changes</label>
+  </div>
+</article>
+
+<article id="epstein-veto">
+  <h2>Trump vetoed the second Epstein files bill minutes before it would have become law; the House plans to override this morning</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip">Continues thread</span>
+    <span class="chip">Primary source</span>
+  </div>
+<p>Late on Wednesday, minutes before H.R. 185 would have become law without his signature, President Trump returned it to the House with a veto message. H.R. 185 is the Epstein Files Transparency Act II. It passed the House 419&ndash;4, and the Senate passed it unanimously on 2 December. It does not order a new release. It enforces the first act, which Trump signed in November 2025. Survivors, members of Congress and state officials would be able to sue the Justice Department in federal court over records it withheld or redacted, and the department would have less room to cite privacy or privilege.</p>
+<p>The veto message gives three arguments. First, the department has published more than 3.5 million pages and has &ldquo;already released every permissible Epstein document&rdquo; without violating victims&rsquo; privacy. Second, letting all 50 states&rsquo; attorneys general and thousands of local prosecutors sue would expose victims&rsquo; names and locations. Third, the bill is unconstitutional and would take resources from fighting crime. The message also says Trump was never a subject of the investigation, and it urges Congress to look at Democrats instead.</p>
+<p>The opposition is bipartisan. Republicans Tom Cotton, Thomas Massie (the sponsor) and Tim Burchett have criticised the veto, and Chuck Schumer called it &ldquo;pathetic&rdquo;. CNBC, citing MS NOW, reports that the House will vote on an override this morning. An override needs two-thirds of both chambers. On the passage votes the numbers are there, and it would be the first override of Trump&rsquo;s second term. It would also come in the last days of a Republican Congress before Democrats take over in January.</p>
+<p><b>Why it matters beyond the scandal:</b> the bill would let state officials sue a federal department over its records. The veto calls that unprecedented, and it is the part of the bill with lasting consequences. <b>What to watch:</b> the House tally this morning and whether the Senate votes before it leaves for the holidays.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; has the Justice Department released everything it can?</span>
+    <p><b>What is disputed.</b> This is a dispute about facts. The veto message says every permissible document is out. Massie and Al Jazeera&rsquo;s account say the department is still withholding millions of files and has redacted others heavily.</p>
+    <p><b>Why they differ.</b> &ldquo;Permissible&rdquo; is the department&rsquo;s own test, so both statements can be literally true. The department has an interest in defending its review, which it says involved more than 500 lawyers and reviewers. Massie has an interest in his bill. One fact cuts against the White House&rsquo;s privacy argument: in January a Wall Street Journal check found that the released files left 43 of 47 sampled victims&rsquo; names unredacted. The department&rsquo;s own process has already exposed victims, which makes &ldquo;we protect them, the states would not&rdquo; harder to sustain.</p>
+    <p><b>What it means for you.</b> The record supports the bill&rsquo;s premise that a large volume of material is still withheld under the department&rsquo;s own test. Whether the withholding is justified is the question the bill would put to judges. The override vote settles whether that happens. After that, the decisive evidence is the department&rsquo;s first court filing listing what it withheld and why.</p>
+  </div>
+  <p class="sources">Primary: the White House veto message on H.R. 185 (read in full). Accounts compared: CNBC, Al Jazeera, BBC, read in full; Axios, Washington Examiner, NYT and Reuters headlines. Passage votes: 419&ndash;4 per Al Jazeera; Senate unanimous per CNBC. Links: <a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/">White House veto message</a> &middot; <a href="https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html">CNBC</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next">Al Jazeera</a> &middot; <a href="https://www.bbc.co.uk/news/articles/cme399v0xq9ro">BBC</a>.</p>
+  <div class="fb">
+    <p>Epstein-files coverage: is the legal mechanism the right angle?</p>
+    <label><input type="radio" name="fb-3" value="yes"> Yes, the mechanism is the story</label>
+    <label><input type="radio" name="fb-3" value="politics"> I want the politics too</label>
+    <label><input type="radio" name="fb-3" value="less"> Less on this altogether</label>
+  </div>
+</article>
+
+<article id="ai-hack-wave">
+  <h2>AI-driven intruders reached a Justice Department alert system; Principal&rsquo;s chief executive says AI was involved in her firm&rsquo;s 12-day outage, and bank stocks have now fallen 12 sessions running</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">Continues thread</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+<p>The Justice Department confirmed on Wednesday that hackers breached a system it uses to send emergency alerts to staff. It called the system a &ldquo;legacy system that was being decommissioned&rdquo; and said there were no significant service disruptions. Gambit Security, an Israeli firm, found the intrusion because the attackers left logs on a server running ARTEX, a tool that chains several AI models together to carry out attacks. By Gambit&rsquo;s account, the attackers copied files from the system&rsquo;s databases on 10 December, probably including phone numbers and text messages, and used AI to look for further targets. Forbes, which broke the story, says the logs pointed to data on federal law-enforcement staff. The server was hosted on Amazon&rsquo;s GovCloud and was offline by 13 December.</p>
+<p>The way in was NemesIIS (CVE-2026-142748). It lets one web request with no login take over a server running classic ASP.NET on Microsoft IIS. Microsoft patched it on 8 December. CISA listed it as exploited the next day. Attackers then left web shells on 81 US government servers in under 13 hours on 9&ndash;10 December. SOCRadar counted successful exploitation at 96 organisations, most of them federal, state and local government.</p>
+<p>The money side is now visible. Principal Financial is one of the largest 401(k) providers, and its systems were locked for about 12 days from 2 December. Its chief executive, Deanna Strable, told CNBC there are &ldquo;signs that AI was involved&rdquo;. She said no money left the firm but some customers&rsquo; data was likely compromised. Three proposed class actions have been filed, and a person familiar told CNBC the Labor Department has opened an investigation. Allstate told the SEC this week that its outage was AI-driven. Anthropic has paused work with Mercor, a data-labelling contractor, after a hack there (Reuters, citing Forbes). The SPDR S&amp;P Bank ETF (KBE) fell for a record 12th straight session on Tuesday, down 13% over the run, and is in a bear market. Goldman&rsquo;s trading desk cites a flat yield curve and cyber risk, and says smaller banks are the bigger worry. The Treasury&rsquo;s own curve put the gap between the 2-year and 10-year yields at 0.19 percentage points on Tuesday.</p>
+<p><b>What to watch:</b> whether DOJ notifies affected staff, an OMB &ldquo;major incident&rdquo; report to Congress, and the first bank to name an AI-driven intrusion in a filing.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; what did the hackers take from Justice?</span>
+    <p><b>What is disputed.</b> This is a dispute about facts. Justice says the breach hit a retiring system and caused no significant disruption. It has not said whether any data was taken. Gambit says files were copied and Forbes&rsquo;s source says they hold data on law-enforcement personnel. SOCRadar told Forbes it saw this system on another group&rsquo;s target list, and has seen no successful breach of any department system in the activity it tracks.</p>
+    <p><b>Why they differ.</b> The mundane reason is access. Gambit saw the attackers&rsquo; own logs, so it knows what they reached. Justice sees its servers and is early in its investigation, and &ldquo;no service disruption&rdquo; answers a different question from &ldquo;no data loss&rdquo;. SOCRadar was tracking a different group&rsquo;s activity. There are interests too: security firms gain from finding breaches, and departments gain from keeping them small.</p>
+    <p><b>What it means for you.</b> The intrusion itself is confirmed by the department. That data was stolen is likely but not yet confirmed. Assume the contact data is exposed and expect phishing aimed at federal staff. A notice to affected employees or a major-incident report to Congress would settle it.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why bank stocks are pricing cyber risk now</summary>
+    <div class="exp">
+      <p>Bank stocks have three separate reasons to fall, and the cyber one is new. The first is the yield curve. With the Fed&rsquo;s December hike and two more projected for 2027, short rates have caught up with long rates. A flat curve squeezes the margin banks earn by borrowing short and lending long. Treasury&rsquo;s series shows the 2-year at 4.71% and the 10-year at 4.90% on Tuesday. BMO&rsquo;s rates strategist thinks the curve could invert before year-end. The second is the selling that began after the November midterms, which this brief first reported as a bear market on 13 December.</p>
+<p>The third is outage risk. A bank cannot let customers go two weeks without access to their money the way an insurer or a recordkeeper might. Missed payroll or withdrawals during a lockout bring provable losses and lawsuits, as Principal&rsquo;s three class actions show. Semafor quotes the head of the London Stock Exchange Group saying the firm may put cryptography spending ahead of new products. Goldman&rsquo;s note says the selling will not reverse until investors can &ldquo;underwrite the structural risk&rdquo;. In practice that means seeing a bank take an AI-speed attack and stay up.</p>
+<p>The defensive tools are moving just as fast. Google released Titanium, its first frontier model built for security work, to a small group of partners. Google says five research groups found more than 100 previously unknown flaws in critical systems with it in 48 hours. That is Google&rsquo;s own claim, and nobody has checked it independently.</p>
+    </div>
+  </details>
+  <p class="sources">Accounts compared on the Justice breach: Reuters, Politico, The Hacker News (summarising Forbes) and BleepingComputer, read through search extracts (the full articles would not open); Globe and Mail (Reuters copy). On Principal: CNBC interview and Semafor. On banks: CNBC, plus the Treasury daily par yield curve. Google Titanium: TechCrunch. Anthropic&ndash;Mercor: Reuters headline citing Forbes. Links: <a href="https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/">Reuters</a> &middot; <a href="https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051">Politico</a> &middot; <a href="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html">The Hacker News</a> &middot; <a href="https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/">BleepingComputer</a> &middot; <a href="https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html">CNBC (Principal)</a> &middot; <a href="https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html">CNBC (bank stocks)</a> &middot; <a href="https://www.semafor.com/article/12/16/2026/companies-adjust-to-a-reality-of-tech-outages-and-cyberattacks">Semafor</a> &middot; <a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/">TechCrunch (Titanium)</a> &middot; <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026">Treasury yield curve</a>.</p>
+  <div class="fb">
+    <p>AI-driven intrusions: keep tracking named victims?</p>
+    <label><input type="radio" name="fb-4" value="yes"> Yes, each named victim</label>
+    <label><input type="radio" name="fb-4" value="pattern"> Only when the pattern changes</label>
+    <label><input type="radio" name="fb-4" value="fin"> Only financial firms</label>
+  </div>
+</article>
+
+<article id="accenture-q1">
+  <h2>Accenture beat forecasts with 5% growth and kept its full-year guidance, but its cash pile almost halved in a quarter of acquisitions and clients paid more slowly</h2>
+  <div class="meta">
+    <span class="chip">US financials &amp; your employer</span>
+    <span class="chip">Continues thread</span>
+    <span class="chip">Primary source</span>
+  </div>
+<p>Accenture released first-quarter results for fiscal 2027, the three months to 30 November, before the market opened this morning. Revenue was $19.44 billion, up 4% in dollars and 5% in local currency. That beat the FactSet consensus of about $19.33 billion. New bookings were $21.45 billion, up 4% in local currency, split almost evenly between consulting ($10.79 billion) and managed services ($10.66 billion). The quarter included 32 bookings of $100 million or more. GAAP earnings per share were $4.06, against about $3.95 expected. The operating margin was 17.2%, 20 basis points above last year&rsquo;s adjusted figure. Investing.com reports the shares rose after the release. They had fallen 3% on Wednesday to $220.90.</p>
+<p>The guidance held. Full-year revenue growth is still 3&ndash;6% in local currency. The earnings-per-share range moved down to $14.11&ndash;$14.53 only because of a currency effect of about minus 2%, and in local terms it is unchanged. Second-quarter revenue is guided to $17.85&ndash;$18.50 billion, growth of 2&ndash;6% in local currency.</p>
+<p>The detail is less even than the headline. Health &amp; Public Service grew 10% in local currency and Communications, Media &amp; Technology 8%. Financial Services grew 2%, Products 1%, and Asia Pacific 2%. The Americas grew 5%. Chief executive Julie Sweet&rsquo;s statement credits &ldquo;opportunities created by AI&rdquo;, but the release does not give an AI bookings figure.</p>
+<p>Then the cash. Free cash flow was $0.78 billion, against $1.51 billion a year earlier. Clients took longer to pay: days sales outstanding rose to 54, from 50 in August and 51 a year ago. The company spent $4.59 billion buying businesses in the quarter, against $0.37 billion a year earlier. That does not yet include the $667 million GSX tender in Japan or Montreal&rsquo;s Indigo Consulting, both of which completed or were announced after the quarter ended. Cash on hand fell from $12.8 billion to $7.4 billion. The company still returned $2.8 billion to shareholders, kept full-year free-cash-flow guidance at $11.0&ndash;11.8 billion, and raised the dividend 5% to $1.71. The release puts headcount at about 815,000.</p>
+<p><b>What to watch:</b> the 8 a.m. call, for any AI revenue figure and for comment on pricing pressure in Financial Services.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a strong start, or a cash-thin quarter?</span>
+    <p><b>What is disputed.</b> This is about significance. Coverage so far follows the beat: earnings and revenue above consensus, guidance kept. The release&rsquo;s own cash-flow pages show free cash flow halved, cash down $5.4 billion, and clients paying four days slower.</p>
+    <p><b>Why they differ.</b> Timing first. Wire flashes are written in minutes from the headline numbers, and the cash figures sit on pages three and four. Interest second. The company&rsquo;s headline, &ldquo;strong start&rdquo;, is its own. The first quarter is typically Accenture&rsquo;s weakest for cash, which explains part of the drop, though not a halving. The acquisition spending is a choice, not a deterioration.</p>
+    <p><b>What it means for you.</b> Revenue and margin are solid. The slower collections are the number worth watching, and they are partly a judgement about clients&rsquo; budgets. Keeping full-year cash guidance despite a $0.7 billion shortfall in the first quarter means the rest of the year has to make it up. Second-quarter days sales outstanding, and whether the cash guidance survives the March quarter, will show which reading was right. Two items from this brief&rsquo;s 15 December issue, NHS England&rsquo;s &ldquo;inadequate&rdquo; rating and the IIT dispute, did not come up in the release.</p>
+  </div>
+  <p class="sources">Primary: Accenture&rsquo;s first-quarter fiscal 2027 release and its 8-K exhibit PDF (read in full). Accounts compared: Investing.com (search extract; page refused), Livemint (preview, read in full), StreetInsider and MarketScreener (headlines with consensus figures). The earnings call had not started at publication. Links: <a href="https://newsroom.accenture.com/news/2026/accenture-reports-first-quarter-fiscal-2027-results">Accenture release</a> &middot; <a href="https://newsroom.accenture.com/content/1qfy27-earnings/accenture-reports-first-quarter-fiscal-2027-results.pdf">8-K exhibit (PDF)</a> &middot; <a href="https://www.investing.com/news/earnings/accenture-tops-q1-estimates-shares-rise-on-strong-results-5092229">Investing.com</a> &middot; <a href="https://www.livemint.com/market/stock-market-news/accenture-q1-results-fy-2027-expectations-why-shares-fell-3-ahead-of-earnings-revenue-and-things-to-watch-11797487917176.html">Livemint</a>.</p>
+  <div class="fb">
+    <p>Coverage of Accenture: how hard should this brief look?</p>
+    <label><input type="radio" name="fb-5" value="hard"> As hard as any company: keep the cash and client detail</label>
+    <label><input type="radio" name="fb-5" value="light"> Lighter: results only</label>
+    <label><input type="radio" name="fb-5" value="more"> More: add the call</label>
+  </div>
+</article>
+
+<article id="fab-money">
+  <h2>Samsung raises its Texas commitment to $133 billion and Wall Street banks take on Japan-backed fabs in New York, while lenders charge more to fund AI&rsquo;s data centres</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+<p>Samsung says it will invest up to $133 billion in Texas, up from $37 billion. About $75 billion of that is for as many as three new fabs at Taylor that would make chips at 2 nanometres or finer. Samsung confirmed it will make the base dies for high-bandwidth memory (HBM) there, the part now in worldwide shortage. Tesla is the only named customer, under a $16.5 billion contract. Korean press reports that AMD and Nvidia will also be customers. The same week, Apple signed an $8.5 billion deal with Micron for modem memory made in Virginia from 2028. Apple says the money comes from its tariff refunds. Texas confirmed TSMC&rsquo;s $22.6 billion Brazos County fab, with nearly $300 million in state grants.</p>
+<p>The financing is the part with consequences for banks. Nikkei reports that JPMorgan and Bank of America will lend for two GlobalFoundries fabs in New York, worth up to $21 billion in all, under Japan&rsquo;s $550 billion investment pledge from the 2025 tariff deal. They will split the lending with the state-owned Japan Bank for International Cooperation, and Japan&rsquo;s export insurer will guarantee the US banks&rsquo; share. The first plant costs about $10 billion and is due to open in 2029. That is the third round of projects under the framework, which now totals about $123 billion.</p>
+<p>Lending to AI is getting more expensive. Morgan Stanley expects credit markets to fund more than half of the roughly $3.8 trillion that hyperscalers plan to spend in 2026&ndash;28. The Bank for International Settlements found that default-insurance spreads for AI hyperscalers widened 36 basis points between June and October, against 8 for other tech companies. Single-A data-centre asset-backed bonds now price about 257 basis points over Treasuries, up from 195 in the first quarter. S&amp;P&rsquo;s Naveen Sarma says more than $25 billion of SpaceX&rsquo;s $44 billion chip-finance package priced above 8%. Anthropic is reported to be raising about $17 billion for Nvidia chips, and OpenAI to be meeting resistance from banks (Semafor, citing Bloomberg).</p>
+<p><b>Why it matters:</b> the factories are being built on government guarantees and corporate cash. The data centres that would use the chips depend more and more on debt, and that debt is getting dearer as the Fed tightens. <b>What to watch:</b> whether the Japanese loan to the special-purpose vehicle is formally announced, and the prices on the next big data-centre bond deals.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; did Washington ask for a stake in Samsung?</span>
+    <p><b>What is disputed.</b> This is a dispute about facts. The Financial Times, citing several people familiar with the conversation, reported that before the August 2025 summit Lutnick told South Korea&rsquo;s president the US wanted a 15% stake in Samsung, and that President Lee threatened to cancel his visit. Lutnick, Korea&rsquo;s trade minister and Korea&rsquo;s presidential office all deny it and want the FT to retract.</p>
+    <p><b>Why they differ.</b> The FT&rsquo;s sources describe a private conversation, and the people denying it took part in it. Both governments have an interest in denying it. The report landed on the day Samsung announced the expansion, and on the eve of Lutnick&rsquo;s hearing. Taking a stake is not far-fetched: Washington took about a tenth of Intel in 2025. The denials are on the record. The FT&rsquo;s sources are not named.</p>
+    <p><b>What it means for you.</b> Treat the stake request as unconfirmed and the denial as interested. For now, Samsung&rsquo;s Texas expansion carries no equity condition anyone has shown. What would settle it: whether the FT stands by its story, and the terms of any federal chips award to the new Taylor fabs, which would have to disclose an equity condition if there is one.</p>
+  </div>
+  <p class="sources">Accounts compared: CNBC (Samsung; Apple&ndash;Micron; the stake denial; AI-debt survey), The Register (fab round-up), Nikkei Asia (bank financing), Semafor (AI funding). Headlines only: WSJ on AWS&rsquo;s $220 billion bill and MarketWatch on deficit risk premiums (page refused). The FT&rsquo;s stake story is known only through CNBC&rsquo;s account of it. CNBC dates Samsung&rsquo;s announcement Wednesday and the Register Tuesday; it does not matter to the story. Links: <a href="https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html">CNBC (Samsung)</a> &middot; <a href="https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html">CNBC (stake denial)</a> &middot; <a href="https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html">CNBC (Apple&ndash;Micron)</a> &middot; <a href="https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155">The Register</a> &middot; <a href="https://asia.nikkei.com/business/finance/jpmorgan-bofa-to-finance-21bn-japan-backed-chip-fabs-in-new-york2">Nikkei Asia</a> &middot; <a href="https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html">CNBC (AI debt)</a> &middot; <a href="https://www.semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds">Semafor</a>.</p>
+  <div class="fb">
+    <p>Chip-fab and AI-debt stories: more, less, or right?</p>
+    <label><input type="radio" name="fb-6" value="right"> Right</label>
+    <label><input type="radio" name="fb-6" value="finance"> More on the financing</label>
+    <label><input type="radio" name="fb-6" value="less"> Less</label>
+  </div>
+</article>
+
+<article id="si-workforce-hub">
+  <h2>The Labor Department&rsquo;s new AI jobs tracker says there is no sign of widespread job loss; its own evidence shows entry-level hiring falling in the most exposed jobs</h2>
+  <div class="meta">
+    <span class="chip">Macro &amp; markets</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+<p>The Labor Department and the White House&rsquo;s &ldquo;Super Intelligence Force&rdquo; launched the SI Workforce Hub on Wednesday. They describe it as the national centre for data on AI&rsquo;s effect on work, and say it has more than 40 founding partners. Its first report, which AP saw before release, concludes there is &ldquo;no evidence of widespread job loss&rdquo; from AI. Labor says it will work with the Census Bureau and the Bureau of Labor Statistics to keep the data current.</p>
+<p>The report counts 3.7 million job postings for AI-infrastructure occupations from January 2023 to September 2026, from the data firm Julius. These are advertisements, not hires. Indeed&rsquo;s data show data-centre postings more than doubled in two years while all postings fell 12%, and data-centre installation and maintenance jobs advertise about 42% more pay than similar work. The Census Bureau has logged about 5.8 million new business applications through November, the most for any year to that point.</p>
+<p>The report gathers outside findings on displacement and they conflict. Microsoft&rsquo;s data and the Yale Budget Lab find no clear divergence between more- and less-exposed jobs. The staffing firm Bullhorn finds placements in highly exposed occupations down 25% since early 2023, against 4&ndash;6% elsewhere. Stanford&rsquo;s Digital Economy Lab, using ADP payroll data, finds employment of 22-to-25-year-olds in the most exposed jobs about 19% below where it would otherwise be, mainly because fewer are hired. The Burning Glass Institute estimates the most exposed occupations lost about 820,000 jobs in 2023&ndash;25 while jobs that complement AI gained 1.4 million. Only about 2% of businesses using AI told Census they had cut jobs because of it. Use is still thin: Gallup says 16% of workers use AI daily, and the St. Louis Fed says AI assisted 5.3% of working hours in the third quarter.</p>
+<p><b>Why it matters:</b> this is the first official, recurring series on AI and jobs. It will shape the Fed&rsquo;s reading of a labour market it is now tightening against, and it will be quoted in every AI fight in the new Congress. <b>What to watch:</b> whether the hub publishes figures by age and occupation each month, and whether BLS data go into it unchanged.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; reassurance, or an early warning about junior jobs?</span>
+    <p><b>What is disputed.</b> This is about significance. AP&rsquo;s exclusive leads with AI &ldquo;changing jobs, not eliminating them&rdquo;. The report&rsquo;s own text, and the Stanford and Bullhorn data in it, put the effect on young workers and routine office jobs.</p>
+    <p><b>Why they differ.</b> Access and timing first. AP was briefed ahead of release, so its account follows the briefing&rsquo;s emphasis, and AP itself says the project is partly meant to reassure a sceptical public. The full report went up a day later with its caveats. There is also an interest: the hub belongs to an administration promoting AI. Its headline numbers measure job postings and business starts, which rise early, while the displacement evidence measures who gets hired. Both findings hold.</p>
+    <p><b>What it means for you.</b> The evidence supports both readings, at different levels. Total employment is not falling because of AI. Hiring at the bottom of AI-exposed career ladders is, and consulting and IT services are among the most exposed. If the 22-to-25 gap keeps widening in Stanford&rsquo;s next update and in BLS data split by age, the warning is the story. If it closes as the AI build-out keeps hiring, the reassurance is.</p>
+  </div>
+  <p class="sources">Primary: the SI Workforce Hub landing page (read). The report&rsquo;s figures come through PolicyQuant&rsquo;s detailed write-up (search extract) and AP (opening paragraphs; the full article would not open). Independent research checked: Stanford Digital Economy Lab working paper (August 2026) and a Census Bureau working paper on early-career hiring, both through abstracts. Bay News 9 carried the AP story. Excerpt-based where noted. Links: <a href="https://www.siworkforcehub.gov/">SI Workforce Hub</a> &middot; <a href="https://apnews.com/article/trump-ai-jobs-nvidia-hacks-278819ecc55d96fa621cc0d75a5e80cc">AP</a> &middot; <a href="https://policyquant.com/news/trump-si-workforce-hub-ai-jobs-tracker-3-7-million-openings-2026/">PolicyQuant</a> &middot; <a href="https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf">Stanford Digital Economy Lab</a> &middot; <a href="https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-27.pdf">Census working paper</a>.</p>
+  <div class="fb">
+    <p>Should the hub&rsquo;s monthly numbers become a standing item?</p>
+    <label><input type="radio" name="fb-7" value="yes"> Yes, every release</label>
+    <label><input type="radio" name="fb-7" value="big"> Only big moves</label>
+    <label><input type="radio" name="fb-7" value="no"> No</label>
+  </div>
+</article>
+
+<article id="google-ftc-coppa">
+  <h2>Google will pay $1 billion and let schools and parents switch off AI in Search, settling FTC charges that it put Gemini in front of under-13s without consent</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+<p>The Federal Trade Commission filed a complaint in federal court in California on Wednesday and settled it the same day. The complaint charges Google with violating the Children&rsquo;s Online Privacy Protection Act (COPPA). It says Google switched its Gemini chatbot on by default for children under 13 without explaining how it would collect and use their data, and without giving parents supervisory controls. It also says Google embedded AI features in Search with no option to turn them off. Google will pay $1 billion. An FTC official told Reuters that is the largest COPPA settlement ever, and the FTC confirmed the amount. The head of the FTC&rsquo;s consumer protection bureau, Christopher Mufarrige, called it a historic settlement that shows the price of taking control away from parents.</p>
+<p>The settlement also reverses a policy. Last month Google said schools that turned off AI features for K-12 accounts would lose Google Search altogether, and several large districts started looking at alternatives. Google now says administrators can choose a version of Search without AI Overviews, AI Mode or Lens that still has the web, image, video, news and book tabs, and parents get similar controls. New York City&rsquo;s schools chancellor called the outcome a result of the city&rsquo;s advocacy. A parents&rsquo; class action from eight states continues. Its lawyer says the settlement does not resolve Google&rsquo;s earlier conduct.</p>
+<p><b>Why it matters:</b> it is the first major enforcement treating an AI default as a children&rsquo;s privacy violation, The principle that AI must be optional where children are concerned will now be tested against every product that puts AI into search, email or classroom tools. Meta separately added teen break reminders this week after an $18 billion state settlement. The four-state suit in lead 1 also pleads COPPA.</p>
+<p><b>What to watch:</b> the consent order&rsquo;s compliance terms once the court enters it, and whether the FTC applies the same theory to other AI chatbots offered to minors.</p>
+  <p class="sources">Accounts compared: The Verge (with the FTC and Google statements) and Bloomberg via the Japan Times (complaint language), read in full; CBS, the Washington Post, France 24 and TechCrunch headlines. The accounts agree on the facts, so there is no divergence box. The FTC&rsquo;s own release could not be reached directly (the press-release index returned 404). Links: <a href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc">The Verge</a> &middot; <a href="https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/">Japan Times/Bloomberg</a> &middot; <a href="https://www.cbsnews.com/video/google-agrees-to-pay-1-billion-allow-schools-to-turn-off-ai-search-features-in-ftc-settlement/">CBS News</a>.</p>
+  <div class="fb">
+    <p>Kids and AI defaults: is this a beat you want followed?</p>
+    <label><input type="radio" name="fb-8" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-8" value="big"> Only big enforcement</label>
+    <label><input type="radio" name="fb-8" value="no"> No</label>
+  </div>
+</article>
+
+<h2 class="section" id="local">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged on a local bar: consequence for Pasco, Pinellas, Tampa and state government.</p>
+
+<article id="sabal-trail-2">
+  <h2>Sabal Trail is planning a second gas pipeline down central Florida, and nobody has yet said if it is for AI data centres</h2>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+<p>Sabal Trail Transmission, part-owned by FPL&rsquo;s parent NextEra, is planning a second gas line along its existing route from Alexander City, Alabama, to Reunion, near Kissimmee. The existing pipeline was built amid protests and went into service in 2017. The company&rsquo;s project page describes an &ldquo;expansion&rdquo; with new compressor horsepower and new pipe along or near the route through counties including Marion, Citrus, Sumter, Lake, Polk and Osceola. There is also an &ldquo;extension&rdquo; west into Mississippi. The page says the aim is to meet demand from population and economic growth and to serve &ldquo;new high-volume customers&rdquo;. It does not name them.</p>
+<p>The timetable is long. Landowner surveys and meetings are under way now. The company plans to file its federal application, a Section 7(c) certificate request to the Federal Energy Regulatory Commission, in the first quarter of 2028. It hopes to start construction in the second quarter of 2029 and deliver the first additional gas in the second quarter of 2030. The full scope depends on which customers sign up.</p>
+<p>The Tampa Bay Times reported the plan on Wednesday under the question in its headline. Its full text is behind the paywall, so this account rests on the company&rsquo;s page and on the advocates&rsquo; materials below. The Suwannee Riverkeeper group WWALS has held town halls since October. It argues the line is meant to fuel new gas power plants for hyperscale data centres. Its evidence is that NextEra&rsquo;s air permit application for a new power plant in Mitchell County, Georgia, names Sabal Trail as its gas source.</p>
+<p><b>Why it matters locally:</b> Sabal Trail feeds the intrastate lines that supply power plants serving Tampa and the rest of the peninsula, and Florida makes most of its electricity from gas. A large new block of demand, whether from data centres or anything else, affects what Florida utilities pay for gas and for pipeline capacity. Those costs eventually reach the fuel charge on bills in Pasco and Pinellas. <b>What to watch:</b> the FERC pre-filing docket, which would list interested shippers.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; population growth, or data centres?</span>
+    <p><b>What is disputed.</b> This is about facts, and it is not settled yet. The company says the line is for growth and unnamed &ldquo;high-volume customers&rdquo;. Opponents say it is for power plants built to serve AI data centres.</p>
+    <p><b>Why they differ.</b> The mundane explanation comes first. Pipeline companies do not name shippers before precedent agreements (the binding capacity contracts) are signed, and the page says the scope depends on commitments. There are interests on both sides: naming data centres would draw the moratorium politics that WWALS is organising around. The advocates&rsquo; evidence is one document, a Georgia power-plant permit, and it shows only that Sabal Trail gas will feed new generation. It does not show who will buy that power.</p>
+    <p><b>What it means for you.</b> The safe reading is that new power plants are a confirmed customer class. Whether those plants serve data centres is plausible but not shown. It would be settled by the shipper and precedent-agreement list in the FERC filing, and by whether Florida utilities&rsquo; next plans tie new gas units to large-load customers.</p>
+  </div>
+  <p class="sources">Primary: Sabal Trail Transmission&rsquo;s project page, timeline and route map (search extract). Accounts compared: WWALS/Suwannee Riverkeeper town-hall slides (advocate source, extract) and the Tampa Bay Times report (headline and summary only; paywall). Single newsroom, so treat the data-centre framing as the question it is. Links: <a href="https://www.sabaltrailtransmission.com/Project">Sabal Trail project page</a> &middot; <a href="https://www.wwals.net/pictures/2026-11-22--ai-datacenters-and-pipelines-slides/">WWALS slides</a> &middot; <a href="https://www.tampabay.com/news/environment/2026/12/16/florida-pipeline-natural-gas-sabal-trail-duke-energy-fpl/">Tampa Bay Times</a>.</p>
+  <div class="fb">
+    <p>Florida energy infrastructure: worth a local lead?</p>
+    <label><input type="radio" name="fb-9" value="yes"> Yes</label>
+    <label><input type="radio" name="fb-9" value="also"> Below the line</label>
+    <label><input type="radio" name="fb-9" value="no"> No</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">10 things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details class="short" id="hormuz-mines">
+  <summary><span class="chip">Energy &amp; grid</span> Iran&rsquo;s two navies say tankers hit mines in Hormuz under a &ldquo;new phase&rdquo; of control, and a tanker burned off Djibouti; CENTCOM says the main routes are clear. Brent is up about 1.6% to near $87.5, and US pump prices are still falling.</summary>
+  <div class="exp">
+<p>Iran&rsquo;s Revolutionary Guards navy says two tankers exploded after hitting mines east of the strait during a ship-to-ship crude transfer, with their transponders off and using what it called unauthorised routes. Iran&rsquo;s regular navy separately reports a tanker on fire after hitting a mine; it is not clear whether that is a third ship. Tehran says ships must get its permission to transit. Reuters could not verify either claim. Off Djibouti, the Dominica-flagged MT Lilac caught fire after what UKMTO called a strike by an unknown projectile: 19 people were rescued and 7 are missing. Treasury Secretary Bessent says Iran has no oil at sea for the first time since 1912 and that China is buying none. Front-month Brent traded near $87.5 and WTI near $79.8 early today. EIA&rsquo;s weekly survey still shows US retail gasoline at $3.533 on 14 December, down from $3.945 in mid-November, and Florida regular at $3.261, down 9.7 cents on the week. One causal chain: attacks lift crude futures a little; weak demand has kept the pump price falling. <i>Below the line because the price effect so far is small and the mine claims are not verified.</i></p>
+    <div class="div">
+    <span class="t">Divergence &mdash; mines, or no mines?</span>
+    <p><b>What is disputed.</b> This is about facts. Iran says tankers are hitting mines. CENTCOM said on Sunday that all primary transit routes were cleared of mines earlier this year and remain clear.</p>
+    <p><b>Why they differ.</b> Each side has an interest. Iran is trying to make its permission regime look enforceable, and the US is trying to keep insurers and shipowners using the routes. Iran&rsquo;s own account puts the ships on &ldquo;unauthorised&rdquo; routes with transponders off. CENTCOM&rsquo;s statement covers the primary routes, so both could be true.</p>
+    <p><b>What it means for you.</b> Treat the explosions as likely and the mine attribution as unverified. Watch war-risk insurance premiums and UKMTO incident notices, which would settle it.</p>
+    </div>
+    <p class="sources"><span class="chip">Independent corroboration</span> Reuters via the Straits Times (two reports), Oilprice (price ticker), Breitbart (Bessent remarks, Fox Business interview), EIA weekly retail gasoline series (US all grades; Florida regular). Headlines: WSJ and Semafor on widening strikes. Links: <a href="https://www.straitstimes.com/world/middle-east/iran-says-two-tankers-hit-mines-during-oil-transfers-as-part-of-new-hormuz-management-phase">Straits Times/Reuters (mines)</a> &middot; <a href="https://www.straitstimes.com/world/middle-east/djibouti-says-19-rescued-from-tanker-off-its-coast-search-for-7-continues">Straits Times/Reuters (Djibouti)</a> &middot; <a href="https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html">Oilprice</a> &middot; <a href="https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/">Breitbart (Bessent)</a> &middot; <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=emm_epm0_pte_nus_dpg&amp;f=w">EIA gasoline (US)</a> &middot; <a href="https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=pet&amp;s=emm_epmr_pte_sfl_dpg&amp;f=w">EIA gasoline (Florida)</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="congress-endgame">
+  <summary><span class="chip">US politics &amp; policy</span> The House rejected the $1.15 trillion defence bill a third time, 205&ndash;216, but renewed FISA 702 to June; the Senate passed a ban on Chinese cars to 2042, and the House votes on it this morning.</summary>
+  <div class="exp">
+<p>The NDAA failed because Democrats want limits on spending for the Iran war. Only four Democrats backed it, and 15 Republicans voted no, Burchett and Spartz among them. It has passed every year since 1961. Senate Majority Leader Thune said bipartisan talks on Iran language had failed, so the bill may pass to the Democratic Congress in January. The House renewed Section 702 surveillance 333&ndash;88, to 17 June 2027 rather than the three years leadership wanted. The Senate has not acted, and a court certification keeps collection running until 16 March. The Senate passed the Chinese-vehicle ban unanimously after narrowing the minority-ownership trigger. The ban would run to at least 2042, extend to heavy trucks and buses by 2032, and let Commerce extend it indefinitely. The aviation safety bill written after the midair crash at Washington&rsquo;s National Airport has cleared Congress. Update to this brief&rsquo;s 10 December report of the House vote to ban stock trading: the bill has stalled in the Senate. <i>Below the line because most of this is process without a final outcome; the car ban gets a full story if the House passes it.</i></p>
+    <p class="sources"><span class="chip">Independent corroboration</span> Al Jazeera/Reuters (NDAA), CBS News (FISA), Reuters via the Straits Times (car ban), read in full; The Hill, NYT and MarketWatch headlines (aviation bill; stock-trading ban). Links: <a href="https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time">Al Jazeera</a> &middot; <a href="https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/">CBS News</a> &middot; <a href="https://www.straitstimes.com/world/united-states/us-senate-passes-ban-on-chinese-cars-through-at-least-2042">Straits Times/Reuters</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="sec-short-reporting">
+  <summary><span class="chip">US financials</span> The SEC proposes to scrap the rule requiring hedge funds to report their short positions to it directly, and would have FINRA collect the data from brokers twice a month instead.</summary>
+  <div class="exp">
+<p>Published in today&rsquo;s Federal Register, the proposal would amend the rule requiring institutional investment managers to report gross short positions and activity to the SEC, and rescind the related form. Instead, a registered national securities association, which in practice means FINRA, would collect short-position data on managers&rsquo; accounts from member broker-dealers twice a month and publish it in aggregate. The SEC says the rule&rsquo;s purpose can be met more cheaply, while balancing the risk that disclosure reveals trading strategies against the benefits of transparency. Comments are due 16 February 2027. For a reader it means less detail reaches the regulator but a regular public series of aggregate short data; for funds, reporting goes from a filing of their own to data their brokers already hold. <i>Below the line because it is a proposal with two months of comment ahead.</i></p>
+    <p class="sources"><span class="chip">Primary source</span> Federal Register document 2026-25756 (SEC proposed rule, abstract and dates, read through the Register&rsquo;s API). No press coverage found yet. Links: <a href="https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting">Federal Register 2026-25756</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="pretti-warrant">
+  <summary><span class="chip">US politics &amp; policy</span> Update to yesterday&rsquo;s lead: Minnesota has a nationwide warrant out for the immigration agent charged with murdering Alex Pretti; he is believed to be in Texas and has not surrendered.</summary>
+  <div class="exp">
+<p>Hennepin County prosecutors say Jesus Ochoa, 44, has not turned himself in. They say they will seek extradition if he does not. If the case is moved to federal court, he can argue he is immune from state prosecution under the Constitution&rsquo;s supremacy clause, which is the question this brief flagged yesterday. County Attorney Mary Moriarty told NPR her office took the case because the state&rsquo;s own investigators were shut out and federal agencies withheld evidence. DHS calls the prosecution politically motivated. AP reports practical obstacles to getting him to Minnesota. <i>Below the line because nothing has moved legally since the charge; the first real test is a removal motion or an extradition hearing.</i></p>
+    <p class="sources"><span class="chip">Independent corroboration</span> BBC (read in full), NBC and AP (headlines), Breitbart (DHS statement, headline). Links: <a href="https://www.bbc.co.uk/news/articles/c8wy599yl94no">BBC</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="scotus-grants">
+  <summary><span class="chip">US politics &amp; policy</span> The Supreme Court will decide whether the federal government can take Trump&rsquo;s place as defendant in E. Jean Carroll&rsquo;s defamation case, and has taken New Jersey&rsquo;s assault-weapons and magazine ban.</summary>
+  <div class="exp">
+<p>The court granted the Justice Department&rsquo;s petition, which argues that Trump was acting as president when he made the statements. If the US is substituted, the claim against him personally would likely end, because the government is generally immune from defamation suits. The case covers the $83 million verdict. The justices did not act on Trump&rsquo;s own petition, which raises broader immunity questions. In the gun case, the full Third Circuit voted 10&ndash;5 to strike down New Jersey&rsquo;s ban on semiautomatic &ldquo;assault firearms&rdquo; and its limit on magazines over 10 rounds. Bans on large-capacity magazines exist in about a dozen states, so the ruling reaches beyond New Jersey. The court also vacated the lower-court ruling against Alabama&rsquo;s congressional map. <i>Below the line because these are grants of review; decisions come by June.</i></p>
+    <p class="sources"><span class="chip">Independent corroboration</span> SCOTUSblog (two reports, read in full); ABC, BBC and Bay News 9 (AP) headlines. Links: <a href="https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/">SCOTUSblog (Carroll)</a> &middot; <a href="https://www.scotusblog.com/2026/12/supreme-court-to-decide-constitutionality-of-large-capacity-magazines/">SCOTUSblog (magazines)</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fervo-doe">
+  <summary><span class="chip">Energy &amp; grid</span> The Energy Department will lend Fervo up to $4.8 billion to finish the first gigawatt of its Utah geothermal plant, with Google likely to take all of it.</summary>
+  <div class="exp">
+<p>The loan is for Cape Station, which Fervo says could eventually reach 8.4 gigawatts. Google has contracted 400 megawatts from 2028, with an option on 600 more through mid-2030. Fervo&rsquo;s first 33-megawatt block began commercial operation in September, 23 months after work started. Geothermal runs around the clock, which is what data centres want. Energy Secretary Chris Wright invested in Fervo in 2022 while running Liberty Energy, a connection worth noting on any federal loan. In the same vein, Utility Dive reports that Georgia&rsquo;s regulators have ordered large-load customers to cover extra fuel costs. I saw only the headline; the page refused the fetch. <i>Below the line because it is one financing decision; the Georgia ruling could become a lead once its terms are readable.</i></p>
+    <p class="sources"><span class="chip">Single-sourced</span> TechCrunch (read in full); Utility Dive (headline only, fetch refused). The DOE announcement was not opened. Links: <a href="https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/">TechCrunch</a> &middot; <a href="https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/">Utility Dive</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="tiktok-eu">
+  <summary><span class="chip">World economy</span> The EU fined TikTok &euro;1.91 billion ($2.04 billion) for &ldquo;addictive design&rdquo; under the Digital Services Act and ordered changes; TikTok will appeal.</summary>
+  <div class="exp">
+<p>The Commission says infinite scroll, autoplay and highly personalised feeds encourage compulsive use. Tech chief Henna Virkkunen compared the app to a slot machine. TikTok says the decision was political and that the Commission disregarded its proposals. The US channel is indirect. This is the first DSA penalty aimed at a product&rsquo;s design rather than its content. Meta and YouTube use the same design features, and Washington has treated DSA enforcement against US platforms as a trade grievance. <i>Below the line because the remedy applies in Europe and the fine hits a company whose US business is now run separately.</i></p>
+    <p class="sources"><span class="chip">Independent corroboration</span> CNBC (read in full); BBC, FT, NYT and Sky News headlines. Links: <a href="https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html">CNBC</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="colombia-deal">
+  <summary><span class="chip">World economy</span> The US and Colombia say they have substantially concluded a reciprocal trade deal: Colombia drops its remaining farm tariffs and quotas and the US offers preferential or most-favoured-nation treatment on some Colombian goods.</summary>
+  <div class="exp">
+<p>The joint statement covers both halves. On the legal mechanism: Colombia commits to drop remaining tariffs and quotas on US agricultural imports, accept US auto standards, streamline approvals for US drugs and medical devices, allow paperless pre-arrival customs processing, and give US electronic-payments companies nondiscriminatory treatment. It also commits on labour and on illegal logging. On the market side: the US commits only to preferential or most-favoured-nation treatment for &ldquo;certain&rdquo; Colombian exports, which are not yet named. The countries will &ldquo;continue to negotiate&rdquo;, so the text is not final. For card networks such as Visa and Mastercard, the payments clause is the part with commercial value. <i>Below the line because it is a framework, not an agreement, and the US side has no product list.</i></p>
+    <p class="sources"><span class="chip">Primary source</span> White House joint statement, 16 December (read in full). The Hindu headline on Colombia ending some tariffs. Links: <a href="https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/">White House joint statement</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="rays-tif">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Hillsborough commissioners voted unanimously to draft a tax-increment district around the planned Rays stadium, the step after yesterday&rsquo;s $263 million bond validation.</summary>
+  <div class="exp">
+<p>The district would keep the growth in property taxes from the mixed-use development next to the ballpark, on Hillsborough College&rsquo;s Dale Mabry campus, and spend it on improvements there. Commissioner Ken Hagan said it is &ldquo;not new taxation&rdquo;. That is accurate only in the sense that tax rates do not rise. Revenue that would otherwise go to the county&rsquo;s general fund stays inside the district. Tampa earlier carved the site out of the Drew Park tax district. The $2.36 billion stadium cost is split among the team, the city and the county. <i>Below the line because the vote only orders an ordinance to be drafted; the adoption vote and the bond validation ruling come next.</i></p>
+    <p class="sources"><span class="chip">Single-sourced</span> WUSF (read in full); Tampa Bay Times headline. Follows this brief&rsquo;s 16 December local lead on the bonds. Links: <a href="https://www.wusf.org/sports/2026-12-16/hillsborough-commission-agrees-to-draft-plan-for-tax-increment-district-for-rays-stadium-site">WUSF</a>.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-openai-venue">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> A judge moved Florida&rsquo;s lawsuit against OpenAI from Highlands County to Hillsborough, at OpenAI&rsquo;s request, so the state&rsquo;s AI case will be heard in Tampa.</summary>
+  <div class="exp">
+<p>Attorney General James Uthmeier filed the suit in Highlands County. OpenAI argued that venue was inconvenient and had no connection to the claims, and a Highlands judge agreed to transfer it. The case now sits in the 13th Judicial Circuit in Tampa, alongside the four-state federal suit in lead 1 as one of the state-level efforts to hold AI companies liable under existing law. The details of the claims are behind the Times&rsquo; paywall; WFLA&rsquo;s report also could not be opened. <i>Below the line because a change of venue changes the courtroom, not the case.</i></p>
+    <p class="sources"><span class="chip">Single-sourced</span> Tampa Bay Times (headline, dek and photo caption only; paywall); WFLA headline (fetch refused). El Pa&iacute;s also lists Florida among states already suing AI firms. Links: <a href="https://www.tampabay.com/news/florida-politics/2026/12/16/florida-open-ai-chat-gpt-lawsuit-hillsborough-uthmeier-highlands-venue/">Tampa Bay Times</a> &middot; <a href="https://www.wfla.com/news/hillsborough-county/highlands-county-judge-rules-to-move-florida-lawsuit-against-openai-to-hillsborough-county/">WFLA</a>.</p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb" style="border-top:1px solid var(--rule); padding-top:1rem; margin-top:1.5rem;">
+  <p><b>One question about this whole section:</b> were the right things ranked below the line?</p>
+  <label><input type="radio" name="fb-also" value="right"> About right</label>
+  <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+  <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped entirely</label>
+  <label><input type="radio" name="fb-also" value="fewer"> Fewer short items, more depth up top</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Sources checked this run &mdash; 88, of which 68 outside the watchlist</h4>
+  <p><b>Pointed at by a thread (20):</b> Federal Reserve press releases, Federal Register, Federal Register API (SEC short-reporting proposal), Treasury daily par yield curve, EIA weekly retail gasoline (US and Florida), Oilprice, Department of War UAP release page (search extract), Accenture Q1 FY27 release and 8-K exhibit, SEC, CISA, SCOTUSblog, White House, Utility Dive, WUSF, Tampa Bay Times, WFLA, Fox 13, Bay News 9, CNBC, Google News (Accenture, Lightning and Tampa Bay queries).</p>
+  <p><b>Not pointed at by any thread (68):</b> the other outlet feeds, scanned for headlines (ABC News, ABC Australia, Al Jazeera, Ars Technica, Axios, Banking Dive, Bay News 9, BBC (three feeds), Breaking Defense, Breitbart, CBC, CBS, CISA, CNBC (three feeds), Daily Wire, Defense One, DOJ, Deutsche Welle (two feeds), El Pa&iacute;s, Washington Examiner, Fed press releases, Federal Register, Fox 13, Fox News (two feeds), France 24, Financial Times, Wired, Google News (top, business, world, tech, Reuters, Accenture, Lightning and Tampa Bay queries), Haaretz, The Hill, The Hindu, Irish Times, Japan Times, Kyiv Independent, Le Monde, MarketWatch, NBC, NHK, Nikkei Asia, New York Post, New York Times, Oilprice, PBS, Politico, ProPublica, Reason, SCMP, SCOTUSblog, SEC, Semafor, Sky News, SpaceNews, STAT, Straits Times, Tampa Bay Times, TechCrunch, The Register, Times of Israel, Utility Dive, The Verge, WFLA, White House, WSJ, WUSF), and the further sources read for stories: Investing.com (search extract), Livemint, StreetInsider and MarketScreener (headlines), White House veto message on H.R. 185, White House US&ndash;Colombia joint statement, Politico (search extract), The Hacker News (search extract), BleepingComputer (search extract), Reuters on the Justice breach (search extract), Globe and Mail, AP (partial), SI Workforce Hub, PolicyQuant (search extract), Stanford Digital Economy Lab paper (abstract), Census Bureau working paper (abstract), Sabal Trail project page (search extract), WWALS / Suwannee Riverkeeper slides (extract), Beloud (TBT summary), The Verge (FTC settlement).</p>
+  <p>Paywalled outlets (NYT, Tampa Bay Times, WSJ/MarketWatch, Bloomberg, FT) were used only as signals that a story exists. Each such story is either stood up elsewhere or labelled. Source lines mark items that rest on search-engine extracts or headlines.</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The four-state suit to restrain frontier AI. It sits next to the state-AI-legislation thread but no thread anticipated it, and it leads. The Labor AI hub, the Google&ndash;FTC settlement, the bank financing of New York fabs and the Sabal Trail pipeline also came from outside every thread and were promoted. Considered and left out for lack of a US channel, or under the anti-topics or the Ukraine-balance preference: the Russia&ndash;Ukraine prisoner swap and Zelensky&rsquo;s rebuttal of Trump; Sara Duterte&rsquo;s removal in the Philippines; the UN secretary-general deadlock; the Israeli strike on Nepalese peacekeepers in Syria; Burnham&rsquo;s ten-year plan for Britain; the EU&ndash;India trade deal and the EU&rsquo;s 22nd Russia sanctions package; the Indian coal-mine blast; the Kenyan anthrax deaths; the Learjet crash report; and the Lightning&rsquo;s trade of Coburn and Paquette to Ottawa before tonight&rsquo;s game with Calgary (sports results and transfers are an anti-topic). The ECB and Bank of England decisions fall after publication.</p>
+
+  <h4>Accountability to the last three issues</h4>
+  <p><b>Lutnick hearing (14 and 15 December):</b> it was set for Thursday, and it is happening this morning (lead 2). <b>Allstate (16 December):</b> the AI-attack pattern now includes Principal&rsquo;s chief executive on the record and a Justice Department system (lead 4). <b>Accenture (15&ndash;16 December):</b> results arrived as scheduled (lead 5). The NHS England and IIT questions are still open and were not addressed in the release. <b>Pretti and the Rays bonds (16 December):</b> follow-ups are under Also today. <b>Stock-trading ban (10 December):</b> the House-passed bill has stalled in the Senate (Also today). <b>New York Fed on AI inflation, the G20 Doral AI language, PPI:</b> I swept for new facts and found none that met the bar. Today&rsquo;s Federal Register confirms interest on reserves at 4.15%, consistent with the 16 December issue&rsquo;s 4.00&ndash;4.25% target range. No earlier Grok framing was found to be wrong on fact today, so there is no correction box.</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>UAP disclosure (ninth PURSUE release on 11 December; the Department of War says the next is in preparation, nothing posted since) &middot; Treasury issuance and debt service (yield curve read for lead 4; no auction or buyback news) &middot; Oracle and AI financing (folded into lead 6) &middot; credit-card rate cap &middot; Florida Amendment 3 &middot; Tampa Electric&rsquo;s Big Bend conversion &middot; Fed Governor Cook.</p>
+
+  <h4>Could not reach</h4>
+  <p>Fetches failed or returned nothing for the Guardian (four feeds), Lawfare, NPR, AP top-news, Yahoo Finance, Euronews, the BBC main feed, and the American Banker, EIA news and Der Spiegel feeds (empty). Article pages that refused direct fetches: Axios, The Hill, Investing.com, MarketWatch, Times of Israel, Utility Dive, WFLA, AP (partial through another route), the SI Workforce Hub report itself, and the FTC press-release index (404). Their content is used through search extracts or other outlets and labelled. The four-state complaint, the FTC complaint and the DOE loan announcement were not opened. The Tampa Bay Times is paywalled beyond the lede. X and YouTube were not used.</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Grok edition for 17 December, run by Grok Bot on the standing morning-brief routine. Markup built from the framework of <a href="2026-09-10b.html">2026-09-10b</a> (Issue 10), not from a prior Grok issue.</li>
+    <li>Eight lead stories, one local, 10 short items. 5 leads are subjects with no recent lead; 4 are follow-ups, at the cap of four.</li>
+    <li>19 confidence markers, one per story (11 Independent corroboration, 5 Primary source, 3 Single-sourced), and 9 divergence boxes.</li>
+    <li>Reader feedback re-read (brief-feedback issues, open and closed): nothing new since September. Settled preferences applied: single-sourced items run with the label, one causal chain for oil and the pump (Also today), Fed prints and decisions only (no Fed state-of-play today), trade stories with both mechanism and market halves (Colombia), and Ukraine at its current balance.</li>
+    <li>Config: the live config.md is about 1.2 MB. I read its standing sections (beats, altitude bar, local scope, anti-topics, settled preferences) and not the operational log, which also keeps this edition independent of the other edition&rsquo;s notes.</li>
+    <li>Pre-publish audit: the draft was frozen before I opened the day&rsquo;s Claude edition. I then compared marker and box counts (its 22 markers and 7 boxes against this edition&rsquo;s 19 and 9) and checked the two subjects we share, the Lutnick hearing and the Epstein veto, for factual conflicts. I found none, and no story selection, order, headline or copy changed as a result. The layout was checked against Issue 10, and the repo validator passes with advisory warnings only.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  \u2192 " + i.value + "");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 104-grok — 17 December 2026, Grok edition\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-17-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
