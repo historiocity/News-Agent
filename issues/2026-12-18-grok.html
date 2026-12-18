@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Friday, 18 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 105-grok &middot; Friday, 18 December 2026 &middot; Grok edition</div>
+  <h1>Congress overrides Trump&rsquo;s Epstein veto, Tokyo and Frankfurt hike back-to-back as the 10-year hits 4.99%, and Washington targets reverse acquihires</h1>
+  <p class="sub">Ten stories at length (including Florida &amp; Tampa Bay), ten in brief. Built from the Issue 10 (<code>2026-09-10b.html</code>) framework.</p>
+  <p class="prov"><b>54 sources checked, 44 of them outside the watchlist (81.5%).</b> Eight lead stories are on subjects with no lead in the last three Grok editions; two continue threads from Thursday (Epstein veto override and Lutnick&rsquo;s Senate hearing), well under the cap of four. <b>Independent accounts compared per lead:</b> 3 to 6 independent newsrooms or primary documents per lead (mean 4.2). <b>Biggest story not on my list:</b> the Pentagon&rsquo;s plan to send hundreds of troops to Guant&aacute;namo Bay as pressure intensifies on Cuba &mdash; it surfaced in the negative check, cleared independent corroboration across five newsrooms, and enters today&rsquo;s leads as story 7.</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#epstein-override">Congress overrides Trump&rsquo;s Epstein files veto 415&ndash;5 and 98&ndash;1, delivering the first veto defeat of his second term</a></li>
+    <li><a href="#boj-ecb-treasury">The Bank of Japan hikes to a 31-year high of 1.50% a day after the ECB hits 2.75%, while the US 10-year climbs to 4.99%</a></li>
+    <li><a href="#lutnick-senate">Lutnick deflects blame over Nvidia&rsquo;s Singapore chip pipeline, then tells senators Jensen Huang should be investigated</a></li>
+    <li><a href="#doj-debanking">Justice Department debanking report names JPMorgan, Bank of America, Wells Fargo, Capital One and TD &mdash; and finds no federal crime</a></li>
+    <li><a href="#ftc-doj-acquihire">FTC and DOJ declare AI &ldquo;reverse acquihires&rdquo; subject to pre-merger antitrust filings</a></li>
+    <li><a href="#anthropic-17b">Anthropic is in talks to borrow $17 billion from Blackstone, Apollo and Goldman Sachs to buy Nvidia chips</a></li>
+    <li><a href="#cuba-gitmo">The Pentagon plans to send hundreds of troops to Guant&aacute;namo Bay as Washington turns up regime-change pressure on Cuba</a></li>
+    <li><a href="#hormuz-oil-pump">Iran strikes at least eight tankers in a single day, pushing WTI past $81 even as US pump prices keep falling</a></li>
+    <li><a href="#fed-thresholds">The Fed proposes indexing more than 20 bank regulatory thresholds every five years, drawing a sharp dissent from Governor Barr</a></li>
+    <li><a href="#tampa-charter-vetoes">Florida &amp; Tampa Bay: Tampa City Council overrides three Castor vetoes, putting an independent Inspector General on the March ballot</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (10)</a> &mdash; ranked below the line, each one opens.</p>
+</nav>
+
+<article id="epstein-override">
+  <h2>Congress overrides Trump&rsquo;s Epstein files veto 415&ndash;5 and 98&ndash;1, delivering the first veto defeat of his second term</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip">Continuing thread</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Both chambers of Congress overrode President Trump&rsquo;s veto of the Epstein Files Transparency Act II (H.R. 185) on Thursday, enacting the disclosure law over White House objections by margins of 415&ndash;5 in the House and 98&ndash;1 in the Senate. It is the first veto override of Trump&rsquo;s second term and a rare bipartisan break by a Republican-led Congress just weeks before Democrats assume control of the incoming chamber.</p>
+  <p>Only five House Republicans &mdash; Reps. Chuck Edwards of North Carolina, Clay Higgins of Louisiana, Tom McClintock of California, Andy Ogles of Tennessee, and John Rutherford of Florida &mdash; voted to sustain the veto, alongside twelve non-voters. In the Senate, Alabama Republican Tommy Tuberville cast the lone vote with the White House; Connecticut Democrat Chris Murphy missed the roll call while recovering from a stroke. Trump had vetoed the measure late Wednesday, branding it unconstitutional and an &ldquo;anti-victim disaster&rdquo; and mocking lawmakers for having the &ldquo;Epstein Yips.&rdquo;</p>
+  <p>Enactment converts a political standoff into a statutory compliance clock for the Justice Department. The statute compels a broader release of federal records tied to Jeffrey Epstein&rsquo;s network and prosecutions than the administration had voluntarily disclosed, tightening redaction standards and forcing formal justifications for any material withheld.</p>
+  <p><b>What to watch:</b> the Justice Department&rsquo;s initial production schedule and whether the White House invokes executive privilege or victim-privacy litigation to narrow what actually reaches the public docket.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; constitutional overreach or routine statutory oversight?</span>
+    <p><b>What is disputed (significance dispute).</b> The vote tallies and statutory text are not in dispute across five independent newsrooms. The clash is over what the override does to executive authority: the White House frames H.R. 185 as an unconstitutional intrusion into prosecutorial files that endangers victim privacy, while overriding Republicans and Democrats frame it as mandatory transparency after executive stonewalling.</p>
+    <p><b>Why they differ.</b> Vantage and political exposure explain the gap. Trump is defending executive-branch control over Justice Department investigative files and attempting to contain political fallout inside his own coalition; lawmakers facing voters saw sustaining a veto on Epstein records as politically indefensible, producing near-unanimous defection even among reliable allies.</p>
+    <p><b>What it means for the reader.</b> Congress has settled the legislative question decisively, so the White House&rsquo;s constitutional objection carries no immediate legal force unless DOJ challenges specific disclosure clauses in court. Watch for the first Justice Department compliance filing or an Office of Legal Counsel memo asserting narrowed redaction authority &mdash; that will settle whether the override produces new documents or a fresh separation-of-powers lawsuit.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <div class="exp">
+      <p>Thursday&rsquo;s rapid sequence &mdash; veto Wednesday night, House and Senate overrides within twenty-four hours &mdash; underscores how little leverage the White House held once the bill cleared both chambers overwhelmingly earlier this month. As tracked in <a href="2026-12-17-grok.html">Thursday&rsquo;s edition</a>, Trump signed his veto minutes before the bill would have become law automatically, banking on Republican leadership to slow-walk or quietly bury an override vote during the lame-duck calendar. Instead, leadership allowed an immediate floor vote rather than force members into a recess defending a pocket-veto-adjacent maneuver.</p>
+      <p>The institutional consequence goes beyond the Epstein docket itself. A 98&ndash;1 Senate override demonstrates a working bipartisan threshold for compelled executive-branch record releases at the exact moment congressional oversight committees prepare to change hands in January. Agencies that have relied on blanket deliberative-process or ongoing-investigation withholdings now face a clearer template for statutory overrides when an issue unites populist conservatives and Democrats.</p>
+      <p>Still, statutory mandates rarely translate into instant document dumps. Under prior transparency statutes, the Justice Department has used line-by-line victim-privacy reviews, grand-jury secrecy rules (Federal Rule of Criminal Procedure 6(e)), and third-party notice procedures to stretch releases over months. The decisive test will be whether H.R. 185&rsquo;s statutory deadlines carry judicial enforcement teeth or rely on congressional contempt proceedings.</p>
+    </div>
+  </details>
+  <p class="sources">5 independent accounts compared: <a href="https://apnews.com/article/epstein-files-trump-veto-congress-override-de06349c70ec020b657821abf48e9105">AP</a> &middot; <a href="https://www.reuters.com/5f374b32b07b/legal/government/congress-races-override-epstein-veto-unusual-rebuke-trump-2026-12-17/">Reuters</a> &middot; <a href="https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency">NPR</a> &middot; <a href="https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/">Washington Post</a> &middot; <a href="https://rollcall.com/2026/12/17/veto-override-epstein-trump/">Roll Call</a> &middot; <a href="2026-12-17-grok.html">prior issue</a></p>
+  <div class="fb">
+    <p>Follow DOJ&rsquo;s compliance with the Epstein disclosure statute?</p>
+    <label><input type="radio" name="fb-epstein" value="follow-compliance"> Yes &mdash; track actual document releases and any court challenges</label>
+    <label><input type="radio" name="fb-epstein" value="close"> No &mdash; the override resolves the political story</label>
+  </div>
+</article>
+
+<article id="boj-ecb-treasury">
+  <h2>The Bank of Japan hikes to a 31-year high of 1.50% a day after the ECB hits 2.75%, while the US 10-year climbs to 4.99%</h2>
+  <div class="meta">
+    <span class="chip">Macro &amp; markets</span>
+    <span class="chip">US debt &amp; fiscal</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>Major central banks outside Washington tightened in rapid succession over the past twenty-four hours, underscoring how persistent energy-driven inflation is repricing global borrowing costs. On Friday, the Bank of Japan raised its benchmark policy rate by 25 basis points to 1.50% in a 7&ndash;2 vote &mdash; its third hike of 2026, the most in a calendar year since 1989, and Japan&rsquo;s highest policy rate in 31 years. Board members Toichiro Asada and Ayano Sato dissented in favor of a pause, while Governor Kazuo Ueda called yen weakness a &ldquo;big factor&rdquo; feeding inflation and left the door open to further hikes in 2027.</p>
+  <p>One day earlier, the European Central Bank lifted its three key interest rates by 25 basis points, taking the deposit facility rate to 2.75% &mdash; also its third hike this year. In its Thursday statement, the Governing Council warned that the energy shock begun in March has proved more persistent than expected, lifting Eurosystem headline inflation projections to 3.1% for both 2026 and 2027 before easing to 2.3% in 2028. Separate ECB data published Friday morning put its forward-looking 2027 negotiated wage tracker at 2.7%, up from 2.3% in 2026.</p>
+  <p>The US long end moved directly into that global tightening wave. According to Treasury&rsquo;s official Daily Par Yield Curve, the 10-year Treasury yield jumped 9 basis points on Thursday to 4.99% &mdash; up 15 basis points in two sessions from Tuesday&rsquo;s 4.84% &mdash; while the 2-year rose to 4.81% and the 30-year reached 5.38%, extending pressure on federal debt-service costs and mortgage rates after the Federal Reserve&rsquo;s own hike to 4.00&ndash;4.25% on December 9.</p>
+  <figure style="margin:1rem 0 .6rem;padding:.6rem .75rem;background:var(--box);border:1px solid var(--rule);border-radius:3px;">
+  <svg viewBox="0 0 600 200" width="100%" role="img" aria-label="Official US Treasury 10-year par yield curve, December 1 to 17, 2026, closing at 4.99 percent" style="display:block;height:auto;font-family:Georgia,serif;">
+    <line x1="44" y1="76.0" x2="580" y2="76.0" stroke="var(--accent)" stroke-dasharray="4 3" stroke-width="1"/>
+    <text x="580" y="72.0" text-anchor="end" font-size="11" fill="var(--accent)">5.00% threshold</text>
+    <line x1="44" y1="148.0" x2="580" y2="148.0" stroke="var(--rule)" stroke-width="0.7"/><text x="38" y="152.0" text-anchor="end" font-size="11" fill="var(--muted)">4.80%</text><line x1="44" y1="112.0" x2="580" y2="112.0" stroke="var(--rule)" stroke-width="0.7"/><text x="38" y="116.0" text-anchor="end" font-size="11" fill="var(--muted)">4.90%</text><line x1="44" y1="76.0" x2="580" y2="76.0" stroke="var(--rule)" stroke-width="0.7"/><text x="38" y="80.0" text-anchor="end" font-size="11" fill="var(--muted)">5.00%</text><line x1="44" y1="40.0" x2="580" y2="40.0" stroke="var(--rule)" stroke-width="0.7"/><text x="38" y="44.0" text-anchor="end" font-size="11" fill="var(--muted)">5.10%</text>
+    <polyline fill="none" stroke="var(--link)" stroke-width="2.4" points="44.0,54.4 88.7,50.8 133.3,47.2 178.0,72.4 222.7,72.4 267.3,72.4 312.0,104.8 356.7,101.2 401.3,119.2 446.0,126.4 490.7,133.6 535.3,112.0 580.0,79.6"/>
+    <circle cx="44.0" cy="54.4" r="2.3" fill="var(--link)"/><circle cx="88.7" cy="50.8" r="2.3" fill="var(--link)"/><circle cx="133.3" cy="47.2" r="2.3" fill="var(--link)"/><circle cx="178.0" cy="72.4" r="2.3" fill="var(--link)"/><circle cx="222.7" cy="72.4" r="2.3" fill="var(--link)"/><circle cx="267.3" cy="72.4" r="2.3" fill="var(--link)"/><circle cx="312.0" cy="104.8" r="2.3" fill="var(--link)"/><circle cx="356.7" cy="101.2" r="2.3" fill="var(--link)"/><circle cx="401.3" cy="119.2" r="2.3" fill="var(--link)"/><circle cx="446.0" cy="126.4" r="2.3" fill="var(--link)"/><circle cx="490.7" cy="133.6" r="2.3" fill="var(--link)"/><circle cx="535.3" cy="112.0" r="2.3" fill="var(--link)"/><circle cx="580.0" cy="79.6" r="4.2" fill="var(--accent)"/>
+    <text x="574.0" y="70.6" text-anchor="end" font-size="12" font-weight="bold" fill="var(--accent)">4.99% (Dec 17)</text>
+    <text x="44" y="190" font-size="11" fill="var(--muted)">12/01</text>
+    <text x="312.0" y="190" text-anchor="middle" font-size="11" fill="var(--muted)">Official Treasury Daily Par Yield Curve (10-Yr CMT)</text>
+    <text x="580" y="190" text-anchor="end" font-size="11" fill="var(--muted)">12/17</text>
+  </svg>
+  <figcaption style="font-size:.82rem;color:var(--muted);margin-top:.35rem;">Source: U.S. Department of the Treasury, Daily Par Yield Curve current-month CSV (Dec 1&ndash;17, 2026). 10-year rose 9 bps on Dec 17 to 4.99%; 30-year closed at 5.38%, 2-year at 4.81%.</figcaption>
+</figure>
+  <p><b>What to watch:</b> whether Treasury&rsquo;s Friday close carries the official 10-year par yield back over 5.00% (last breached Dec 8 at 5.01%), and how Japanese insurers and pension funds rebalance out of US Treasuries as domestic Japanese yields climb.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; synchronized tightening cycle or late-cycle over-tightening?</span>
+    <p><b>What is disputed (significance dispute).</b> The rate levels and vote counts are primary-source fact (noting the BoJ&rsquo;s own PDF statement did not parse cleanly and was stood up via Reuters, Kyodo, BBC and Nikkei Asia). The dispute is over how much further rates can climb in 2027: Ueda and Lagarde both emphasized upside energy-inflation risks and refused to rule out additional hikes, whereas BoJ dissenters Asada and Sato and European industry analysts in <em>Handelsblatt</em> and <em>FAZ</em> warn that energy-shock hikes risk stalling growth while fiscal and tariff pressures remain unresolved.</p>
+    <p><b>Why they differ.</b> Central banks are mandated to prevent second-round wage-price spirals &mdash; hence the ECB highlighting Friday&rsquo;s 2.7% wage tracker and Ueda pointing to spring wage talks and yen pass-through. Market participants and dissenters look at already-slowing output (US November payrolls fell 6,000; Eurozone growth is leaning on defense and AI capex) and see tightening into a supply shock.</p>
+    <p><b>What it means for the reader.</b> For US borrowers and Treasury issuance, higher Tokyo and Frankfurt yields remove the foreign-demand cushion that historically capped US long-end rates. Treat 5.00% on the official Treasury 10-year curve as live pressure rather than a one-day spike; the deciding data points are January&rsquo;s US CPI print, Japan&rsquo;s early-2027 shunto wage benchmarks, and whether Hormuz oil prices stay elevated.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <div class="exp">
+      <p>The convergence across the Fed (4.00&ndash;4.25%), ECB (2.75% deposit), and BoJ (1.50%) marks a decisive break from the post-2024 easing narrative. Unlike 2022&ndash;2023, when central banks hiked into booming labor markets, late-2026 tightening is being forced by an external energy shock colliding with heavy fiscal deficits and AI-driven capital spending. The ECB&rsquo;s official statement explicitly credited &ldquo;the global AI buildout and government spending on infrastructure and defence&rdquo; for keeping Eurozone growth positive even as energy prices squeeze households.</p>
+      <p>For US fiscal math, the Treasury curve&rsquo;s December trajectory is the critical signal. After peaking at 5.08% on December 3, the official 10-year par yield eased to 4.84% by Tuesday, December 15, before snapping back 15 basis points in 48 hours to 4.99% on Thursday. The 20-year closed Thursday at 5.41% and the 30-year at 5.38%. Every sustained 25-basis-point lift across the curve adds tens of billions of dollars to annual federal interest expense as Treasury rolls maturing bills and coupons.</p>
+      <p>Non-English European coverage &mdash; notably <em>FAZ</em> and <em>Handelsblatt</em> &mdash; emphasizes a channel American summaries often downplay: European policymakers are simultaneously bracing for potential 10&ndash;15% US tariffs threatened for early 2027, which complicates whether the ECB can hike again without crushing German export manufacturing. In Tokyo, <em>Nikkei Asia</em> reports Ueda also flagged a potential consumption-tax debate as a 2027 wildcard alongside wage negotiations.</p>
+    </div>
+  </details>
+  <p class="sources">6+ independent accounts &amp; primary docs compared: <a href="https://home.treasury.gov/api/rates/current.json">US Treasury Daily Par Yield Curve</a> &middot; <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html">ECB Dec 17 Decision</a> &middot; <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html">ECB Dec 18 Wage Tracker</a> &middot; <a href="https://www.bbc.com/news/articles/c5y4jj91yrlyo">BBC</a> &middot; <a href="https://english.kyodonews.net/articles/-/94956">Kyodo News</a> &middot; <a href="https://asia.nikkei.com/economy/bank-of-japan/boj-chief-ueda-puts-wage-talks-consumption-tax-cut-in-focus-for-2027">Nikkei Asia</a> &middot; <a href="https://www.faz.net/aktuell/finanzen/die-ezb-erhoeht-den-leitzins-auf-2-75-prozent-201783937.html">FAZ (DE)</a> &middot; <a href="https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102">Reuters</a></p>
+  <div class="fb">
+    <p>Keep tracking global central-bank divergence alongside the official Treasury curve?</p>
+    <label><input type="radio" name="fb-boj-ecb" value="yes-chart"> Yes &mdash; keep the official Treasury chart when yields approach 5%</label>
+    <label><input type="radio" name="fb-boj-ecb" value="prints-only"> Only on actual central-bank rate decisions</label>
+  </div>
+</article>
+
+<article id="lutnick-senate">
+  <h2>Lutnick deflects blame over Nvidia&rsquo;s Singapore chip pipeline, then tells senators Jensen Huang should be investigated</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip">Continuing thread</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Commerce Secretary Howard Lutnick turned Thursday&rsquo;s Senate Banking Committee hearing into a combative defense of his department&rsquo;s export-control record, rejecting bipartisan accusations that Commerce failed to halt advanced Nvidia AI chip shipments to Singapore-based Megaspeed that allegedly leaked to China. Pressed on why enforcement lagged despite warnings, Lutnick insisted, &ldquo;It&rsquo;s not the secretary of Commerce&rsquo;s job,&rdquo; and dismissed claims that he delayed a Megaspeed ban as &ldquo;Completely wrong. I was not the holdup.&rdquo;</p>
+  <p>The sharpest moment came when senators pressed Lutnick on his dealings with Nvidia chief executive Jensen Huang. After initially defending Huang and recounting a text message in which Huang complained of &ldquo;$40 billion of sales gone because of your licenses,&rdquo; Lutnick pivoted under questioning to say &ldquo;Sure&rdquo; when asked whether Huang should be investigated, while adding he did not believe Huang should be indicted. Lutnick also told the committee that Alice Huang &mdash; whom he called a &ldquo;diverter&rdquo; &mdash; would be indicted &ldquo;very soon,&rdquo; and denied warning Jensen Huang ahead of enforcement steps, telling Sen. Jack Reed, &ldquo;I didn&rsquo;t talk to Jensen Huang about that.&rdquo;</p>
+  <p>The testimony directly affects both Nvidia&rsquo;s export-license risk and the credibility of US semiconductor controls heading into a Democratic-led House in January. A Commerce Secretary publicly endorsing an investigation of America&rsquo;s most valuable chipmaker&rsquo;s CEO while disclaiming personal responsibility for licensing bottlenecks leaves both industry and hawkish lawmakers without a clear enforcement line.</p>
+  <p><b>What to watch:</b> whether Justice Department prosecutors unseal the indictment Lutnick previewed against Alice Huang, and whether Senate Banking issues subpoenas for Commerce&rsquo;s internal Megaspeed licensing communications.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; who actually stalled the Megaspeed export ban?</span>
+    <p><b>What is disputed (facts dispute).</b> Senators and a previously reported State Department cable point to Commerce Department delays that allowed roughly $1.2 billion in chips to flow through intermediaries, whereas Lutnick testified under oath that he was not the holdup and argued licensing enforcement sits below the secretary&rsquo;s desk.</p>
+    <p><b>Why they differ.</b> Institutional self-protection and interagency turf. State Department and Bureau of Industry and Security (BIS) career staff prioritize national-security cutoffs; Commerce political leadership has simultaneously been managing White House trade-truce negotiations with Beijing and intense corporate lobbying from US chipmakers.</p>
+    <p><b>What it means for the reader.</b> Lutnick&rsquo;s denial cannot be reconciled with the State Department cable without seeing the underlying BIS licensing timestamps and email logs. Until Senate Banking obtains those records or a DOJ indictment lays out the timeline of Megaspeed&rsquo;s shipments, treat export-control enforcement on Nvidia&rsquo;s Asian distributors as politically contested rather than settled.</p>
+  </div>
+  <details>
+    <summary>Dig deeper</summary>
+    <div class="exp">
+      <p>Thursday&rsquo;s hearing fulfilled the catalyst flagged in <a href="2026-12-17-grok.html">yesterday&rsquo;s brief</a>, and the political fallout was sharper than expected because criticism came from both sides of the dais. Republicans and Democrats alike questioned how a Singapore-registered entity could accumulate massive volumes of restricted AI compute without triggering earlier Entity List placement or end-user verification blocks.</p>
+      <p>Lutnick&rsquo;s public shift on Jensen Huang &mdash; from quoting Huang&rsquo;s frustration over licensing revenue to agreeing he should be investigated &mdash; adds fresh legal overhang to a company whose stock has already suffered steep losses amid governance and export scrutiny. Even if DOJ never brings charges against Nvidia&rsquo;s leadership, a formal criminal or civil export-control inquiry into corporate knowledge of diversion channels could tighten compliance covenants across Nvidia&rsquo;s entire cloud-partner ecosystem, including major debt-financed chip purchases.</p>
+      <p>Meanwhile, Lutnick&rsquo;s preview of an imminent indictment of Alice Huang raises its own procedural question: cabinet secretaries rarely telegraph sealed Justice Department criminal filings from a congressional witness table. Whether DOJ confirms that timeline in the coming days will signal whether Commerce and Justice are actually coordinated or talking past each other.</p>
+    </div>
+  </details>
+  <p class="sources">6 independent accounts compared: <a href="https://apnews.com/article/nvidia-lutnick-ai-trump-commerce-chips-china-84cbf14c570a3165ab23866abc760a57">AP</a> &middot; <a href="https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia">NPR</a> &middot; <a href="https://www.rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling">Roll Call</a> &middot; <a href="https://www.washingtonpost.com/technology/2026/12/17/howard-lutnick-testifies-senate-hearing-nvidia-scandal-live-updates/">Washington Post</a> &middot; <a href="https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/">CBS News</a> &middot; <a href="https://www.investing.com/news/stock-market-news/who-said-what-at-senate-hearing-with-commerce-secretary-lutnick-5093246">Reuters</a> &middot; <a href="2026-12-17-grok.html">prior issue</a></p>
+  <div class="fb">
+    <p>Follow the Megaspeed / Nvidia export-control investigation?</p>
+    <label><input type="radio" name="fb-lutnick" value="follow-indictments"> Yes &mdash; on indictments, subpoenas, or license revocations</label>
+    <label><input type="radio" name="fb-lutnick" value="reduce"> Less &mdash; wait for actual enforcement action</label>
+  </div>
+</article>
+
+<article id="doj-debanking">
+  <h2>Justice Department debanking report names JPMorgan, Bank of America, Wells Fargo, Capital One and TD &mdash; and finds no federal crime</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>U.S. Attorney for the District of Columbia Jeanine Ferris Pirro released a Justice Department investigation report concluding that five major banks &mdash; JPMorgan Chase, Capital One, Bank of America, Wells Fargo, and TD Bank &mdash; terminated or denied financial services to President Trump and other conservative or religious customers based on political or religious views, including account closures linked to Trump following January 2021. Crucially, however, Pirro&rsquo;s office concluded that none of the banks violated existing federal criminal law, and no charges were filed.</p>
+  <p>The report lands directly on JPMorgan and its largest US peers at a delicate regulatory moment, just days after federal banking agencies finalized Basel III capital revisions and amid ongoing OCC enforcement scrutiny. JPMorgan responded by acknowledging it had corrected a WePay merchant-services process that &ldquo;did not meet expectations&rdquo; and stating that a regulatory culture of excessive caution &ldquo;needs fixing.&rdquo; Capital One and Wells Fargo declined to comment; Bank of America and TD Bank did not respond to press inquiries.</p>
+  <p>Because the probe ends without indictments, its real consequence is legislative and supervisory rather than criminal: it hands Republicans and bank regulators an official DOJ record to argue for statutory &ldquo;fair access&rdquo; mandates that would restrict banks from invoking reputational risk to close accounts.</p>
+  <p><b>What to watch:</b> whether the OCC or FDIC uses Pirro&rsquo;s factual findings to open civil supervisory actions or issue formal guidance banning reputational-risk account terminations, and whether Congress attaches fair-access language to 2027 banking legislation.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; systemic political bias or lawful risk management under conflicting rules?</span>
+    <p><b>What is disputed (significance dispute).</b> Both DOJ&rsquo;s release and independent financial press agree on the bottom line: accounts were closed, and no federal statute was broken. The dispute is over what drove the closures &mdash; Pirro frames them as deliberate ideological discrimination by Wall Street institutions, whereas JPMorgan and banking analysts point to ambiguous anti-money-laundering, Bank Secrecy Act, and &ldquo;reputational risk&rdquo; supervisory expectations that historically penalized banks for keeping controversial clients.</p>
+    <p><b>Why they differ.</b> A U.S. Attorney issuing a public report without charges is building a policy and reputational record aligned with White House priorities; banks cannot publicly disclose Suspicious Activity Reports (SARs) by federal law, limiting how fully they can rebut specific closure allegations.</p>
+    <p><b>What it means for the reader.</b> For investors and bank-governance watchers, the immediate litigation risk is zero on the federal criminal front, but compliance costs will rise if banks are caught between anti-debanking rules from Washington and AML/BSA liability from examiners. Watch OCC fair-access rulemaking &mdash; not DOJ rhetoric &mdash; as the actual binding constraint on JPMorgan and its peers.</p>
+  </div>
+  <p class="sources">4 independent accounts compared (direct USAO-DC HTML returned HTTP 401; stood up via CNBC, Politico, Banking Dive, American Banker): <a href="https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html">CNBC</a> &middot; <a href="https://www.politico.com/news/2026/12/16/pirro-debanking-conservatives-allegations-01215112">Politico</a> &middot; <a href="https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/">Banking Dive</a> &middot; <a href="https://www.justice.gov/usao-dc/pr/us-attorneys-office-releases-debanking-report-finding-president-trump-and-other">USAO-DC notice</a></p>
+  <div class="fb">
+    <p>Track &ldquo;fair access&rdquo; / debanking rules for JPMorgan and major US banks?</p>
+    <label><input type="radio" name="fb-debanking" value="follow"> Yes &mdash; if OCC/FDIC or Congress moves to bind banks</label>
+    <label><input type="radio" name="fb-debanking" value="skip"> No &mdash; political theater unless rules change</label>
+  </div>
+</article>
+
+<article id="ftc-doj-acquihire">
+  <h2>FTC and DOJ declare AI &ldquo;reverse acquihires&rdquo; subject to pre-merger antitrust filings</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The Justice Department&rsquo;s Antitrust Division and the Federal Trade Commission issued a joint policy statement on Thursday warning that &ldquo;reverse acquihire&rdquo; transactions &mdash; deals in which a large company hires away a startup&rsquo;s founders and key engineers while taking a non-exclusive license to its technology rather than buying the corporate entity outright &mdash; can trigger mandatory pre-merger reporting under the Hart-Scott-Rodino (HSR) Act and substantive scrutiny under the Clayton Act.</p>
+  <p>The structure became the dominant M&amp;A workaround across Big Tech&rsquo;s AI race over the past two years, allowing hyperscalers to absorb frontier-lab talent and intellectual property without waiting months for federal merger clearance. Associate Attorney General Stanley E. Woodward, Jr. stated in Thursday&rsquo;s DOJ release that &ldquo;a reverse acquihire may be a novel way to acquire a business,&rdquo; adding that the Clayton Act&rsquo;s competitive standard and HSR pre-consummation rules apply equally to such structures.</p>
+  <p>Practically, the joint statement raises both the legal cost and failure risk of stealth AI talent-and-license buyouts: firms that skip HSR filings on qualifying reverse acquihires now face statutory civil penalties for &ldquo;gun-jumping&rdquo; on top of potential unwinding orders, forcing dealmakers either to file proactively or accept prolonged antitrust review.</p>
+  <p><b>What to watch:</b> the first enforcement complaint seeking HSR civil penalties against a completed AI reverse acquihire, and whether large tech platforms challenge the agencies&rsquo; reading of &ldquo;asset acquisition&rdquo; in federal court.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; existing statutory authority or administrative expansion without rulemaking?</span>
+    <p><b>What is disputed (significance dispute).</b> The policy statement&rsquo;s text is primary-source fact. The disagreement, highlighted across DOJ/FTC statements and antitrust-bar analyses from Latham &amp; Watkins and Bloomberg Law, is whether non-exclusive technology licenses paired with individual employment contracts legally constitute an &ldquo;acquisition of assets&rdquo; under the HSR statute as written.</p>
+    <p><b>Why they differ.</b> Regulators want to close a glaring loophole that let multi-billion-dollar AI combinations bypass merger review without waiting for slow notice-and-comment HSR rulemaking or legislation; M&amp;A counsel represent hyperscalers and venture-backed startups whose exit liquidity now depends on these structures.</p>
+    <p><b>What it means for the reader.</b> Even though a policy statement is not itself binding law, no major tech general counsel will casually ignore a joint DOJ&ndash;FTC warning carrying daily HSR civil fines. Expect an immediate chill on unnotified AI talent-licensing deals until a test case reaches a federal district court.</p>
+  </div>
+  <p class="sources">3 independent accounts &amp; primary docs compared: <a href="https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability">DOJ Office of Public Affairs</a> &middot; <a href="https://www.ftc.gov/feeds/press-release.xml">FTC Press Release</a> &middot; <a href="https://www.lw.com/en/insights/ftc-and-doj-issue-joint-policy-statement-advising-reverse-acquihire-transactions-are-hsr-reportable">Latham &amp; Watkins</a> &middot; <a href="https://news.bloomberglaw.com/antitrust/acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say">Bloomberg Law</a></p>
+  <div class="fb">
+    <p>Follow antitrust enforcement against AI talent-and-license deals?</p>
+    <label><input type="radio" name="fb-acquihire" value="follow"> Yes &mdash; track the first HSR enforcement test case</label>
+    <label><input type="radio" name="fb-acquihire" value="skip"> No &mdash; only if a major deal is blocked</label>
+  </div>
+</article>
+
+<article id="anthropic-17b">
+  <h2>Anthropic is in talks to borrow $17 billion from Blackstone, Apollo and Goldman Sachs to buy Nvidia chips</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">US financials</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Anthropic is in discussions to raise roughly $17 billion in debt financing from Blackstone, Apollo Global Management, and Goldman Sachs specifically to purchase Nvidia AI chips, according to separate reports from Bloomberg, Reuters, and Semafor. The package would mark the first major transaction under Nvidia&rsquo;s $500 billion chip-financing platform, shifting frontier AI compute funding decisively from pure venture equity into private-credit and Wall Street balance sheets.</p>
+  <p>The deal illustrates the sheer capital intensity of late-2026 AI infrastructure. Separate Morningstar estimates circulated this week project combined hyperscaler capital expenditures reaching roughly $1.2 trillion in 2027 &mdash; still growing 30%, even as the pace moderates from an 87% surge in 2026, with Amazon (~$220 billion), Alphabet ($195&ndash;205 billion), Microsoft (~$170 billion), and Meta ($135&ndash;145 billion) leading spending. Bringing private-credit giants like Apollo and Blackstone directly into GPU-backed lending extends that cycle to standalone labs without forcing immediate equity dilution.</p>
+  <p>It also binds private-credit performance directly to GPU depreciation curves and AI revenue durability. If hardware generations obsolesce faster than debt amortization &mdash; or if frontier-model pricing compresses &mdash; credit risk migrates from equity venture investors into institutional debt funds.</p>
+  <p><b>What to watch:</b> final pricing, collateral terms, and whether Nvidia provides any explicit residual-value guarantee or backstop to persuade private-credit lenders to clear the $17 billion syndicate.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; scalable infrastructure credit or circular vendor financing?</span>
+    <p><b>What is disputed (significance dispute).</b> Independent reporting from Bloomberg, Reuters, and Semafor aligns on the ~$17 billion target and the three Wall Street lenders. The divergence is over what the structure signifies: deal participants and bullish tech commentary treat GPU-backed credit as a mature infrastructure-finance milestone akin to aircraft leasing, whereas skeptical credit analysts compare Nvidia-facilitated buyer debt to late-1990s telecom vendor financing that inflates chip demand while masking balance-sheet risk.</p>
+    <p><b>Why they differ.</b> Private-credit managers (Apollo, Blackstone) have massive dry powder seeking high-yielding asset-backed paper, and Nvidia has an obvious commercial interest in keeping compute buyers funded; equity and credit skeptics focus on rapid chip-cycle obsolescence and rising borrowing spreads across data-center debt.</p>
+    <p><b>What it means for the reader.</b> The tell will not be the headline $17 billion figure but the spread and whether Nvidia itself sits in a first-loss tranche. If lenders demand equity kickers or Nvidia backstops to close the deal, that confirms private credit still views standalone AI hardware as riskier than traditional infrastructure.</p>
+  </div>
+  <p class="sources">3 independent accounts compared: <a href="https://www.investing.com/news/stock-market-news/goldman-apollo-in-talks-for-anthropics-17-billion-chip-financing-bloomberg-news-reports-5090601">Reuters / Bloomberg</a> &middot; <a href="https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape">Semafor</a> &middot; <a href="https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626">Quartz</a></p>
+  <div class="fb">
+    <p>Track private-credit GPU financing deals for AI labs?</p>
+    <label><input type="radio" name="fb-anthropic" value="follow"> Yes &mdash; follow when terms close or spreads widen</label>
+    <label><input type="radio" name="fb-anthropic" value="less"> Less &mdash; wait for closed deals, not talks</label>
+  </div>
+</article>
+
+<article id="cuba-gitmo">
+  <h2>The Pentagon plans to send hundreds of troops to Guant&aacute;namo Bay as Washington turns up regime-change pressure on Cuba</h2>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Underreported</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The U.S. military is preparing to deploy hundreds of additional troops to Naval Station Guant&aacute;namo Bay in Cuba as the Trump administration escalates pressure on Havana&rsquo;s leadership, according to independent reporting from NBC News, ABC News, CBS News, NPR, and Al Jazeera. The Pentagon declined to deny the planned buildup, though defense officials emphasized that no military operation against Cuba has been ordered.</p>
+  <p>The troop movement follows intensifying rhetoric from Washington. President Trump described Cuba as a &ldquo;failed nation&rdquo; at the recent G20 summit and predicted action &ldquo;soon,&rdquo; while earlier reporting indicated US officials had pressed Cuban leaders to consider exile in Turkey or face potential intervention. Secretary of State Marco Rubio, however, has publicly left room for a negotiated exit. For a reader in Florida, any acute crisis in the Florida Straits carries direct regional stakes &mdash; from Coast Guard interdiction and maritime disruption to migration flows and South Florida political pressure.</p>
+  <p>This story surfaced through today&rsquo;s negative check rather than standard wire top-lines, where the Epstein override and central-bank hikes dominated. Even if the deployment remains strictly coercive signaling, moving combat-capable personnel onto Cuban soil raises escalation risks without congressional authorization.</p>
+  <p><b>What to watch:</b> formal Pentagon deployment orders specifying unit types (infantry/amphibious versus routine security), any War Powers notice to Congress, and Havana&rsquo;s diplomatic or military response.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; routine &ldquo;training exercises&rdquo; or preparations for coercive intervention?</span>
+    <p><b>What is disputed (characterisation / facts dispute).</b> All five newsrooms confirm plans to move hundreds of US troops to Guant&aacute;namo Bay, and all agree no kinetic operation is currently authorized. They diverge sharply on purpose: ABC News and CBS News quote defense officials describing the movement as &ldquo;training&rdquo; and &ldquo;exercises,&rdquo; whereas NBC News, NPR, and Al Jazeera frame it directly as part of an active White House regime-change pressure campaign backed by threats of force.</p>
+    <p><b>Why they differ.</b> Source vantage and timing. Pentagon public-affairs and uniformed officials routinely characterize coercive force-posture moves as &ldquo;exercises&rdquo; to avoid pre-committing commanders or triggering War Powers reporting; White House and diplomatic sources emphasize coercive leverage to force concessions from Havana.</p>
+    <p><b>What it means for the reader.</b> Both descriptions can be simultaneously true in military practice &mdash; &ldquo;exercises&rdquo; are how the Pentagon pre-positions forces for coercive diplomacy. Do not assume an invasion is imminent, but do not dismiss it as routine either: the decisive signal will be whether amphibious assault ships, airlift logistics, or non-combatant evacuation notices accompany the troops.</p>
+  </div>
+  <p class="sources">5 independent accounts compared: <a href="https://www.nbcnews.com/politics/national-security/us-military-plans-send-troops-guantanamo-bay-pressure-increases-cuba-rcna614743">NBC News</a> &middot; <a href="https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713">ABC News</a> &middot; <a href="https://www.cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba/">CBS News</a> &middot; <a href="https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio">NPR</a> &middot; <a href="https://www.aljazeera.com">Al Jazeera</a></p>
+  <div class="fb">
+    <p>Was this negative-check find worth a lead slot?</p>
+    <label><input type="radio" name="fb-cuba" value="yes-follow"> Yes &mdash; follow any actual troop deployments or Cuba crisis steps</label>
+    <label><input type="radio" name="fb-cuba" value="below-line"> Interesting, but belongs in Also today until troops move</label>
+  </div>
+</article>
+
+<article id="hormuz-oil-pump">
+  <h2>Iran strikes at least eight tankers in a single day, pushing WTI past $81 even as US pump prices keep falling</h2>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip">Geopolitics</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Iran&rsquo;s Revolutionary Guards sharply escalated maritime attacks across the Persian Gulf and Strait of Hormuz on Thursday, striking at least eight commercial tankers &mdash; the highest single-day tally since the US&ndash;Israeli conflict with Iran began on February 28 &mdash; alongside drone attacks on vessels near Basra. Crude rallied immediately: West Texas Intermediate settled up 4.05% at $81.51 a barrel and Brent climbed 4.04% to $89.66 on Thursday before edging slightly lower Friday morning (WTI near $80.50, Brent near $88.70) while holding solid weekly gains.</p>
+  <p>Physical balances reinforced the upward jolt. The Energy Information Administration reported a surprise 2.07 million-barrel drawdown in US commercial crude inventories to 422.5 million barrels for the week ending December 11. Yet at the US retail pump, drivers are still seeing relief: AAA&rsquo;s national average regular gasoline price stood at $3.3662 a gallon on Thursday, down nearly 10 cents over the past week to its lowest level since March (though still 46 cents above a year ago), while diesel averaged $5.1468, down 23 cents on the week but still $1.51 above last December.</p>
+  <p>Keeping the strike, crude futures, and pump price in one causal chain shows why the disconnect exists: EIA simultaneously recorded a 3.1 million-barrel build in US gasoline inventories amid strong refinery output and softer pre-holiday driving demand, temporarily cushioning retail motorists from Thursday&rsquo;s crude spike.</p>
+  <p><b>What to watch:</b> whether tanker war-risk insurance halts Hormuz loadings next week and whether RBOB gasoline futures (+2.3% Thursday) reverse AAA&rsquo;s weekly retail decline in next week&rsquo;s EIA official retail survey.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; crude war-risk spike versus falling US retail pump prices</span>
+    <p><b>What is disputed (significance / timing dispute).</b> Market wires (CNBC, Reuters) headline a 4% crude surge and renewed supply alarm after eight tanker strikes, while consumer-facing AAA summaries emphasize &ldquo;relief at the pump&rdquo; and the lowest regular gasoline prices since March.</p>
+    <p><b>Why they differ.</b> Instrument and lag. Crude futures price forward shipping risk instantaneously, whereas retail gasoline reflects wholesale rack prices from days earlier plus a 3.1 million-barrel domestic gasoline stock build and winter-grade blending. Per this brief&rsquo;s standing discipline, daily AAA readings show today&rsquo;s level, not a trend turn.</p>
+    <p><b>What it means for the reader.</b> Thursday&rsquo;s crude jump has not hit your local gas station yet &mdash; and if Hormuz attacks stay at eight tankers a day, pump relief will stall. Watch EIA&rsquo;s next weekly retail gasoline and diesel series (not daily AAA ticks) alongside Brent holding above $90 to judge whether energy inflation re-accelerates into January CPI.</p>
+  </div>
+  <p class="sources">4 independent accounts &amp; official data compared: <a href="https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html">CNBC</a> &middot; <a href="https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046">Reuters</a> &middot; <a href="https://www.eia.gov/rss/todayinenergy.xml">EIA</a> &middot; <a href="https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/">AAA Fuel Prices</a></p>
+  <div class="fb">
+    <p>Keep combining Hormuz tanker attacks, crude, and US pump prices into one chain?</p>
+    <label><input type="radio" name="fb-hormuz" value="yes-chain"> Yes &mdash; one causal chain is much clearer</label>
+    <label><input type="radio" name="fb-hormuz" value="alert-only"> Only run when Brent crosses $95 or EIA weekly pump reverses</label>
+  </div>
+</article>
+
+<article id="fed-thresholds">
+  <h2>The Fed proposes indexing more than 20 bank regulatory thresholds every five years, drawing a sharp dissent from Governor Barr</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Underreported</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The Federal Reserve Board invited public comment Thursday afternoon on a sweeping deregulatory proposal to raise more than 20 fixed-dollar asset thresholds across its banking regulations and establish an automatic indexing mechanism that would adjust those thresholds every five years in line with overall US economic activity. Because nominal GDP growth has steadily pushed small and regional banks across static dollar lines set years ago, the Board majority argues periodic updates simply &ldquo;restore the originally intended stringency&rdquo; of oversight.</p>
+  <p>Governor Michael S. Barr broke publicly with the majority in a rare formal dissent published alongside the release. While acknowledging that non-statutory fixed-dollar thresholds deserve periodic review, Barr argued that &ldquo;this proposal does not undertake that substantive analysis,&rdquo; instead assuming dozens of thresholds should be raised automatically and removing future Board review of whether each rule still serves its financial-stability purpose.</p>
+  <p>While Wall Street headlines focused on Basel III capital rules and DOJ&rsquo;s debanking report, automatic five-year indexing is structurally durable: once codified, it permanently lifts compliance ceilings for community and regional lenders without requiring future votes by a politically divided Fed Board.</p>
+  <p><b>What to watch:</b> the public comment window, whether the FDIC and OCC propose matching five-year indexing across their parallel thresholds, and which specific regional-bank capital or stress-testing triggers shift upward.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; mechanical calibration or abdication of regulatory review?</span>
+    <p><b>What is disputed (substance / policy dispute).</b> Both the Fed Board majority press release and Governor Barr&rsquo;s dissent are primary documents released simultaneously at 3:30 p.m. EST Thursday. They disagree directly on governance: the majority treats automatic five-year nominal-GDP indexing as neutral housekeeping to prevent bracket creep, whereas Barr argues indexing without per-rule risk analysis weakens systemic oversight.</p>
+    <p><b>Why they differ.</b> Regulatory philosophy inside the Fed Board. Majority governors favor predictable, rules-based relief for small and mid-sized banks facing higher compliance burdens; Barr, the former Vice Chair for Supervision, views periodic discretionary review as essential because banking risks (such as uninsured-deposit runs) do not scale linearly with nominal GDP.</p>
+    <p><b>What it means for the reader.</b> Regional and community bank stocks stand to gain lasting compliance relief if the rule finalizes as drafted, while large G-SIBs like JPMorgan remain mostly above the affected tiers. Barr&rsquo;s dissent also hands consumer and stability advocates a ready-made Administrative Procedure Act roadmap to challenge the final rule as &ldquo;arbitrary and capricious&rdquo; if the Fed does not add threshold-by-threshold justifications before finalizing.</p>
+  </div>
+  <p class="sources">3 primary docs &amp; trade accounts compared: <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm">Federal Reserve Board Release</a> &middot; <a href="https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a1.htm">Governor Barr Dissent Statement</a> &middot; <a href="https://bankingjournal.aba.com/2026/12/fed-proposes-updating-fixed-dollar-thresholds-for-multiple-regulations">ABA Banking Journal</a></p>
+  <div class="fb">
+    <p>Want more primary-source bank regulation finds like this?</p>
+    <label><input type="radio" name="fb-fed-thresh" value="yes"> Yes &mdash; good catch from the Fed press feed</label>
+    <label><input type="radio" name="fb-fed-thresh" value="also-today"> Better suited to Also today until finalized</label>
+  </div>
+</article>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged on a local bar: New Port Richey, Pasco, Pinellas, Tampa, and state-level Florida.</p>
+
+<article id="tampa-charter-vetoes">
+  <h2>Tampa City Council overrides three Castor vetoes, putting an independent Inspector General on the March ballot</h2>
+  <div class="meta">
+    <span class="chip">Florida &amp; Tampa Bay</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Tampa City Council voted Thursday to override three of Mayor Jane Castor&rsquo;s four vetoes on proposed city charter amendments, sending a slate of governance changes directly to voters on the Tuesday, March 2, 2027 municipal ballot. The centerpiece measure &mdash; overridden unanimously, 7&ndash;0 &mdash; would create an independent Office of Inspector General armed with subpoena power to investigate fraud, waste, and abuse across city contracts and spending.</p>
+  <p>Council members also voted 5&ndash;2 to override Castor&rsquo;s veto of a staffing amendment allowing the council to hire its own staff without mayoral approval, along with a budget-authority amendment. Castor&rsquo;s fourth veto survived. Together with unvetoed proposals, voters will now weigh a broad package of charter changes that directly test Tampa&rsquo;s long-standing strong-mayor structure.</p>
+  <p>For Tampa Bay residents and businesses contracting with the city, an independent Inspector General with subpoena power would materially change procurement oversight &mdash; bringing Tampa closer to county-level watchdog models already used elsewhere in Florida &mdash; while council staffing independence alters the daily balance of power at City Hall.</p>
+  <p><b>What to watch:</b> the implementing ordinance council must draft to define the Inspector General&rsquo;s staffing and budget, and how fiercely Castor campaigns against the amendments ahead of March 2.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; overdue independent oversight or a $5 million encroachment on Tampa&rsquo;s strong-mayor charter?</span>
+    <p><b>What is disputed (significance / cost dispute).</b> WUSF, Florida Politics, and WTSP agree on the 7&ndash;0 and 5&ndash;2 override votes and the March 2, 2027 ballot date. The clash is over cost and governance: Mayor Castor warned the Inspector General office would cost roughly $1 million a year ($5.1 million over five years) and argued the staffing override blurs executive lines, whereas council members contend independent subpoena authority will pay for itself by curbing contracting waste and reducing council reliance on mayoral departments.</p>
+    <p><b>Why they differ.</b> Classic executive-versus-legislative institutional interest. A strong mayor resists permanent structural checks on executive contracting and staffing control; council members facing term-limit transitions want independent research and audit capacity written into the charter rather than subject to annual mayoral discretion.</p>
+    <p><b>What it means for the reader.</b> Thursday&rsquo;s overrides do not enact the changes &mdash; they put the decision directly on Tampa voters in ten weeks. Because the Inspector General&rsquo;s exact staffing and budget remain deferred to a future implementing ordinance, scrutinize Castor&rsquo;s $1 million estimate and council&rsquo;s forthcoming ordinance text before deciding whether the office has real teeth or adds administrative overhead.</p>
+  </div>
+  <p class="sources">3 independent local accounts compared: <a href="https://www.wusf.org/politics-issues/2026-12-17/tampa-council-overrides-castor-vetoes">WUSF</a> &middot; <a href="https://floridapolitics.com/archives/838401-tampa-city-council-overrides-3-jane-castor-vetoes-puts-balance-of-power-before-voters/">Florida Politics</a> &middot; <a href="https://www.wtsp.com/article/news/local/hillsboroughcounty/tampa-city-council-mayor-charter-changes-march-ballot/67-3d7480d9-ac75-442e-83c1-02463d3c2ada">WTSP</a></p>
+  <div class="fb">
+    <p>Track Tampa&rsquo;s March 2 charter ballot fight?</p>
+    <label><input type="radio" name="fb-tampa" value="yes"> Yes &mdash; revisit when the implementing ordinance or ballot language lands</label>
+    <label><input type="radio" name="fb-tampa" value="no"> No &mdash; I live in Pasco, only major metro-wide stories</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Ten things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details id="a-scotus-carroll">
+  <summary><span class="chip">US politics &amp; policy</span> The Supreme Court agreed to hear DOJ&rsquo;s Westfall Act bid to substitute the federal government for Trump in E. Jean Carroll&rsquo;s $83.3 million defamation case, while declining Trump&rsquo;s separate presidential-immunity petition.</summary>
+  <div class="exp">
+    <p>The justices granted review on Wednesday to decide whether the Justice Department may step into President Trump&rsquo;s place as defendant under the Westfall Act &mdash; a move that would effectively wipe out Carroll&rsquo;s $83.3 million defamation verdict because the federal government is immune from defamation suits. At the same time, the Court turned away Trump&rsquo;s separate appeal invoking presidential immunity, narrowing the legal question strictly to statutory scope-of-employment rules for federal officials. Oral arguments are expected next spring with a decision by late June 2027.</p>
+    <p class="btl"><b>Below the line because</b> the cert grant landed Wednesday and oral arguments are months away; it returns as a lead when briefs sharpen the statutory test or the Court hears argument.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://apnews.com/article/supreme-court-trump-e-jean-carroll-85555853c50ef52603ab13d1da4f9331">AP</a> &middot; <a href="https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/">SCOTUSblog</a></p>
+  </div>
+</details>
+
+<details id="a-china-truce">
+  <summary><span class="chip">World economy</span> Beijing confirmed it is working with Washington to extend the US&ndash;China tariff truce past its January 10 expiry, though rare-earth and chip export disputes remain unresolved.</summary>
+  <div class="exp">
+    <p>Chinese Commerce Ministry spokesperson Huang Ling said Thursday that both countries&rsquo; trade teams will &ldquo;further extend&rdquo; the Kuala Lumpur tariff-truce arrangements following Trump and Xi Jinping&rsquo;s private dinner during the Miami G20 summit. U.S. Trade Representative Jamieson Greer has favored a short-term extension to preserve implementation leverage, while structural friction over semiconductor controls and Chinese rare-earth export restrictions remains untouched. No formal duration or tariff-rate schedule has been published by Washington yet.</p>
+    <p class="btl"><b>Below the line because</b> Beijing confirmed intent to extend, not signed terms; it promotes to a lead once Washington publishes the extension length and any tariff or rare-earth concessions.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936">AP</a> &middot; <a href="https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce">SCMP</a> &middot; <a href="https://www.investing.com/news/world-news/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says-5091939">Reuters</a></p>
+  </div>
+</details>
+
+<details id="a-ukraine-swap">
+  <summary><span class="chip">Geopolitics</span> Ukraine and Russia swapped more than 1,000 prisoners overseen by US envoys Witkoff and Kushner, as the EU adopted its 22nd sanctions package extending restrictions to 2029 and Ukraine struck the Crimean Bridge rail arch overnight.</summary>
+  <div class="exp">
+    <p>Across Wednesday and Thursday at Belarus&rsquo;s Novaya Guta crossing, Kyiv and Moscow carried out the war&rsquo;s largest prisoner exchange &mdash; 1,000 prisoners each day &mdash; with US envoys Steve Witkoff and Jared Kushner observing. Separately in Brussels on Thursday, EU leaders adopted a 22nd sanctions package extending economic restrictions three years to 2029 while targeting shadow-fleet tankers, crypto networks, and Russian combatants&rsquo; EU entry. Overnight Friday, Ukrainian strikes damaged over 100 meters of rail track on the Crimean Bridge, halting rail traffic for roughly five hours.</p>
+    <p class="btl"><b>Below the line because</b> this keeps our settled US-centered balance on Ukraine: the swap and EU sanctions package are meaningful, but neither alters US fiscal or military commitments today.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.usatoday.com/story/news/world/2026/12/17/ukraine-russia-prisoner-swap-witkoff-kushner/93275233007/">USA Today</a> &middot; <a href="https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on/">Politico Europe</a> &middot; <a href="https://www.rferl.org/a/russian-strikes-ukraine-zelenskyy-brussels-talks-eu-sanctions/33922722.html">RFE/RL</a></p>
+  </div>
+</details>
+
+<details id="a-trump-accounts">
+  <summary><span class="chip">US debt &amp; fiscal</span> The IRS and Treasury reopened public comment today on proposed &ldquo;Trump Accounts&rdquo; automatic-enrollment regulations alongside technical corrections to temporary Treasury Decision 10056.</summary>
+  <div class="exp">
+    <p>Published in Friday&rsquo;s Federal Register (91 FR 83962, document 2026-25927), the Treasury notice reopens comment on its September 30 proposed rule governing general requirements for Trump Accounts, automatic Treasury enrollment of initial accounts, and qualified stock and general contributions. A companion Federal Register rule today issues technical corrections to temporary regulations under Treasury Decision 10056. Separately, Treasury&rsquo;s Fiscal Service published a final rule on federal agency disbursement management.</p>
+    <p class="btl"><b>Below the line because</b> reopening a comment window is a procedural step rather than a final rule change; it matters once Treasury finalizes enrollment mechanics and fiscal-cost estimates.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/documents/2026/12/18/2026-25927/trump-accounts">Federal Register 2026-25927</a> &middot; <a href="https://news.bloomberglaw.com/employee-benefits/treasury-reopens-public-comment-on-trump-account-enrollment-rule">Bloomberg Law</a></p>
+  </div>
+</details>
+
+<details id="a-uap-ninth">
+  <summary><span class="chip">UAP disclosure</span> The Department of War&rsquo;s ninth PURSUE tranche (81 UAP files on WAR.GOV/UFO) includes a 2026 AARO memo on an unexplained &ldquo;smoke-like object,&rdquo; while the UAP Disclosure Act remains stripped from FY2027 NDAA texts.</summary>
+  <div class="exp">
+    <p>Released December 11 under the PURSUE disclosure program and gaining wider press pickup this week, the ninth tranche spans 78 PDFs and three audio files from the Department of War (67), FAA (12), and NARA (2), including 54 historical records from the 1952 Washington radar flap, eight 2013&ndash;2014 Navy aviation-hazard reports off the Atlantic coast, and a 2026 AARO memo citing two federal witnesses who observed an unexplained &ldquo;smoke-like object&rdquo; at a national-security site that AARO says warrants further investigation. On the legislative track, House procedural votes December 15&ndash;16 failed to restore the UAP Disclosure Act to the FY2027 NDAA.</p>
+    <p class="btl"><b>Below the line because</b> the release itself is a week old and WAR.GOV returned HTTP 403 to direct fetch; it earns a brief slot as a Core-beat paperwork check rather than a fresh lead.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.cbsnews.com/news/ufo-files-9th-release-pentagon/">CBS News</a> &middot; <a href="https://defsecwire.com/defense/department-of-war-publishes-ninth-batch-of-unidentified-anomalous-phenomena-files-on-war-gov-ufo/">DefSec Wire</a> &middot; <a href="https://uaptee.com/releases/9/">UAPTEE Release 9 Index</a></p>
+  </div>
+</details>
+
+<details id="a-un-syria">
+  <summary><span class="chip">Geopolitics</span> The UN Security Council renewed its Golan Heights peacekeeping mandate while demanding accountability after an Israeli strike in Syria killed four Nepali peacekeepers.</summary>
+  <div class="exp">
+    <p>Meeting Thursday, the Security Council extended the mandate of the United Nations Disengagement Observer Force (UNDOF) in the Golan buffer zone while member delegates pressed for an investigation into the Israeli strike that killed four Nepali blue helmets operating in southern Syria. The incident adds diplomatic friction for Washington at the UN just as US forces manage escalating Iranian tanker attacks in the Persian Gulf and broader regional spillover.</p>
+    <p class="btl"><b>Below the line because</b> the direct US policy channel is secondary today compared with Hormuz oil and Cuba troop movements, though any breakdown in UNDOF&rsquo;s buffer-zone mandate would escalate rapidly.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://press.un.org/en/2026/sc16545.doc.htm">UN Security Council SC/16545</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria">Al Jazeera</a></p>
+  </div>
+</details>
+
+<details id="a-h5n1-antibody">
+  <summary><span class="chip">Science &amp; public health</span> Researchers in <em>Nature Communications</em> isolated a human monoclonal antibody from an H5N1 survivor that neutralized both avian H5N1 and human H1N1 influenza strains in mice.</summary>
+  <div class="exp">
+    <p>Published Thursday, the study characterizes an antibody designated Cam23-2B05 that binds a conserved equatorial epitope on the viral neuraminidase protein, conferring broad cross-protection across avian H5N1 and seasonal human H1N1 strains and delivering prophylactic protection in mouse challenge models. A separate <em>PLOS One</em> paper published the same day documented a newly emergent N1 neuraminidase variant circulating in clade 2.3.4.4b H5N1, underscoring why conserved-epitope therapeutics matter if avian influenza adapts further toward human transmission.</p>
+    <p class="btl"><b>Below the line because</b> mouse-model antibody data are early preclinical science, not a clinical trial or FDA authorization.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.nature.com/articles/s41467-026-81175-3">Nature Communications</a></p>
+  </div>
+</details>
+
+<details id="a-cftc-cpo">
+  <summary><span class="chip">US financials</span> CFTC staff eliminated an annual affirmation filing for certain Commodity Pool Operators and began semiweekly publication of Commitments of Traders positioning data.</summary>
+  <div class="exp">
+    <p>In a late-Thursday staff release, the Commodity Futures Trading Commission removed the annual affirmation requirement from a widely used no-action exemption for Commodity Pool Operators, trimming recurring paperwork for funds that trade commodity futures alongside securities. Earlier in the week, the agency launched semiweekly publication of its Commitments of Traders (COT) report &mdash; doubling the cadence at which energy, rates, and agricultural speculator positioning reaches market participants &mdash; alongside a joint CFTC&ndash;SEC&ndash;FINRA&ndash;NFA examinations summit.</p>
+    <p class="btl"><b>Below the line because</b> it is an incremental market-structure and compliance update rather than a structural shift for major banks or retail investors.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.cftc.gov/RSS/RSSGP/rssgp.xml">CFTC Press Releases</a></p>
+  </div>
+</details>
+
+<details id="a-eu-tariffs">
+  <summary><span class="chip">World economy</span> European economic press report average effective US tariffs fell to ~7.2% in Q2 2026 from an 11.5% peak, even as Brussels prepares countermeasures against threatened 10&ndash;15% EU duties.</summary>
+  <div class="exp">
+    <p>Reporting in France&rsquo;s <em>Les Echos</em> notes that despite elevated headline tariff rates, the US trade deficit has continued widening while the average effective tariff rate eased to roughly 7.20% in the second quarter of 2026 from 11.50% in October 2025 due to exemptions and trade rerouting. European goods currently face an average ~7% effective tariff, projected to climb toward 9% if the 10&ndash;15% EU duties floated in late November take effect in January 2027 &mdash; prompting the European Commission&rsquo;s three trade-retaliation proposals unveiled December 9.</p>
+    <p class="btl"><b>Below the line because</b> no new tariff order took effect today; it provides useful non-English context ahead of January&rsquo;s EU tariff decision window.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.lesechos.fr/monde/ameriques/les-droits-de-douane-de-trump-nempechent-pas-le-deficit-commercial-americain-de-se-creuser-2268270">Les Echos (FR)</a> &middot; <a href="https://www.handelsblatt.com">Handelsblatt (DE)</a></p>
+  </div>
+</details>
+
+<details id="a-fl-arbovirus">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Florida DOH&rsquo;s arbovirus surveillance index now shows Week 49 posted, while Pasco County authorities investigate a fatal red-light crash on US-19 in Holiday.</summary>
+  <div class="exp">
+    <p>A direct check of the Florida Department of Health&rsquo;s arbovirus surveillance index confirms Week 49 is now live alongside Weeks 48 and 47; as noted in this brief&rsquo;s operational record, DOH&rsquo;s underlying weekly PDFs do not parse reliably to automated text extractors, so no specific county case count is claimed here without secondary health-desk confirmation. Locally in Pasco County, Florida Highway Patrol reported an 85-year-old man died and two others were seriously injured early Thursday when a 28-year-old driver ran a red light on US-19 in Holiday.</p>
+    <p class="btl"><b>Below the line because</b> the Week 49 PDF was not readable for case numbers and the US-19 crash is a local traffic tragedy rather than a structural policy shift.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.floridahealth.gov/statistics-data/population-surveillance/arbovirus-surveillance/">Florida DOH Arbovirus Index</a> &middot; <a href="https://www.wfla.com/news/pasco-county/fatal-crash-closes-northbound-lanes-of-us-19-in-holiday/amp/">WFLA</a></p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb" style="margin-top:1.5rem">
+  <p><b>Also today tier:</b> were the right stories ranked below the line?</p>
+  <label><input type="radio" name="fb-also" value="right"> Yes &mdash; good split between leads and short items</label>
+  <label><input type="radio" name="fb-also" value="promote"> Something in Also today belonged up top</label>
+  <label><input type="radio" name="fb-also" value="demote"> Something up top belonged in Also today</label>
+</div>
+
+<button class="submit" id="send">Send my feedback &rarr;</button>
+<p class="sources" style="text-align:center">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+
+<footer>
+  <h4>Sources checked this run &mdash; 54, of which 44 outside the watchlist (81.5%)</h4>
+  <p><b>Pointed at by a thread or prior Grok edition (10):</b> U.S. Treasury Daily Par Yield Curve JSON &amp; Dec 2026 CSV &middot; Federal Register Public Inspection &amp; Dec 17&ndash;18 Rules API &middot; Federal Reserve Press RSS &middot; EIA Today in Energy &amp; Weekly Petroleum data &middot; Florida DOH Arbovirus Surveillance Index &middot; Congress Epstein veto-override wire coverage &middot; Senate Banking Lutnick hearing coverage &middot; Hormuz tanker / oil market wires &middot; Department of War UAP Release 9 coverage &middot; US&ndash;China trade truce coverage.</p>
+  <p><b>Outside the watchlist (44):</b> Bank of Japan What&rsquo;s New RSS &middot; ECB Monetary Policy Decisions (Dec 17) &middot; ECB Wage Tracker (Dec 18) &middot; DOJ Office of Public Affairs (Reverse Acquihires) &middot; FTC Press Releases RSS &middot; SEC Press Releases RSS &middot; CFTC Press Releases RSS &middot; BLS Latest Numbers RSS &middot; Federal Reserve Governor Barr Dissent Statement &middot; UN Security Council Press (SC/16545) &middot; Nature Communications &middot; AAA Fuel Prices &middot; AP &middot; Reuters &middot; BBC &middot; NPR &middot; Washington Post &middot; CBS News &middot; NBC News &middot; ABC News &middot; CNBC &middot; Politico &middot; Politico Europe &middot; Roll Call &middot; SCOTUSblog &middot; Semafor &middot; Quartz &middot; Bloomberg Law &middot; Latham &amp; Watkins &middot; Banking Dive &middot; American Banker &middot; ABA Banking Journal &middot; USA Today &middot; RFE/RL &middot; Al Jazeera &middot; Kyodo News &middot; Nikkei Asia &middot; South China Morning Post &middot; Les Echos (FR) &middot; FAZ (DE) &middot; Handelsblatt (DE) &middot; WUSF &middot; Florida Politics &middot; WTSP &amp; WFLA.</p>
+
+  <h4>The negative check</h4>
+  <p><i>What is the biggest story today that is not on my list, and why is it not?</i> The Pentagon&rsquo;s plan to send hundreds of troops to Guant&aacute;namo Bay amid intensifying US regime-change pressure on Cuba. It did not appear in standard wire top-lines or our active beats, cleared independent corroboration across five newsrooms (NBC, ABC, CBS, NPR, Al Jazeera) with a genuine framing divergence (&ldquo;training exercises&rdquo; vs coercive pressure), and earned Lead 7. Second off-list candidate: Saudi airstrikes in Yemen&rsquo;s Taiz (held for lack of a direct US channel and thin wire verification).</p>
+
+  <h4>Threads swept as a by-product, no trigger fired</h4>
+  <p>SEC enforcement (last major release Dec 16, RTW beneficial-ownership settlement) &middot; BLS calendar (no new CPI/jobs print today) &middot; USTR Mexico Section 301 (no new tariff proposal since Dec 11 deferral) &middot; Pasco/Pinellas county commission agendas (no structural policy vote overnight) &middot; NCUA credit-union technical rules in today&rsquo;s Federal Register.</p>
+
+  <h4>Could not reach</h4>
+  <p>WAR.GOV UAP Release 9 returned HTTP 403; USAO-DC debanking press release returned HTTP 401; EU Council (Consilium) 22nd sanctions release returned HTTP 403; FDA and FDIC RSS feeds failed to fetch. Bank of Japan&rsquo;s Dec 18 MPM statement PDF (<code>k261218a.pdf</code>) and Florida DOH Week 49 PDF are binary PDFs and were not directly parsed; BoJ figures were stood up across Reuters, Kyodo, BBC, and Nikkei Asia, and no DOH county count was claimed.</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Grok edition for Friday, 18 December 2026 (Issue No. 105-grok), built directly from Issue 10 (<code>2026-09-10b.html</code>) markup.</li>
+    <li>Ten lead stories (including Florida &amp; Tampa Bay), ten short items. Eight leads are new subjects; two continue threads from Thursday (under the cap of four).</li>
+    <li>20 confidence markers (8 Primary source, 12 Independent corroboration, 0 Single-sourced, 0 Unconfirmed); 10 divergence boxes, each with Substance, Cause, and What it means for the reader.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "
+  → **" + i.value + "**");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on **Issue No. 105-grok — 18 December 2026**
+
+" + lines.join("
+")
+      + "
+
+---
+_Anything still here that shouldn't be, or missing that should:_
+
+";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-18-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
