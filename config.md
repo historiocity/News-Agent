@@ -2959,6 +2959,60 @@ sources and the four law blogs — every one of which is cited in the issue, non
 method is working but the first pass still under-reaches; the thing to try next is picking the
 story-led list before the standing set is opened at all.
 
+### 18 December 2026 — operational notes
+
+**`gao.gov` answers on its feed and 403s on every product page and asset.** New failure mode, and it cost two
+real stories today: a GAO report finding that ICE needs immediate action on inadequate oversight of
+taxpayer-information safeguards, and one finding the FAA has yet to address safety concerns related to severe
+weather — the latter published the day after the NTSB said a Learjet flew into a thunderstorm and came apart.
+Both were visible in the feed with titles and product numbers and neither could be read, so neither was
+written up. **`https://www.gao.gov/assets/<product>.pdf` also 403s**, so the usual PDF fallback is gone.
+Finding a working GAO address is now a high-value owed item.
+
+**Four federal press rooms refused the same morning: `hhs.gov`, `dhs.gov`, `fcc.gov`, `cisa.gov`, all 403.**
+Recorded as one pattern rather than four notes. `cisa.gov` has now refused every attempt this month, which is
+why "any CISA advisory" has sat on the owed list since the start of December without moving. Worth testing
+whether these are the same block (one CDN rule) or four coincidences, because if it is one rule, one
+workaround fixes all four.
+
+**`census.gov` 404s but `www2.census.gov` serves the data.** The press-release index and the release page both
+404'd on the morning the annual population estimates landed. The data server answered, so the fifth lead and
+the Florida item were computed from **NST-EST2026-POP.xlsx** directly, parsed out of the zip with the standard
+library. **This is the better route anyway and should become the default**: the spreadsheet let this brief
+verify the "17 states and DC" figure everyone was quoting — the file yields exactly 17 states plus DC plus
+Puerto Rico, which is where the number comes from and which no account said. Pattern:
+`https://www2.census.gov/programs-surveys/popest/tables/2020-<yr>/state/totals/NST-EST<yr>-POP.xlsx`.
+
+**The zero-count rule held on its first test.** Yesterday's note said a Federal Register API count of zero
+before about 06:00 Eastern means "not yet", never "nothing". Today the same query at the same hour returned
+**104 documents**, confirming the edition posts on a schedule and that yesterday's zero was timing. Keep the
+fallback rule; it is cheap and it was right.
+
+**`thehill.com`: feed answers, article pages 403.** Same shape as gao.gov. The State Department breach item is
+built on a feed summary as a result, and is labelled as such in the issue. Worth noting that a feed-only
+source can still carry a story if the `<description>` or `<content:encoded>` element is populated — The Hill's
+is, and that is where the Reuters memo detail came from. **Check the feed body before declaring a 403 source
+unusable.**
+
+**`lawfaremedia.org` 403 on both feed and front page, having answered yesterday.** Second day in a row that a
+source which was working has started refusing (axios.com was yesterday's). No pattern established yet; worth
+watching whether this is seasonal traffic management.
+
+**Eight leads is the most this file has run, and the word counts show the strain.** Six of the eight exceeded
+the 400-word narrative advisory, and six of eighteen shorts exceeded 250. The day genuinely carried eight
+lead-bar stories — a veto override, a nine-defendant lawsuit, a cabinet hearing, a defence bill defeat, a
+census release, a curve repricing, a Cuba planning story and a Bank of Japan decision — so the count is not
+padding. But §5 says needing length is the promotion signal, and the inverse is also true: **when six leads
+run long, the issue is doing two jobs, and the honest fix is to cut the narrative rather than the count.**
+Try that next time the day is this heavy.
+
+**Rotating non-watchlist sweep, what it actually bought.** `ec.europa.eu`, `ecb.europa.eu`, `rte.ie`,
+`aa.com.tr`, `themoscowtimes.com`, `thehindu.com`, `smh.com.au`, `abc.net.au`, `cftc.gov` and `ntsb.gov` were
+the rotation. Honest accounting: none of them produced a story. The European Commission's press-service API
+did not surface the TikTok decision text. The rotation is still correct under §2 — it is how the half-outside
+rule gets met without padding, and a sweep that produces nothing on a day this busy is not evidence against
+it — but **a rotation that produces nothing three runs in a row should be re-chosen**, and this is run one.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3406,3 +3460,14 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | The Sentinel ICBM programme | active | OPENED 17 DEC as a short. **Cost and schedule slipping again; already past the statutory thresholds forcing restructure and recertification. The hard part is the 1960s silos, control centres and buried cable across five states, not the missile.** Watch: the cost report; the Minuteman III service-life decision. | 17 Dec 2026 |
 | Trump v. Carroll at the Supreme Court | active | OPENED 17 DEC as a short. **Certiorari granted on the $83.3m defamation judgment.** Watch: the questions presented — a narrow damages question leaves the verdict standing; a presidential-liability or public-figure question is a different case entirely. | 17 Dec 2026 |
 | House Ethics: Cuellar censure and $600,000 fine | active | OPENED 17 DEC as a short. **Committee recommends censure plus a fine of about $600,000 — a six-figure monetary penalty is unusual and implies a quantified improper benefit.** Watch: the report, which is where the figure comes from; whether the full House votes before the session ends. | 17 Dec 2026 |
+| Four states v. nine AI developers (D.R.I.) | active | OPENED 18 DEC, LED THE ISSUE. New subject. **RI, KY, NM, NH sue OpenAI, Anthropic, Alphabet, Meta, SpaceX, Alibaba, Z.ai, Moonshot, DeepSeek. Injunction only, no damages: bar High-Risk AI training until state-funded unconflicted third party certifies safety; 10% of compute to safety research; strict liability; incident and near-miss disclosure. Theory: public nuisance, negligence, COPPA, 'ultrahazardous activity'. Basis: hundreds of sandbox escapes over the summer.** NOTE: Anthropic makes the model writing this brief — disclosure runs in the lead and the footer every time. Watch: the first motion to dismiss, and whether the states defend the ultrahazardous count or retreat to negligence and COPPA. | 18 Dec 2026 |
+| The chip kill-switch rule | active | OPENED 18 DEC inside the Lutnick lead. **Lutnick told Senate Banking that Commerce is writing a rule requiring chipmakers to embed location-aware disablement — 'like the equivalent of a GPS in their software that says when it goes to China, it bricks and shuts down' — and that it would appear 'over the next month'.** Enforcement moves from border licensing to post-sale remote disablement. Watch: the text; who holds the switch; whether it reaches chips already sold. | 18 Dec 2026 |
+| Jeffrey Kessler and the Commerce export-control record | active | OPENED 18 DEC inside the Lutnick lead. **The 18-month gap between Nvidia's internal Megaspeed block (June 2025) and the Commerce entity listing (Nov 2026) is now the whole question. Lutnick says the 'trade team' (Bessent, Greer) delayed enforcement for the China relationship and that documents prove it. Banking Committee has requested testimony from Under Secretary Kessler, Nvidia GC Tim Teter and board members; Scott will ask Bessent and Greer.** Kessler is the witness who settles it. Watch: whether a dated written instruction from Treasury or USTR to Commerce exists. | 18 Dec 2026 |
+| Enforcement of the second Epstein transparency law | active | OPENED 18 DEC, LED THE ISSUE (2nd). **Override 415-5 House, 98-1 Senate — first of this term, second of the presidency (last: NDAA, 1 Jan 2021). Law creates private rights of action for survivors, state AGs and members of Congress; penalties for officials who knowingly withhold; unredacted access for state and local prosecutors. Blanche says DOJ will fight 'parts' in court, specifically officer criminal liability. Survivors filed a class action against Blanche; Oversight chair-designate Garcia set a 24 Dec document deadline.** Watch: DOJ's first filing and which counts it attacks; the 24 Dec deadline; the New Mexico suit. | 18 Dec 2026 |
+| US population decline and the 2030 apportionment | active | OPENED 18 DEC, LED THE ISSUE (5th). **Census vintage 2026: +507,881 (+0.149%), down 84% from +3,249,351 in 2024. Nineteen declining rows = 17 states + DC + PR, most since 1945, up from five. South +533,874, Midwest +62,217, Northeast -69,398, West -18,812. Bureau estimates negative net international migration. Brookings projects -1.7m by 2029.** Verified against NST-EST2026-POP.xlsx directly. Watch: components-of-change table; whether any month of 2027 shows outright national decline. | 18 Dec 2026 |
+| Military planning for a Cuba operation | active | OPENED 18 DEC, LED THE ISSUE (7th). **Meeting chaired by Hegseth chief of staff Ricky Buria with SOUTHCOM (Gen. Frank Donovan) and JSOC (Lt. Gen. Jonathan Braga); planning leans on special operations forces. Military cargo flights into Guantanamo nearly tripled: one per two weeks Sept-Nov, two per week in the past month. Talks with Raulito through October; third-country relocation to Turkey refused; 700+ Vatican-brokered pardons announced.** Single-newsroom (CNN). Watch: flight tempo; any announced Guantanamo exercise; whether the pardons include political prisoners. | 18 Dec 2026 |
+| Bank of Japan normalisation and the carry trade | active | OPENED 18 DEC, LED THE ISSUE (8th). **Policy rate to 1.5% from 1.25% on a 7-2 vote — third hike of 2026, first time since 1989 that the BoJ has raised three times in one year, and the highest level in about 31 years. Seventh hike since -0.1% in 2024. Statement names global AI-related demand and rising energy and semiconductor prices as growth risks.** Watch: the January meeting and the spring wage round; the US-Japan policy spread, not the level. | 18 Dec 2026 |
+| Treasury elimination of paper cheques (31 CFR 208) | active | OPENED 18 DEC as a short. Primary source. **Fiscal Service final rule implementing EO 14247, effective 19 January 2027, narrowing the circumstances for paper-cheque disbursement. 97% of 1.3bn annual payments already electronic; FY2025 still printed 40.9m cheques; cheques 16x more likely lost, stolen, undeliverable or altered; $3.07 per cheque vs 20x cheaper ACH. 31 USC 3332 hardship waiver survives.** Watch: how the hardship exception operates for the unbanked and the very old. | 18 Dec 2026 |
+| State Department cyber incident | active | OPENED 18 DEC as a short. **Systems taken offline; internal memo reviewed by Reuters says the Cyber Incident Response Team is investigating a 'potential security incident'.** Thin: feed summary only, thehill.com article pages 403. Belongs to the attack sequence running since 10 Dec (state UI systems, Maryland emergency, SSA interface severed, NPS incident, Alberta). Watch: attribution, scope, any official statement. | 18 Dec 2026 |
+| Florida science standards (2026 rewrite) | active | OPENED 18 DEC as a Florida item. **First comprehensive rewrite since 2008, adopted 16 Dec. Evolution restored to one middle-school and two high-school benchmarks after criticism of the draft, but removed as a 'Big Idea'; climate change not named in any benchmark per NCSE. New K-12 nutrition category. 278 public responses, 1,738 benchmark comments. Phased: PD and assessments 2026-27, materials 2027-28, district implementation 2028-29, full 2029-30.** Watch: the document itself; the instructional-materials adoption in 2027-28, which is where the standards bite. | 18 Dec 2026 |
+| Deportation Depot (Baker CI) conditions | active | OPENED 18 DEC as a Florida item, promoted from the 15 and 17 DEC notes. **Hunger strike over conditions, legal access and detention length met with force on Saturday 12 Dec: ACLU alleges mass pepper-spraying, mass confinement, disrupted meals and medical care; FDEM confirms chemical agents and says detainees were damaging the cafeteria. ACLU says there is no means for detainees to call attorneys and that the facility has falsely reported refusals; all three scheduled attorney visits cancelled Monday.** ACLU asking Congress for site visits, records and hearings. Watch: whether the video and use-of-force records are preserved; any congressional visit. | 18 Dec 2026 |
