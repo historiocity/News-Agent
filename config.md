@@ -3013,6 +3013,60 @@ did not surface the TikTok decision text. The rotation is still correct under §
 rule gets met without padding, and a sweep that produces nothing on a day this busy is not evidence against
 it — but **a rotation that produces nothing three runs in a row should be re-chosen**, and this is run one.
 
+### 19 December 2026 — operational notes
+
+**`mprnews.org` is fixed: the address is `/feed/news`, not `/feed`.** Three days of 404s were a wrong path, not a
+refusal. Closed an owed item and earned its place the same morning, on a Minnesota lead day. **Lesson worth
+generalising: before recording a source as refusing, try two or three plausible feed paths.** A 404 is a wrong
+address until proven otherwise; a 403 is a refusal.
+
+**Seven federal press rooms refused this morning, on top of four yesterday.** Today: `state.gov`, `dhs.gov`,
+`ice.gov`, `usda.gov` all 403; `fincen.gov`, `ncua.gov`, `oig.hhs.gov` all 404; `acf.hhs.gov` returned a bare
+**202 with no body**, which is a new one. Yesterday: `hhs.gov`, `dhs.gov`, `fcc.gov`, `cisa.gov`, plus
+`gao.gov`'s product pages. **Two consecutive days of four-plus simultaneous federal refusals is a pattern, not
+coincidence, and it is now the highest-value owed item in this file** — it cost the Rubio determination on the
+fourth lead and the farm bill text and CBO score on the second. Hypothesis to test: one shared CDN or WAF rule
+keyed on the `news-brief/1.0` user agent. Worth trying a different UA against one of them, and worth checking
+whether the 404s (fincen, ncua, oig.hhs) are a different cause from the 403s.
+
+**`apnews.com` 403 — new.** Third source in three days to start refusing after previously answering
+(axios.com on 17 Dec, lawfaremedia.org on 18 Dec, which then answered again today). No pattern established;
+`justsecurity.org` 403'd yesterday and answered today, so these may be transient.
+
+**`startribune.com` returns 429 on a second request.** It answered the first fetch and rate-limited the second
+within the same minute. **Fetch it once per run and reuse the file.** Counted as answering.
+
+**The USGS event service is the right route for a specific earthquake.**
+`https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=<id>&format=geojson` gives magnitude, depth,
+intensity, PAGER alert and the tsunami flag as structured data; the event id comes out of the
+significant-week GeoJSON. **Pairing it with `jma.go.jp` is what produced today's eighth lead**: USGS had M7.1
+at 80 km, JMA had M7.2 at about 40 km, and the divergence box resolves it — local network over teleseismic
+inversion for depth, JMA's numbers for anything about Japan, USGS for cross-country comparison. Do this every
+time there is a significant quake in a country with its own seismic agency. Note also that the USGS `tsunami`
+flag means tsunami-relevant, **not** that a tsunami occurred: JMA recorded none.
+
+**Constructed an event-page URL again and it returned 200 anyway.** `earthquake.usgs.gov/earthquakes/eventpage/
+us7000abcd/executive` — a made-up event id — did not 404; USGS appears to serve a shell page for unknown ids.
+**A 200 is not evidence that a constructed URL is real.** Caught it before citing. The standing rule stands:
+read the link, never build it, and where a built link must be used, verify the content and not just the status.
+
+**Saturday shape, recorded for future weekends.** No Federal Register edition (API count 0, correct and not
+the 17 December failure mode), no Treasury curve movement worth a lead, EIA next releasing 23 December, and
+`govinfo.gov` not worth opening. **The primary-document sources that do work on a Saturday are the hazard
+feeds, the USGS event service, JMA, and the court and congressional records from Friday.** Plan the Saturday
+sweep around Friday's output rather than the morning's.
+
+**No figure ran today and that was the right call.** `render_check.js` reports "NO FIGURE SVG FOUND", which is
+not a defect. There was no primary time series worth charting: the only candidates were a three-point alert
+count and two reported ranges for Florida rainfall. **Do not manufacture a chart to satisfy the tool** — the
+17 December note about not "fixing" the page to satisfy `radios=0` applies here too.
+
+**Eight leads for the second day running, six of them over the word advisory.** Same note as yesterday and the
+same unfixed problem: the day carried eight lead-bar stories and the count is not padding, but the narrative is
+running long. Yesterday's note said to cut the narrative rather than the count the next time the day is this
+heavy. That was not done today. **Try it tomorrow: hard-cap the narrative at four paragraphs and push the
+fifth into the expansion.**
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3471,3 +3525,14 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | State Department cyber incident | active | OPENED 18 DEC as a short. **Systems taken offline; internal memo reviewed by Reuters says the Cyber Incident Response Team is investigating a 'potential security incident'.** Thin: feed summary only, thehill.com article pages 403. Belongs to the attack sequence running since 10 Dec (state UI systems, Maryland emergency, SSA interface severed, NPS incident, Alberta). Watch: attribution, scope, any official statement. | 18 Dec 2026 |
 | Florida science standards (2026 rewrite) | active | OPENED 18 DEC as a Florida item. **First comprehensive rewrite since 2008, adopted 16 Dec. Evolution restored to one middle-school and two high-school benchmarks after criticism of the draft, but removed as a 'Big Idea'; climate change not named in any benchmark per NCSE. New K-12 nutrition category. 278 public responses, 1,738 benchmark comments. Phased: PD and assessments 2026-27, materials 2027-28, district implementation 2028-29, full 2029-30.** Watch: the document itself; the instructional-materials adoption in 2027-28, which is where the standards bite. | 18 Dec 2026 |
 | Deportation Depot (Baker CI) conditions | active | OPENED 18 DEC as a Florida item, promoted from the 15 and 17 DEC notes. **Hunger strike over conditions, legal access and detention length met with force on Saturday 12 Dec: ACLU alleges mass pepper-spraying, mass confinement, disrupted meals and medical care; FDEM confirms chemical agents and says detainees were damaging the cafeteria. ACLU says there is no means for detainees to call attorneys and that the facility has falsely reported refusals; all three scheduled attorney visits cancelled Monday.** ACLU asking Congress for site visits, records and hearings. Watch: whether the video and use-of-force records are preserved; any congressional visit. | 18 Dec 2026 |
+| Nvidia board governance and the Booker inquiry | active | OPENED 19 DEC, LED THE ISSUE. **Board's counsel wrote to Sen. Booker: multiple directors spoke with administration officials over four days in November, naming Treasury Secretary Bessent and DNI Jay Clayton, about 'the Company's role in national and economic security'. On 22 Nov, the day before reinstatement, the board 'received input' from Cliff Sims (VP's national security adviser) that Huang 'did not pose a national security risk'. No mention of the President, who says he spoke to board members 'directly and indirectly'.** Booker's deadline: the first day of the new Congress. Watch: the second response, and whether the President appears in it. | 19 Dec 2026 |
+| Bessent v. Lutnick on the Megaspeed delay | active | OPENED 19 DEC, LED THE ISSUE. **Bessent, infuriated by Lutnick's sworn testimony, told GOP lawmakers it was misleading, said it was Commerce that declined for months to blacklist Megaspeed, denied blocking tighter chip restrictions, and made an abrupt Mar-a-Lago trip. 'Scott thinks he's incompetent.' Trump convened both, said they 'get along'; Lutnick was at Mar-a-Lago, Bessent was not.** Asymmetry to hold: Lutnick's account is sworn with a transcript; Bessent's is anonymous. Watch: whether Bessent's version goes on the record; Kessler's testimony. | 19 Dec 2026 |
+| Farm bill 2026 and the SNAP error-rate cost-shift | active | OPENED 19 DEC, LED THE ISSUE (2nd). **Senate 88-9 Friday, House the week before; first farm bill since 2018. Delays the reconciliation-bill SNAP cost-shift from 2027 to end-2029 — past the next inauguration. CBO: -$41bn federal over eight years, states cut at least 300,000 people including 96,000 children; 43+ states and territories above the 6% error threshold last year. Also: year-round E15, pesticide regulation staved off; work requirements untouched.** Watch: whether repeal is attempted in the next Congress's first session — if not, it is merely parked. | 19 Dec 2026 |
+| Guantanamo immigration detention struck down | active | OPENED 19 DEC, LED THE ISSUE (3rd). **Judge Sparkle Sooknanan: 'When it comes to arranging for general-purpose places of detention, Congress conferred authority that stops at the U.S. border', plus an independent APA holding. At least 227 noncitizens held, averaging a month; none there now. 'The deficiencies in this record beg the question whether the Defendants treated detention at Guantanamo as an end in itself.' DHS general counsel James Percival attacked the judge, not the holding.** Watch: whether DHS appeals and on what ground; citation in the third-country removal case. | 19 Dec 2026 |
+| Somali refugee removals on a foreign-policy determination | active | OPENED 19 DEC, LED THE ISSUE (4th). **Friday-night announcement: Rubio determination that Somalis without LPR status 'present serious adverse foreign policy consequences', letting DHS begin removals against more than 4,400 people. No individualised finding; path opened by the June Supreme Court TPS discretion ruling and the August termination of Somalia's TPS. State Dept asserts disproportionate welfare receipt and benefits fraud; no data published.** Watch: first suit and forum (Minnesota likely); whether Somalia accepts returns; whether the determination text is published. | 19 Dec 2026 |
+| Iranian WMD threat stream against Washington officials | active | OPENED 19 DEC, LED THE ISSUE (6th). **Intelligence indicating Iranian planning to target senior officials in DC with a chemical, biological or radiological weapon; in the President's Daily Brief more than once; no specific plot. DoD pressed the FBI on pre-emptive arrests of Iran-linked people already in the US; Secret Service changed protection protocols. Drawn partly from Israeli collection. Followed a failed Iranian plot against US bombers in England.** The structural point: a declared policy of decapitating Iran's leadership changes Tehran's calculus about weapons it has long been able to build and not used. Watch: any arrest on these grounds. | 19 Dec 2026 |
+| Mangione sentencing and the February state trial | active | OPENED 19 DEC, LED THE ISSUE (7th), promoted from a 14 DEC short. **35 years plus five years supervised release and mandated mental health treatment, from Judge Margaret Garnett after a 20-minute statement; government and family asked for life, defence for 25. Federal counts are stalking-resulting-in-death, not murder; the murder count is the state's. Sentence runs concurrently with any state sentence.** Watch: the motion to dismiss the state case; the February trial. | 19 Dec 2026 |
+| JMA huge-quake advisories (Japan and Chishima trenches) | active | OPENED 19 DEC, LED THE ISSUE (8th). **M7.2 JMA / M7.1 USGS off east Hokkaido 9.54pm Friday local; upper 5 at Betsukai, lower 5 at Nemuro; no tsunami, no damage. JMA advisory 12.15am Saturday: one-week probability of M8.0+ on the Japan or Chishima trenches up from about 0.1% to about 1%. Seven prefectures from Chiba to Hokkaido told to stay ready. Regime built from 2011 Tohoku (M9.0, ~18,500 dead or missing). Same advisory issued in April after an M7.7; nothing followed.** Watch: whether the advisory lapses at the end of the week. | 19 Dec 2026 |
+| OLC withdrawal of the 1988 census enumeration opinion | active | OPENED 19 DEC as a short, and a lead the day the rule issues. **Gaiser memorandum presents itself as withdrawing OLC's 1988 McGinnis opinion ('aliens ... cannot be excluded' from apportionment where their usual place of abode is in a state) while declining to state OLC's current view. Purpose: unblock Lutnick's 10 Sept 2026 proposed rule counting only citizens and LPRs in the 2030 census — which would exclude H-1B, H-2A, H-2B, students, refugees, asylum seekers, TPS and DACA holders. Comment period closed 2 Nov; final rule can issue any time. Standard since the Act of 1 March 1790 is 'usual place of abode'.** Watch: the final rule. | 19 Dec 2026 |
+| Florida flooding and the El Nino winter | active | OPENED 19 DEC as the Florida lead. **30-40 inches since mid-October across parts of the state, 300-600% of normal against a ~50-inch annual average; Seminole County up to 30 inches since October with 620-700 homes affected and four to five more weeks of flooding expected; major flooding forecast at Cocoa, DeLand and Sanford on the St. Johns; Lake Okeechobee at 15 feet, raising the prospect of releases and algae blooms. One of the strongest El Ninos on record, forecast to peak in January.** Watch: January rainfall; any Okeechobee release decision; FEMA designations. | 19 Dec 2026 |
+| Pinellas and Hillsborough dengue | active | OPENED 19 DEC as a Florida item. **Florida DOH arbovirus report 6-12 Dec: Pinellas 24 new cases, highest weekly count since 7 Nov, 170 since August; Hillsborough 4 new, 511 since July; state 33 new, 740 total — the largest outbreak in Florida's modern history. 63 travel-related cases for the week, 598 in 2026. Hillsborough's local state of emergency runs through 23 December and must be extended or rescinded.** Watch: next week's count, which decides whether the Tampa Bay decline has reversed; the 23 Dec emergency decision. | 19 Dec 2026 |
