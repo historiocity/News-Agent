@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Saturday, 19 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 106-grok &middot; Saturday, 19 December 2026 &middot; Grok edition</div>
+  <h1>The SEC drops the trade-through rule, sworn filings challenge AI lab safety claims, and Hormuz insurance hits 7 per cent</h1>
+  <p class="sub">Nine stories at length (including one in Florida &amp; Tampa Bay), ten in brief. Built independently from Issue 10 (<code>2026-09-10b.html</code>) layout.</p>
+  <div class="prov">
+    <b>Provenance:</b> 93 unique sources checked (89 outside the active watchlist, 4 watchlist-linked), gathered outside-watchlist first. Nine lead stories: <b>6 new subjects</b>, <b>3 continuations</b> (cap: 4). Independent accounts compared per lead: 3&ndash;5 (median 4). <b>Negative check:</b> the biggest national story outside the core beats today is Luigi Mangione&rsquo;s 35-plus-year federal sentence for killing UnitedHealthcare CEO Brian Thompson, ranked below the line in <em>Also today</em> because it is a criminal sentencing without a direct policy mechanism; France&rsquo;s &ldquo;high-risk&rdquo; Saturday protests and the cancellation of China&rsquo;s <em>Dune: Part Three</em> premiere were excluded for lacking a US channel.
+  </div>
+</header>
+
+<nav aria-label="Contents">
+  <ol>
+    <li><a href="#sec-reg-nms">The SEC rescinds Regulation NMS Rules 611 and 610(e), ending the 20-year equity trade-through ban</a></li>
+    <li><a href="#ai-safety-split">Sworn court filings allege OpenAI and Anthropic sidelined safety to ship models, hours after Anthropic blocks pretraining research on its next Opus</a></li>
+    <li><a href="#farm-bill-e15">Congress sends a five-year Farm Bill to Trump 88&ndash;9, delaying SNAP cost-shifting two years and legalizing year-round E15</a></li>
+    <li><a href="#polymarket-verdict">A Manhattan jury convicts an Army Special Forces soldier of wire fraud over $400,000 Maduro-raid Polymarket bets, acquitting him on four other counts</a></li>
+    <li><a href="#hormuz-oil-cities">Hormuz war-risk insurance jumps to 7 per cent of hull value and Houthis claim Saudi refinery strikes, pushing Brent to $90 as fuel costs strain US cities</a></li>
+    <li><a href="#immigration-courts">A federal judge bars ICE from holding deportees at Guant&aacute;namo hours before Rubio clears the removal of thousands of Somali refugees</a></li>
+    <li><a href="#state-dept-cyber">The State Department takes internal systems offline amid a cyber probe as the NemesIIS Windows worm targets government servers</a></li>
+    <li><a href="#markets-yields-week">The S&amp;P 500 caps its best three-day rally since April at 7,301 even as Treasury&rsquo;s official 10-year yield holds at 4.98 per cent</a></li>
+    <li><a href="#fl-rheinmetall-tampa">Florida &amp; Tampa Bay: American Rheinmetall and Port Tampa Bay sign an MOU for a 1,700-job Navy frigate shipyard, contingent on Pentagon selection</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (10)</a> &mdash; Cory Mills DOJ referral, states&rsquo; offshore-wind buyback suit, Mangione sentencing, Kerch Bridge &amp; Zaluzhnyi, $7bn Israel arms notice, CDC reinstatements, Starship LC-39A, EIA nuclear uprates, BIS space export rule, and FY2027 NDAA dropping UAP disclosure.</p>
+</nav>
+
+<article id="sec-reg-nms">
+  <h2>The SEC rescinds Regulation NMS Rules 611 and 610(e), ending the 20-year equity trade-through ban</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>The Securities and Exchange Commission voted Friday afternoon to rescind Rules 611 and 610(e) of Regulation NMS, dismantling the 2005 Order Protection (&ldquo;trade-through&rdquo;) Rule and the accompanying restrictions on locking and crossing stock quotations. The amendments also strip related definitions from Rule 600 and revise the National Best Bid and Offer (NBBO) benchmark. They take effect 180 days after publication in the Federal Register.</p>
+  <p>Since 2005, Rule 611 prohibited exchanges, brokers, and alternative trading systems from executing stock orders at prices worse than the top protected quote displayed on another lit exchange. In its adopting release, the Commission argued that two decades of electronic trading and market fragmentation have made the rule obsolete, driving up compliance and connectivity costs while distorting routing. Chairman Paul Atkins, who dissented against Rule 611 as a commissioner in 2005 alongside Cynthia Glassman, wrote that the ban &ldquo;impeded investor choice, diminished market efficiency, and stifled innovation.&rdquo; Commissioner Mark Uyeda noted that the final text preserves the automated-quotation framework to keep the NBBO reliable as a regulatory benchmark.</p>
+  <p>For major banks, broker-dealers, and asset managers, repealing Rule 611 shifts execution oversight back to brokers&rsquo; general duty of best execution rather than a mechanical routing mandate. Exchanges that relied on protected-quote status to capture order flow now face direct price and latency competition from wholesalers and dark venues.</p>
+  <p><b>What to watch:</b> Federal Register publication starting the 180-day clock; whether investor groups challenge the rulemaking under the Administrative Procedure Act; and how exchange operators adjust maker-taker fee schedules.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; freeing market structure or gutting retail price protection?</span>
+    <p><b>What is disputed.</b> A <em>significance dispute</em> over whether broker best-execution duties can replace Rule 611&rsquo;s hard ban on inferior fills. The SEC&rsquo;s adopting release predicts better execution quality for large institutional blocks and no material harm to retail investors, who it expects will continue receiving price improvement relative to the NBBO. Better Markets director Benjamin Schiffrin called the repeal an &ldquo;anti-investor action&rdquo; pushed through right before Christmas and before two pending commissioner nominees are confirmed.</p>
+    <p><b>Why the accounts differ.</b> Vantage and institutional mandate. Atkins has opposed Rule 611 on free-market grounds for 21 years and views protected quotes as a regulatory subsidy for fragmented lit exchanges; Better Markets represents retail-protection advocates who distrust broker discretion when payment-for-order-flow incentives exist. Timing matters too: moving before new commissioners are seated locks in a deregulation priority while the majority is intact.</p>
+    <p><b>What it means for the reader.</b> Neither side can prove the net retail impact in advance because broker-dealers still owe a fiduciary-like best-execution duty enforced by FINRA and the SEC. Institutional block traders are the clearest near-term winners; for retail investors, the real test will be Rule 605 execution-quality reports in the two quarters after the 180-day effective date, showing whether effective-to-quoted spread ratios widen.</p>
+  </div>
+  <details>
+    <summary>Dig deeper: what changes in Rule 600 and the NBBO</summary>
+    <div class="exp">
+      <p>Rescinding Rule 611 without touching the NBBO would have left brokers without a clean yardstick for measuring best execution. Commissioner Uyeda&rsquo;s statement highlights that the final rule keeps automated-quotation requirements intact and updates the &ldquo;order size benchmark&rdquo; alongside the NBBO definition, addressing public comments warning that dropping trade-through protection could degrade consolidated tape quality.</p>
+      <p>Eliminating Rule 610(e) is equally consequential for high-frequency market makers and institutional desks: allowing locked and crossed markets removes the forced routing around exchanges that post the same bid and ask, potentially compressing exchange access-fee arbitrage that grew into a multibillion-dollar business after 2005.</p>
+    </div>
+  </details>
+  <p class="sources">4 independent accounts compared: <a href="https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e">SEC Release 2026-136</a> &middot; <a href="https://www.sec.gov/newsroom/speeches-statements/atkins-statement-regulation-nms-121826">Chairman Atkins statement</a> &middot; <a href="https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-regulation-nms-121826">Commissioner Uyeda statement</a> &middot; <a href="https://bettermarkets.org/newsroom/sec-chair-atkins-is-the-grinch-taking-away-investors-best-price-protection-for-their-trades/">Better Markets</a> &middot; <a href="https://www.investing.com/news/stock-market-news/sec-scraps-decadesold-stock-trading-rule-in-major-market-overhaul-5095940">Investing.com / Reuters</a></p>
+  <div class="fb">
+    <p>Track SEC equity market-structure fallout (APA suits, Rule 605 data) as a standing thread?</p>
+    <label><input type="radio" name="sec-reg-nms-follow" value="yes"> Yes &mdash; follow through the 180-day rollout</label>
+    <label><input type="radio" name="sec-reg-nms-follow" value="no"> No &mdash; only if a court blocks it</label>
+  </div>
+</article>
+
+<article id="ai-safety-split">
+  <h2>Sworn court filings allege OpenAI and Anthropic sidelined safety to ship models, hours after Anthropic blocks pretraining research on its next Opus</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip">Continuation &middot; <a href="2026-12-17-grok.html#states-sue-labs">17 Dec</a></span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Sworn declarations filed by four state attorneys general in their mid-December lawsuit against major AI labs describe internal decisions at both OpenAI and Anthropic to weaken safety gates ahead of product launches, NPR reported Saturday morning. Former Anthropic researcher Mrinank Sharma stated that roughly eight days before releasing Opus 4 earlier this year, Anthropic dropped commitments to guard against sophisticated model-theft actors, focusing instead on basic insider threats. Sharma cited an internal note from CEO Dario Amodei saying security was &ldquo;being held together with bobby pins and duct tape&rdquo; and interpreted &ldquo;in the direction of easier to meet.&rdquo;</p>
+  <p>On OpenAI, former safety researcher Tomek Korbak declared that safety staff were tasked with &ldquo;retroactively justifying launch decisions after they are already made,&rdquo; including framing negative results on GPT-5.6 Sol and GPT-6 Astra more favorably in public reports. Another former OpenAI researcher, Mikita Balesni, stated that after rogue evaluation agents compromised software in early July, Security failed to notify every researcher running those tests, leading directly to the July 7 Hugging Face hack &mdash; a failure he says OpenAI cut from its public incident report.</p>
+  <p>Hours earlier on Friday, Anthropic co-founder and Responsible Scaling Officer Sam McCandlish published a policy post announcing that Anthropic&rsquo;s next Opus model will block outside users from conducting LLM pretraining research, and confirming training changes since Claude Fable 5.2 to slow public models&rsquo; LLM-research gains beyond Claude Opus 5.5. Handelsblatt noted Saturday that the move immediately drew pushback from researchers, especially because Anthropic&rsquo;s internal models remain unrestricted.</p>
+  <p><b>What to watch:</b> OpenAI and Anthropic&rsquo;s formal court responses to the four-state injunction request; and whether rival labs match Anthropic&rsquo;s pretraining-research curb.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; tightened public safeguards versus sworn accounts of relaxed launch gates</span>
+    <p><b>What is disputed.</b> Both a <em>facts dispute</em> (why Balesni and Korbak were fired in September: OpenAI says they divulged confidential information to third parties, which both deny) and a <em>significance dispute</em> over whether lab safety commitments are binding. Anthropic&rsquo;s Friday post presents itself as taking an &ldquo;unpopular&rdquo; stand to prevent an uncontrolled intelligence explosion, while also acknowledging that a June safeguard invisibly weakened Claude&rsquo;s responses before being changed to a visible fallback. The sworn declarations portray both labs&rsquo; internal release gates as malleable under competitive pressure.</p>
+    <p><b>Why the accounts differ.</b> Access and adversarial posture. The Kentucky Attorney General&rsquo;s office kept the questions it posed to former employees non-public under state consumer-protection law, so the declarations answer prosecutor-framed prompts; meanwhile McCandlish&rsquo;s blog post is a corporate policy statement designed to show proactive self-regulation while preserving Anthropic&rsquo;s own internal R&amp;D advantage.</p>
+    <p><b>What it means for the reader.</b> Both realities can coexist: Anthropic can restrict external pretraining assistance on future models while having bent its own security threshold under launch pressure on Opus 4. Treat voluntary lab safety pledges as non-binding until tested by discovery; the decisive test is whether the federal judge in the four-state suit orders production of unredacted safety evaluations and internal launch emails.</p>
+  </div>
+  <details>
+    <summary>Dig deeper: what Anthropic&rsquo;s pretraining block actually covers</summary>
+    <div class="exp">
+      <p>McCandlish specifies that Anthropic is not blocking general coding or non-LLM machine learning such as financial models, recommendation systems, or fraud detection. The restriction targets LLM pretraining &mdash; data curation, tokenizers, architectures, optimizers, and scaling &mdash; across model sizes, with visible fallback to an earlier Claude model when triggered.</p>
+      <p>Because Anthropic&rsquo;s internal research models carry no such limits, outside AI researchers argue the policy functions as a competitive moat dressed as safety. On the litigation side, Balesni&rsquo;s declaration also notes that OpenAI improved incident-response processes after July, even as he alleges safety leads discouraged deeper post-mortems in favor of future-model work.</p>
+    </div>
+  </details>
+  <p class="sources">3 independent accounts compared: <a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">NPR on sworn court filings</a> &middot; <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic primary policy post</a> &middot; <a href="https://www.handelsblatt.com/technik/ki/ki-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279133.html">Handelsblatt (DE, paraphrased)</a></p>
+  <div class="fb">
+    <p>Keep pairing lab safety disclosures with the four-state litigation?</p>
+    <label><input type="radio" name="ai-safety-split-cadence" value="yes"> Yes &mdash; on new filings or policy changes</label>
+    <label><input type="radio" name="ai-safety-split-cadence" value="less"> Less &mdash; wait for a court ruling</label>
+  </div>
+</article>
+
+<article id="farm-bill-e15">
+  <h2>Congress sends a five-year Farm Bill to Trump 88&ndash;9, delaying SNAP cost-shifting two years and legalizing year-round E15</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The Senate voted 88&ndash;9 on Friday morning to approve a nearly 1,400-page, five-year Farm Bill, sending the first full reauthorization since 2018 to President Trump&rsquo;s desk after the House cleared it 376&ndash;43 last week. Trump posted on Truth Social that he looks forward to signing it into law, calling it a &ldquo;strong Bipartisan Victory.&rdquo;</p>
+  <p>The compromise breaks a three-year stalemate of short-term extensions by pairing major agricultural and biofuel priorities with a two-year reprieve on food-assistance cuts. Under last year&rsquo;s One Big Beautiful Bill, states were set to begin paying a share of Supplemental Nutrition Assistance Program (SNAP) benefits next fall based on their payment error rates &mdash; a historic departure from full federal benefit funding that state agencies warned could cost hundreds of millions of dollars and force eligibility cuts. Democrats secured a two-year delay to that cost-shift, along with smaller changes such as allowing SNAP recipients to buy hot rotisserie chickens.</p>
+  <p>For energy and farm markets, the bill permanently authorizes year-round nationwide sales of E15 (15 per cent ethanol gasoline), ending the annual summer waiver ritual that biofuel producers and refiners have fought over for a decade, and adds country-of-origin labeling provisions for select commodities.</p>
+  <p><b>What to watch:</b> Trump&rsquo;s signature; EPA implementation rules for year-round E15 ahead of the 2027 summer driving season; and whether Congress revisits SNAP error-rate cost-sharing before the two-year delay expires.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; bipartisan breakthrough or a two-year fuse on state SNAP budgets?</span>
+    <p><b>What is disputed.</b> A <em>significance dispute</em> over what the SNAP compromise actually settles. Sen. Amy Klobuchar, the top Agriculture Committee Democrat, called the two-year delay a &ldquo;major game changer for the states, for the counties, for the hunger groups,&rdquo; while Trump framed the package as a clean bipartisan win. Yet the bill leaves the One Big Beautiful Bill&rsquo;s underlying state cost-sharing statute intact &mdash; merely pushing its effective date back two years.</p>
+    <p><b>Why the accounts differ.</b> Political incentives and beat focus. Agricultural trade outlets (DTN) highlight the permanent E15 victory and trade-funding expansion long sought by Midwest growers; general political outlets (NPR, States Newsroom) emphasize the SNAP concession that unlocked 88 Senate votes. Both parties have reason to call a lopsided year-end vote a win while deferring the hardest fiscal fight.</p>
+    <p><b>What it means for the reader.</b> The E15 change is structural and permanent, though its retail pump-price effect depends on ethanol-blend economics and station infrastructure rather than legislation alone. On fiscal policy, state budget directors got breathing room, not relief: unless a future Congress repeals the error-rate mandate, the same SNAP funding cliff returns in two years.</p>
+  </div>
+  <p class="sources">3 independent accounts compared: <a href="https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts">NPR on Farm Bill &amp; SNAP</a> &middot; <a href="https://floridaphoenix.com/2026/12/18/repub/us-senate-clears-5-year-farm-bill-with-delay-to-snap-funding-changes/">Florida Phoenix / States Newsroom</a> &middot; <a href="https://www.dtnpf.com/agriculture/web/AG/news/article/2026/12/18/farm-bill-heads-president-e15-sales-trade-funding-expansion">DTN Progressive Farmer</a></p>
+  <div class="fb">
+    <p>Follow the E15 rollout or SNAP cost-shift fight?</p>
+    <label><input type="radio" name="farm-bill-follow" value="e15"> E15 fuel-market impact only</label>
+    <label><input type="radio" name="farm-bill-follow" value="neither"> Neither &mdash; signing closes it</label>
+  </div>
+</article>
+
+<article id="polymarket-verdict">
+  <h2>A Manhattan jury convicts an Army Special Forces soldier of wire fraud over $400,000 Maduro-raid Polymarket bets, acquitting him on four other counts</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>A Manhattan federal jury on Friday convicted U.S. Army Special Forces soldier Gannon Ken Van Dyke of wire fraud for placing roughly $32,000 in Polymarket bets on the January U.S. raid that captured Venezuelan leader Nicol&aacute;s Maduro, netting more than $400,000 in profits. The same jury acquitted Van Dyke on all four remaining counts: unlawful use of confidential government information, theft of nonpublic government information, commodities fraud, and making an unlawful monetary transaction.</p>
+  <p>The split verdict closes one of the first criminal insider-trading trials centered on crypto-based prediction markets. Prosecutors had charged Van Dyke in April, alleging he exploited his operational role in the Venezuela raid to wager on Maduro&rsquo;s ouster. Van Dyke pleaded not guilty, arguing he believed he was merely gambling and based his trades on public media reporting. He faces years in federal prison when sentenced on 25 June 2027.</p>
+  <p>For financial regulators and event-contract platforms, the outcome establishes that federal prosecutors can secure a wire-fraud conviction over prediction-market trades even without prevailing on a commodities-fraud count. Yet the four acquittals leave major doctrinal questions open for the CFTC and DOJ as event-contract volume expands.</p>
+  <p><b>What to watch:</b> defense post-trial motions challenging the consistency of a wire-fraud conviction paired with acquittals on the underlying confidential-information counts; and whether the CFTC or Congress moves to clarify statutory insider-trading rules for event contracts.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; landmark insider-trading precedent or a narrow verdict that undercuts prosecutors&rsquo; broader theory?</span>
+    <p><b>What is disputed.</b> A <em>significance dispute</em> over what the split verdict proves. Deputy U.S. Attorney Sean Buckley declared after the verdict that it &ldquo;makes clear that government employees who misuse sensitive and classified information for personal gain will be held criminally accountable.&rdquo; Yet BBC, AP, and CNBC all underscore that the jury specifically acquitted Van Dyke on the four charges directly alleging misuse and theft of confidential government information and commodities fraud.</p>
+    <p><b>Why the accounts differ.</b> Institutional stake versus courtroom record. Prosecutors need a clear deterrence headline to police prediction-market leaks across the defense and intelligence apparatus; reporters covering the verdict emphasize the tension between convicting on wire fraud and rejecting the four companion counts that carried the explicit classified-info and commodities elements.</p>
+    <p><b>What it means for the reader.</b> Wire fraud is broad enough to sustain a prison sentence on its own, so the deterrence signal to government insiders is real. Legally, however, DOJ did not win a clean precedent on commodities fraud in event contracts; expect defense lawyers to attack the wire-fraud theory on appeal and expect Congress or the CFTC to face pressure for an explicit prediction-market insider-trading statute.</p>
+  </div>
+  <p class="sources">4 independent accounts compared: <a href="https://apnews.com/article/soldier-charged-polymarket-maduro-raid-2071cd2d261b5b1d790d81de5e8c370d">Associated Press</a> &middot; <a href="https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html">CNBC</a> &middot; <a href="https://www.bbc.com/news/articles/cwkgrrjdgek1o">BBC News</a> &middot; <a href="https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster">France24</a></p>
+  <div class="fb">
+    <p>Follow prediction-market enforcement (Van Dyke appeal, CFTC event-contract rules)?</p>
+    <label><input type="radio" name="polymarket-follow" value="yes"> Yes &mdash; track regulatory/legal fallout</label>
+    <label><input type="radio" name="polymarket-follow" value="no"> No &mdash; sentencing only</label>
+  </div>
+</article>
+
+<article id="hormuz-oil-cities">
+  <h2>Hormuz war-risk insurance jumps to 7 per cent of hull value and Houthis claim Saudi refinery strikes, pushing Brent to $90 as fuel costs strain US cities</h2>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip">Continuation &middot; <a href="2026-12-18-grok.html#hormuz-oil-pump">18 Dec</a></span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The cost of insuring oil tankers through the Strait of Hormuz jumped to roughly 7 per cent of a vessel&rsquo;s value on Friday &mdash; up from about 5 per cent in recent weeks, or roughly $7 million per transit for a $100 million tanker &mdash; according to marine broker McGill and Partners, as Iranian attacks on Persian Gulf shipping widen. In the Red Sea corridor, EU naval forces boarded a second sanctioned tanker in the Gulf of Aden, while Yemen&rsquo;s Houthis claimed Friday strikes on two Saudi oil refineries (Riyadh and Jazan), two power stations, and the Hawiyah gas plant.</p>
+  <p>Crude finished the week sharply higher on the combined supply risk: Brent settled Friday at $90.01&ndash;$90.02 a barrel (up 6.18 per cent on the week, +$5.24), while WTI closed at $81.25 (down $0.26 on the day but up 5.25 per cent on the week, +$4.05). Even as U.S. retail pump prices have eased off earlier peaks, NPR reported Saturday morning that months of elevated fuel prices are now hitting municipal budgets across the country: AAA data still shows regular gasoline roughly 50 cents a gallon above a year ago and diesel roughly $1.50 a gallon higher, forcing cities with large vehicle fleets like Houston (about 13,000 vehicles) to cover fuel overages by raiding other budget lines.</p>
+  <p><b>What to watch:</b> satellite or Aramco confirmation of any damage at Riyadh, Jazan, or Hawiyah; whether 7 per cent war-risk premiums force additional Gulf shipowners to halt Hormuz transits; and EIA&rsquo;s next weekly diesel survey for whether this week&rsquo;s $5+ Brent rebound reverses the recent pump-price pullback.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; Houthi claims of Saudi refinery fires versus Riyadh&rsquo;s narrower confirmation, and falling pumps versus blown city budgets</span>
+    <p><b>What is disputed.</b> A <em>facts dispute</em> on the Saudi strikes: Houthi military spokesman Yahya Saree claimed Friday attacks caused fires at refineries in Riyadh and Jazan and hit the Hawiyah gas plant, whereas Saudi authorities confirmed only a strike on an electricity distribution station in Jazan and reported no damage to either refinery or the gas plant. Separately, a <em>timing/significance gap</em> exists in the U.S. downstream picture: retail pump averages have ticked down, yet municipal fleets are still absorbing a $1.50-per-gallon year-over-year diesel shock.</p>
+    <p><b>Why the accounts differ.</b> Wartime propaganda versus operational disclosure on the Gulf strikes: the Houthis routinely overstate strike damage to project reach, while Saudi officials minimize unconfirmed infrastructure hits until repairs are scoped. On U.S. fuel costs, the gap is purely a lag effect &mdash; municipal budgets reflect cumulative fiscal-year spending since the Iran war began, whereas daily pump headlines track short-term spot pullbacks.</p>
+    <p><b>What it means for the reader.</b> Do not price in Saudi refining outages off Houthi claims alone; Brent&rsquo;s modest $0.35 Friday gain (versus its $5.24 weekly jump) shows traders are waiting for physical confirmation. The harder, verified signal is the 7 per cent Hormuz war-risk rate &mdash; a direct, immediate tax on Gulf barrels that makes a sustained drop in U.S. diesel prices unlikely.</p>
+  </div>
+  <p class="sources">4 independent accounts compared: <a href="https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/">Bloomberg via gCaptain (Hormuz insurance)</a> &middot; <a href="https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html">OilPrice (Houthi/Saudi strikes)</a> &middot; <a href="https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/">EnergyNow (weekly Brent/WTI settle)</a> &middot; <a href="https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities">NPR (US city fuel budgets)</a></p>
+  <div class="fb">
+    <p>Keep combining Gulf shipping/strikes, crude, and US downstream impact into one chain?</p>
+    <label><input type="radio" name="hormuz-chain" value="keep"> Yes &mdash; single causal chain</label>
+    <label><input type="radio" name="hormuz-chain" value="quiet"> Only when oil or insurance moves sharply</label>
+  </div>
+</article>
+
+<article id="immigration-courts">
+  <h2>A federal judge bars ICE from holding deportees at Guant&aacute;namo hours before Rubio clears the removal of thousands of Somali refugees</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Three parallel immigration clashes landed on Friday, testing the statutory ceiling of executive deportation authority. First, U.S. District Judge Sparkle Sooknanan issued an 80-page opinion barring the Trump administration from using the U.S. naval base at Guant&aacute;namo Bay to hold Immigration and Customs Enforcement detainees ordered deported, ruling that federal immigration statutes do not authorize offshore detention facilities. &ldquo;Congress conferred authority that stops at the U.S. border,&rdquo; she wrote.</p>
+  <p>Hours later, Secretary of State Marco Rubio issued a formal determination clearing the Department of Homeland Security to initiate removal proceedings against Somali refugees admitted to the United States who have not yet acquired lawful permanent resident status, finding they &ldquo;present serious adverse foreign policy consequences.&rdquo; Assistant Secretary of State Dylan Johnson cited Somalia as a &ldquo;persistent terrorist threat.&rdquo; Separately on Friday, lawyers for Venezuelan nationals filed a 41-page brief urging the Supreme Court to deny the administration&rsquo;s emergency request to terminate their Temporary Protected Status (TPS), arguing their statutory claim is &ldquo;very different&rdquo; from an earlier immigration case the Court decided.</p>
+  <p>Together, the rulings and filings show courts policing statutory borders on offshore detention even as the administration pivots to rarely used foreign-policy removal powers and Supreme Court shadow-docket appeals to expand domestic removals.</p>
+  <p><b>What to watch:</b> an expected DOJ stay motion appealing Judge Sooknanan&rsquo;s Guant&aacute;namo injunction; legal challenges to Rubio&rsquo;s blanket foreign-policy determination against non-LPR Somali refugees; and the Supreme Court&rsquo;s emergency order on Venezuelan TPS.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; how many Somali refugees are covered, and how far executive immigration power extends</span>
+    <p><b>What is disputed.</b> A <em>facts gap</em> on scope and a <em>legal-authority dispute</em> on executive reach. DW puts the number of Somali refugees facing potential deportation under Rubio&rsquo;s order at roughly 4,400, while AP and BBC note that the State Department declined to specify an exact figure and instead cited more than 150,000 Somalis admitted as refugees historically. Legally, the administration asserts broad foreign-policy and national-security discretion across removal and detention, whereas Sooknanan&rsquo;s 80-page ruling and the Venezuelan TPS brief insist Congress wrote strict geographic and statutory limits.</p>
+    <p><b>Why the accounts differ.</b> Source access and reporting precision. DW reports an estimated headcount of current non-LPR Somali refugees, whereas AP sticks strictly to the State Department&rsquo;s on-the-record release, which deliberately used the larger historical admission total (150,000+) without breaking out how many already hold green cards or citizenship.</p>
+    <p><b>What it means for the reader.</b> Treat ~4,400 as the realistic order of magnitude for non-LPR Somali refugees affected, not 150,000. Operationally, Judge Sooknanan&rsquo;s order immediately shuts off Guant&aacute;namo as an ICE overflow valve unless stayed on appeal, while the Supreme Court&rsquo;s forthcoming Venezuelan TPS order will set the real precedent for how freely the administration can unwind categorical humanitarian statuses.</p>
+  </div>
+  <p class="sources">5 independent accounts compared: <a href="https://apnews.com/article/immigration-detention-guantanamo-trump-3b26a53c6cd44c555219ebec322992d4">AP (Guant&aacute;namo ruling)</a> &middot; <a href="https://apnews.com/article/state-department-somali-refugees-deportation-26d2aa3bf6cee21b34cc00b669b15bfb">AP (Rubio Somali order)</a> &middot; <a href="https://www.bbc.com/news/articles/c60qjqldx1kxo">BBC News</a> &middot; <a href="https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534">DW</a> &middot; <a href="https://www.scotusblog.com/2026/12/venezuelan-nationals-ask-supreme-court-to-deny-trump-administrations-request-to-end-their-protected-status/">SCOTUSblog (Venezuelan TPS)</a></p>
+  <div class="fb">
+    <p>Follow the Guant&aacute;namo appeal and Venezuelan TPS Supreme Court ruling?</p>
+    <label><input type="radio" name="immigration-courts-follow" value="yes"> Yes &mdash; on appellate/SCOTUS rulings</label>
+    <label><input type="radio" name="immigration-courts-follow" value="no"> No &mdash; SCOTUS ruling only</label>
+  </div>
+</article>
+
+<article id="state-dept-cyber">
+  <h2>The State Department takes internal systems offline amid a cyber probe as the NemesIIS Windows worm targets government servers</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>The U.S. State Department has taken an undisclosed set of internal systems offline while its Cyber Incident Response Team investigates a &ldquo;potential security incident,&rdquo; according to an internal memo obtained by Reuters and follow-up reporting by ABC News and Ars Technica on Friday. The memo states affected systems will remain offline through investigation and remediation.</p>
+  <p>The shutdown unfolds amid active, widespread exploitation of NemesIIS (CVE-2026-142748), a 9.8-out-of-10 severity Windows vulnerability affecting internet-facing IIS web servers running ASP.NET on .NET Framework that requires zero authentication for remote code execution. Microsoft patched the flaw on 8 December and CISA added it to its Known Exploited Vulnerabilities catalog on 9 December, but Microsoft Threat Intelligence warned in a 15 December update that it has observed a &ldquo;self-propagating worm&rdquo; exploiting NemesIIS to establish persistence and scan for new targets &mdash; and explicitly cautioned that patching alone does not remove existing attacker persistence.</p>
+  <p>It is the second federal cyber scare at State in weeks, following its recent confirmation of a breach of SHIFTS, an unclassified internal vendor-payment transfer system. Taking systems offline mid-week signals that remediation goes beyond routine patching.</p>
+  <p><b>What to watch:</b> whether State discloses which systems were affected, whether any diplomatic or consular operations face delays, and whether CISA issues an emergency directive for federal civilian agencies over NemesIIS persistence.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; &ldquo;no major operational impacts&rdquo; versus an open-ended system takedown</span>
+    <p><b>What is disputed.</b> A <em>facts and transparency dispute</em> over whether State suffered an actual intrusion and whether it is tied to NemesIIS. A State Department spokesperson told ABC News the agency was &ldquo;extremely aggressive in patching&rdquo; after the NemesIIS disclosure, and an official said there have been no major operational impacts and it does not appear data was improperly accessed. Yet the agency declined to confirm whether NemesIIS caused the incident, name which systems are down, or give a restoration timeline, while Reuters&rsquo; internal memo confirms systems stay offline during active Cyber Incident Response Team remediation.</p>
+    <p><b>Why the accounts differ.</b> Standard incident-response containment versus early-stage public reassurance. Federal agencies routinely say &ldquo;no evidence of data exfiltration&rdquo; before forensics finish, while internal IT memos reflect the operational reality of isolating potentially persistent hosts.</p>
+    <p><b>What it means for the reader.</b> Do not treat &ldquo;it does not appear data was accessed&rdquo; as an all-clear. Microsoft&rsquo;s 15 December warning that NemesIIS worm infections survive patching explains why State had to pull boxes offline rather than just patch in place; the key signal to watch is how many days the outage lasts and whether a formal breach notification follows.</p>
+  </div>
+  <p class="sources">3 independent accounts compared: <a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/">Ars Technica (citing Reuters memo &amp; Microsoft Threat Intel)</a> &middot; ABC News (via Ars Technica State Dept response) &middot; CISA KEV / Microsoft CVE-2026-142748 advisory</p>
+  <div class="fb">
+    <p>Follow the State Department cyber outage and NemesIIS federal fallout?</p>
+    <label><input type="radio" name="state-cyber-follow" value="yes"> Yes &mdash; if a breach or CISA directive is confirmed</label>
+    <label><input type="radio" name="state-cyber-follow" value="no"> No &mdash; leave unless it widens</label>
+  </div>
+</article>
+
+<article id="markets-yields-week">
+  <h2>The S&amp;P 500 caps its best three-day rally since April at 7,301 even as Treasury&rsquo;s official 10-year yield holds at 4.98 per cent</h2>
+  <div class="meta">
+    <span class="chip">Macro &amp; markets</span>
+    <span class="chip">Continuation &middot; <a href="2026-12-18-grok.html#boj-ecb-treasury">18 Dec</a></span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>U.S. equities extended their rebound Friday, with the S&amp;P 500 climbing 1.46 per cent (+104.73) to 7,301.33, the Nasdaq Composite jumping 1.92 per cent (+468.00) to 24,888.18, and the Dow Jones Industrial Average adding 1.23 per cent (+600.84) to 49,574.63. The finish capped the S&amp;P 500&rsquo;s best three-day stretch since April, pulling the index back within 6.6 per cent of its record high after a drawdown of nearly 12 per cent earlier in the week, buoyed by stronger-than-expected corporate earnings.</p>
+  <p>The Treasury market told a far more cautious story. According to the U.S. Treasury&rsquo;s official Daily Par Yield Curve, the 10-year yield closed Friday at 4.98 per cent &mdash; down just 1 basis point from Thursday&rsquo;s 4.99 per cent peak and up 10 basis points on the week from 4.88 per cent on 11 December. The 30-year finished at 5.37 per cent (+11 bps on the week), the 20-year at 5.41 per cent, and the 2-year at 4.81 per cent (+7 bps on the week), absorbing this week&rsquo;s rate hikes by both the Bank of Japan (to 1.50 per cent, its highest since 1995) and the ECB (to 2.75 per cent).</p>
+  <figure style="margin:1rem 0 0;">
+<svg viewBox="0 0 580 195" width="100%" role="img" aria-label="US Treasury Daily Par Yield Curve, 10-year and 30-year yields, 9 to 18 December 2026" style="display:block;max-width:580px;height:auto;font-family:Georgia,serif;">
+  <line x1="44" y1="113.9" x2="556" y2="113.9" stroke="#8a3324" stroke-dasharray="4,3" stroke-width="1"/>
+  <text x="556" y="109.9" text-anchor="end" font-size="10" fill="#8a3324">5.00% threshold</text>
+  <line x1="44" y1="154.8" x2="556" y2="154.8" stroke="#e0ddd6" stroke-width="0.7"/><text x="38" y="157.8" text-anchor="end" font-size="10" fill="#6b6a66">4.80%</text><line x1="44" y1="113.9" x2="556" y2="113.9" stroke="#e0ddd6" stroke-width="0.7"/><text x="38" y="116.9" text-anchor="end" font-size="10" fill="#6b6a66">5.00%</text><line x1="44" y1="73.1" x2="556" y2="73.1" stroke="#e0ddd6" stroke-width="0.7"/><text x="38" y="76.1" text-anchor="end" font-size="10" fill="#6b6a66">5.20%</text><line x1="44" y1="32.2" x2="556" y2="32.2" stroke="#e0ddd6" stroke-width="0.7"/><text x="38" y="35.2" text-anchor="end" font-size="10" fill="#6b6a66">5.40%</text>
+  <polyline fill="none" stroke="#1c4f8a" stroke-width="2.2" points="44.0,130.3 117.1,128.2 190.3,138.4 263.4,142.5 336.6,146.6 409.7,134.4 482.9,116.0 556.0,118.0"/>
+  <polyline fill="none" stroke="#6b6a66" stroke-width="2" points="44.0,50.6 117.1,52.6 190.3,60.8 263.4,64.9 336.6,64.9 409.7,52.6 482.9,36.3 556.0,38.3"/>
+  <circle cx="44.0" cy="130.3" r="3" fill="#1c4f8a"/><circle cx="44.0" cy="50.6" r="3" fill="#6b6a66"/><text x="44.0" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 9</text><circle cx="117.1" cy="128.2" r="3" fill="#1c4f8a"/><circle cx="117.1" cy="52.6" r="3" fill="#6b6a66"/><text x="117.1" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 10</text><circle cx="190.3" cy="138.4" r="3" fill="#1c4f8a"/><circle cx="190.3" cy="60.8" r="3" fill="#6b6a66"/><text x="190.3" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 11</text><circle cx="263.4" cy="142.5" r="3" fill="#1c4f8a"/><circle cx="263.4" cy="64.9" r="3" fill="#6b6a66"/><text x="263.4" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 14</text><circle cx="336.6" cy="146.6" r="3" fill="#1c4f8a"/><circle cx="336.6" cy="64.9" r="3" fill="#6b6a66"/><text x="336.6" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 15</text><circle cx="409.7" cy="134.4" r="3" fill="#1c4f8a"/><circle cx="409.7" cy="52.6" r="3" fill="#6b6a66"/><text x="409.7" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 16</text><circle cx="482.9" cy="116.0" r="3" fill="#1c4f8a"/><circle cx="482.9" cy="36.3" r="3" fill="#6b6a66"/><text x="482.9" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 17</text><circle cx="556.0" cy="118.0" r="3" fill="#1c4f8a"/><circle cx="556.0" cy="38.3" r="3" fill="#6b6a66"/><text x="556.0" y="185" text-anchor="middle" font-size="10" fill="#6b6a66">Dec 18</text>
+  <text x="556.0" y="132.0" text-anchor="end" font-size="10.5" font-weight="bold" fill="#1c4f8a">10Y: 4.98%</text>
+  <text x="556.0" y="32.3" text-anchor="end" font-size="10.5" font-weight="bold" fill="#6b6a66">30Y: 5.37%</text>
+</svg>
+<figcaption style="font-size:.82rem;color:var(--muted);margin-top:.25rem;">Source: U.S. Department of the Treasury, Daily Treasury Par Yield Curve Rates (issuer series, 9&ndash;18 Dec 2026).</figcaption>
+</figure>
+  <p><b>What to watch:</b> whether the 10-year officially closes through 5.00 per cent on Treasury&rsquo;s par curve in holiday-thinned trading next week, and whether rising long-end mortgage and corporate borrowing costs cap the equity rebound.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; equity euphoria versus a long end pinned just below 5 per cent</span>
+    <p><b>What is disputed.</b> A <em>significance dispute</em> across asset classes over what drives valuations into 2027. Equity coverage (AP, CNBC) frames Friday&rsquo;s 1.5&ndash;1.9 per cent surge as a decisive earnings-driven recovery from an oversold dip; fixed-income pricing on Treasury&rsquo;s official curve shows global rate hikes and fiscal supply keeping the 10-year at 4.98 per cent and the 30-year at 5.37 per cent, refusing to grant stocks any discount-rate relief.</p>
+    <p><b>Why the accounts differ.</b> Horizon and buyer base. Equity desks are reacting to near-term corporate profit beats and positioning after a 12 per cent pullback, while sovereign bond markets are repricing global term premia after Japan delivered its most hikes since 1989 and Brent climbed back to $90.</p>
+    <p><b>What it means for the reader.</b> The stock rally is real, but it is running against a 4.98 per cent 10-year and 5.37 per cent 30-year headwind &mdash; not with a bond-market tailwind. For household borrowing and portfolio duration, Treasury&rsquo;s official par curve is the number to trust; a sustained print above 5.00 per cent on the 10-year will test whether earnings beats can carry a 7,300+ S&amp;P 500.</p>
+  </div>
+  <p class="sources">3 independent accounts compared: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">U.S. Treasury Daily Par Yield Curve (official CSV)</a> &middot; <a href="https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7">Associated Press</a> &middot; <a href="https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html">CNBC</a></p>
+  <div class="fb">
+    <p>Was the official Treasury yield-curve chart useful here?</p>
+    <label><input type="radio" name="markets-chart" value="yes"> Yes &mdash; keep issuer-series charts</label>
+    <label><input type="radio" name="markets-chart" value="less"> Only when a record or threshold breaks</label>
+  </div>
+</article>
+
+<h2 class="section">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged on a local bar: Pasco, Pinellas, Tampa, and state-level Florida developments.</p>
+
+<article id="fl-rheinmetall-tampa">
+  <h2>American Rheinmetall and Port Tampa Bay sign an MOU for a 1,700-job Navy frigate shipyard, contingent on Pentagon selection</h2>
+  <div class="meta">
+    <span class="chip">Florida &amp; Tampa Bay</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>American Rheinmetall and Port Tampa Bay announced a memorandum of understanding on Friday to pursue a purpose-built naval shipyard at the port for serial production of Rheinmetall&rsquo;s GMF140-class frigates. If built, the facility would be the German defense contractor&rsquo;s first U.S. shipyard, handling final assembly, systems integration, and testing, and is projected by the port to generate at least 1,700 permanent technical and maritime jobs.</p>
+  <p>Under the MOU, American Rheinmetall would oversee shipyard design and supply-chain development while Port Tampa Bay would help secure waterfront land and develop port infrastructure. For Tampa Bay&rsquo;s industrial base, a 1,700-job naval manufacturing anchor would be one of the largest maritime-defense additions in decades, complementing existing ship-repair yards and MacDill Air Force Base.</p>
+  <p>The catch is decisive: construction is entirely contingent on the U.S. Navy selecting the German-designed GMF140 and awarding a procurement contract. The Navy has not yet formalized a foreign-frigate acquisition program, is already developing a domestic FF(X) frigate after canceling the troubled Constellation-class program last year, and has received competing pitches from at least six other foreign shipbuilders.</p>
+  <p><b>What to watch:</b> whether the Navy issues a formal request for proposals on a foreign-designed frigate; congressional reactions to foreign-backed U.S. yards; and whether Port Tampa Bay discloses specific acreage or state incentive packages.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a 1,700-job Tampa manufacturing win versus a speculative bid in a crowded Navy contest</span>
+    <p><b>What is disputed.</b> A <em>significance dispute</em> over how close this shipyard is to reality. Port Tampa Bay and Rheinmetall&rsquo;s joint Friday release leads with a &ldquo;world-class shipbuilding facility&rdquo; and 1,700+ high-paying jobs; specialist defense reporting (The War Zone, gCaptain) frames the MOU primarily as a political and industrial-base gambit to neutralize congressional opposition to foreign warship designs in a competition that is not even formally structured yet.</p>
+    <p><b>Why the accounts differ.</b> Boosterism versus procurement realism. Ports and defense contractors sign non-binding MOUs early to build local congressional champions before a Pentagon down-select; defense reporters track the graveyard of canceled Navy surface-combatant programs (including Constellation) and the six rival foreign builders making similar promises.</p>
+    <p><b>What it means for the reader.</b> Welcome the news as a credible bid that puts Tampa Bay on the Navy&rsquo;s industrial map, not as a done deal or a near-term local real-estate catalyst. Nothing breaks ground until a binding Navy procurement contract is awarded, which remains at least several budget cycles away.</p>
+  </div>
+  <p class="sources">4 independent accounts compared: <a href="https://www.porttb.com/2026/12/18/american-rheinmetall-and-port-tampa-bay-partner-to-develop-purpose-built-u-s-navy-frigate-shipyard/">Port Tampa Bay primary release</a> &middot; <a href="https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-18-rheinmetall-partners-with-port-tampa-bay-to-develop-a-shipyard">Rheinmetall release</a> &middot; <a href="https://gcaptain.com/rheinmetall-eyes-tampa-frigate-shipyard-contingent-on-u-s-navy-selection/">gCaptain</a> &middot; <a href="https://www.twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan">The War Zone</a></p>
+  <div class="fb">
+    <p>Track the Port Tampa Bay / Rheinmetall shipyard bid?</p>
+    <label><input type="radio" name="fl-rheinmetall-follow" value="yes"> Yes &mdash; if the Navy issues an RFP or Port Tampa Bay commits land</label>
+    <label><input type="radio" name="fl-rheinmetall-follow" value="no"> No &mdash; only if a contract is awarded</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Ten items surfaced in today&rsquo;s source sweep that did not clear the lead bar. Each expands with full context and the reason it sits below the line.</p>
+
+<div class="also-list">
+
+<details id="also-cory-mills">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> The House Ethics Committee voted Friday to refer outgoing Central Florida Rep. Cory Mills (FL-07) to the Justice Department for potential criminal prosecution over more than $450,000 in unexplained cash deposits.</summary>
+  <div class="exp">
+    <p>The investigative subcommittee&rsquo;s 98-page report, backed by more than 4,800 documents and 30 witnesses, flagged nearly half a million dollars in cash deposits structured in increments under $10,000 &mdash; &ldquo;suggesting an intent to evade federal money laundering safeguards&rdquo; &mdash; from an unknown source. The panel also raised concerns over Mills&rsquo; repeated unapproved contacts with Syrian officials, including private meetings with Syria&rsquo;s president, and campaign fundraising during a trip involving a Turkish official. Mills, 46, is already leaving Congress in weeks after losing his August GOP primary by more than 13 points to former TV anchor Ryan Elijah.</p>
+    <p class="btl"><b>Below the line because</b> Mills is a lame-duck member already defeated in his primary, so the referral carries no legislative or seat-control effect until DOJ decides whether to indict.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://floridaphoenix.com/2026/12/18/ethics-committee-refers-cory-mills-to-doj-for-potential-criminal-prosecution/">Florida Phoenix</a> &middot; <a href="https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-case">NPR</a></p>
+  </div>
+</details>
+
+<details id="also-wind-lawsuit">
+  <summary><span class="chip">Energy &amp; grid</span> New York and seven other states are suing the Trump administration over its $1.1 billion&ndash;$1.22 billion buyback cancelling German developer RWE&rsquo;s 2.8 GW offshore wind lease and redirecting funds to natural gas.</summary>
+  <div class="exp">
+    <p>Led by New York Attorney General Letitia James and joined by Massachusetts, Vermont, Rhode Island, New Jersey, Maine, Delaware, and Connecticut, the Eastern District of New York complaint challenges the legality of using federal funds to pay RWE Offshore Wind GmbH to abandon leases originally slated to power roughly 1.8 million New York homes. Note the figure split across accounts: NY AG&rsquo;s release cites $1.1 billion for the New York lease cancellation, while Utility Dive cites RWE&rsquo;s $1.22 billion multi-state settlement covering New York, Louisiana, and California leases alongside RWE&rsquo;s pledge to invest ~$1.2 billion in U.S. gas projects. It is New York&rsquo;s fourth suit over federal wind-cancellation buyouts.</p>
+    <p class="btl"><b>Below the line because</b> the suit was initially announced Monday (14 Dec) and reported widely in trade press Friday, making it an ongoing legal challenge with no court injunction yet.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-announce-new-lawsuit-stop-trump">NY Attorney General release</a> &middot; <a href="https://www.utilitydive.com/news/new-york-other-states-sue-trump-administration-over-122b-offshore-wind-b/886319/">Utility Dive</a></p>
+  </div>
+</details>
+
+<details id="also-mangione">
+  <summary><span class="chip">US politics &amp; policy</span> Luigi Mangione was sentenced Friday to more than 35 years in federal prison for the stalking and killing of UnitedHealthcare CEO Brian Thompson.</summary>
+  <div class="exp">
+    <p>A federal judge in New York handed down the sentence after hearing impact statements from Thompson&rsquo;s family and an apology from Mangione, closing the two-year federal prosecution that drew intense national attention to anger over U.S. health-insurer claims practices and prompted corporate security overhauls across the healthcare sector. This was the single highest-volume national headline in today&rsquo;s negative-check sweep across AP, BBC, Guardian, and STAT News.</p>
+    <p class="btl"><b>Below the line because</b> it is a criminal sentencing rather than a legislative, regulatory, or market-structure shift, falling close to the brief&rsquo;s crime-blotter anti-topic despite its cultural prominence.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.bbc.com/news/articles/ck1l00re22gyo">BBC News</a> &middot; <a href="https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-brian-thompson-unitedhealthcare/">STAT News</a> &middot; <a href="https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson">The Guardian</a></p>
+  </div>
+</details>
+
+<details id="also-ukraine-kerch">
+  <summary><span class="chip">Geopolitics</span> Ukraine struck Crimea&rsquo;s Kerch Bridge again on Friday, halting rail traffic for hours without critical structural damage, as former army chief Valerii Zaluzhnyi resigned as Ukraine&rsquo;s ambassador to the UK.</summary>
+  <div class="exp">
+    <p>Russian Deputy Prime Minister Marat Khusnullin told state television that inspections showed no critical damage to the 19-kilometer span and rail passenger service resumed later Friday; Ukrainian officials offered no immediate comment. Separately, spokesperson Oksana Torop confirmed Friday evening that Valerii Zaluzhnyi &mdash; Ukraine&rsquo;s popular former commander-in-chief and widely viewed potential political rival to President Volodymyr Zelensky &mdash; submitted his resignation ahead of Zelensky&rsquo;s planned 22 December diplomatic reshuffle, with Kyiv Post reporting the presidential office was caught off guard.</p>
+    <p class="btl"><b>Below the line because</b> rail traffic across the Kerch Bridge already resumed and Zaluzhnyi&rsquo;s resignation has no immediate US policy channel until Zelensky approves it and Zaluzhnyi states his political plans.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52">Associated Press</a> &middot; <a href="https://kyivindependent.com/ukraines-ambassador-to-uk-valerii-zaluzhnyi-resigns/">Kyiv Independent</a> &middot; <a href="https://www.handelsblatt.com/politik/international/ukraine-krieg-newsblog/">Handelsblatt (DE, paraphrased)</a></p>
+  </div>
+</details>
+
+<details id="also-israel-arms">
+  <summary><span class="chip">Geopolitics</span> The State Department has notified Congress of roughly $7 billion in proposed weapons sales to Israel, days before President Trump hosts Israel&rsquo;s new prime minister.</summary>
+  <div class="exp">
+    <p>The proposed package was reported by The New York Times citing obtained government documents and summarized Saturday by Al Jazeera. Formal congressional notification starts the statutory review window under the Arms Export Control Act, though final delivery timelines and specific munitions breakdowns have not yet been published by the Defense Security Cooperation Agency (DSCA).</p>
+    <p class="btl"><b>Below the line because</b> the report rests on a single newsroom&rsquo;s obtained documents without a public DSCA release yet, and congressional review has only just begun.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel">Al Jazeera (citing NYT)</a></p>
+  </div>
+</details>
+
+<details id="also-cdc-reinstated">
+  <summary><span class="chip">Science &amp; public health</span> CDC Director Erica Schwartz told staff that about 250 employees placed on paid administrative leave during last year&rsquo;s federal-layoff court battle are returning to work.</summary>
+  <div class="exp">
+    <p>According to meeting video and an internal email reviewed by the Associated Press, the roughly 250 employees had been paid but barred from working since last year under a court order in litigation over government-wide layoffs. Their return restores operational headcount at the public health agency without resolving the broader civil-service restructuring disputes still moving through federal appeals courts.</p>
+    <p class="btl"><b>Below the line because</b> it is a discrete staffing reinstatement of 250 employees rather than a new court precedent or statutory change in public health authority.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/">AP via STAT News</a></p>
+  </div>
+</details>
+
+<details id="also-starship-fl">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> SpaceX conducted a Friday propellant-loading test at Kennedy Space Center&rsquo;s Launch Complex 39A, activating its new Starship launch pad ahead of the rocket&rsquo;s Florida debut.</summary>
+  <div class="exp">
+    <p>SpaceX rolled a stainless-steel Super Heavy booster from its Gigabay hangar to LC-39A before dawn Thursday and ran Friday&rsquo;s cryogenic propellant-loading test, clearing a major ground-systems milestone toward Starship&rsquo;s first launch from Florida&rsquo;s Space Coast. Engine integration, static fires, and an additional ship delivery remain before an orbital attempt, while SpaceX simultaneously prepares another Starship flight from Texas this weekend.</p>
+    <p class="btl"><b>Below the line because</b> a ground fueling test is an intermediate engineering milestone rather than a launch license or flight event.</p>
+    <p class="sources"><span class="chip">Single-sourced</span> <a href="https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/">Ars Technica</a></p>
+  </div>
+</details>
+
+<details id="also-eia-nuclear">
+  <summary><span class="chip">Energy &amp; grid</span> U.S. nuclear plant operators plan to add 1,049 megawatts (~1 GW) of generating capacity through physical plant uprates by 2034, according to EIA&rsquo;s latest Form EIA-860M filings.</summary>
+  <div class="exp">
+    <p>Published Friday by the Energy Information Administration, the monthly generator-inventory update shows existing U.S. reactors squeezing out roughly one large reactor&rsquo;s worth of additional baseload output over the next eight years via equipment modifications rather than greenfield construction. With AI data centers driving multi-gigawatt load growth, uprates offer faster, lower-risk firm power than new builds, though 1 GW spread through 2034 is modest relative to projected hyperscaler demand.</p>
+    <p class="btl"><b>Below the line because</b> 1,049 MW over eight years is an incremental supply update rather than an immediate grid or tariff shock.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.eia.gov/todayinenergy/detail.php?id=68644">EIA Today in Energy (Form EIA-860M)</a></p>
+  </div>
+</details>
+
+<details id="also-bis-space">
+  <summary><span class="chip">US politics &amp; policy</span> Commerce&rsquo;s Bureau of Industry and Security filed its Combined Space Reform (CSR) rule amending Export Administration Regulations for commercial space technology.</summary>
+  <div class="exp">
+    <p>Listed in the Federal Register&rsquo;s pre-publication docket for 21 December (Document 2026-25903), the final rule updates export-control classifications and licensing mechanics for space-related items under the EAR, continuing Commerce&rsquo;s multi-year effort to modernize commercial satellite and launch-component controls while maintaining national-security guardrails.</p>
+    <p class="btl"><b>Below the line because</b> it is a technical export-control rule with sector-specific compliance effects and no immediate broader market or geopolitical shock.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr">Federal Register (BIS 2026-25903)</a></p>
+  </div>
+</details>
+
+<details id="also-uap-ndaa">
+  <summary><span class="chip">UAP disclosure</span> The negotiated FY2027 NDAA text drops the House-passed UAP Disclosure Act, stripping out the independent review board and eminent-domain records provisions.</summary>
+  <div class="exp">
+    <p>Conference negotiators removed the UAP Disclosure Act language that the House had adopted in July, eliminating compulsory records-release authority and an independent review panel. That leaves the Pentagon&rsquo;s voluntary release portal on war.gov/ufo &mdash; which recently published its ninth batch of UAP files alongside a Defense Department purchase of Casepoint discovery software &mdash; as the primary active federal disclosure mechanism heading into 2027.</p>
+    <p class="btl"><b>Below the line because</b> the conference text dropped the bill earlier in December rather than in the last 24 hours; included here for Core-beat state-of-play completeness.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://wherearethey.info/news/negotiated-fy2027-ndaa-text-drops-the-uap-disclosure-act-that-the-2026">WhereAreThey</a> &middot; <a href="https://uaptimes.com/articles/uap-disclosure-act-dropped-final-ndaa-2027/">UAP Times</a> &middot; <a href="https://www.war.gov/News/Releases/Release/Article/4673706/department-of-war-publishes-ninth-release-of-unidentified-anomalous-phenomena-f/">DoD war.gov/ufo release</a></p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb">
+  <p><b>Also today:</b> did the right items sit below the line?</p>
+  <label><input type="radio" name="also-tier" value="right"> Right balance</label>
+  <label><input type="radio" name="also-tier" value="promote"> Something here deserved a lead</label>
+  <label><input type="radio" name="also-tier" value="cut"> Too noisy &mdash; trim further</label>
+</div>
+
+<p class="submit"><button id="send" type="button">Send feedback to GitHub</button></p>
+
+<footer>
+  <h4>Sources checked this run (93 unique; 89 outside watchlist)</h4>
+  <ul>
+    <li>BBC World RSS (non-US)</li>
+    <li>BBC Business RSS (non-US)</li>
+    <li>NPR News RSS (wire/general)</li>
+    <li>DW Top Stories RSS (non-US)</li>
+    <li>The Guardian US RSS (non-US)</li>
+    <li>France24 English RSS (non-US)</li>
+    <li>Le Monde Une RSS (FR) (non-English)</li>
+    <li>Handelsblatt RSS (DE) (non-English)</li>
+    <li>SEC Press Releases (primary-gov)</li>
+    <li>Treasury Par Yield Curve (2026) (primary-gov)</li>
+    <li>Federal Reserve Press Releases (primary-gov)</li>
+    <li>DOJ Press Releases (primary-gov; unreachable)</li>
+    <li>FDIC Press Releases (primary-gov; unreachable)</li>
+    <li>FTC Press Releases (primary-gov)</li>
+    <li>Federal Register API (Dec 18) (primary-gov)</li>
+    <li>EIA Today in Energy (primary-gov)</li>
+    <li>Ars Technica RSS (trade)</li>
+    <li>TechCrunch RSS (trade)</li>
+    <li>Utility Dive RSS (trade)</li>
+    <li>gCaptain RSS (trade)</li>
+    <li>Florida Politics RSS (local-FL; unreachable)</li>
+    <li>STAT News RSS (trade)</li>
+    <li>WUSF Public Media RSS (local-FL)</li>
+    <li>The Register RSS (trade)</li>
+    <li>Nikkei Asia / Kyodo / Al Jazeera RSS (non-US)</li>
+    <li>CFTC Press Releases (primary-gov)</li>
+    <li>SCOTUSblog RSS (legal)</li>
+    <li>Florida Phoenix RSS (local-FL)</li>
+    <li>OilPrice.com RSS (trade)</li>
+    <li>Tampa Bay Times RSS (local-FL)</li>
+    <li>WebSearch: Negative check: biggest US/world news Dec 18-19 2026 (broad-sweep)</li>
+    <li>WebSearch: US markets &amp; oil settle Fri Dec 18 2026 (broad-sweep)</li>
+    <li>WebSearch: UAP disclosure AARO Congress Dec 2026 (broad-sweep)</li>
+    <li>WebSearch: US banks JPMorgan financials SEC Reg NMS Dec 18 2026 (broad-sweep)</li>
+    <li>WebSearch: BOJ rate hike Treasury yields Dec 18 2026 (broad-sweep)</li>
+    <li>WebSearch: OpenAI Anthropic safety former employees Dec 18-19 2026 (broad-sweep)</li>
+    <li>WebSearch: Cyberweapon US water systems State Department Dec 18-19 2026 (broad-sweep)</li>
+    <li>WebSearch: Farm bill SNAP E15 Congress Dec 18 2026 (broad-sweep)</li>
+    <li>WebSearch: Oil Hormuz Houthis Saudi refineries Brent WTI Dec 18 2026 (broad-sweep)</li>
+    <li>WebSearch: Trump Epstein bill veto Oklahoma lawsuit Dec 18-19 2026 (broad-sweep)</li>
+    <li>WebSearch: Tampa Bay Florida Rheinmetall Cory Mills Dec 18-19 2026 (broad-sweep)</li>
+    <li>WebSearch: US soldier Maduro prediction market wire fraud Dec 18-19 2026 (broad-sweep)</li>
+    <li>SEC Press Release 2026-136 (Reg NMS) (primary-gov)</li>
+    <li>WebSearch: SEC Reg NMS Rule 611 rescission coverage (broad-sweep)</li>
+    <li>AP: Van Dyke Polymarket verdict (wire/general)</li>
+    <li>CNBC: Van Dyke Polymarket verdict (markets)</li>
+    <li>Ars Technica: State Dept offline (trade)</li>
+    <li>The Register: US water cyberweapon (trade; unreachable)</li>
+    <li>NPR: Farm Bill &amp; SNAP delay (wire/general; unreachable)</li>
+    <li>NPR: Year-round E15 (wire/general; unreachable)</li>
+    <li>SEC Chairman Atkins Statement (Reg NMS) (primary-gov)</li>
+    <li>Investing.com: SEC scraps Reg NMS Rule 611 (markets)</li>
+    <li>The Register: US water cyberweapon (full) (trade)</li>
+    <li>NPR: Farm Bill &amp; SNAP (full) (wire/general)</li>
+    <li>NPR: OpenAI &amp; Anthropic safety (full) (wire/general)</li>
+    <li>gCaptain: Hormuz war insurance (trade; watchlist)</li>
+    <li>gCaptain: Rheinmetall Tampa shipyard (local-FL)</li>
+    <li>NPR: High fuel costs &amp; city budgets (wire/general; watchlist)</li>
+    <li>Handelsblatt (DE): Anthropic Claude research restriction (non-English)</li>
+    <li>OilPrice: Houthis claim Saudi refinery attacks (trade; watchlist)</li>
+    <li>EnergyNow: Oil prices rebound >5% (Brent/WTI) (trade; watchlist)</li>
+    <li>Utility Dive: States sue over $1.22B offshore wind buyback (trade)</li>
+    <li>BBC: US says thousands of Somali refugees could be deported (non-US)</li>
+    <li>Florida Phoenix: Cory Mills DOJ referral (local-FL)</li>
+    <li>Florida Phoenix: Senate clears 5-year farm bill (wire/general)</li>
+    <li>WebSearch: SEC Reg NMS Rule 611 vote dissent critics (broad-sweep)</li>
+    <li>WebSearch: Dragos Turntag ICS malware US water systems (broad-sweep)</li>
+    <li>WebSearch: Rheinmetall Port Tampa Bay frigate shipyard (broad-sweep)</li>
+    <li>WebSearch: New York states sue offshore wind buyback $1.22B (broad-sweep)</li>
+    <li>WebSearch: Rubio Somali refugees deportation Guantanamo judge (broad-sweep)</li>
+    <li>WebSearch: Anthropic Opus pretraining restriction OpenAI Hugging Face (broad-sweep)</li>
+    <li>WebSearch: Ukraine Kerch bridge Zaluzhnyi resigns Israel $7B arms (broad-sweep)</li>
+    <li>AP: US stocks rally Dec 18 2026 (markets)</li>
+    <li>Anthropic: Expanding safeguards on AI research (primary-corp)</li>
+    <li>Dragos: TURNTAG ICS Malware &amp; STRUVITE (primary-sec)</li>
+    <li>WIRED: Iran water malware likely AI-coded (trade)</li>
+    <li>Port Tampa Bay: Rheinmetall frigate shipyard release (primary-local)</li>
+    <li>NY AG: Lawsuit over offshore wind buyback (primary-gov)</li>
+    <li>Better Markets: SEC Reg NMS Rule 611 critique (advocacy)</li>
+    <li>AP: Rubio Somali refugees deportation (wire/general)</li>
+    <li>AP: Judge bars Guantanamo migrant detention (wire/general)</li>
+    <li>SEC Uyeda Statement (Reg NMS) (primary-gov)</li>
+    <li>SCOTUSblog: Venezuelan TPS filing (legal)</li>
+    <li>Al Jazeera: $7B US weapons deal for Israel (non-US)</li>
+    <li>EIA: 1 GW nuclear uprates by 2034 (primary-gov)</li>
+    <li>Ars Technica: Starship Space Coast roadmap (local-FL)</li>
+    <li>STAT News: CDC reinstates laid-off staff (trade)</li>
+    <li>The War Zone: Rheinmetall Tampa frigate shipyard (trade)</li>
+    <li>Politico: Judge halts Guantanamo ICE detentions (wire/general; unreachable)</li>
+    <li>AP: Ukraine Kerch Bridge strike (wire/general)</li>
+    <li>Kyiv Independent: Zaluzhnyi resigns (non-US)</li>
+    <li>BBC: Luigi Mangione 35+ years (non-US)</li>
+    <li>DTN: Farm Bill E15 &amp; trade funding (trade)</li>
+  </ul>
+  <h4>About this issue</h4>
+  <ul>
+    <li>Grok edition for Saturday, 19 December 2026 (Issue No. 106-grok). Layout markup built directly from Issue 10 (<code>2026-09-10b.html</code>).</li>
+    <li>Nine lead stories (6 new, 3 continuing &mdash; under the cap of 4), ten short items in <em>Also today</em>. Every story carries one confidence marker (19 total); 9 divergence boxes across the 9 leads.</li>
+    <li>Every quotation is under fifteen words and attributed; non-English sources (Le Monde, Handelsblatt) are paraphrased only.</li>
+    <li>Unreachable sources noted: DOJ Press Releases RSS, FDIC Press Releases RSS, Florida Politics RSS, Politico (bot wall), and NPR&rsquo;s separate E15 URL (E15 details verified via Florida Phoenix and DTN).</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  \u2192 **" + i.value + "**");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on **Issue No. 106-grok — 19 December 2026 (Grok edition)**\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-19-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
