@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief — Sunday, 20 December 2026 (Grok edition)</title>
+<style>
+  :root { --bg:#fbfaf8; --fg:#1a1a18; --muted:#6b6a66; --rule:#e0ddd6; --link:#1c4f8a; --chip:#eeeae3; --box:#f4f1ea; --accent:#8a3324; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#16161a; --fg:#e8e6e1; --muted:#96948d; --rule:#2e2e34; --link:#8ab4e8; --chip:#25252b; --box:#1e1e24; --accent:#d98b76; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:42rem; margin:0 auto; padding:2.25rem 1.25rem 4rem; }
+  header { border-bottom:2px solid var(--fg); padding-bottom:1rem; margin-bottom:1.5rem; }
+  h1 { margin:0; font-size:2rem; letter-spacing:-0.02em; line-height:1.15; }
+  .kicker { color:var(--muted); font-size:.9rem; margin-bottom:.35rem; }
+  .sub { color:var(--muted); margin-top:.45rem; font-size:.95rem; }
+  .prov { margin-top:.8rem; font-size:.84rem; color:var(--muted); line-height:1.55; border-left:2px solid var(--rule); padding-left:.75rem; }
+  nav { margin:0 0 2rem; padding:0 0 1rem; border-bottom:1px solid var(--rule); }
+  nav ol { margin:0; padding-left:1.2rem; }
+  nav li { margin:.25rem 0; }
+  nav .also { margin:.6rem 0 0; padding-top:.5rem; border-top:1px solid var(--rule); font-size:.95rem; }
+  a { color:var(--link); }
+  article { margin:0 0 2.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--rule); }
+  article h2 { margin:0 0 .35rem; font-size:1.28rem; line-height:1.25; }
+  h2.section { margin:2.5rem 0 .5rem; padding-top:1rem; border-top:2px solid var(--fg); font-size:1.1rem; letter-spacing:.06em; text-transform:uppercase; }
+  .secnote { color:var(--muted); font-size:.9rem; margin:0 0 1.2rem; }
+  .meta { color:var(--muted); font-size:.86rem; margin-bottom:.7rem; }
+  .chip { display:inline-block; background:var(--chip); padding:.08rem .4rem; border-radius:3px; font-size:.78rem; margin-right:.25rem; white-space:nowrap; }
+  .chip.new { background:transparent; border:1px solid var(--link); color:var(--link); }
+  .sources { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
+  .div { background:var(--box); border-left:3px solid var(--rule); padding:.7rem .9rem; margin:1rem 0 0; font-size:.94rem; }
+  .div p { margin:.4rem 0; }
+  .div .t { font-weight:bold; font-size:.82rem; letter-spacing:.05em; text-transform:uppercase; color:var(--muted); }
+  details { margin-top:.8rem; }
+  details summary { cursor:pointer; color:var(--link); }
+  .exp { margin-top:.6rem; }
+  footer { color:var(--muted); font-size:.88rem; }
+  .fb { margin-top:1rem; font-size:.9rem; }
+  .fb p { margin:.6rem 0 .2rem; }
+  .fb label { display:block; margin:.15rem 0; }
+  .submit { margin-top:2rem; }
+  button { font:inherit; padding:.45rem .8rem; }
+  /* short-item tier */
+  .also-list { margin:0; }
+  .also-list details { margin:0; border-bottom:1px solid var(--rule); padding:.7rem 0; }
+  .also-list details:first-of-type { border-top:1px solid var(--rule); }
+  .also-list summary { color:var(--fg); font-size:.97rem; line-height:1.5; }
+  .also-list summary .chip { vertical-align:.05rem; }
+  .also-list .exp { font-size:.94rem; padding-left:.2rem; }
+  .btl { margin:.6rem 0 .3rem; font-size:.92rem; }
+  .btl b { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">The Brief &middot; Issue No. 107 &middot; Sunday, 20 December 2026 &middot; Grok edition</div>
+  <h1>The Senate breaks a 65-year NDAA streak, four tankers burn in Hormuz, and Nvidia polices the AI cloud</h1>
+  <p class="sub">Nine lead stories (including one in Florida &amp; Tampa Bay) and nine items in brief. Yesterday&rsquo;s edition stands at <a href="2026-12-19-grok.html">2026-12-19-grok.html</a>.</p>
+  <p class="prov"><b>Provenance &amp; balance.</b> 48 sources checked this run, 39 outside the active watchlist (81%). Seven of nine lead stories are new subjects; two are continuations (Hormuz/Jeddah oil-infrastructure attacks and the Israel arms package), well below the four-continuation cap. Every lead compares at least two independent accounts or a primary document plus independent reporting (2&ndash;4 accounts per lead; JPMorgan&rsquo;s post-quantum target is explicitly flagged Single-sourced as a Reuters exclusive). Layout built directly from Issue 10 (<code>2026-09-10b.html</code>).<br>
+  <b>Negative check:</b> The largest stories outside our core beats this morning are the East Coast storm threatening Christmas travel (placed in <em>Also today</em> for its DOT/infrastructure angle), Congress&rsquo;s overnight college-sports overhaul (<em>Also today</em> as a sweeping federal statute outside core beats), and Vice President JD Vance getting heckled at Turning Point USA&rsquo;s Arizona conference (excluded under the anti-topic rule on rally tactics without policy consequence).</p>
+</header>
+
+<nav>
+  <ol>
+    <li><a href="#ndaa-blocked">Senate sinks $1.15 trillion NDAA 56&ndash;42 over Iran war dispute, poised to break a 65-year streak</a></li>
+    <li><a href="#fisa-702-renewal">Senate extends FISA Section 702 warrantless surveillance 73&ndash;25 through June 2027 without a warrant mandate</a></li>
+    <li><a href="#hormuz-tankers-jeddah">Four tankers burn in the Strait of Hormuz and a Houthi drone hits a Jeddah gas firm as Iran briefly closes the strait</a></li>
+    <li><a href="#nvidia-kyc-megaspeed">Nvidia forces AI cloud providers to vet subtenants as Commerce blacklists 47 entities including Megaspeed Indonesia</a></li>
+    <li><a href="#jpmorgan-post-quantum">Jamie Dimon tells bank CEOs JPMorgan is targeting July 2027 for post-quantum encryption</a></li>
+    <li><a href="#israel-arms-eisenkot">Senior Democrats condemn $7 billion US arms package for Israel as violent pro-Netanyahu protests rock PM Eisenkot</a></li>
+    <li><a href="#drug-boat-strikes">US military kills four in Caribbean boat strike while three survive an eastern Pacific strike, pushing toll past 257</a></li>
+    <li><a href="#serbia-gru-blasts">US intelligence links Russia&rsquo;s GRU to deadly Serbian explosives-plant blasts as Belgrade summons European investigators</a></li>
+    <li><a href="#fl-pasco-drones">Florida &amp; Tampa Bay: Pasco approves $9 million in federal disaster funds for sheriff&rsquo;s 86-drone fleet over clawback warning</a></li>
+  </ol>
+  <p class="also"><a href="#also-today">Also today (9)</a> &mdash; Health care extenders &middot; Protect College Sports Act &middot; Australia cyber wave &middot; FCC spectrum rules &middot; FDA clinical-trial pilot &middot; Hezbollah Beirut rally &middot; 10-year Treasury at 4.98% &middot; Tampa Bay Amendment 3 cuts &middot; East Coast Christmas storm</p>
+</nav>
+
+<article id="ndaa-blocked">
+  <h2>Senate sinks $1.15 trillion NDAA 56&ndash;42 over Iran war dispute, poised to break a 65-year streak</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>At 3:17 a.m. Eastern Sunday, the Senate rejected cloture on the $1.15 trillion FY2027 National Defense Authorization Act (S. 4784) by a 56&ndash;42 vote, four short of the 60 required to advance. With no further Senate session days scheduled in the 119th Congress and the House having already stumbled three times on the measure this month, Congress is poised to break a 65-year streak of annual defense policy passage dating to 1961.</p>
+  <p>Only four Democrats &mdash; Armed Services Ranking Member Jack Reed, Jeanne Shaheen, John Fetterman, and Sheldon Whitehouse &mdash; plus independent Angus King crossed over to back the GOP-drafted bill. Talks between Senate Democrats and the White House collapsed over Democratic demands to add statutory limits on unauthorized U.S. military operations against Iran, language President Trump had signaled he would veto.</p>
+  <p>The failure leaves the bill&rsquo;s headline authorizations &mdash; a 5&ndash;6 per cent military pay raise, roughly $40 billion for munitions stockpiles, and hypersonics and AI procurement rules &mdash; stranded until the 120th Congress convenes on Sunday, 3 January 2027, when Democrats take control of Congress. It also moots, for now, the dispute over the compromise text&rsquo;s omission of the House-passed UAP Disclosure Act (<a href="2026-12-19-grok.html#also-uap-ndaa">covered yesterday</a>).</p>
+  <p><b>What to watch:</b> whether House leaders attempt a symbolic Monday floor move when they return 21 December, and how incoming Democratic committee chairs rewrite the Iran war-powers and procurement sections in January.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; does killing the NDAA immediately halt military pay and procurement?</span>
+    <p><b>What is disputed.</b> A significance and mechanics dispute. Republican leadership and defense-hawk coverage warn that blocking the NDAA puts troop pay raises and $40 billion in munitions replenishment in immediate limbo; Democratic negotiators argue the vote does not defund the Pentagon and that withholding cloture is the only pre-January check on an unauthorized Iran conflict.</p>
+    <p><b>Why they differ.</b> Vantage and statutory mechanics. The NDAA is an authorization bill, not an appropriations bill: base pay and funded accounts keep flowing under appropriations law, but new pay-raise rates above statutory baselines, special pays, and new procurement authorities require authorization. GOP leaders emphasize the disrupted authorities to pressure Democrats; Democrats emphasize that core operations remain funded while they wait two weeks for the gavel.</p>
+    <p><b>What it means for you.</b> The Pentagon does not shut down on Monday, but defense contractors and service members face a real January gap in special-pay renewals and new-start munitions contracts. Expect a fast-tracked January rewrite in the 120th Congress &mdash; and a sharper White House veto confrontation once Democrats hold the pen.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why the 65-year streak finally snapped and what the UAP omission means now</summary>
+    <div class="exp">
+      <p>The NDAA survived government shutdowns, impeachments, and razor-thin majorities since 1961 because both parties treated it as the one must-pass legislative vehicle of the year. That equilibrium broke in December 2026 for two converging reasons: an active, unvoted military campaign against Iran that unified nearly the entire Democratic caucus, and an imminent handover of congressional control on 3 January that removed any incentive for Democrats to accept a Republican-drafted bill two weeks before taking power.</p>
+      <p>Even on the House side, the $1.15 trillion package had already failed three procedural or floor tests earlier in December as conservative Republicans and Democrats objected from opposite sides. Senate Majority Leader John Thune brought S. 4784 to a reconsideration cloture vote in the predawn hours Sunday anyway, forcing vulnerable and defense-state Democrats on the record. Four Democrats and Angus King broke ranks, leaving the tally at 56&ndash;42 with two senators not voting.</p>
+      <p>For the reader&rsquo;s UAP disclosure beat, the collapse resets the legislative clock. Yesterday&rsquo;s compromise NDAA text had stripped out the House-passed UAP Disclosure Act&rsquo;s independent review board and eminent-domain provisions. Because S. 4784 died on the Senate floor, those provisions are no longer dead for FY2027 &mdash; they re-enter the negotiation when the 120th Congress drafts a fresh defense authorization bill in January.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm">U.S. Senate Roll Call Vote No. 340 (primary)</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html">CNBC / Reuters</a> &middot;
+    <a href="https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/">The Hill</a> &middot;
+    <a href="https://apnews.com/article/senate-approve-defense-bill-ndaa-iran-war-a05558a7b161da1850f05771858df0cc">AP News</a>
+  </p>
+  <div class="fb">
+    <p>Follow the FY2027 NDAA rewrite and Iran war-powers fight into the 120th Congress?</p>
+    <label><input type="radio" name="fb-ndaa" value="follow"> Yes &mdash; track through January passage</label>
+    <label><input type="radio" name="fb-ndaa" value="major-only"> Only on floor votes or a veto</label>
+    <label><input type="radio" name="fb-ndaa" value="skip"> No</label>
+  </div>
+</article>
+
+<article id="fisa-702-renewal">
+  <h2>Senate extends FISA Section 702 warrantless surveillance 73&ndash;25 through June 2027 without a warrant mandate</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Minutes before killing the defense bill early Sunday, the Senate voted 73&ndash;25 to approve a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act, sending the measure to President Trump&rsquo;s desk. The extension keeps the government&rsquo;s warrantless foreign-intelligence collection authority running through 17 June 2027, averting a year-end lapse.</p>
+  <p>The House-brokered compromise leaves out the central demand of civil-liberties coalitions in both parties: a requirement that the FBI obtain a warrant before querying Section 702 databases for communications involving U.S. persons. Instead, Democrats accepted transparency add-ons requiring declassification of a Foreign Intelligence Surveillance Court opinion and broader disclosures on the Trump administration&rsquo;s use of Justice Department Judgment Fund settlements.</p>
+  <p>By setting a six-month cliff rather than a multi-year extension, lawmakers deliberately pushed the structural fight into the incoming Democratic-led 120th Congress. Still, the lopsided 73&ndash;25 margin underscores how durable the bipartisan intelligence-committee coalition remains whenever a sunset deadline arrives during active foreign conflicts.</p>
+  <p><b>What to watch:</b> the release of the newly mandated FISC opinion and DOJ settlement disclosures, and whether Judiciary Committee Democrats can assemble a warrant-requirement majority before 17 June 2027.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; a stepping stone to reform, or another clean renewal in disguise?</span>
+    <p><b>What is disputed.</b> A significance dispute over what the six-month deal actually buys. Rep. Jamie Raskin called the disclosures a &ldquo;significant victory for the champions of civil liberties&rdquo; that builds the evidentiary record to rewrite FISA starting in January; the 25 Senate dissenters and privacy groups argue every short-term extension without a warrant rule simply normalizes backdoor searches of Americans.</p>
+    <p><b>Why they differ.</b> Institutional leverage and timing. House Democratic negotiators knew they lacked the votes and Senate floor time in a lame-duck week to force a warrant mandate past intelligence hawks and a likely Trump veto, so they traded six months of continuity for oversight documents. Privacy hawks judge the bill by its operative text today, not by promises of a tougher fight in June.</p>
+    <p><b>What it means for you.</b> Section 702&rsquo;s operational rules do not change for the next six months. The real test is whether the declassified FISC opinion reveals new domestic query abuses before spring; without a concrete scandal in those documents, June 2027 is likely to produce another narrow compromise.</p>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/">The Hill</a> &middot;
+    <a href="https://apnews.com/article/fisa-surveillance-extension-senate-approval-1f4e0091cf103a67c1c2ab66eb9794d5">AP News</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html">CNBC / Reuters</a>
+  </p>
+  <div class="fb">
+    <p>Track FISA 702 toward the June 2027 cliff?</p>
+    <label><input type="radio" name="fb-fisa" value="follow"> Yes &mdash; wake on FISC opinion release or committee vote</label>
+    <label><input type="radio" name="fb-fisa" value="skip"> No &mdash; only if a warrant rule passes</label>
+  </div>
+</article>
+
+<article id="hormuz-tankers-jeddah">
+  <h2>Four tankers burn in the Strait of Hormuz and a Houthi drone hits a Jeddah gas firm as Iran briefly closes the strait</h2>
+  <div class="meta">
+    <span class="chip">Energy &amp; grid</span>
+    <span class="chip">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Gulf energy transit suffered a sharp weekend escalation as explosions set four oil tankers ablaze in the Strait of Hormuz on Saturday and a Houthi drone struck Khazeen Gas Co. in Saudi Arabia&rsquo;s Red Sea port city of Jeddah on Sunday. Iranian authorities briefly closed the Strait of Hormuz from Saturday night into Sunday morning, adding fresh disruption days after war-risk insurance jumped to 7 per cent of hull value and Brent closed Friday at $90.02 a barrel, up 6.2 per cent on the week (<a href="2026-12-19-grok.html#hormuz-oil-cities">covered yesterday</a>).</p>
+  <p>Iran&rsquo;s Islamic Revolutionary Guard Corps Navy confirmed two additional tanker blasts in the eastern strait late Saturday, bringing Saturday&rsquo;s total to four. The IRGC accused the vessels of conducting unauthorized ship-to-ship crude transfers &mdash; the workaround shippers have used to keep Gulf crude moving amid the U.S. naval blockade that has cut Iranian exports to zero.</p>
+  <p>In Jeddah, the Saudi-led coalition said crews were responding at Khazeen Gas, a subsidiary of Saudi Arabia&rsquo;s National Gas and Industrialization Co., vowing a firm reply. The Houthis had threatened all Saudi Red Sea ports in retaliation for coalition strikes on Yemen&rsquo;s Ras Isa port, though the group had not formally claimed the Jeddah strike by Sunday morning. Because crude futures are closed until Sunday evening, the market test arrives at Monday&rsquo;s open.</p>
+  <p><b>What to watch:</b> Sunday-evening Brent and WTI open (WTI settled Friday at $81.25), any confirmed damage to Khazeen Gas storage capacity, and whether U.S. naval commanders adjust escort protocols for ship-to-ship transfers.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; maritime accidents and weather, or coordinated energy-chokepoint retaliation?</span>
+    <p><b>What is disputed.</b> A facts dispute over both the four tanker fires and the overnight strait closure. Iran&rsquo;s IRGC Navy claims the tankers caught fire during illicit ship-to-ship transfers and Iranian maritime authorities attributed the Saturday-night closure of Hormuz to &ldquo;storms&rdquo;; regional energy desks, Western officials, and shipping monitors point to mines or deliberate IRGC interdiction paired with Houthi strikes on Saudi Red Sea infrastructure.</p>
+    <p><b>Why they differ.</b> Interest and access. Tehran has a direct diplomatic incentive to frame disruptions in waters it calls sovereign as regulatory enforcement or weather rather than a formal blockade that triggers wider U.S. or Gulf retaliation. Outside monitors cannot board burning hulls inside Iranian-controlled waters, while the Saudi coalition has its own incentive to publicize civilian-site strikes in Jeddah.</p>
+    <p><b>What it means for you.</b> Regardless of whether the sparks came from mines, drones, or forced interdiction, four burning tankers in one day plus a Red Sea gas-facility hit raise the risk premium on both Gulf export corridors at once. Expect upward pressure on crude futures Sunday night and watch EIA&rsquo;s weekly retail fuel series &mdash; not single-day pump noise &mdash; for the pass-through to U.S. diesel and gasoline.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why ship-to-ship transfers became the target and what strains the U.S. blockade</summary>
+    <div class="exp">
+      <p>Over the past two months, as the U.S. naval blockade drove Iran&rsquo;s direct crude exports toward zero and war-risk premiums climbed to 7 per cent of hull value, Gulf exporters and traders leaned more heavily on ship-to-ship transfers in the eastern Strait of Hormuz and the Gulf of Oman to keep barrels moving without sending every VLCC through the narrowest chokepoint. By explicitly warning that every vessel in waters under Iranian surveillance &ldquo;violating regulations would be monitored without exception,&rdquo; the IRGC signaled that the workaround itself is now in the crosshairs.</p>
+      <p>The simultaneous Houthi strike on Khazeen Gas in Jeddah matters for the same causal chain. Saudi Arabia&rsquo;s East-West pipeline to Red Sea terminals is the main bypass around Hormuz. Hitting energy infrastructure in Jeddah &mdash; even a domestic gas subsidiary rather than an export terminal &mdash; reminds markets that the Red Sea bypass is not insulated from the Yemen theater.</p>
+      <p>For U.S. readers, the transmission mechanism remains fuel and freight: Brent gained 6.2 per cent and WTI 5.2 per cent last week even before Saturday&rsquo;s four tanker fires. U.S. officials have also begun acknowledging operational strain on the American naval force maintaining the blockade, a constraint that intersects directly with the Senate&rsquo;s overnight refusal to pass the FY2027 NDAA.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://aa.com.tr/en/middle-east/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran/4164737">Anadolu Agency</a> &middot;
+    <a href="https://www.dailysabah.com/world/mid-east/houthi-drone-hits-jeddah-gas-firm-while-tanker-blasts-rock-hormuz">Daily Sabah / Agencies</a> &middot;
+    <a href="https://economictimes.indiatimes.com/world/us/why-is-strait-of-hormuz-closed-again-heres-what-iran-authorities-are-saying/articleshow/136885071.cms">The Economic Times</a> &middot;
+    <a href="https://www.thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/">The National</a>
+  </p>
+  <div class="fb">
+    <p>Is keeping Hormuz, Jeddah, and crude/pump effects in one causal-chain story still working?</p>
+    <label><input type="radio" name="fb-hormuz" value="yes"> Yes &mdash; keep them merged</label>
+    <label><input type="radio" name="fb-hormuz" value="split"> Split shipping security from oil prices</label>
+  </div>
+</article>
+
+<article id="nvidia-kyc-megaspeed">
+  <h2>Nvidia forces AI cloud providers to vet subtenants as Commerce blacklists 47 entities including Megaspeed Indonesia</h2>
+  <div class="meta">
+    <span class="chip">AI &amp; tech industry</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Washington and Nvidia tightened the screws on AI compute diversion in tandem at week&rsquo;s end. Compliance documents seen by CNBC show Nvidia is now requiring AI cloud providers (&ldquo;neoclouds&rdquo;) to vet not only their direct customers but also downstream subtenants renting GPU capacity, retain verification records for Nvidia review, and report known or suspected export-control violations.</p>
+  <p>Hours later on Friday, Commerce&rsquo;s Bureau of Industry and Security (BIS) added 47 entities across 12 jurisdictions to the Entity List, effective immediately. The sweep targets Megaspeed International Indonesia &mdash; a subsidiary of Singapore-based Megaspeed, investigated over alleged Nvidia GPU smuggling to China &mdash; alongside 13 Singapore firms including Aolani Cloud, Aperia International, ZData Cloud Technology, and Novagate Cloud, plus entities in Malaysia, China, the UAE, Brazil, France, Japan, South Korea, Pakistan, Thailand, and Taiwan.</p>
+  <p>The rapid sequence followed sharp Senate scrutiny. At a 3 December Senate Banking hearing, Nvidia CEO Jensen Huang testified it was &ldquo;nearly impossible&rdquo; for a chipmaker to track usage several layers down the chain; on Thursday, 17 December, Sen. Chris Van Hollen pressed Commerce Secretary Howard Lutnick on the slow pace of Entity List additions. Within 24 hours, BIS dropped 47 designations.</p>
+  <p><b>What to watch:</b> whether neocloud GPU shipment delays materialize in Q1 2027 guidance, and whether BIS extends the 19 November remote-access rules to hyperscaler subleasing tiers.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; effective export-control enforcement, or a compliance drag on legitimate AI buildouts?</span>
+    <p><b>What is disputed.</b> A significance and feasibility dispute. BIS and Senate hawks treat subtenant &ldquo;know your customer&rdquo; checks and the 47-entity sweep as essential to shut down Chinese remote-access and Southeast Asian transshipment loopholes; two people familiar with Nvidia&rsquo;s rollout told CNBC the extra checks are likely to delay legitimate chip shipments, while Megaspeed denies wrongdoing.</p>
+    <p><b>Why they differ.</b> Incentives and legal exposure. Nvidia is shifting compliance liability downstream onto cloud resellers after Congress put both Huang and Lutnick on the defensive; smaller neoclouds lack the compliance staff of hyperscalers and bear the operational cost of auditing subtenants who rent clusters by the hour.</p>
+    <p><b>What it means for you.</b> Expect tighter GPU allocation and slower onboarding at second-tier AI clouds across Southeast Asia and the U.S. in early 2027, which marginally favors large U.S. hyperscalers that already run enterprise KYC stacks. Watch whether Nvidia&rsquo;s own Q4 commentary quantifies delivery friction.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; from &ldquo;nearly impossible&rdquo; to mandatory subtenant audits in fifteen days</summary>
+    <div class="exp">
+      <p>The speed of Nvidia&rsquo;s pivot illustrates how quickly export-control enforcement has moved from physical silicon tracking to cloud-layer policing. After BIS issued rules on 19 November restricting Chinese remote access to advanced AI accelerators, enforcement hinged on a practical problem: a chip legally shipped to a data center in Singapore, Malaysia, or Indonesia can be rented remotely through layered cloud resellers without crossing a border again.</p>
+      <p>When Jensen Huang told the Senate Banking Committee on 3 December that tracking usage several layers down was &ldquo;nearly impossible,&rdquo; lawmakers heard an admission that the current regime had a barn-door loophole. Fifteen days later, Nvidia&rsquo;s new compliance terms effectively deputize neoclouds to close it &mdash; requiring them to verify subtenants and open their records to Nvidia.</p>
+      <p>Meanwhile, BIS&rsquo;s 47-entity action on 18 December hit the exact intermediaries prosecutors have focused on. Three individuals were indicted on 8 December in a superseding DOJ indictment over alleged U.S. technology diversion to China; adding Megaspeed&rsquo;s Indonesian arm and 13 Singapore cloud firms cuts off direct U.S. hardware supplies to an entire cluster of regional brokers overnight.</p>
+    </div>
+  </details>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">CNBC on Nvidia compliance documents</a> &middot;
+    <a href="https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html">CNBC on BIS 47-entity blacklist</a> &middot;
+    <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays">Tom&rsquo;s Hardware</a> &middot;
+    <a href="https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary">Al Jazeera</a>
+  </p>
+  <div class="fb">
+    <p>Follow the Nvidia cloud-KYC rollout and BIS remote-access enforcement?</p>
+    <label><input type="radio" name="fb-nvidia" value="follow"> Yes &mdash; track shipment/capex impact</label>
+    <label><input type="radio" name="fb-nvidia" value="skip"> No &mdash; only on major new rules</label>
+  </div>
+</article>
+
+<article id="jpmorgan-post-quantum">
+  <h2>Jamie Dimon tells bank CEOs JPMorgan is targeting July 2027 for post-quantum encryption</h2>
+  <div class="meta">
+    <span class="chip">US financials</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Single-sourced</span>
+  </div>
+  <p>JPMorgan Chase CEO Jamie Dimon told fellow bank chief executives in a private meeting earlier this month that JPMorgan is racing to begin adopting post-quantum encryption by 1 July 2027, according to a Reuters exclusive citing two people familiar with the remarks. The target is years ahead of the 2030&ndash;2035 migration windows most large financial institutions have been planning around.</p>
+  <p>The push follows urgent December warnings from the U.S. National Security Agency and a coalition of American technology firms that rapid advances in AI models are accelerating quantum-computing development and shortening the runway before classical public-key encryption &mdash; the layer securing online banking, wire messaging, and software updates &mdash; becomes vulnerable to &ldquo;harvest now, decrypt later&rdquo; attacks.</p>
+  <p>JPMorgan does not expect every system to be migrated by July 2027, but aims to cut over high-priority areas by that date. Chief Financial Officer Jeremy Barnum confirmed the bank is not compromising on cybersecurity readiness, and Reuters reports Dimon&rsquo;s remarks have already pushed rival bank CEOs to revisit their own timelines.</p>
+  <p><b>What to watch:</b> whether Bank of America, Citi, or Goldman Sachs disclose accelerated post-quantum capex on Q4 earnings calls in January, and any Federal Reserve or OCC supervisory guidance aligning with the NSA&rsquo;s December warning.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; necessary head start, or premature partial cutover?</span>
+    <p><b>What is disputed.</b> A significance and timeline dispute. Dimon and the NSA&rsquo;s December warning treat AI-accelerated quantum risk as urgent enough to justify a partial July 2027 deadline at the nation&rsquo;s largest bank; prevailing industry roadmaps (anchored to NIST&rsquo;s post-quantum standards rollout) have treated 2030&ndash;2035 as the realistic horizon for full banking-core migration.</p>
+    <p><b>Why they differ.</b> Risk asymmetry and scale. JPMorgan spends more on technology than any U.S. peer and faces the highest &ldquo;harvest now, decrypt later&rdquo; exposure on long-lived sovereign and corporate data; smaller banks and payment-rail vendors worry that rushing partial migrations before counterparties are ready introduces latency and interoperability breaks.</p>
+    <p><b>What it means for you.</b> Treat this as a real capex signal for top U.S. banks and enterprise security vendors, while keeping the single-sourced caveat in mind: every outlet carrying the story (RTHK, Investing.com, The Banker) is citing the same Reuters report. Confirmation will come if rivals or regulators put a 2027 milestone in writing next month.</p>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://news.rthk.hk/rthk/en/component/k2/1882028-20261218.htm">RTHK (carrying Reuters exclusive)</a> &middot;
+    <a href="https://www.investing.com/news/economy-news/exclusivedimon-told-bank-ceos-jpmorgan-is-targeting-july-for-postquantum-encryption-5094228">Investing.com / Reuters</a> &middot;
+    <a href="https://www.thebanker.com/content/233f2a57-58f7-4a96-b5e4-399c99c5e368">The Banker</a>
+  </p>
+  <div class="fb">
+    <p>Single-sourced Reuters scoop on JPMorgan &mdash; right call to lead with it?</p>
+    <label><input type="radio" name="fb-jpm" value="yes"> Yes &mdash; JPMorgan + tech risk earns a lead</label>
+    <label><input type="radio" name="fb-jpm" value="also"> Better in Also today until confirmed</label>
+  </div>
+</article>
+
+<article id="israel-arms-eisenkot">
+  <h2>Senior Democrats condemn $7 billion US arms package for Israel as violent pro-Netanyahu protests rock PM Eisenkot</h2>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip">Continuing</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>Congressional Democrats escalated their challenge to the Trump administration&rsquo;s proposed arms transfer to Israel on Saturday, with Senate Foreign Relations Ranking Member Jeanne Shaheen and House Foreign Affairs Ranking Member Gregory Meeks condemning the package as a holiday-week bypass of congressional oversight. The notification &mdash; totaling roughly $7 billion, comprising $6 billion in offensive munitions (40,000 heavy bombs, 20,000 bunker-penetrating warheads, and Boeing guided munitions) plus $1 billion in defensive interceptors &mdash; lands days before Trump hosts Israel&rsquo;s new prime minister, Gadi Eisenkot (<a href="2026-12-19-grok.html#also-israel-arms">noted in brief yesterday</a>).</p>
+  <p>At the same moment, Israel&rsquo;s domestic politics boiled over. Thousands of pro-Netanyahu demonstrators clashed with police in Tel Aviv on Saturday night in the largest protests since Eisenkot took office, after opposition leader Benjamin Netanyahu called for toppling Eisenkot&rsquo;s coalition. Eisenkot vowed Sunday his government &ldquo;will not surrender&rdquo; and urged the opposition to act responsibly.</p>
+  <p>For Washington, the twin developments complicate both the Iran war effort and the incoming 120th Congress: Democrats who take the House and Senate gavels on 3 January will inherit a contested $7 billion weapons transfer to an Israeli coalition facing street-level destabilization at home.</p>
+  <p><b>What to watch:</b> whether Shaheen or Meeks introduce a joint resolution of disapproval when the 120th Congress convenes, and what Eisenkot asks for during his White House visit this week.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; $6 billion or $7 billion, and was Congress consulted or bypassed?</span>
+    <p><b>What is disputed.</b> Two disputes: a facts discrepancy on the headline dollar amount (BBC ran &ldquo;$6bn&rdquo; while The Guardian, Times of Israel, and Al Jazeera reported &ldquo;$7bn&rdquo;) and a process dispute over oversight. A State Department spokesperson told Reuters the sales &ldquo;were fully consulted with Congress&rdquo;; Shaheen and Meeks say the administration ignored their holds and used the holiday recess to force the transfer through.</p>
+    <p><b>Why they differ.</b> On the dollar figure, the cause is mundane scope: the offensive weapons tranche alone is $6 billion, while adding $1 billion in defensive interceptors brings the combined notification to $7 billion. On consultation, informal staff briefings do not satisfy the traditional committee-hold custom that ranking members rely on to pause major sales.</p>
+    <p><b>What it means for you.</b> Use $7 billion for the full package ($6 billion offensive, $1 billion defensive). Under the Arms Export Control Act, Congress needs veto-proof majorities to block a notified sale, so the transfer is very likely to proceed &mdash; but the fight previews sharper conditionality on Middle East arms once Democrats control Congress in January.</p>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel">Al Jazeera</a> &middot;
+    <a href="https://www.timesofisrael.com/trump-administration-advancing-7b-arms-package-for-israel-senior-congressional-dems-object/">The Times of Israel</a> &middot;
+    <a href="https://www.abc.net.au/news/2026/12/20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944">ABC News (Australia)</a> &middot;
+    <a href="https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9">AP News</a> &middot;
+    <a href="https://www.lemonde.fr/international/rss_full.xml">Le Monde</a>
+  </p>
+  <div class="fb">
+    <p>Right call promoting this from yesterday&rsquo;s Also today once Dem leaders objected and Tel Aviv erupted?</p>
+    <label><input type="radio" name="fb-israel" value="yes"> Yes &mdash; clear escalation</label>
+    <label><input type="radio" name="fb-israel" value="no"> Could have stayed in Also today</label>
+  </div>
+</article>
+
+<article id="drug-boat-strikes">
+  <h2>US military kills four in Caribbean boat strike while three survive an eastern Pacific strike, pushing toll past 257</h2>
+  <div class="meta">
+    <span class="chip">US politics &amp; policy</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>U.S. Southern Command announced Saturday that an airstrike on an alleged drug-smuggling vessel in the Caribbean Sea killed four people, one day after a separate U.S. strike on a boat in the eastern Pacific left three survivors. A passing commercial vessel, the <em>Polar Chile</em>, rescued the three Pacific survivors before transferring them to the U.S. Coast Guard cutter <em>Spencer</em>, which delivered them to Colombia in stable condition.</p>
+  <p>Saturday&rsquo;s strike was at least the 78th attack in the Trump administration&rsquo;s maritime campaign against what it calls &ldquo;narcoterrorists&rdquo; since September 2025, following a Thursday Caribbean strike that killed three. SOUTHCOM said intelligence confirmed both vessels were operating along established narcotics-trafficking routes, without releasing public evidence of the cargo or identities of those aboard.</p>
+  <p>The rare survival and third-country transfer of three targets from Friday&rsquo;s Pacific strike brings fresh legal scrutiny to a campaign conducted without a specific congressional authorization for the use of military force and outside ordinary maritime interdiction law.</p>
+  <p><b>What to watch:</b> whether Colombian authorities charge or release the three survivors, and whether incoming Democratic chairs in the 120th Congress open hearings into SOUTHCOM&rsquo;s rules of engagement and legal authority.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; lawful counter-narcotics force or extrajudicial killing, and how many have died?</span>
+    <p><b>What is disputed.</b> Both a minor facts discrepancy on the cumulative toll (AP and Al Jazeera report &ldquo;at least 257&rdquo; killed since September 2025, while CBS News and Just Security&rsquo;s tracker put the figure near 260) and a fundamental legal dispute: SOUTHCOM classifies the strikes as lawful military operations against narcoterrorist networks, while international-law scholars and human-rights groups argue lethal airstrikes on suspected smuggling boats without armed conflict or imminent threat violate U.S. and maritime law.</p>
+    <p><b>Why they differ.</b> The small toll gap reflects unverified or unannounced strikes in earlier months where Pentagon releases gave ranges rather than body counts. The legal split is structural: the administration relies on an expansive executive self-defense theory, whereas traditional Coast Guard interdiction treats drug trafficking as a law-enforcement crime requiring boarding, seizure, and prosecution.</p>
+    <p><b>What it means for you.</b> Use &ldquo;at least 257&rdquo; as the conservative verified floor across 78+ strikes. The transfer of three live witnesses to Colombia is the development to watch: if Colombia releases them for lack of evidence, it will undercut SOUTHCOM&rsquo;s intelligence claims far more than congressional speeches have.</p>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific">Al Jazeera / AP</a> &middot;
+    <a href="https://www.reuters.com/3fec1b0a85a0/world/americas/three-people-rescued-after-us-strike-suspected-drug-boat-wsj-reports-2026-12-19/">Reuters</a> &middot;
+    <a href="https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/">CBS News</a> &middot;
+    <a href="https://www.justsecurity.org/124002/timeline-vessel-strikes-related-actions/">Just Security tracker</a> &middot;
+    <a href="https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml">Tagesschau (DE)</a>
+  </p>
+  <div class="fb">
+    <p>Follow the SOUTHCOM boat-strike campaign as a standing thread?</p>
+    <label><input type="radio" name="fb-boats" value="follow"> Yes &mdash; track legal/congressional challenges</label>
+    <label><input type="radio" name="fb-boats" value="skip"> No &mdash; only if Congress or a court intervenes</label>
+  </div>
+</article>
+
+<article id="serbia-gru-blasts">
+  <h2>US intelligence links Russia&rsquo;s GRU to deadly Serbian explosives-plant blasts as Belgrade summons European investigators</h2>
+  <div class="meta">
+    <span class="chip">Geopolitics</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Independent corroboration</span>
+  </div>
+  <p>U.S. intelligence agencies assess that Russia&rsquo;s military intelligence service, the GRU, was behind the massive 12 December explosions at Serbia&rsquo;s state-owned Prva Iskra explosives factory in Bari&#269;, southwest of Belgrade &mdash; one of Europe&rsquo;s largest TNT producers. Two senior U.S. intelligence officials independently confirmed the New York Times report to Radio Free Europe/Radio Liberty on Saturday, describing the assessment as preliminary and saying it has been shared with European allies.</p>
+  <p>The blasts devastated Bari&#269;, injuring more than 1,700 people and displacing over 6,000 residents. Following a National Security Council meeting Saturday, Serbian Interim President Aleksandar &#268;upi&#263; said prosecutors entered the ruined site for the first time Thursday, are ruling out no possible cause, and have requested international investigative help, with Eurojust experts due Monday.</p>
+  <p>The U.S. channel is direct: Prva Iskra&rsquo;s explosives feed European artillery and ammunition lines supporting Ukraine, and U.S. officials view a Russian strike on a Kremlin-friendly country as a sharp escalation in Moscow&rsquo;s covert sabotage campaign across Europe.</p>
+  <p><b>What to watch:</b> Eurojust&rsquo;s initial forensic findings next week, and whether Washington or the EU announce coordinated counter-sabotage sanctions against GRU units.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; GRU sabotage or unconfirmed industrial disaster, and 14 or 16 dead?</span>
+    <p><b>What is disputed.</b> Two facts disputes. First, attribution: U.S. and allied intelligence officials tell the NYT and RFE/RL that Russia&rsquo;s GRU caused the blasts, while Moscow calls the allegation &ldquo;entirely groundless speculation&rdquo; and Belgrade refuses to endorse any cause before forensic work concludes. Second, the death toll: RFE/RL reports 14 dead, while BBC and AP report 16.</p>
+    <p><b>Why they differ.</b> Timing explains the death toll &mdash; hospital fatalities among the 1,700+ injured pushed Serbian official counts from 14 to 16 over the week. On attribution, U.S. intelligence is sharing a preliminary signals/human-intelligence assessment with allies before physical forensics are complete, whereas Belgrade faces acute domestic and diplomatic pressure not to blame Moscow without physical proof.</p>
+    <p><b>What it means for you.</b> Treat the GRU link as credible but explicitly preliminary until Eurojust inspects the site, and use 16 as the updated fatality count. If forensics confirm sabotage at a Serbian TNT plant, European ammunition supply chains &mdash; and U.S. burden-sharing for Ukraine &mdash; face a wider security vulnerability than previously assumed.</p>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://www.rferl.org/a/serbia-explosives-russia-involvement-gru-intelligence/33924187.html">RFE/RL (independent confirmation)</a> &middot;
+    <a href="https://www.bbc.com/news/articles/c8r4g4v691xgo">BBC News</a> &middot;
+    <a href="https://apnews.com/article/serbia-blast-investigation-baric-international-prva-iskra-e3385e10545de7a929c7022408fab150">AP News</a> &middot;
+    <a href="https://www.handelsblatt.com/contentexport/feed/top-themen">Handelsblatt (DE)</a>
+  </p>
+  <div class="fb">
+    <p>Follow the Eurojust investigation into the Prva Iskra blasts?</p>
+    <label><input type="radio" name="fb-serbia" value="follow"> Yes &mdash; wake if forensics confirm GRU sabotage</label>
+    <label><input type="radio" name="fb-serbia" value="skip"> No</label>
+  </div>
+</article>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged on a local bar &mdash; Pasco, Pinellas, Tampa, and state-level Florida.</p>
+
+<article id="fl-pasco-drones">
+  <h2>Pasco approves $9 million in federal disaster funds for sheriff&rsquo;s 86-drone fleet over Commissioner Mariano&rsquo;s clawback warning</h2>
+  <div class="meta">
+    <span class="chip">Florida &amp; Tampa Bay</span>
+    <span class="chip new">New subject</span>
+    <span class="chip">Primary source</span>
+  </div>
+  <p>Pasco County commissioners have approved $9 million in federal Community Development Block Grant&ndash;Disaster Recovery (CDBG-DR) funds for the Pasco Sheriff&rsquo;s Office to build a countywide automated drone network, a 4&ndash;1 vote highlighted in weekend Tampa Bay reporting. The system installs 21 weatherproof launch docks at schools, fire stations, and a transit facility and buys 22 initial drones, expanding the sheriff&rsquo;s fleet to 86 aircraft over the program&rsquo;s life.</p>
+  <p>Supporters say the &ldquo;drone as first responder&rdquo; network will reach hurricane-flooded neighborhoods and emergency scenes in under two minutes, compared with sheriff&rsquo;s helicopters that cost $800 to $1,075 per flight hour. The Sheriff&rsquo;s Office will cover ongoing operations and maintenance out of its annual operating budget.</p>
+  <p>District 5 Commissioner Jack Mariano &mdash; whose district covers New Port Richey and West Pasco &mdash; cast the lone no vote, warning that using federal hurricane-recovery money for sheriff&rsquo;s drones risks a federal clawback if HUD auditors deem the spend outside strict disaster-recovery rules. Residents also raised Fourth Amendment and routine-surveillance objections during public comment.</p>
+  <p><b>What to watch:</b> HUD&rsquo;s compliance review of Pasco&rsquo;s CDBG-DR expenditure, and whether the Sheriff&rsquo;s Office publishes binding flight-log and retention limits before docks go live at public schools.</p>
+  <div class="div">
+    <span class="t">Divergence &mdash; rapid hurricane tool or clawback-prone surveillance network?</span>
+    <p><b>What is disputed.</b> A significance and legal-risk dispute. The four-commissioner majority and Sheriff&rsquo;s Office present the docks as a cost-saving disaster-response and search-and-rescue upgrade; Commissioner Mariano and public-comment critics argue federal disaster dollars should go directly to flood mitigation and housing, and warn a permanent countywide drone grid will inevitably be used for routine policing.</p>
+    <p><b>Why they differ.</b> Fiscal risk and institutional priorities. CDBG-DR grants carry strict federal tie-back rules requiring spending to serve disaster recovery and low-to-moderate-income areas; if HUD disallows the expenditure later, Pasco&rsquo;s general fund &mdash; already facing projected Amendment 3 property-tax losses &mdash; would have to repay the $9 million.</p>
+    <p><b>What it means for you.</b> For a New Port Richey resident, this is both a local tax-risk story and a neighborhood-privacy story: docks are slated for public schools and fire stations across Pasco, and any federal clawback would land on county taxpayers. Watch for the published drone-deployment policy and HUD&rsquo;s sign-off.</p>
+  </div>
+  <p class="sources"><b>Sources:</b>
+    <a href="https://app.govly.com/public/meetings/141943">Pasco BOCC 8 Dec. meeting record (primary)</a> &middot;
+    <a href="https://www.tampabaybeacons.com/2026/12/15/pasco-approves-9m-drone-network-for-disaster-response/">Tampa Bay Beacons</a> &middot;
+    <a href="https://www.hernandosun.com/2026/12/17/pasco-bocc-approves-funding-for-sheriffs-drone-project/">Hernando Sun</a> &middot;
+    <a href="https://www.tampabay.com/arc/outboundfeeds/rss/?outputType=xml">Tampa Bay Times</a> &middot;
+    <a href="https://www.wfla.com/news/pasco-county/pasco-sheriffs-office-pushes-for-new-remote-drone-program/amp/">WFLA</a>
+  </p>
+  <div class="fb">
+    <p>Good level of local Pasco/New Port Richey granularity?</p>
+    <label><input type="radio" name="fb-pasco" value="yes"> Yes &mdash; keep county-level fiscal &amp; policy calls</label>
+    <label><input type="radio" name="fb-pasco" value="state"> Stick to state-level Florida</label>
+  </div>
+</article>
+
+<h2 class="section" id="also-today">Also today</h2>
+<p class="secnote">Nine things I saw and ranked below the line. Each one opens &mdash; the line is my judgement, what is behind it is the substance.</p>
+
+<div class="also-list">
+
+<details id="a-health-extenders">
+  <summary><span class="chip">US politics &amp; policy</span> The Senate passed the bipartisan Health Care Extenders &amp; Improvement Act by voice vote early Sunday, sending PBM reforms, price-transparency codification, and 2027 Medicare physician-pay protections to Trump&rsquo;s desk.</summary>
+  <div class="exp">
+    <p>Negotiated by Sens. Bill Cassidy, Mike Crapo, Ron Wyden, and Bernie Sanders and identical to the House-passed version from Monday night, the package codifies hospital and insurer price-posting rules, mandates electronic prior authorization, reforms pharmacy benefit manager (PBM) payment practices, and extends funding for rural hospitals and community health centers. Passage cleared only after two late Republican holds fell: Sen. Josh Hawley lifted his hold Friday evening after securing pro-life assurances, and Florida Sen. Rick Scott lifted his hold Saturday after the FDA committed to pursue his prescription drug-labeling proposal through separate action.</p>
+    <p class="btl"><b>Below the line because</b> it cleared smoothly by voice vote with broad bipartisan consensus and no unresolved legislative fight, whereas the NDAA collapse and FISA extension carry sharper institutional conflict.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/">The Hill</a> &middot; <a href="https://www.cramer.senate.gov/news/press-releases/senate-passes-healthcare-package-to-expand-access-to-care-support-rural-hospitals">Sen. Cramer release</a> &middot; <a href="https://www.hawley.senate.gov/hawley-wins-pro-life-concession-on-health-package-allows-bill-to-proceed/">Sen. Hawley release</a></p>
+  </div>
+</details>
+
+<details id="a-college-sports">
+  <summary><span class="chip">US politics &amp; policy</span> Congress sent the Protect College Sports Act (S. 4668) to President Trump on a 71&ndash;27 Senate vote at 1:32 a.m. Sunday, imposing national NIL rules, a 5 per cent agent-fee cap, and a 20 per cent cap on international athletes starting in 2029.</summary>
+  <div class="exp">
+    <p>The Senate concurred in the House amendments to S. 4668 by 71&ndash;27 (two not voting), capping years of lobbying by university presidents and athletic conferences for a uniform federal framework over patchwork state NIL statutes. The law guarantees athletes five years of eligibility with one penalty-free transfer, limits agent commissions to 5 per cent, restricts coach buyouts, and caps international roster shares at 20 per cent beginning in 2029. President Trump is expected to sign it.</p>
+    <p class="btl"><b>Below the line because</b> while it is a sweeping federal statute, college athletics sits outside the reader&rsquo;s core beats and anti-topics screen out routine sports coverage.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00333.htm">U.S. Senate Roll Call Vote No. 333 (primary)</a> &middot; <a href="https://apnews.com/article/college-sports-act-senate-athlete-pay-rules-97d175c45cdc117b49c986e8622997bf">AP News</a> &middot; <a href="https://www.commerce.senate.gov/press/rep/release/protect-college-sports-act-heads-to-president-trumps-desk/">Senate Commerce Committee</a></p>
+  </div>
+</details>
+
+<details id="a-australia-cyber">
+  <summary><span class="chip">AI &amp; tech industry</span> Australia&rsquo;s Department of Home Affairs took online portals offline Sunday after a cyber incident &mdash; the latest hit in a wave affecting 60 to 90 Australian agencies and major retailers as Minister Tony Burke warns of AI-accelerated attacks.</summary>
+  <div class="exp">
+    <p>Home Affairs, which oversees Australia&rsquo;s national cybersecurity, said the incident affected &ldquo;a limited number of non-core online services&rdquo; and that alternative arrangements were active while investigations continued. Recent targets in the same Australian wave include Woolworths, Coles, Kmart, Aldi, Australia Post, National Australia Bank (NAB), the Attorney-General&rsquo;s Department, and New South Wales police. No public link has been established to the U.S. State Department&rsquo;s NemesIIS probe (<a href="2026-12-19-grok.html#state-dept-cyber">covered yesterday</a>), though both highlight escalating pressure on Five Eyes government portals.</p>
+    <p class="btl"><b>Below the line because</b> no direct U.S. operational channel or shared exploit attribution has been confirmed yet.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.bbc.com/news/articles/cqp8686d0k52o">BBC News</a> &middot; <a href="https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296">ABC Australia</a> &middot; <a href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more">The Guardian</a></p>
+  </div>
+</details>
+
+<details id="a-fcc-spectrum">
+  <summary><span class="chip">AI &amp; tech industry</span> Monday&rsquo;s Federal Register publishes two FCC proposed rules opening 1675&ndash;1695 MHz and 2020&ndash;2025 MHz spectrum for auction and expanding licensed spectrum for Direct-to-Device satellite connectivity.</summary>
+  <div class="exp">
+    <p>Both proposals enter the Federal Register on Monday, 21 December 2026, setting formal comment clocks on two major wireless-infrastructure tracks: auctioning mid-band spectrum at 1675 MHz and 2020 MHz, and broadening the FCC&rsquo;s &ldquo;Single Network Future: Supplemental Coverage From Space&rdquo; framework to let satellite operators partner with terrestrial carriers for direct-to-handset service. Together they shape capital allocation and competitive entry for Starlink, AST SpaceMobile, and U.S. wireless carriers in 2027.</p>
+    <p class="btl"><b>Below the line because</b> these are opening proposed rules starting a comment period rather than final auction schedules or spectrum awards.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/api/v1/documents.json?per_page=15&amp;order=newest">Federal Register API (21 Dec. 2026 filings)</a></p>
+  </div>
+</details>
+
+<details id="a-fda-trials">
+  <summary><span class="chip">Science &amp; public health</span> The FDA published a proposed rule updating sponsor and investigator responsibilities for clinical drug trials alongside a new pilot program aimed at accelerating trial timelines.</summary>
+  <div class="exp">
+    <p>Scheduled for formal Federal Register publication Monday, 21 December, the HHS/FDA rulemaking revises oversight obligations for sponsors and clinical investigators running drug and biologic trials, paired with Friday&rsquo;s announcement naming initial participants in an FDA pilot designed to shorten review and trial-execution bottlenecks. If finalized cleanly, the changes could shave months off late-stage biotech development timelines.</p>
+    <p class="btl"><b>Below the line because</b> it is a proposed rule at the start of notice-and-comment, with clinical-pipeline effects years away.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://www.federalregister.gov/api/v1/documents.json?per_page=15&amp;order=newest">Federal Register API (21 Dec. 2026)</a> &middot; <a href="https://www.statnews.com/feed/">STAT News</a></p>
+  </div>
+</details>
+
+<details id="a-hezbollah-beirut">
+  <summary><span class="chip">Geopolitics</span> Hezbollah staged a mass rally near Lebanon&rsquo;s government headquarters in Beirut on Sunday as the country&rsquo;s internal struggle over the group&rsquo;s disarmament and political future intensifies.</summary>
+  <div class="exp">
+    <p>Thousands of Hezbollah supporters gathered near the Grand Serail in central Beirut in a show of street strength aimed at Lebanon&rsquo;s government, testing whether a militarily weakened Hezbollah can still veto state decisions on security and reconstruction. The rally coincides with violent anti-government protests in Israel and escalating Gulf tanker attacks, underscoring how fragile the northern Levantine front remains.</p>
+    <p class="btl"><b>Below the line because</b> a street rally without a cabinet collapse, military clash, or U.S. policy shift does not yet clear the altitude bar.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.lemonde.fr/international/rss_full.xml">Le Monde (FR)</a> &middot; <a href="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera</a></p>
+  </div>
+</details>
+
+<details id="a-treasury-10yr">
+  <summary><span class="chip">US debt &amp; fiscal</span> Treasury&rsquo;s official Daily Par Yield Curve closed Friday with the 10-year at 4.98 per cent &mdash; one basis point off Thursday&rsquo;s 4.99 per cent peak &mdash; and the 30-year at 5.37 per cent.</summary>
+  <div class="exp">
+    <p>Per the U.S. Treasury&rsquo;s own published par curve (avoiding vendor-quote drift), the 10-year rose 10 basis points across the week from Monday&rsquo;s 4.86 per cent to 4.98 per cent on Friday, 18 December, while the 2-year climbed 9 basis points to 4.81 per cent and the 20-year finished at 5.41 per cent. Markets are closed today; the 5.00 per cent psychological threshold in the official series remains one basis point away heading into holiday-thinned trading next week (<a href="2026-12-19-grok.html#markets-yields-week">full context yesterday</a>).</p>
+    <p class="btl"><b>Below the line because</b> bond markets are closed Sunday and Friday&rsquo;s equity-and-yields session already led yesterday&rsquo;s edition; this records the verified official curve levels.</p>
+    <p class="sources"><span class="chip">Primary source</span> <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&amp;field_tdr_date_value=2026&amp;page&amp;_format=csv">U.S. Treasury Daily Par Yield Curve CSV (official)</a></p>
+  </div>
+</details>
+
+<details id="a-fl-amendment3">
+  <summary><span class="chip">Florida &amp; Tampa Bay</span> Oldsmar residents prioritized public safety and roads as Tampa Bay cities and Pasco County map out budgets under Amendment 3&rsquo;s expanded homestead exemption.</summary>
+  <div class="exp">
+    <p>Following voters&rsquo; 3 November approval of Florida Amendment 3 &mdash; raising the non-school homestead exemption to $150,000 in 2027 and $250,000 in 2028 &mdash; Pinellas and Pasco local governments are publishing concrete cut scenarios. Oldsmar projects $1.3 million in FY2027&ndash;28 revenue losses rising to $2.2 million the next year, with council reviewing residents&rsquo; priorities in January. Pasco County estimates median homeowner savings of $1,507 a year by 2028 against $145.8 million to $255.2 million in county revenue losses, prompting a discretionary spending freeze, while Pinellas County pulled a proposed fire assessment even as individual cities weigh fees.</p>
+    <p class="btl"><b>Below the line because</b> council votes on specific cuts and fire fees will not occur until January work sessions.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://www.tampabaybeacons.com/2026/12/14/oldsmar-residents-rank-services-to-protect-as-tax-cuts-loom/">Tampa Bay Beacons</a> &middot; <a href="https://wesleychapelrecord.com/articles/amendment-3-could-save-pasco-homeowners-1-507-a-year-mxrwe5ap">Wesley Chapel Record</a> &middot; <a href="https://floridapolitics.com/archives/832625-fire-fees-service-cuts-and-layoffs-loom-across-pinellas-after-amendment-3/">Florida Politics</a></p>
+  </div>
+</details>
+
+<details id="a-east-coast-storm">
+  <summary><span class="chip">US politics &amp; policy</span> A major storm system is threatening East Coast Christmas travel, prompting the Transportation Department to warn flyers to &ldquo;pack your patience&rdquo; ahead of peak holiday departures.</summary>
+  <div class="exp">
+    <p>Federal aviation and transportation officials issued weekend travel advisories as a broad East Coast storm system tracks toward major hub corridors just days before Christmas. Airlines have begun issuing rebooking waivers across Northeast and Mid-Atlantic airports, testing air-traffic-control staffing during one of the heaviest travel weeks of the year.</p>
+    <p class="btl"><b>Below the line because</b> weather disruption and flight cancellations are events rather than structural developments under the altitude bar, included here via the negative check for practical holiday awareness.</p>
+    <p class="sources"><span class="chip">Independent corroboration</span> <a href="https://feeds.npr.org/1001/rss.xml">NPR News</a> &middot; <a href="https://www.aljazeera.com/xml/rss/all.xml">Al Jazeera</a></p>
+  </div>
+</details>
+
+</div>
+
+<div class="fb">
+  <p><b>Also today as a tier:</b> Were the right things ranked below the line?</p>
+  <label><input type="radio" name="fb-also-tier" value="right"> Yes &mdash; good split</label>
+  <label><input type="radio" name="fb-also-tier" value="promote"> Something here deserved a lead (say which in the box)</label>
+  <label><input type="radio" name="fb-also-tier" value="cut"> Too much &mdash; tighten the bar</label>
+</div>
+
+<div class="submit">
+  <button id="send" type="button">Send feedback as a GitHub issue</button>
+</div>
+
+<hr style="border:0;border-top:1px solid var(--rule);margin:2.5rem 0 1.5rem;">
+
+<footer>
+  <h4>Sources checked this run (48 total; 39 outside active watchlist)</h4>
+  <p><b>Primary &amp; government (10):</b> U.S. Senate Roll Call Votes 340 &amp; 333 (senate.gov) &middot; Federal Register API (21 Dec. 2026 filings) &middot; U.S. Treasury Daily Par Yield Curve CSV &middot; Federal Reserve Press RSS &middot; SEC Press RSS &middot; DOJ Press Releases RSS &middot; EIA Today in Energy RSS &middot; Pasco County BOCC 8 Dec. meeting record (Govly) &middot; Senate Commerce Committee releases &middot; Sens. Cramer &amp; Hawley releases.</p>
+  <p><b>Wires, national &amp; specialist press (25):</b> AP News &middot; Reuters &middot; CNBC &middot; The Hill &middot; NPR &middot; BBC News &middot; The Guardian &middot; Al Jazeera &middot; CBS News &middot; USA Today &middot; CNN &middot; STAT News &middot; Ars Technica &middot; Utility Dive &middot; Tom&rsquo;s Hardware &middot; The Banker &middot; Investing.com &middot; Just Security &middot; RFE/RL &middot; Kyiv Independent &middot; Daily Sabah &middot; Anadolu Agency &middot; The Times of Israel &middot; The Economic Times &middot; The National.</p>
+  <p><b>Non-English &amp; international press (6):</b> Tagesschau (DE) &middot; Handelsblatt (DE) &middot; Le Monde (FR) &middot; El Pa&iacute;s (ES) &middot; ABC News Australia &middot; RTHK (Hong Kong).</p>
+  <p><b>Florida &amp; Tampa Bay local (7):</b> Tampa Bay Times &middot; Tampa Bay Beacons &middot; WUSF Public Media &middot; Hernando Sun &middot; WFLA &middot; Wesley Chapel Record &middot; Florida Politics.</p>
+  <p><b>Unreachable this run:</b> FDIC Press RSS (403), SCOTUS spinner RSS (404), Florida Politics RSS (403 &mdash; article verified via web search), Maritime Executive RSS (404), Al Arabiya article (timeout), AP direct HTTP (403 &mdash; verified via search &amp; wire syndication).</p>
+
+  <h4>About this issue</h4>
+  <ul>
+    <li>Published Sunday, 20 December 2026 (Grok edition, Issue No. 107). Built directly from Issue 10 (<code>2026-09-10b.html</code>) layout.</li>
+    <li>Nine lead stories (seven new subjects, two continuations) and nine short items in <em>Also today</em>. Eighteen confidence markers (7 Primary source, 10 Independent corroboration, 1 Single-sourced, 0 Unconfirmed) and nine divergence boxes.</li>
+    <li>Independence rule observed: no non-Grok edition for 20 December 2026 was opened before story selection, ordering, headlines, and copy were complete.</li>
+    <li>Every quotation is under fifteen words and attributed; everything else is paraphrase.</li>
+  </ul>
+</footer>
+
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  document.getElementById("send").addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var q = i.closest(".fb").querySelector("p");
+      lines.push("- " + (q ? q.textContent.trim() : i.name) + "\n  → **" + i.value + "**");
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on **Issue No. 107 — 20 December 2026 (Grok edition)**\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-20-grok")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
