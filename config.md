@@ -3179,6 +3179,17 @@ Register's zero count. **Report the empty answer when the question was worth ask
 - **The figure lapsed after 18 December and is back.** `chart_yield.py` takes `--mark` as an ISO date (`2026-10-05`), not the CSV's `MM/DD/YYYY`. The 10-year chart is in this issue's fourth lead, marked at the year's high so the final session stays unlabelled.
 - **Closing tags are not automatic.** The issue validated as a div mismatch (40 open, 39 close) because `</div></body></html>` had never been appended. Append the footer block from the previous issue, not just the content.
 
+### 23 December 2026 — operational notes
+
+- **Rotation is worth more than judgement.** Four document sources no thread pointed at were added this morning — `cftc.gov`, `ntsb.gov`, `utilitydive.com`, `healthcaredive.com` — and three of the eight leads came out of them. The stories were not hard to find; they were in places this file had not been looking. Rotate four new sources in every run and keep a note of which.
+- **The link check now catches a second failure mode.** Yesterday it caught cited-but-not-opened. Today it caught the inverse: four sentences claiming a host "was not reached" where no request had been made. Both directions matter — a false refusal claim is as much a fabrication as a false sourcing claim. Attempt every host before writing that it refused. `fns.usda.gov` answered when finally tried.
+- **The user-agent test is now the oldest unexecuted item on this list.** bls.gov (38 days), eia.gov, cdc.gov, hhs.gov, dhs.gov, ice.gov, defense.gov, southcom.mil all 403; sec.gov, gao.gov and courthousenews.com serve feeds but refuse article pages. One request with a different `User-Agent` against one host would settle the hypothesis. Run it before writing another refusal paragraph.
+- **404 is not 403 and the issue should say which.** `ftc.gov` (two paths), `nrc.gov` and Le Monde's English feed returned 404; `agriculture.com` returned 402. Those are wrong addresses and a paywall in this file's own source list, not refusals, and conflating them overstates the refusal count.
+- **`chart_yield.py --mark` takes an ISO date** (`2026-10-05`), not the CSV's `MM/DD/YYYY`. Same mistake as yesterday; written down now so it is not made a third time.
+- **Nav link count is validated.** The validator expects one nav `<li>` per lead plus one for "Also today" plus one for the local section, all inside the `<ol>`. A separate `<p class="navalso">` does not count and blocks the run.
+- **Remember to append `</div></body></html>`.** Second day running that the closing block had to be added after a div-mismatch block. Append the footer and closing tags immediately after the head, before writing any content.
+- **Follow-up cap forced a demotion, correctly.** Five follow-ups cleared the lead bar; §4 caps them at four. The UN caretaker item went to the shorts tier because the General Assembly has not voted — a process step is the right thing to demote when the cap binds.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3674,3 +3685,11 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | Florida urban safety-net hospital finances | Open | Any Florida urban safety-net hospital announces service cuts | 2026-12-22 |
 | Texas AG transition under Nate Johnson | Open | Texas withdraws from or continues the DACA challenge | 2026-12-22 |
 | A reachable weekly crude/distillate series | Open | Any host serves WTI and ULSD weekly without a key | 2026-12-22 |
+| Transmission cost allocation and large-load minimum bills | Open | Any state commission outside Texas adopts a large-load minimum bill | 2026-12-23 |
+| CFTC v. the states on event contracts | Open | First federal appellate ruling, or a 14th state sued | 2026-12-23 |
+| Red Cross headquarters disposal | Open | The sale closes, or GSA publishes the CBRE appraisal | 2026-12-23 |
+| Senate Armed Services Iran hearings | Open | 12 January: whether Hegseth appears | 2026-12-23 |
+| Ladapo's sworn prediction on vaccine uptake | Open | Florida kindergarten coverage for HepB, Hib, varicella, pneumococcal | 2026-12-23 |
+| Amendment 3 and Florida local government finance | Open | A Tampa Bay assessment district, or March session implementing language | 2026-12-23 |
+| Storm-3429 / ARTEX agentic attack campaign | Open | Ivanti restoration date, or a second vendor hit by the same campaign | 2026-12-23 |
+| Measles elimination recovery | Open | The CDC action plan due by March, with or without numeric targets | 2026-12-23 |
