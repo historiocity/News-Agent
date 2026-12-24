@@ -3190,6 +3190,16 @@ Register's zero count. **Report the empty answer when the question was worth ask
 - **Remember to append `</div></body></html>`.** Second day running that the closing block had to be added after a div-mismatch block. Append the footer and closing tags immediately after the head, before writing any content.
 - **Follow-up cap forced a demotion, correctly.** Five follow-ups cleared the lead bar; §4 caps them at four. The UN caretaker item went to the shorts tier because the General Assembly has not voted — a process step is the right thing to demote when the cap binds.
 
+### 24 December 2026 — operational notes
+
+- **The refusal test was run, and the hypothesis was half wrong.** Three hosts by three agents. `eia.gov` and `cdc.gov` answer **`curl/8.5.0`** with 200 and refuse both `news-brief/1.0` and a current Chrome string with 403; `bls.gov` refuses all three; an empty `User-Agent` is refused everywhere. So there are at least two refusals, not one rule, and the agent-sensitive one is not a bot blocklist — a browser string fares no better than ours, which points at an allowlist of recognised clients rather than a blocklist of scrapers. It did **not** generalise: `gao.gov` products, `sec.gov` press releases, `cbo.gov` publications, `ftc.gov` and `courthousenews.com` articles all still 403 under the working agent, and `hhs.gov`, `dhs.gov`, `ice.gov`, `defense.gov` refuse every agent. **Cost of the week's delay: three issues without the crack spread, and a measles lead written from reporting about a document that was readable all along.** Run the cheap test the day it is named.
+- **`tools/fetch.sh` now takes a third argument (or `$UA`) for the user agent**, defaulting to `news-brief/1.0`. Use `curl/8.5.0` for eia.gov and cdc.gov. The comment in the script records what was tested rather than what was assumed.
+- **`tools/chart_yield.py` now takes `--step`**, and asserts if a series would draw more than 24 gridlines. The hard-coded 0.5/0.25 step suits a yield curve in per cent; on the $/bbl crack spread it drew 167 gridlines and a 38 KB SVG. The guard means the next non-percentage series fails loudly instead of rendering unreadably. Verified the yield-curve path is unchanged.
+- **Le Monde's address.** The English feed `/en/rss/en_continu.xml` 404s; the French front page **`https://www.lemonde.fr/rss/une.xml`** answers. Non-English sources are to be read in the local language anyway, per §2 of the skill, so this is the better address regardless.
+- **Rotation yield was poor today and that is still worth it.** Four new document sources tried: CBO answered, FERC and FCC 403'd, FinCEN 404'd on two paths. One in four. Yesterday it was four in four and produced three leads. The rule is cheap enough that a 25% hit rate is still correct; record which were tried so they are not retried blindly.
+- **A directional reversal was recorded against this file.** On 22 December the 331–0 chip-bill margin was read here as both parties having concluded the same thing, with the President's signature named as the observable. He is now publicly arguing the bill will cause a trade war. §4 says a reversal always earns a slot; it led as the second lead and the notes say plainly that the earlier framing was wrong.
+- **A relayed claim was verified at source within a day.** Yesterday's measles lead carried an outside specialist's claim about the CDC's autism language at one remove, flagged as unverifiable. With cdc.gov readable it was checked and is confirmed and understated. That sequence — publish at one remove, flag it, check it, report the check — is the intended behaviour and should be the pattern whenever a source comes back.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3693,3 +3703,12 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | Amendment 3 and Florida local government finance | Open | A Tampa Bay assessment district, or March session implementing language | 2026-12-23 |
 | Storm-3429 / ARTEX agentic attack campaign | Open | Ivanti restoration date, or a second vendor hit by the same campaign | 2026-12-23 |
 | Measles elimination recovery | Open | The CDC action plan due by March, with or without numeric targets | 2026-12-23 |
+| Pentagon equity investments (Deal Team 6) | Open | 28 January hearing, the deal list, or the first lawsuit | 2026-12-24 |
+| Chip bill signature and the Commerce implementing rule | Open | Signature, veto or lapse; where the rule draws the product line | 2026-12-24 |
+| SpaceX Starlink terms for military and allied use | Open | The aerial-use contract terms, or an appropriation condition | 2026-12-24 |
+| Federal pre-emption of state technology law | Open | A state that litigates such a statute to judgment | 2026-12-24 |
+| Distillate crack spread (weekly, recovered) | Open | Weekly EIA release; a further fall below 4% a week | 2026-12-24 |
+| CDC autism page vs its own measles pages | Open | Whether the autism language changes; the March action plan | 2026-12-24 |
+| Ukraine ceasefire windows | Open | 25 December, 31 December-1 January, 6-7 January | 2026-12-24 |
+| Somali refugee removal determination | Open | The early-January hearing and which ground the government argues | 2026-12-24 |
+| Florida chickenpox and the four-vaccine repeal | Open | Coverage data after repeal, against Ladapo's sworn prediction | 2026-12-24 |

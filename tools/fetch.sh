@@ -8,6 +8,12 @@
 set -u
 LOG="${FETCHLOG:-$PWD/fetchlog.tsv}"
 u="$1"; o="$2"
-r=$(curl -sS -L -m 35 -A 'news-brief/1.0' -o "$o" -w '%{http_code}\t%{size_download}' "$u" 2>/dev/null)
+# $3, or $UA, overrides the user agent. Several federal hosts (eia.gov,
+# cdc.gov as of 24 Dec 2026) return 403 to 'news-brief/1.0' AND to a browser
+# string but 200 to 'curl/8.5.0'; bls.gov, hhs.gov, dhs.gov and defense.gov
+# refuse every agent, so the two refusals are different things. Tested, not
+# guessed -- see config.md, 24 December.
+ua="${3:-${UA:-news-brief/1.0}}"
+r=$(curl -sS -L -m 35 -A "$ua" -o "$o" -w '%{http_code}\t%{size_download}' "$u" 2>/dev/null)
 printf '%s\t%s\t%s\n' "$u" "$r" "$o" >> "$LOG"
 printf '%s  %s\n' "$r" "$o"

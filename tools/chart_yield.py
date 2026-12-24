@@ -43,6 +43,7 @@ import sys
 args = sys.argv[1:]
 COL, marks, files = "10 Yr", [], []
 WEEKLY = False
+STEP = None   # gridline interval; defaults below to the yield-curve scale
 TITLE, UNIT, HLINE = None, "per cent", 5.00
 while args:
     a = args.pop(0)
@@ -52,6 +53,8 @@ while args:
         marks.append(datetime.date.fromisoformat(args.pop(0)))
     elif a == "--weekly":
         WEEKLY = True
+    elif a == "--step":
+        STEP = float(args.pop(0))
     elif a == "--title":
         TITLE = args.pop(0)
     elif a == "--unit":
@@ -142,7 +145,13 @@ out = []
 A = out.append
 A('<svg viewBox="0 0 700 272" role="img" aria-label="%s">' % TITLE)
 A("<title>%s</title>" % TITLE)
-step = 0.5 if (VMAX - VMIN) > 3 else 0.25
+# The defaults suit a yield curve in per cent. A series on another scale --
+# a $/bbl crack spread, say -- needs --step, or the 0.5 default draws a
+# gridline every half dollar across an 80-dollar range (167 of them, 24 Dec).
+step = STEP if STEP else (0.5 if (VMAX - VMIN) > 3 else 0.25)
+assert (VMAX - VMIN) / step < 24, (
+    "%.0f gridlines at step %s over range %.2f-%.2f -- pass --step"
+    % ((VMAX - VMIN) / step, step, VMIN, VMAX))
 g = math.ceil(VMIN / step) * step
 while g < VMAX - 1e-9:
     if g > VMIN + 1e-9:
