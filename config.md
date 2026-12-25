@@ -3200,6 +3200,16 @@ Register's zero count. **Report the empty answer when the question was worth ask
 - **A directional reversal was recorded against this file.** On 22 December the 331–0 chip-bill margin was read here as both parties having concluded the same thing, with the President's signature named as the observable. He is now publicly arguing the bill will cause a trade war. §4 says a reversal always earns a slot; it led as the second lead and the notes say plainly that the earlier framing was wrong.
 - **A relayed claim was verified at source within a day.** Yesterday's measles lead carried an outside specialist's claim about the CDC's autism language at one remove, flagged as unverifiable. With cdc.gov readable it was checked and is confirmed and understated. That sequence — publish at one remove, flag it, check it, report the check — is the intended behaviour and should be the pattern whenever a source comes back.
 
+### 25 December 2026 — operational notes
+
+- **The user-agent fix reproduced.** Both EIA weekly series and the CDC measles data answered `curl/8.5.0` again. Yesterday's finding is a property of those hosts, not a fluke, and two of today's items depend on it.
+- **Two more owed addresses closed, one within a day of being named.** `nasa.gov/news-release/feed/` answers and immediately supplied the primary schedule behind a story this file would have carried at one remove, plus four announcements it had been missing entirely — a reminder that a missing source costs more than the one story that exposes it. `occ.gov` answers but with nothing parseable; still off the unreachable list. Of the four rotated in, `epa.gov` returned **202 with an empty body** (same failure mode as acf.hhs.gov on 22 Dec — record 202 as its own category, not as a refusal) and `fdic.gov` 403/404, i.e. probably a wrong address.
+- **Lead with the mechanism, not the vote margin.** On 22 December a 331–0 margin was read here as settled consensus and the signature was named as the observable; the President then attacked the bill, then signed it, and said the operative thing himself — "a lot of the details are up to the president". The prediction that held was the one in the divergence box, that enactment and enforcement differ and the Commerce rulemaking decides the effect. Name the mechanism as the observable first; a vote count is rarely the thing that settles a policy.
+- **A feed headline is publishable if the issue says that is all it is.** Two items ran today on nothing but a feed headline plus this file's own context, each saying so in the body and in its below-the-line reason, because dropping them would have silently lost two live threads. That is the right trade, and it is only honest while the limitation is printed where the claim is.
+- **Rotation yield, day three: 2 of 4, 1 of 4, 2 of 4.** Nine of twelve rotated sources over three days either answered or were ruled out with a specific reason. Keep going and keep recording which were tried.
+- **Dated promises are the cheapest credibility this file has.** The Japanese magnitude-8 advisory expired with nothing following, as the arithmetic said it probably would, and the issue reported that plainly as the expected outcome rather than a failed warning. Keep recording the nothing-happened outcomes; they are what make the something-happened ones worth reading.
+- **Disclosure went at the top of the lead, not in the footer.** The dwarf-planet discovery was made by an Anthropic model, which makes it the most direct conflict this file has had. The disclosure is the lead's first paragraph, the divergence box leads with the deflationary reading, and the footer says plainly that this brief cannot fully audit its own bias about its own maker. That is the pattern for any future story about Anthropic.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3712,3 +3722,12 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | Ukraine ceasefire windows | Open | 25 December, 31 December-1 January, 6-7 January | 2026-12-24 |
 | Somali refugee removal determination | Open | The early-January hearing and which ground the government argues | 2026-12-24 |
 | Florida chickenpox and the four-vaccine repeal | Open | Coverage data after repeal, against Ladapo's sworn prediction | 2026-12-24 |
+| PJM capacity shortfall and market reform | Open | Governance/market reform filings; delivery-year reserve figure | 2026-12-25 |
+| Commerce implementing rule on chip exports | Open | Where the rule draws the product line; location verification | 2026-12-25 |
+| Megaspeed prosecution in Singapore | Open | 28 December charge sheet and the alleged proceeds figure | 2026-12-25 |
+| ICE procedural losses (locator, Seattle, Somali) | Open | Whether the government appeals to the First Circuit | 2026-12-25 |
+| Japan host-nation support and defence budget | Open | Diet passage by end-March 2027 | 2026-12-25 |
+| Meta smart glasses and GDPR | Open | The Dutch appeal; 18 January penalty accrual | 2026-12-25 |
+| ARTEX agentic attack framework in US government | Open | A CISA advisory specific to agentic frameworks | 2026-12-25 |
+| Kennedy's attention to live outbreaks | Open | A January hearing and whether HHS produces unlogged briefing records | 2026-12-25 |
+| DOE foreign grid equipment rule | Open | Final rule and the 'initiated' definition for in-flight procurements | 2026-12-25 |
