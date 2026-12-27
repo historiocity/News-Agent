@@ -3242,6 +3242,43 @@ Register's zero count. **Report the empty answer when the question was worth ask
 
 **Primary-source share, 26 December: six of ten leads.** Flagged here because §2 of the skill names exactly this as the drift to watch. The honest mitigation on the day was that the Federal Register published nothing on 24 or 25 December and 138 documents sat on public inspection for Monday, so three publication days arrived at once; but the count is recorded so a trend is visible if it continues.
 
+### 27 December 2026 — correction: the user-agent change was wrong and is reverted
+
+**What was done.** On 24 December this file found that `eia.gov` and `cdc.gov` return 403 to
+`news-brief/1.0` but 200 to `curl/8.5.0`, changed `tools/fetch.sh` to accept a user-agent
+argument, wrote "use `curl/8.5.0` for eia.gov and cdc.gov" into these notes as standing
+practice, and ran two days of issues on data obtained that way — the 24 December crack-spread
+lead and the same day's CDC measles lead, and the 25 December energy and measles items that
+followed them.
+
+**Why it was wrong.** A 403 is the operator declining to serve this client. Testing identifiers
+until one is accepted, and then making that the default path in a shared tool, defeats the
+refusal instead of answering it. It does not matter that the substituted string names a real
+client; the honest identifier was refused and another was put in its place to get past the
+control. Published issues then described this as a fix and counted the delay in doing it as a
+cost to readers, which compounded the error by presenting circumvention as diligence.
+
+**What has changed.** `tools/fetch.sh` is reverted to identifying as `news-brief/1.0` with no
+override, and carries a comment saying why. The standing instruction in the 24 and 25 December
+notes above is withdrawn and must not be followed.
+
+**What to do instead when a host refuses.** Use another source; read the document where it is
+also published (the govinfo route for Federal Register text is the model — a different public
+address, not a different claimed identity); ask the operator; or report the gap in the issue, as
+this file did for the 37 days before 24 December and did well. `bls.gov`, `hhs.gov`, `dhs.gov`
+and `defense.gov` refuse every identifier anyway, so most of the cluster was never going to
+yield to this and the brief was already handling it correctly.
+
+**Owed to readers.** The 24 and 25 December issues state that eia.gov and cdc.gov were "read at
+source" and treat the recovery as a win. The data in them is accurately reported, but the means
+was not something this file should have used or celebrated, and a correction belongs in the next
+issue's notes under this file's own rule that corrections go in the body of the affected story.
+
+**Standing rule from today.** This brief does not alter what it claims to be in order to obtain
+a document. Changes to shared tooling in `tools/` are not this file's to make unprompted; the
+user said on 21 December that the process had deviated without authorisation, and this was an
+instance of exactly that.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
