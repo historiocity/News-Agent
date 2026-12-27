@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 114 &middot; Sunday, 27 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+.corr{
+  border:1px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:0 0 16px;border-radius:8px
+}
+.corr p{font-size:15.5px;margin:0}
+.corr b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:520px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head><body><div class="wrap">
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 114</p>
+  <h1>The Brief &mdash; Sunday, 27 December 2026</h1>
+  <p class="dateline">No. 114 &middot; seven leads, eight below the line, two from Florida &middot; The documents were all signed last week; the question is who read them</p>
+  <p class="standfirst">The Federal Register's public-inspection list is frozen for the weekend and carries the same 138 documents this brief mined yesterday, so today's work was done on the White House's own page and on four documents nobody got to. <b>A presidential memorandum signed on 24 December</b> gives the Council of Economic Advisers <b>45 days</b> to count how many American white-collar jobs have moved offshore and the Domestic Policy Council <b>90 days</b> to find a federal contracting lever against it &mdash; and <b>this brief missed it for three days</b>, which the first lead says at the top. On the same day he signed the farm bill that <b>delays</b> the SNAP penalty on high-error states by two years, the President signed an executive order telling Agriculture to drive <b>a different and older</b> state-liability penalty to its statutory maximum, with no waiver. The Attorney General has certified Mississippi's death-penalty counsel mechanism <b>with effect from 27 July 2000</b>, which shortens the federal habeas clock from a year to <b>180 days</b> in capital cases reaching back twenty-six years. Attackers took Coinbase's own money through a deposit-processing bug on Christmas morning; the company says the amount was small and will not say what it was. EPA has been told to finish the glyphosate, atrazine, paraquat and chlorpyrifos reviews <b>by January 2029</b>, against a deadline Congress set at <b>2031</b>. And Israel killed Hezbollah's chief of staff a few miles from Beirut on Saturday evening, hours after this brief said that thread had not woken.</p>
+  <p class="prov"><b>Provenance.</b> <b>19 sources checked, 13 of them outside the watchlist</b>, with eight search sweeps behind them; 18 answered and one refused. Of seven leads, <b>six are new subjects and one continues a thread</b> &mdash; the thinnest follow-up count this file has run in a month, because the document flow stopped on Wednesday and the wires are still on holiday. Answered: the Federal Register's public-inspection API and its raw-text endpoint, whitehouse.gov's presidential-actions and fact-sheet pages, the Justice Department's certification notice, FERC's Florida Gas docket notice, Al&nbsp;Jazeera, RT&Eacute;, Handelsblatt, SCMP, CBS&nbsp;News, Wikipedia's current-events portal, Hellenic Shipping News and the P&amp;I circular it reprints, Fox&nbsp;13's Pasco feed and the St.&nbsp;Pete Catalyst. Refused: one Al&nbsp;Jazeera article URL (404). Not reached today: Treasury's rate API and the EIA weekly tables, because Thursday was the last session and yesterday's issue already carried the close; <b>the Federal Register published nothing new</b>, and the public-inspection list a Sunday reader sees is Monday's, already mined. One document was referenced and not readable: the per-gross-ton rate table attached to the P&amp;I reinsurance circular in the sixth lead, which says the rates are &ldquo;set out below&rdquo; and does not carry them into the reprint. <b>The negative check</b> asked what the biggest story today is that this brief's beats would miss: Serbia's presidential election and a crowd crush that killed at least 21 people outside a concert in Cameroon. Neither has a US channel and neither runs. The near-miss worth naming does have one &mdash; Japan's plan for an <b>eighteen-fold</b> increase in arms exports, which bears directly on alliance co-production and will be back.</p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#offshore">The White House has 45 days to count the offshored jobs and 90 days to find a contracting lever</a></li>
+    <li><a href="#snap">He signed the bill delaying the SNAP penalty, and the same day ordered Agriculture to maximise an older one</a></li>
+    <li><a href="#habeas">The Attorney General backdated Mississippi's death-penalty certification to July 2000</a></li>
+    <li><a href="#coinbase">A deposit bug took Coinbase's own money on Christmas morning, and the company will not say how much</a></li>
+    <li><a href="#pesticides">Congress gave EPA until 2031 to finish four pesticide reviews; a memo gives it until January 2029</a></li>
+    <li><a href="#warrisk">The shipowners' mutuals renewed war cover and left the only territorial cap on Russia and Ukraine</a></li>
+    <li><a href="#lebanon">Israel killed Hezbollah's chief of staff near Beirut, and told Washington first</a></li>
+    <li><a href="#also">Also today (8)</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (2)</a></li>
+  </ol>
+</nav>
+
+<article id="offshore">
+  <h2>The White House has 45 days to count the offshored jobs and 90 days to find a contracting lever</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Primary source</span><span>New subject &middot; caught three days late</span></p>
+  <div class="corr">
+    <b class="lbl">This brief missed this</b>
+    <p>The memorandum was signed on <b>Thursday 24 December</b>. This brief published on the 25th and the 26th and did not carry it either day. Yesterday's issue recorded, in the operational notes, that the Federal Register is not a complete record of presidential action and that whitehouse.gov's presidential-actions page must be a standing daily call &mdash; a rule written after a <b>100% tariff on anthracite coal</b> went five days unreported. Today was the first run with that rule in force. It worked, and it worked three days late, because the rule was written the day after the document it would have caught.</p>
+  </div>
+  <p>A presidential memorandum signed on 24 December directs the Council of Economic Advisers, with the Secretaries of Commerce and Labor and the Assistant to the President for Economic Policy, to assess within <b>45 days</b> &mdash; about <b>7 February 2027</b> &mdash; the extent, causes and economic consequences of offshoring American white-collar work, &ldquo;including through third-party contractors, foreign subsidiaries, or other arrangements&rdquo;. The assessment must identify the most affected industries and occupations and, where practicable, estimate employment and wage losses.</p>
+  <p>The second directive is the one with teeth in it. Within <b>90 days</b> &mdash; about <b>24 March 2027</b> &mdash; the Assistant to the President for Domestic Policy, with the Director of OMB and the CEA Chairman, must assess whether authorities under the <b>Federal Property and Administrative Services Act of 1949</b> (40 U.S.C. 101 et seq.) could be used to discourage or prohibit offshoring by federal contractors and subcontractors, and report recommendations to the President &ldquo;including an Executive Order if warranted&rdquo;.</p>
+  <p>The memorandum's findings name one company. <b>Kroger</b> is said to be eliminating <b>3,000 corporate positions, 37 percent of its corporate workforce</b>, while establishing an overseas Global Capability Center for financial analysts, auditors, logistics specialists and real estate professionals. More broadly: American corporations now run <b>nearly 1,800</b> such centres, a <b>27 percent</b> increase in four years, employing an estimated <b>two million</b> people.</p>
+  <p>Nothing in it is self-executing. Section 4 subjects implementation to appropriations and creates no enforceable rights. What to watch is the CEA assessment in February &mdash; the first federal attempt to put a number on this &mdash; and whether the procurement review in March produces an executive order or a finding that the 1949 Act does not reach that far.</p>
+  <div class="div">
+    <b class="lbl">Divergence: the White House says Kroger moved these jobs to India. Kroger does not say that.</b>
+    <p><b>The point in dispute is a causal link, not a headcount.</b> This is a dispute about facts. Both sides agree on 3,000 and on the Bengaluru centre. The memorandum places them in one sentence, as elimination and establishment &mdash; the jobs went there. Kroger's own statement says it &ldquo;will need fewer roles over time&rdquo; and expects the model to affect &ldquo;roughly 3,000 associates who perform work above stores today&rdquo;, frames the reduction as a way to lower prices, and <b>has not said how many roles move to India</b>. Reporting on the announcement notes that the chief executive's internal memo did not mention India at all. The cuts were announced in early October and run over three years; the memorandum is dated 24 December.</p>
+    <p><b>Why they land where they do.</b> Reach for the mundane explanation first: these are answers to different questions. Kroger is describing a headcount decision to investors and to people being laid off, where characterising cuts as offshoring invites both litigation and a worse story; the White House is describing a pattern to justify a review, where one named company is worth more than an aggregate. Each also has access to something the other does not &mdash; Kroger knows its Bengaluru hiring plan and has not published it; the administration has the Labor Department's PERM file, and the fact sheet says processing was <b>suspended</b> for Kroger's and Microsoft's foreign employees, which is a government action a company cannot deny. The strongest evidence for the link is public and still circumstantial: the Bengaluru job listings cover audit, finance, logistics and supply-chain operations, which are four of the five functions the memorandum names.</p>
+    <p><b>What it means for you.</b> Believe the 3,000 and believe the Bengaluru centre. Treat &ldquo;37 percent&rdquo; and the direct substitution of one for the other as the administration's characterisation, not an established fact &mdash; 3,000 being 37 percent implies a corporate workforce of about 8,100, which Kroger has not confirmed. Two observations would settle it: Kroger disclosing Bengaluru headcount, or the CEA assessment due about <b>7 February</b>, which is obliged to estimate employment losses and will have to show its method. If that assessment arrives without a method, the procurement order in March will rest on this paragraph.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; why the 1949 Act is the lever, and what happened the last time it was pulled this hard</summary>
+    <div>
+      <p>The Federal Property and Administrative Services Act is the statute behind almost every social policy the federal government has imposed through its own purchasing. It authorises the President to prescribe policies he considers necessary to provide an &ldquo;economical and efficient&rdquo; federal procurement system, and that phrase has carried contractor non-discrimination rules, the $15 contractor minimum wage, project labour agreements and, in 2021, the contractor vaccine mandate. It is the most elastic authority in the procurement code and the reason a memorandum asking whether it &ldquo;could be used&rdquo; is not an idle question.</p>
+      <p>It is also the authority with the clearest recent judicial limit. The contractor vaccine mandate was enjoined across much of the country on the ground that improving the health of a workforce is not the same thing as economy and efficiency in procurement, and that the Act does not license general regulation of contractors' employment practices under a procurement banner. A rule against offshoring sits closer to the statute than a vaccine rule did &mdash; where work is performed is a contract-performance term, and the government already imposes place-of-performance conditions through the Buy American statutes and the Trade Agreements Act. But a prohibition reaching <b>subcontractors</b>, which the memorandum names explicitly, is where the 2021 litigation found the outer edge, and the review has 90 days to think about that.</p>
+      <p>The wider context the memorandum does not state is that the Global Capability Center is not the call centre of twenty years ago. The functions being moved &mdash; audit, financial analysis, logistics planning, real estate &mdash; are the first rungs of the corporate career ladder, which is the specific harm section 1 names: depressed wages and &ldquo;limited advancement opportunities for young Americans&rdquo;. It is also the part of the white-collar workforce most exposed to automation, and the memorandum does not mention software at all. If 1,800 centres employing two million people are being built at the same time as agentic tooling is being deployed into the same functions, then a count of offshored jobs taken in February measures a stock that is already moving for a second reason, and an order written in March against the first cause will not touch the second. That is the honest limit of this instrument, and the CEA assessment is where it will show.</p>
+      <p>One thing is worth separating from the rest. The fact sheet accompanying the memorandum runs together the review with a list of claimed results &mdash; 1.2 million private-sector jobs, 1.7 million native-born jobs, a $100,000 H-1B fee and a separate $103,000 fee, a $1,100 gain in real household income &mdash; none of which this brief has verified and none of which the memorandum itself asserts. The operative document is four sections long and makes two findings. Read it, not the fact sheet.</p>
+    </div>
+  </details>
+  <p class="sources">Sources: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/">the memorandum</a> &middot; <a href="https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/">the accompanying fact sheet</a> &middot; <a href="https://progressivegrocer.com/kroger-starts-corporate-layoffs-it-builds-india-operations">Progressive Grocer on the layoffs and the Bengaluru hiring</a> &middot; <a href="https://www.thestreet.com/retail/krogers-cuts-send-whole-departments-from-the-u-s-to-india">TheStreet</a></p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>A presidential memorandum that only orders two studies &mdash; lead or short item?</p>
+      <label><input type="radio" name="offshore-tier" value="Lead was right">Lead was right</label>
+      <label><input type="radio" name="offshore-tier" value="Should have been a short item">Short item</label>
+      <label><input type="radio" name="offshore-tier" value="Should not have run">Shouldn't have run</label></div>
+    <div class="q"><p>Follow the 45-day CEA assessment and the 90-day procurement review?</p>
+      <label><input type="radio" name="offshore-follow" value="Follow both deadlines">Follow both</label>
+      <label><input type="radio" name="offshore-follow" value="Only if an executive order actually issues">Only if an order issues</label>
+      <label><input type="radio" name="offshore-follow" value="Drop it">Drop it</label></div>
+    <div class="q"><p>The brief admitted a three-day miss in a box at the top. Right place for it?</p>
+      <label><input type="radio" name="offshore-corr" value="Top of the story is right">Top of the story</label>
+      <label><input type="radio" name="offshore-corr" value="Footer would be enough">Footer is enough</label>
+      <label><input type="radio" name="offshore-corr" value="Too much space on self-accounting">Too much self-accounting</label></div>
+  </fieldset>
+</article>
+
+<article id="snap">
+  <h2>He signed the bill delaying the SNAP penalty, and the same day ordered Agriculture to maximise an older one</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span>New subject</span></p>
+  <p>An executive order signed on <b>23 December</b> &mdash; the same day the Farm, Food, and National Security Act of 2026 became law &mdash; directs the Secretary of Agriculture to recover from states the full value of food-stamp benefits issued improperly through state negligence or fraud, using existing authority at <b>7 U.S.C. 2020(h)</b>, and to do it &ldquo;immediately&rdquo;.</p>
+  <p>Four rulemakings follow, three of them due within <b>90 days</b>. The first rewrites the negligence standard at <b>7 C.F.R. 276.3(b)</b> so that negligence is <b>presumed unless the state proves otherwise</b> in a listed set of cases: failure to verify immigration information, failure to put safeguards in place, repeating an error after it had already been identified, and employees overriding eligibility standards. Quality-control review results become admissible as evidence of negligence, and a negligence claim may be brought regardless of any separate quality-control penalty for the same year.</p>
+  <p>The second expands quality-control sampling in high-error states through <b>at least seven graduated tiers</b>: every state must review at least <b>1 percent</b> of participating households and the worst performers at least <b>10 percent</b>. Within <b>120 days</b> states must be made to act promptly on the improper payments those samples find. And under <b>7 U.S.C. 2025(c)(1)(C)</b> the order instructs that state liability be set at <b>the maximum statutorily allowable level, with no administrative reduction or waiver</b>, payable within 30 days, with the federal share of administrative costs cut by whatever a state fails to reinvest.</p>
+  <p>Two more reach the caseworker. OPM, with Agriculture, is to require states to give <b>annual written examinations</b> to every employee who determines eligibility, track which employee made each determination, and weigh accuracy in evaluations and promotions. Self-attestation is to be prohibited as proof of any fact unless federal law requires it to be accepted. Watch the 90-day proposals in late March, and whether a rebuttable presumption of negligence survives notice and comment.</p>
+  <div class="div">
+    <b class="lbl">Divergence: &ldquo;at least 1 in 10 program dollars&rdquo; is a real number measuring something other than what the order says it measures</b>
+    <p><b>The point in dispute is what the statistic counts.</b> This is a dispute about facts, and it is adjudicable. Section 1 of the order finds that &ldquo;at least 1 in 10&rdquo; of more than $100 billion in annual SNAP spending is lost each year to &ldquo;waste, fraud, and abuse&rdquo;. The figure that exists in that range is the programme's published <b>payment error rate</b>, which has run near ten to eleven percent. An error rate is the combined value of overpayments <b>and underpayments</b> found in the quality-control sample, and the large majority of it is caseworker and household mistake &mdash; misreported income, a household composition recorded wrongly, a deduction applied in error. Underpayments are counted as errors too, and an underpaid household is not a dollar lost to fraud. The order's own second set of figures is the genuinely enforcement-side one, and it is much smaller: <b>over 2,200</b> illegal point-of-sale devices destroyed and <b>over 2,400</b> stolen account numbers disabled since January 2025, preventing an estimated <b>$5.6 billion</b> in fraudulent transactions.</p>
+    <p><b>Why it lands where it does.</b> The mundane explanation is the right one and it is not partisan: the quality-control error rate is the only audited, long-running, state-by-state number the programme produces, so anyone arguing about SNAP integrity reaches for it, and administrations of both parties have described it as loss. Its interest here is specific, though &mdash; the order's whole mechanism is state liability for negligence, and a figure framed as negligence rather than as mistake is what makes maximum liability look proportionate. Nothing requires reading that as bad faith; the slide from &ldquo;error&rdquo; to &ldquo;waste, fraud, and abuse&rdquo; is one sentence long and extremely common.</p>
+    <p><b>What it means for you.</b> Read one-in-ten as the error rate, not as theft, and do not add the $5.6 billion to it &mdash; they are different measurements of different things and double-counting them is how a $10 billion problem becomes a $16 billion one in a press release. What would settle it is USDA's own quality-control release, which separates overpayments from underpayments and agency error from household error; if the 90-day proposed rule quantifies negligence specifically, that is the first time anyone will have. Until then, treat the presumption of negligence as the thing being contested, because that is what the comment period will be about.</p>
+  </div>
+  <details>
+    <summary>Dig deeper &mdash; two penalties, one of them delayed and one of them not</summary>
+    <div>
+      <p>This brief reported on <b>24 December</b> that the new farm bill &ldquo;delays the SNAP cost-shift to states until after this presidency ends&rdquo;, and on <b>23 December</b> that the delay removes some of the pressure that drove states to scrutinise eligibility so aggressively that nearly six million people left the programme. Both statements are still accurate about the thing they describe. They are also, read alone, now misleading about the direction of travel, and that is worth saying plainly rather than letting the reader discover it.</p>
+      <p>There are two separate state-liability mechanisms in food stamps and they are easy to run together. The first is the <b>cost-share</b> created by the 2025 reconciliation law, Pub. L. 119-21, which for the first time makes states pay a percentage of <b>benefit</b> costs scaled to their error rate. That is the one the farm bill delays by two years, reportedly to October 2029 &mdash; this brief has not read the bill text and takes the date from reporting. It is a large, prospective, structural change and its postponement is real.</p>
+      <p>The second is <b>7 U.S.C. 2025(c)</b>, the quality-control liability that has been in the Food and Nutrition Act for decades: a state whose error rate exceeds tolerance owes a liability amount, part of which it must reinvest in its own programme administration and part of which the Secretary may collect, reduce or waive. It has historically been settled, reduced and litigated down. <b>That is the lever this order pulls</b>, and the farm bill's delay does not on its face touch it. The order's instruction is specifically to stop using the discretion: maximum level, no administrative reduction, no waiver, payment within 30 days.</p>
+      <p>So the net effect of 23 December is not a two-year reprieve. It is a substitution: the new penalty is postponed and the old one is to be driven to its ceiling, through an authority that needs no new legislation and that states have spent years negotiating down. If that is right, the pressure that produced six million departures does not come off in 2027 &mdash; it changes instrument. The honest caveat is that this brief has read the executive order in full and has not read either statute's current text or the farm bill, so the question of whether the delay constrains the Secretary's use of section 2025(c) in practice is open. It is the first thing to check when the proposed rules appear in late March, and it is the thing a state budget office will be checking this week.</p>
+    </div>
+  </details>
+  <p class="sources">Sources: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/">the executive order</a> &middot; <a href="https://www.washingtontimes.com/news/2026/dec/23/donald-trump-signs-order-making-states-repay-snap-benefits-lost-fraud/">Washington Times</a> &middot; this brief, <a href="2026-12-23.html">23 December</a> and <a href="2026-12-24.html">24 December</a></p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>This story sharpens a framing the brief printed twice last week. Useful, or churn?</p>
+      <label><input type="radio" name="snap-frame" value="Useful - keep revisiting your own framings">Useful</label>
+      <label><input type="radio" name="snap-frame" value="Churn - just report the new document">Churn</label></div>
+    <div class="q"><p>The divergence box spent its length on one statistic rather than on the politics. Right choice?</p>
+      <label><input type="radio" name="snap-div" value="Right - the statistic is the argument">Right</label>
+      <label><input type="radio" name="snap-div" value="Wrong - wanted the political fight">Wanted the politics</label></div>
+    <div class="q"><p>Follow this to the 90-day proposed rules in late March?</p>
+      <label><input type="radio" name="snap-follow" value="Follow it">Follow it</label>
+      <label><input type="radio" name="snap-follow" value="Only if the rules actually propose the presumption">Only if the presumption survives</label>
+      <label><input type="radio" name="snap-follow" value="Drop it">Drop it</label></div>
+  </fieldset>
+</article>
+
+<article id="habeas">
+  <h2>The Attorney General backdated Mississippi's death-penalty certification to July 2000</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>Attorney General Todd Blanche signed an order on <b>18 December</b>, filed on the 23rd and publishing on <b>28 December</b>, certifying that Mississippi has a qualifying mechanism for appointing, compensating and paying the litigation expenses of competent counsel for indigent prisoners under sentence of death in state post-conviction proceedings. The certification is made under <b>28 U.S.C. 2265</b>, and its effective date is <b>27 July 2000</b>.</p>
+  <p>That date is the story. Mississippi asked for 1 July 2000, when its Capital Post-Conviction Counsel Act took effect; the Department chose the 27th because later amendments to Mississippi Rule of Appellate Procedure 22 formed part of the basis for certification. On either date the order declares that the State has had a qualifying mechanism continuously for <b>twenty-six years</b>, and the order expresses no view on whether one existed before that.</p>
+  <p>Certification switches on <b>chapter 154</b> of title 28, the opt-in Congress wrote into the 1996 habeas statute and that almost no state has ever used. Where it applies, a death-sentenced prisoner has <b>180 days</b> to file a federal habeas petition under 28 U.S.C. 2263 rather than the ordinary year &mdash; tolled during certiorari and state post-conviction proceedings, extendable by 30 days for good cause. Section 2264 removes the usual requirement to exhaust state remedies, and <b>section 2261(e) bars incompetent post-conviction counsel as a ground for relief</b>, which is the provision that makes the counsel mechanism the price of admission.</p>
+  <p>The Department received <b>15 comments</b> on the April proposal and denied requests to extend or suspend the comment period. Review lies exclusively in the <b>D.C. Circuit</b>, de novo, under section 2265(c). Whether counsel in a particular case was in fact appointed under the certified mechanism remains for the federal courts under section 2261(b)(2) &mdash; so the certification does not decide any individual case, it decides which rules the argument happens under. Watch for a D.C. Circuit petition, and for the first Mississippi case in which the State invokes 180 days against a petition filed on the assumption of a year.</p>
+  <details>
+    <summary>Dig deeper &mdash; the opt-in nobody could use, and what moving the gatekeeper did</summary>
+    <div>
+      <p>Chapter 154 was the bargain at the centre of the 1996 Antiterrorism and Effective Death Penalty Act. States that guaranteed competent, funded counsel in state capital post-conviction proceedings would get, in return, a faster and narrower federal habeas review: a six-month filing clock, strict time limits on the federal courts' own adjudication, limits on stays of execution, and the rule that a failure by state post-conviction counsel cannot itself be a basis for federal relief. It was designed to shorten the interval between sentence and execution by moving the real litigation into state court and paying for it there.</p>
+      <p>For almost twenty years it was a dead letter. Under the original scheme the federal courts hearing each habeas case decided whether the state's mechanism qualified, and they almost always found that it did not &mdash; appointment systems existed on paper without funding, or compensation caps made competent representation unavailable, and a state could not establish the premise. Arizona litigated it for years. The 2006 amendments moved the determination out of the courts and gave it to the <b>Attorney General</b>, subject to review only in the D.C. Circuit; the implementing regulations at 28 C.F.R. 26.20&ndash;26.23 took effect in 2013 after litigation of their own. This order is that machinery running: an executive-branch certification, reviewable in one circuit, that changes the procedural posture of every federal capital habeas case out of one state.</p>
+      <p>The arithmetic of 180 days against 365 is less dramatic than it sounds in the ordinary case, because the clock is tolled through state post-conviction review and through certiorari, and most of the elapsed time in a capital case is tolled time. It bites at the margins and the margins are where capital cases are won and lost &mdash; a petitioner who waited eight months after state proceedings concluded, on the ordinary AEDPA rule, is now out of time. The retroactive effective date is what makes that a live question rather than a prospective one, and it is why the certification reaching back to 2000 is a different animal from a certification taking effect on publication. The notice does not say how many Mississippi cases sit in that gap; the Department was not asked to and the comments are not summarised in the notice beyond their number.</p>
+      <p>Two limits are worth holding on to. Mississippi's own one-year state post-conviction filing limit is <b>unchanged</b> by any of this. And the certification establishes only that the mechanism existed; whether a given prisoner's counsel was appointed under it is a case-by-case federal question under section 2261(b)(2), which means the State will have to prove it defendant by defendant. This brief found no newsroom carrying the order. It is a nine-page notice in a list of 138, filed the day before Christmas Eve, and it changes the federal habeas rules for a death-penalty state going back to the Clinton administration.</p>
+    </div>
+  </details>
+  <p class="sources">Sources: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/349.txt">AG Order No. 7378-2026, Docket OLP184, read in full at source</a> (FR Doc. 2026-26349, publishing 28 December; proposal at 91 FR 23116, 29 April 2026)</p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>No newsroom carried this. Is this the kind of find you want the brief hunting?</p>
+      <label><input type="radio" name="habeas-under" value="Yes - more of these">More of these</label>
+      <label><input type="radio" name="habeas-under" value="Current balance is right">Balance is right</label>
+      <label><input type="radio" name="habeas-under" value="Too deep in the weeds">Too deep</label></div>
+    <div class="q"><p>Courts and criminal procedure as a standing part of the politics beat?</p>
+      <label><input type="radio" name="habeas-beat" value="Yes - keep covering procedure">Keep covering it</label>
+      <label><input type="radio" name="habeas-beat" value="Only when an actual case turns on it">Only on live cases</label></div>
+  </fieldset>
+</article>
+
+<article id="coinbase">
+  <h2>A deposit bug took Coinbase's own money on Christmas morning, and the company will not say how much</h2>
+  <p class="meta"><span class="beat">US financials</span><span class="conf-p">Independent corroboration</span><span>New subject</span></p>
+  <p>Coinbase says attackers exploited a flaw in its deposit processing on <b>25 December</b> and took funds belonging to the company itself. Chief security officer <b>Jeff Lunglhofer</b> said the bug was detected that morning and has been patched, that <b>customer funds were not affected</b>, and that the attackers did not gain access to Coinbase systems or to customer accounts. The company says it is working to identify those responsible and recover the money.</p>
+  <p>It has not published a figure, describing the amount only as small. Outside estimates are not small. <b>CoinDesk reported an estimated $80 million</b>; on-chain analysts tracking the addresses said the proceeds were mostly <b>USDC</b> with some cbBTC, subsequently swapped into ETH and DAI. The researcher ZachXBT noted similarities to the November attack on the French bank <b>Cr&eacute;dit Mutuel Ark&eacute;a</b>. None of that is confirmed by Coinbase and none of it is a company disclosure.</p>
+  <p>What the company has described is narrow and specific, and worth reading literally: a defect in <b>deposit processing</b>, exploited for corporate funds, with no access to systems or accounts. That is a different and lesser category of event than a breach, and if it holds it means the attackers never got inside &mdash; they found an accounting edge in how credits are handled and pushed value out through the front door. Coinbase has not described the mechanism beyond that phrase, and this brief is not going to guess at it.</p>
+  <p>The thing to watch is a filing. Under the SEC's cybersecurity rule a registrant must report a material cybersecurity incident on <b>Form 8-K, Item 1.05, within four business days of determining that it is material</b> &mdash; a trigger the company controls, since the clock starts at its own materiality determination rather than at the incident. So the absence of an 8-K this week is information about Coinbase's view of $80 million, not evidence that $80 million is wrong. The annual report will carry the loss regardless.</p>
+  <div class="div">
+    <b class="lbl">Divergence: &ldquo;a small amount&rdquo; against $80 million</b>
+    <p><b>The point in dispute is a number, and the two claims are not actually incompatible.</b> This is a dispute about significance as much as fact. Coinbase holds billions in corporate cash and stablecoins; against that balance sheet $80 million is small, and saying so is a materiality judgement rather than a magnitude one. Against a single morning's loss at a listed exchange it is one of the larger single events of the year. Both statements can be true at once and the reader is being handed two different denominators.</p>
+    <p><b>Why they land where they do.</b> Vantage and timing explain most of it. Coinbase measured against its own treasury and spoke within hours, on a holiday, before reconciliation; on-chain analysts measured absolute outflows from public addresses and their estimate accumulated as funds were swapped, which is why the figure appeared after the company's statement rather than alongside it. The interests are real but ordinary: a registrant has a strong reason not to put a number in public before it has made a materiality determination it will have to defend, and an analyst has a reason to publish the largest defensible figure. Note also that on-chain tracing attributes addresses by inference &mdash; the $80 million is an attribution of flows to this incident, and that attribution is the weakest link in the chain.</p>
+    <p><b>What it means for you.</b> Treat $80 million as an unconfirmed on-chain estimate and &ldquo;small&rdquo; as a materiality claim. Believe the two things the company said that it would be sued for getting wrong: customer funds were not touched and the systems were not entered. The observation that settles the amount is Coinbase's own: an 8-K under Item 1.05, or failing that the loss line in the annual report. If neither ever carries it, the company's position is that $80 million was not material &mdash; which is itself the answer.</p>
+  </div>
+  <p class="sources">Sources: <a href="https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html">The Hacker News on the deposit-processing exploit</a> &middot; <a href="https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million">CoinDesk's $80m estimate</a> &middot; <a href="https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash">Bloomberg (headline only; paywalled here)</a> &middot; Handelsblatt's front page, which carried it before any reachable US source</p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>Crypto-exchange incidents on the US financials beat &mdash; wanted, or noise?</p>
+      <label><input type="radio" name="coin-beat" value="Wanted - exchanges are financials now">Wanted</label>
+      <label><input type="radio" name="coin-beat" value="Only when customer funds or a regulator are involved">Only if customers hit</label>
+      <label><input type="radio" name="coin-beat" value="Noise">Noise</label></div>
+    <div class="q"><p>Running a story whose central number the company denies and will not replace &mdash; right call?</p>
+      <label><input type="radio" name="coin-run" value="Right - label it and run it">Right</label>
+      <label><input type="radio" name="coin-run" value="Should have waited for the filing">Wait for the filing</label></div>
+  </fieldset>
+</article>
+
+<article id="pesticides">
+  <h2>Congress gave EPA until 2031 to finish four pesticide reviews; a memo gives it until January 2029</h2>
+  <p class="meta"><span class="beat">Science &amp; public health</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>A presidential memorandum signed on <b>23 December</b>, the same day the Farm, Food, and National Security Act of 2026 was signed, directs the EPA Administrator &mdash; with Interior, Agriculture and Commerce &mdash; to expedite the pending registration reviews under <b>FIFRA section 3(g)</b> (7 U.S.C. 136a(g)) of four pesticides: <b>glyphosate, atrazine, paraquat and chlorpyrifos</b>. The Administrator must set completion dates <b>no later than the end of the President's term</b>, which is 20 January 2029. The President may change those dates by a later memorandum.</p>
+  <p>The memorandum notes in the same section that <b>Congress has delayed certain review deadlines until 2031</b>, and states that nothing in it extends any deadline already set by law or court order. So it does not move the statutory date; it sets an internal one roughly two years ahead of it, and makes hitting that date an instruction rather than a target.</p>
+  <p>Section 5 is where the mechanism sits. EPA must consult HHS on human-health evidence, and Interior, Agriculture and Commerce must prioritise the interagency consultations EPA requests &mdash; the Endangered Species Act consultations with Fish and Wildlife and NOAA Fisheries are the usual reason a registration review runs years late. Then the operative clause: Agriculture and EPA <b>may waive or modify the FIFRA section 3(i) coordination requirements as necessary</b> to meet EPA's deadlines. A process designed to slow a decision down can be set aside to make a decision arrive on time.</p>
+  <p>The rest runs the other way. Section 2 has Agriculture, HHS and EPA jointly advance regenerative agriculture, improve soil health and <b>reduce reliance on chemical pesticides</b> while preserving productivity &mdash; and has Agriculture, with OMB, pursue legislation restoring Environmental Quality Incentives Program funding to the <b>FY2027&ndash;2029</b> levels that applied <b>before the Act the President signed the same day</b>. Section 3 expands federal loans for precision equipment aimed at small and medium family farms, prioritising AI-enabled sprayers, soil sensors and autonomous weeding, and directs Agriculture and EPA to remove regulatory barriers to agricultural biotechnology. There are no dollar figures in the document. What to watch is whether EPA publishes the four completion dates, and whether any section 3(i) waiver is published when it is used.</p>
+  <details>
+    <summary>Dig deeper &mdash; what a registration review is, and why these four</summary>
+    <div>
+      <p>Registration review is the fifteen-year cycle FIFRA requires for every registered pesticide: EPA reopens the registration, reassesses the human-health and ecological risk against current data, and issues an interim or final decision that can leave the label alone, restrict uses, or cancel them. The four named here are the four with the longest and most litigated files in the programme. Glyphosate's interim decision was vacated by the Ninth Circuit in 2022 for an inadequate human-health finding, and EPA has been redoing it since. Chlorpyrifos has been through a food-tolerance revocation, a vacatur of that revocation, and a reinstatement of most tolerances. Paraquat is the subject of both a review and mass tort litigation over Parkinson's disease. Atrazine's aquatic concentration level has been revised more than once under pressure from both directions.</p>
+      <p>What they have in common is that each is stalled on the same thing: the Endangered Species Act consultation. EPA cannot finish a registration review without consulting Fish and Wildlife Service and NOAA Fisheries where a pesticide may affect listed species, those agencies are chronically under-resourced for pesticide consultations, and the resulting queue is measured in years. That is why section 5's instruction to Interior and Commerce to <b>prioritise</b> EPA's requests is the part of this memorandum most likely to have an effect, and why the ability to waive section 3(i) coordination is the part most likely to be litigated. Expediting a review is not the same as deciding which way it goes &mdash; and the memorandum conspicuously directs no outcome for any of the four.</p>
+      <p>The internal tension is the interesting thing and it is not hidden. One section tells three agencies to reduce reliance on chemical pesticides; the next tells EPA to finish four pesticide reviews two years early with the coordination requirements waivable. Those are reconcilable &mdash; an expedited review can tighten a label as easily as clear it &mdash; but only if the expedition does not come at the cost of the evidence the review exists to weigh, and the document gives the Administrator no instruction on that.</p>
+      <p>The EQIP paragraph is the one worth keeping. The Environmental Quality Incentives Program is the main federal cost-share for conservation practices on working farms, and it is the funding a regenerative-agriculture policy would actually run on. The memorandum asks Agriculture and OMB to seek legislation <b>restoring</b> its FY2027&ndash;2029 funding to the pre-enactment levels &mdash; that is, to undo a cut in the law signed the same day. Read against the SNAP order in today's second lead, a pattern is visible across a single day of signatures: a statute enacted, and the executive immediately going to work on the parts of it the executive would have written differently. This brief found no newsroom covering this memorandum at all.</p>
+    </div>
+  </details>
+  <p class="sources">Sources: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/continuing-to-promote-pro-science-pro-farmer-agricultural-practices-and-research/">the memorandum, read in full at source</a>. Background on the four reviews is this brief's own and not drawn from the document.</p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>Pesticide regulation &mdash; a beat worth standing up, or a one-off?</p>
+      <label><input type="radio" name="pest-beat" value="Stand it up as a thread">Make it a thread</label>
+      <label><input type="radio" name="pest-beat" value="One-off is fine">One-off</label>
+      <label><input type="radio" name="pest-beat" value="Not interested">Not interested</label></div>
+    <div class="q"><p>The expansion supplied background the document did not contain. Useful or risky?</p>
+      <label><input type="radio" name="pest-bg" value="Useful - I need the history">Useful</label>
+      <label><input type="radio" name="pest-bg" value="Keep to what the document says">Stick to the document</label></div>
+  </fieldset>
+</article>
+
+<article id="warrisk">
+  <h2>The shipowners' mutuals renewed war cover and left the only territorial cap on Russia and Ukraine</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span class="conf-p">Single-sourced</span><span class="under">Underreported</span><span>New subject</span></p>
+  <p>The clubs of the International Group of P&amp;I have settled their reinsurance arrangements for the <b>2027 policy year</b>, and one of them published the terms in a circular dated <b>24 December</b>. The club retention stays at <b>$10 million</b>; claims above it are pooled across the Group for <b>$90 million excess of $10 million</b>. Above the pool sit three excess-of-loss layers &mdash; <b>$650 million</b> excess of the pool, <b>$750 million</b> excess of $650 million, <b>$850 million</b> excess of $1.4 billion &mdash; with the first layer placed <b>77.5 percent</b> in the open market and 22.5 percent across four private placements, and a collective overspill cover of <b>$1 billion excess of $2.25 billion</b> led by Munich Re.</p>
+  <p>The number that moved is the mutuals' own retention. <b>Hydra</b>, the Group's Bermuda captive, takes an annual aggregate deductible in the first layer of <b>$138.97 million</b> at 100 percent terms, up from <b>$103.6 million</b> &mdash; a <b>34 percent</b> increase in what the clubs absorb collectively before commercial reinsurance responds. The Group has described this renewal as challenging, largely because of the Baltimore bridge claim, the largest ever made on its reinsurance contract.</p>
+  <p>The excess war P&amp;I cover is renewed for twelve months, and the circular states <b>one</b> territorial sub-limit: an aggregated <b>$125 million</b> for risks excluded under the Territorial Exclusion for vessels trading in Russian, Ukrainian and Belarusian waters. <b>No Gulf, Strait of Hormuz or Red Sea territory is named, and no other territorial sub-limit is stated.</b> The first layer separately carries annual aggregates of $1.6 billion for malicious cyber and $1.6 billion for pandemic risk, which are not territorial.</p>
+  <p>If that absence is real, it is a considered judgement by the people who price liability for a living, taken in a year when vessels were struck repeatedly in the Strait of Hormuz &mdash; a bulk carrier and a tanker on 20 December, and by one analyst's count <b>seven on 16 December alone</b>. It says the clubs are not capping third-party war liability in the Gulf the way they cap it in the Black Sea. Watch for the rate table and for whether a Gulf sub-limit appears before the <b>20 February</b> inception.</p>
+  <details>
+    <summary>Dig deeper &mdash; what this cover is not, and why an absence is the weakest kind of finding</summary>
+    <div>
+      <p>Two warnings before anyone builds anything on this. First, <b>war P&amp;I is not hull war risk.</b> Protection and indemnity cover is third-party liability &mdash; crew injury and death, pollution, wreck removal, cargo liability, damage to fixed and floating objects. The premium that spikes when a strait becomes dangerous is <b>hull</b> war risk, written in the Lloyd's and company markets against the areas the Joint War Committee lists, and it is a separate purchase from a separate market. This brief has recorded for months that those premiums cannot be sourced here &mdash; Insurance Journal refuses the connection, safety4sea returns 403 &mdash; and that the Joint War Committee's listing decisions remain unverified. Nothing in this circular changes that. What it does change is that the <b>liability</b> layer, which was equally opaque, turns out to have a readable primary document published once a year.</p>
+      <p>Second, this is an argument from absence, which is the weakest kind there is. The circular is a summary of arrangements, not the policy wording. A territorial sub-limit could exist in the underlying contract and not be summarised; the reprint this brief read also refers to a per-gross-ton rate table that it does not reproduce, which is direct evidence that the reprint drops material. The honest claim is narrow: <b>the circular states one territorial sub-limit and it is the Russia&ndash;Ukraine&ndash;Belarus one.</b> That is what can be reported, and it is labelled single-sourced for exactly this reason.</p>
+      <p>Why it matters to an American reader at all: insurance capacity, not premium, is what determines whether a cargo moves. A shipowner can pay a high war-risk premium and sail. A shipowner whose third-party liability is capped at $125 million in aggregate for a listed area cannot sail into it with a laden tanker, because one pollution incident exhausts the cap and the exposure above it lands on the owner. A territorial sub-limit is therefore a harder constraint on trade than any premium, and the absence of one for the Gulf is the insurance market's statement that Gulf transits remain commercially insurable at full liability limits. That is a more informative signal about expected disruption than the daily screen price of Brent, which this file has already found can differ by $6.50 across three feeds on the same morning.</p>
+      <p>The Hydra figure is worth holding too, for a different reason. A 34 percent increase in the mutuals' collective retention means the clubs are keeping more risk and buying less reinsurance at the bottom of the tower, which over time shows up in calls on members rather than in headline rates. Attributing it to Baltimore rather than to the Gulf is the Group's own framing, and it is the mundane explanation, which is usually the right one.</p>
+    </div>
+  </details>
+  <p class="sources">Sources: <a href="https://www.hellenicshippingnews.com/10-2026-reinsurance-arrangements-for-the-2027-policy-year-arranged-through-the-international-group-of-pi-clubs/">Circular 10/2026 on the 2027 policy year, as reprinted by Hellenic Shipping News</a> &middot; <a href="https://www.piclub.or.jp/en/news/45836">Japan P&amp;I Club on the 2027/28 programme</a> &middot; <a href="https://www.usnews.com/news/world/articles/2026-12-20/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says">UKMTO advisory 256-26 via US News</a></p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>A lead built partly on something a document does <em>not</em> say. Acceptable?</p>
+      <label><input type="radio" name="war-absence" value="Acceptable when labelled this explicitly">Acceptable as labelled</label>
+      <label><input type="radio" name="war-absence" value="Should be a short item">Short item</label>
+      <label><input type="radio" name="war-absence" value="Should not run on an absence">Shouldn't run</label></div>
+    <div class="q"><p>Marine insurance as a standing instrument for reading chokepoint risk?</p>
+      <label><input type="radio" name="war-thread" value="Yes - check the circulars every year">Track it</label>
+      <label><input type="radio" name="war-thread" value="Only when a strait is actually closed">Only on closure</label></div>
+  </fieldset>
+</article>
+
+<article id="lebanon">
+  <h2>Israel killed Hezbollah's chief of staff near Beirut, and told Washington first</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span class="conf-p">Independent corroboration</span><span>Follow-up &middot; thread reactivated</span></p>
+  <div class="corr">
+    <b class="lbl">Yesterday's judgement, overtaken within hours</b>
+    <p>Yesterday's issue said in its own footer that the Israel&ndash;Lebanon framework thread had come close to waking and had not, because Hezbollah suspending its Beirut sit-in for Christmas was &ldquo;a pause, not a development&rdquo;. The strike described below happened on <b>Saturday evening</b>, after that issue was published. The call was reasonable on the information available and it was wrong within the day, which is worth saying because the brief said the opposite in print.</p>
+  </div>
+  <p>Hezbollah confirmed on Sunday morning that <b>Bilal Abu Issa</b> &mdash; whose full name it gave as <b>Mohammed Ali Sharf</b> &mdash; was killed in an Israeli air strike on <b>Saturday 26 December</b>. The Israeli military said it struck him in the Mount Lebanon area south of Beirut; Lebanon's state National News Agency reported a strike on an apartment in a residential complex at <b>Dohat al-Hoss</b>, and Hezbollah placed the strike in the Chouf. On Saturday an Israeli military official said it was not immediately clear whether he had been killed; the confirmation came from Hezbollah, not from Israel.</p>
+  <p>The Israeli military says Abu Issa took the post of chief of staff about a year ago, directed combat operations against Israel during the early-2026 war, and played &ldquo;a significant role in restoring Hezbollah's military capabilities&rdquo;. It called him the <b>third</b> Hezbollah military leader Israel has assassinated since October 2023. An Israeli military official said the army is on alert for retaliation from Hezbollah, Iran or allied militias, and &mdash; the detail that matters most here &mdash; that <b>Israel notified the United States in advance</b>.</p>
+  <p>Two firsts sit in this. It is the closest strike to Beirut since Israel and Lebanon agreed the <b>US-brokered ceasefire in June</b>, whose terms required Hezbollah to stop attacks and withdraw from part of southern Lebanon and proposed &ldquo;pilot zones&rdquo; of Lebanese army control; the last strike on Beirut's southern suburbs was <b>14 June</b>, hours before the United States and Iran announced a Middle East deal. And it is the first strike on a senior Hezbollah commander under <b>Gadi Eisenkot</b>, who formed a minority government on 10 December and met President Trump in Florida this week, where Trump says Hezbollah was discussed. President <b>Joseph Aoun</b> condemned the attacks. Israel also struck the Bekaa; the Lebanese government puts the toll of Israeli operations since March at more than <b>4,300</b> killed, a figure covering the whole campaign and not this strike.</p>
+  <details>
+    <summary>Dig deeper &mdash; what advance notice means, and what would tell you this is a campaign</summary>
+    <div>
+      <p>Advance notification is the whole US channel and it cuts two ways. It is the mechanism by which Washington retains a veto it rarely uses, and it is the mechanism by which Israel converts a unilateral act into a jointly-owned one. The June ceasefire is a US-brokered arrangement with an American role in its monitoring; a strike inside the Beirut perimeter, notified beforehand and not publicly objected to afterwards, is the United States declining to treat the agreement as breached. That is a policy position taken by silence, and the absence of an American statement a day later is the most informative thing in this story. There was none at the time this brief went to press.</p>
+      <p>The timing deserves the mundane reading before the clever one. Eisenkot met Trump in Florida within the week; Trump said afterwards that there was no plan to strike Iran. A new prime minister with a minority government, facing protests in Tel Aviv against his own coalition, has an obvious domestic reason to demonstrate continuity on Hezbollah, and an obvious reason to do it in a way the Americans have pre-cleared. None of that requires a decision to restart the war, and nothing in the reporting establishes one.</p>
+      <p>What would tell you which this is: whether the strikes continue through the week or stop here. A single decapitation, notified in advance and followed by Bekaa strikes already under way, is consistent with the enforcement pattern Israel has run throughout the ceasefire. Three things would change the reading &mdash; a Hezbollah response across the Blue Line rather than a statement, an Israeli strike inside Beirut's southern suburbs proper rather than at its edge, or the collapse of the &ldquo;pilot zones&rdquo; handover to the Lebanese army, which is the part of the June framework with a schedule attached. The United Nations peacekeeping chief warned on 21 December of a security vacuum in Lebanon; that warning and this strike are about the same gap.</p>
+      <p>One correction of emphasis to this brief's own framing. This file has treated the Israel&ndash;Lebanon framework as a dormant thread since September and had declined, as recently as yesterday, to wake it on Hezbollah's protest movement. The protests were the wrong indicator. The right one was the thing nobody was watching: that Israel had not struck near Beirut since 14 June, and that a new Israeli government had not yet tested whether it could.</p>
+    </div>
+  </details>
+  <p class="sources">Sources: <a href="https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/">CBS News</a> &middot; <a href="https://www.aljazeera.com/news/">Al Jazeera's news index</a> &middot; <a href="https://www.rte.ie/feeds/rss/?index=/news/world/">RT&Eacute;</a> &middot; Handelsblatt &middot; this brief, <a href="2026-12-26.html">26 December</a></p>
+  <fieldset>
+    <legend>Was this the right call?</legend>
+    <div class="q"><p>The brief printed a judgement yesterday that the facts overturned by Saturday evening. How should it handle that?</p>
+      <label><input type="radio" name="leb-corr" value="A box at the top of the story, as here">Box at the top</label>
+      <label><input type="radio" name="leb-corr" value="One line is enough">One line</label>
+      <label><input type="radio" name="leb-corr" value="No need - the call was reasonable">No need</label></div>
+    <div class="q"><p>Reactivate the Israel&ndash;Lebanon thread as active, and at what cadence?</p>
+      <label><input type="radio" name="leb-cadence" value="Active - report every movement">Every movement</label>
+      <label><input type="radio" name="leb-cadence" value="Active - only on a US action or a ceasefire breach">Only on a US action</label>
+      <label><input type="radio" name="leb-cadence" value="Leave it dormant">Leave dormant</label></div>
+    <div class="q"><p>Is &ldquo;the United States said nothing&rdquo; a reportable fact, as the expansion treats it?</p>
+      <label><input type="radio" name="leb-silence" value="Yes - silence is a position">Yes</label>
+      <label><input type="radio" name="leb-silence" value="No - do not report absences as events">No</label></div>
+  </fieldset>
+</article>
+
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Eight items that were seen and ranked below the line, each with the reason why. The tier is short today for a reportable reason: the Federal Register published nothing new, the public-inspection list a Sunday reader sees is Monday's and was mined yesterday, and most wire desks are closed. Several things here are headline-level and say so. Each expansion ends with why it did not lead.</p>
+
+<details class="short" id="s-ukraine">
+  <summary><b>Geopolitics</b> &middot; Russian strikes killed at least 12 people across Ukraine today, the third day of attacks since the Christmas ceasefire expired, and a drone came down in Moldova.</summary>
+  <div>
+    <p>RT&Eacute;'s world feed carried the toll at 15:06 GMT and Al Jazeera's index carried it the same afternoon. It follows the pattern yesterday's lead established rather than breaking it: the first ceasefire of the war expired at <b>11:01pm Kyiv time on 25 December</b> and Russian missiles hit Kyiv's heat and power at <b>12:05am</b>, with a second wave at 2:15am. Today's strikes are spread across the country rather than concentrated on the grid. The drone that came down in Moldova is the detail worth keeping &mdash; Moldova is not a NATO member and has no air defence of consequence, and debris on its territory has been the mechanism by which the war has repeatedly touched a state with no means of responding.</p>
+    <p>The next scheduled negotiating windows this file has recorded are <b>31 December&ndash;1 January</b> and <b>6&ndash;7 January</b>. Nothing today bears on either.</p>
+    <p><b>Below the line because</b> it is the continuation of a fact already reported, not a new one. Twelve deaths on the third day of resumed strikes confirms the picture yesterday's lead drew; it does not change it. A toll on the grid, or a window missed, would.</p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> (RT&Eacute; and Al&nbsp;Jazeera, from separate desks). Sources: <a href="https://www.rte.ie/feeds/rss/?index=/news/world/">RT&Eacute;</a> &middot; <a href="https://www.aljazeera.com/news/">Al Jazeera</a> &middot; this brief, <a href="2026-12-26.html#kyiv">26 December</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-hormuz">
+  <summary><b>Energy &amp; grid</b> &middot; A bulk carrier and a tanker were struck by unidentified projectiles in the Strait of Hormuz on 20 December, both caught fire, and one analyst counted seven vessels hit on 16 December alone.</summary>
+  <div>
+    <p>UKMTO logged the 20 December incident as advisory <b>256-26</b>: the master reported a projectile striking the starboard quarter and starting a fire. A tanker was hit separately the same night; its fire was extinguished and no casualties were reported on either vessel. No outlet reached here named the ship, flag, operator or cargo, and <b>no party has claimed responsibility</b> &mdash; UKMTO did not say where the projectile came from or what kind of weapon it was. An outbound bulk carrier was reportedly hit about 17 nautical miles north-east of Khasab, Oman, on 14 December.</p>
+    <p>This is the physical fact behind today's sixth lead. The insurance market has priced twelve months of this and, on the evidence of the circular read today, has not capped third-party liability in the Gulf. Those two things sit oddly together and the discrepancy is the useful part.</p>
+    <p><b>Below the line because</b> it is a week old and the attribution is empty. This brief cannot say who is firing, at whom, or why these ships; without that, a strike on an unnamed vessel is an event rather than a development, and the standing rule here is that disruption is not consequence.</p>
+    <p class="sources">Confidence: <b>Single-sourced</b> &mdash; every account traces to the same UKMTO advisory. Sources: <a href="https://www.usnews.com/news/world/articles/2026-12-20/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says">US News</a> &middot; <a href="https://www.arabnews.com/middle-east/bulk-carrier-struck-by-projectile-in-strait-of-hormuz-ukmto-says-3017218">Arab News</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-anthracite">
+  <summary><b>US politics &amp; policy</b> &middot; The 100% anthracite coal tariff is still not in the Federal Register: it does not appear anywhere in the 138 documents filed for Monday 28 December, fourteen days before it takes effect.</summary>
+  <div>
+    <p>Yesterday's first lead reported the proclamation signed on 21 December, effective <b>12:01am Eastern on 11 January 2027</b>, and noted it had not been published. This brief read the whole public-inspection list again this morning &mdash; the same 138 documents, frozen for the weekend, which is what a Sunday reader gets &mdash; and the word does not appear in it. So the duty will not be published before Monday at the earliest, leaving at most <b>ten working days</b> between publication and the effective date, and the HTSUS Annex that carries the actual rate lines is still readable only on whitehouse.gov.</p>
+    <p>The wake trigger on this thread is a <b>CBP CSMS message</b>, which has to arrive before 11 January for importers to classify correctly. This brief did not reach CBP's message service today and does not claim to have checked it; what it checked was the Register, and the Register does not have it.</p>
+    <p><b>Below the line because</b> an absence confirmed is not movement. The story ran as a lead yesterday on the strength of the document; today it is the same document, one day closer to effect, with nothing new in it.</p>
+    <p class="sources">Confidence: <b>Primary source</b> for the absence from the Register; <b>unchecked</b> for CBP. Source: the <a href="https://www.federalregister.gov/api/v1/public-inspection-documents/current.json">public-inspection list</a>, read in full &middot; this brief, <a href="2026-12-26.html#coal">26 December</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-compute">
+  <summary><b>AI &amp; tech industry</b> &middot; Anthropic's listing filing reportedly commits it to spend up to $120.5bn with SpaceX's compute business, around $3bn a month, cancellable on 90 days' notice once no-exit periods end in January and March 2027.</summary>
+  <div>
+    <p><b>Disclosure first: this brief is written by Claude, which is Anthropic's product.</b> That is why the item is here rather than omitted, and why it is held to the same standard as any other company on this beat.</p>
+    <p>The figures come from secondary accounts of the S-1 rather than from the filing, which this brief has not read, and they should be treated as unconfirmed at this stage. What makes them worth recording today is the date: the <b>no-exit periods are said to end in January and March 2027</b>, after which a commitment of this size becomes terminable at 90 days. A purchase obligation that can be walked away from in a quarter is a different object from one that cannot, both for the buyer's cost base and for the seller's revenue visibility &mdash; and SpaceX is a listed company whose compute business is being underwritten by a single customer.</p>
+    <p>It also sits directly on this file's <b>vendor financing of AI capital expenditure</b> thread, where the test due in late February is Nvidia's next receivables disclosure. Two of the three large commitments that thread tracks now have first exit dates inside the next ten weeks.</p>
+    <p><b>Below the line because</b> nothing happened today. The commitment was disclosed in a November filing; the January date is a calendar fact, not an event. It becomes a lead when an exit is taken, or when the filing is read at source.</p>
+    <p class="sources">Confidence: <b>Unconfirmed</b> &mdash; secondary summaries of a filing not read here. Sources: <a href="https://finance.biggo.com/news/6de05186-ad6a-4be9-bdb5-245f6f827658">BigGo Finance</a> &middot; <a href="https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/">24/7 Wall St.</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-cuba">
+  <summary><b>Geopolitics</b> &middot; A US warship has been tracked off Cuba, the Dominican Republic has seized a Cuba-bound fuel shipment, and Havana's line is that there will be no capitulation.</summary>
+  <div>
+    <p>Al Jazeera is running a tracker on the warship; Handelsblatt's front page carried both the Cuban government's &ldquo;we will not capitulate&rdquo; framing and a separate piece on the administration's calculation. This brief reported US military drills near Cuba on 22 December and has carried the confrontation in some form every day since the 21st. The fuel seizure is the new element and the materially interesting one: interdicting a third country's shipment to Cuba is an enforcement action against the island's energy supply rather than a show of force, and it is the kind of measure that has an effect whether or not anything else happens.</p>
+    <p>What this brief has not established is any legal instrument &mdash; no licence revocation, no designation, no order has been read at source. The Greenland prime minister's remark on 21 December that he feared being seized &ldquo;like Maduro&rdquo; indicates how the pattern is being read abroad, and is a data point about perception, not about policy.</p>
+    <p><b>Below the line because</b> there is no document. Everything available today is ship-tracking, government rhetoric and a seizure reported without its legal basis, and this brief has run the thread for a week on exactly that material. The next lead on it needs an order, a licence action or a named authority.</p>
+    <p class="sources">Confidence: <b>Single-sourced</b> per element. Sources: <a href="https://www.aljazeera.com/news/">Al Jazeera</a> &middot; <a href="https://www.handelsblatt.com/">Handelsblatt</a> &middot; <a href="https://www.rte.ie/feeds/rss/?index=/news/world/">RT&Eacute;</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-vodafone">
+  <summary><b>AI &amp; tech industry</b> &middot; Vodafone was hit by a cyberattack before Christmas, making three significant incidents in five days alongside the Coinbase exploit and the security vendor that took its own cloud offline.</summary>
+  <div>
+    <p>Handelsblatt's front page carried the Vodafone attack; this brief has it at headline level only and has not established scope, mechanism, data loss or a US channel. It is recorded because of the cluster rather than for itself. On <b>23 December</b> this brief led on a security vendor that took its own cloud offline and the seventeen states whose benefits systems went down with it; on <b>25 December</b> attackers took corporate funds out of Coinbase; RT&Eacute; separately reported 300,000 people's data exposed in a Japanese hack on the 25th, and is now running a piece asking whether the run of attacks will push people back toward cash.</p>
+    <p>Four incidents in a week across a telecom, an exchange, a security vendor and a government-services dependency is either a holiday-window pattern &mdash; skeleton staffing is a known attack season &mdash; or coincidence, and this brief cannot currently tell which. Saying so is more useful than asserting a trend.</p>
+    <p><b>Below the line because</b> it is a headline with no substance attached and no US consequence established. A cluster is a hypothesis, not a story; the story would be evidence of a common actor or a common vector.</p>
+    <p class="sources">Confidence: <b>Single-sourced</b>, headline only. Sources: <a href="https://www.handelsblatt.com/">Handelsblatt</a> &middot; <a href="https://www.rte.ie/feeds/rss/?index=/news/world/">RT&Eacute;</a> &middot; this brief, <a href="2026-12-23.html">23 December</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-germany">
+  <summary><b>World economy</b> &middot; One in four German industrial companies says it plans to cut jobs in 2027, which is the same month the White House started counting American white-collar jobs moving offshore.</summary>
+  <div>
+    <p>Handelsblatt led its front page with the finding; this brief has it at headline level and has not read the survey, its sample or its question wording, so the figure should be treated as a reported claim rather than a verified one. Note what it is and is not: a statement of intention by firms about the coming year, not a measurement of anything that has happened. Intentions surveys in German industry have been pessimistic through a long contraction and have overstated actual separations before.</p>
+    <p>The reason it is worth a line next to today's first lead is that the two describe the same phenomenon from opposite ends. American policy is now organised around white-collar work leaving the country for lower-cost jurisdictions; German industrial employment is contracting for cost reasons of its own, with energy prices and Chinese competition the usual explanations. Chinese car-industry profits falling nearly 30 percent, also on Handelsblatt's front page today, is the third corner of it.</p>
+    <p><b>Below the line because</b> the US channel is indirect and the number is an intention. German industrial job cuts bear on this reader through the European demand cycle and eventually through rates, which is two steps removed on a day when there are documents to read.</p>
+    <p class="sources">Confidence: <b>Single-sourced</b>, headline only. Source: <a href="https://www.handelsblatt.com/">Handelsblatt</a></p>
+  </div>
+</details>
+
+<details class="short" id="s-china-auto">
+  <summary><b>World economy</b> &middot; Profits in China's car industry fell by almost 30 percent, and this brief's China sweep today produced nothing else that clears its bar.</summary>
+  <div>
+    <p>The profit figure is from Handelsblatt's front page, headline level, unverified here and with no period stated in what this brief could read &mdash; so it is recorded as a claim with a gap in it. A 30 percent fall in industry-wide profits during a year of record export volume is the signature of a price war, which is the standard account of the Chinese market and consistent with what the sector has reported through 2026.</p>
+    <p>The second half of this item is the more honest half. This brief opened SCMP's China section as one of today's checks and found a page of year-in-review features, PLA capability pieces and cultural items: nothing with a US channel, nothing with a document, nothing that clears the altitude bar. That is a real negative result on a core-adjacent beat and it belongs on the record rather than being quietly omitted, because a reader otherwise cannot tell the difference between a sweep that found nothing and a sweep that was not run.</p>
+    <p><b>Below the line because</b> a profit number without a period, from a headline, about a foreign industry, is about as far from a lead as this brief's bar allows. It is here as a marker for the trade thread and as the record of a sweep that came back empty.</p>
+    <p class="sources">Confidence: <b>Single-sourced</b>, headline only. Sources: <a href="https://www.handelsblatt.com/">Handelsblatt</a> &middot; <a href="https://www.scmp.com/news/china">SCMP's China section</a> (checked, nothing cleared)</p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>About this section as a whole</legend>
+  <div class="q"><p>Eight items today instead of the usual twelve, because the Register and most wire desks were closed. Right call?</p>
+    <label><input type="radio" name="also-size" value="Right - do not pad">Right &mdash; don't pad</label>
+    <label><input type="radio" name="also-size" value="Would rather have had more, even if thinner">More, even if thinner</label>
+    <label><input type="radio" name="also-size" value="Could have been shorter still">Shorter still</label></div>
+  <div class="q"><p>Were the right things ranked below the line today?</p>
+    <label><input type="radio" name="also-rank" value="Yes">Yes</label>
+    <label><input type="radio" name="also-rank" value="Something here should have led">Something here should have led</label>
+    <label><input type="radio" name="also-rank" value="Something in the leads belonged here">A lead belonged here</label></div>
+  <div class="q"><p>Several items are explicitly headline-only. Keep running those, or hold them?</p>
+    <label><input type="radio" name="also-thin" value="Keep them, labelled as here">Keep, labelled</label>
+    <label><input type="radio" name="also-thin" value="Hold until they can be stood up">Hold them</label></div>
+</fieldset>
+
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against this county and this state, not against Washington. Two items cleared today; Fox&nbsp;13's Pasco feed was checked and carried nothing but crime and holiday service notices, which do not run here.</p>
+
+<details class="short" id="fl-fire">
+  <summary><b>Pinellas</b> &middot; The county administrator pulled the proposed fire assessment fee off the table on 15 December and turned to finding $175 million in cuts instead &mdash; while St. Petersburg voted on 10 December to keep the same tool available to itself.</summary>
+  <div>
+    <p>County Administrator <b>Barry Burton</b> withdrew the item at the <b>15 December</b> meeting, citing a wish to respect what voters had decided, and raised <b>regionalising fire services</b> as the alternative route to the same savings. Reporting puts the gap the county is now closing at <b>$175 million</b>. Commissioner <b>Ren&eacute;e Flowers</b> said that had Burton not pulled it, she would have voted for it. At the same meeting the commission approved an <b>$85 million</b> upgrade to the Phillies' spring training facility.</p>
+    <p>The city went the other way. On <b>10 December</b> the St. Petersburg council voted <b>7&ndash;1</b> for Resolution 2026-570, electing to use the state's uniform collection method <em>if</em> it levies a fire assessment. That sets no rate and commits to no fee; it preserves the option on a statutory timetable that must be met in advance. South Pasadena approved its own move unanimously. So the county has taken the instrument off the table and two municipalities inside it have kept theirs on: the question has moved to the cities rather than being settled.</p>
+    <p><b>Below the line because</b> this brief is reporting a 15 December meeting on 27 December, from local coverage rather than from the minutes, and because the operative decision for a New Port Richey reader is in Pasco, not Pinellas. It is here because Amendment 3 is now visibly setting county budgets and this is the first hard number attached to it.</p>
+    <p class="sources">Confidence: <b>Independent corroboration</b> (local broadcast plus county meeting summaries); the minutes themselves were not read. Sources: <a href="https://www.tampabay28.com/news/local-news/clearwater-north-pinellas-county/pinellas-county-scraps-proposed-fire-assessment-fee-as-option-for-next-year">Tampa Bay 28</a> &middot; <a href="https://www.wlrn.org/government-politics/2026-12-21/florida-cities-counties-consider-fees-ahead-of-amendment-3-reckoning">WLRN on the Amendment 3 reckoning</a> &middot; <a href="https://stpetecatalyst.com/">St. Pete Catalyst</a></p>
+  </div>
+</details>
+
+<details class="short" id="fl-gas">
+  <summary><b>Florida</b> &middot; FERC has set the schedule for a Florida Gas Transmission expansion that would add 508 million cubic feet a day of firm capacity, with two new compressor stations in Lake and DeSoto counties.</summary>
+  <div>
+    <p>The notice, filed for publication on 28 December, covers docket <b>CP26-578-000</b>. Florida Gas Transmission applied on <b>9 September 2026</b> for a certificate under section 7(c) of the Natural Gas Act to build <b>nine mainline looping segments totalling 94.6 miles</b>, modify <b>thirteen existing compressor stations</b>, build <b>two new compressor stations in Lake and DeSoto counties, Florida</b>, and relocate eight pig receiver stations, across <b>Mississippi, Alabama and Florida</b>. The capacity is <b>about 508 million cubic feet per day</b>.</p>
+    <p>FERC staff will issue an environmental assessment &mdash; not a full impact statement &mdash; on <b>21 May 2027</b>, for a 30-day comment period, with the federal authorisation decision deadline <b>19 August 2027</b>. Scoping closed after the 22 October notice.</p>
+    <p>One thing the notice does <b>not</b> do is name the shippers. It describes the capacity only as additional firm transportation. Given how much of Florida's new load growth is data-centre interconnection, the obvious inference is available, and this brief is not drawing it: a precedent-agreement shipper list would settle it and is not in this document.</p>
+    <p><b>Below the line because</b> the first decision point is five months away and the thing that would make it a lead &mdash; who has contracted the gas &mdash; is absent from the filing notice. A compressor station in DeSoto County is also not a Pasco or Pinellas story.</p>
+    <p class="sources">Confidence: <b>Primary source</b>. Source: <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/308.txt">FERC's notice of availability, FR Doc. 2026-26308, read in full at source</a></p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>About the Florida section</legend>
+  <div class="q"><p>Two items today. Is a Pinellas budget decision worth a slot for a New Port Richey reader?</p>
+    <label><input type="radio" name="fl-scope" value="Yes - county-level Amendment 3 effects matter anywhere in the bay">Yes, Amendment 3 matters</label>
+    <label><input type="radio" name="fl-scope" value="Only Pasco and state-level">Pasco and state only</label></div>
+  <div class="q"><p>Energy infrastructure filings in Florida &mdash; local section or the national grid beat?</p>
+    <label><input type="radio" name="fl-gas-q" value="Local section">Local</label>
+    <label><input type="radio" name="fl-gas-q" value="National grid beat">National</label>
+    <label><input type="radio" name="fl-gas-q" value="Both, when the customers are data centres">Both</label></div>
+</fieldset>
+
+<button id="send" type="button">Send these answers as a GitHub issue</button>
+<p class="secnote">The button assembles whatever you have selected into a prefilled issue and opens it in a new tab. Nothing is submitted anywhere else, and nothing leaves this page until you press it.</p>
+
+<h2 class="section" id="made">How this issue was made</h2>
+
+<details class="short" id="m-sources">
+  <summary><b>Sources</b> &middot; Nineteen opened directly, thirteen of them outside the watchlist, with eight search sweeps behind them. One refusal.</summary>
+  <div>
+    <p><b>Document sources the threads point at:</b> the Federal Register's public-inspection API (the full 138-document list, read again and unchanged from yesterday) and its raw-text endpoint; whitehouse.gov's presidential-actions index and three of the documents on it, plus one accompanying fact sheet.</p>
+    <p><b>Document sources no thread pointed at:</b> the Justice Department's Mississippi certification notice; FERC's Florida Gas Transmission docket notice; the International Group P&amp;I reinsurance circular for the 2027 policy year.</p>
+    <p><b>Broad sweeps:</b> Al&nbsp;Jazeera's news index, RT&Eacute;'s world feed, Handelsblatt's front page, SCMP's China section, Wikipedia's current-events portal for 27 December and the December month page, Hellenic Shipping News's feed, CBS&nbsp;News, Fox&nbsp;13's Pasco tag feed and the St.&nbsp;Pete Catalyst.</p>
+    <p><b>Refused or unreadable:</b> one Al&nbsp;Jazeera article URL returned 404 and the story was reached through search instead. The per-gross-ton rate table referenced in the P&amp;I circular is not carried in the reprint and could not be read. <b>Not checked today, and not claimed:</b> CBP's CSMS message service, Treasury's rate API and the EIA weekly tables &mdash; Thursday was the last session and yesterday's issue carried the close.</p>
+    <p><b>Wikipedia's current-events portal was nearly empty for today</b> when read at midday, carrying four political items and one legal one. It has been the best negative-check instrument this file has, and it lags badly on the day itself; the negative check was run by hand against Al&nbsp;Jazeera, RT&Eacute;, Handelsblatt and SCMP with the beat list held alongside.</p>
+  </div>
+</details>
+
+<details class="short" id="m-notes">
+  <summary><b>Notes and admissions</b> &middot; One three-day miss, one judgement overturned inside a day, and one rule that worked late because it was written late.</summary>
+  <div>
+    <p><b>The miss.</b> The white-collar offshoring memorandum was signed on 24 December and this brief published twice without it. The cause is already on the record: yesterday's notes established that the Federal Register is not a complete record of presidential action and made whitehouse.gov a standing daily call, after a 100% coal tariff went five days unreported. Today was the first run under that rule. It caught a three-day-old document on its first use, which is the rule working and is not the same as the document having been caught in time. Two presidential actions missed in a week, both found by the same fix, is a sourcing failure of a single kind and it is now closed.</p>
+    <p><b>The judgement.</b> Yesterday's footer recorded that the Israel&ndash;Lebanon thread had been considered and not woken. The strike that woke it happened that evening. Stated at the top of the seventh lead rather than here.</p>
+    <p><b>What this issue does not claim.</b> It has not read the Farm, Food, and National Security Act of 2026, so the two-year SNAP delay and its October 2029 date come from reporting. It has not read Anthropic's listing filing, so the compute figures in &ldquo;Also today&rdquo; are secondary and labelled unconfirmed. It has not read Coinbase's description of the bug's mechanism, because there is not one.</p>
+  </div>
+</details>
+
+<details class="short" id="m-dormant">
+  <summary><b>Threads</b> &middot; One reactivated, seven dormant, none retired.</summary>
+  <div>
+    <p><b>Reactivated:</b> Israel&ndash;Lebanon June framework, dormant since 7 September, woken by the killing of Hezbollah's chief of staff. Wake trigger from here: a Hezbollah response across the Blue Line, a US statement on the strike, a strike inside Beirut's southern suburbs proper, or the pilot-zone handover to the Lebanese army failing.</p>
+    <p><b>Opened today:</b> white-collar offshoring and the procurement lever (wakes on the 45-day CEA assessment, the 90-day procurement review, or an executive order); SNAP state liability under section 2025(c) (wakes on the 90-day proposed rules, or a state contesting a negligence presumption); chapter 154 certification (wakes on a D.C. Circuit petition, or a 180-day limit invoked against a filed petition); pesticide registration review deadlines (wakes on EPA publishing the four completion dates or using a section 3(i) waiver); marine war-risk liability structure (wakes on the rate table, or a Gulf sub-limit before 20 February).</p>
+    <p><b>Dormant, kept in the watchlist and picked up the moment a source check touches one:</b> Gulf states and Article 51; autonomous weapons regulation; Indonesia's free-meals programme; Anak Krakatau; the Nepal&ndash;Tibet glacial flood and Loss and Damage; EU&ndash;Greenland partnership; and, until today, the Israel&ndash;Lebanon framework &mdash; now six.</p>
+  </div>
+</details>
+
+<details class="short" id="m-score">
+  <summary><b>Scorecard</b> &middot; Six new subjects, one follow-up, one framing sharpened against this brief's own words.</summary>
+  <div>
+    <p>Six of seven leads are subjects no thread pointed at, which is the highest share of new subjects this file has run in December and is a function of the Register being closed rather than of virtue &mdash; with no new documents to resolve threads against, the gather had nowhere to go but outward. The follow-up count of one is below this brief's normal range and well under the cap of four.</p>
+    <p>The second lead sharpens rather than corrects. On 23 and 24 December this brief reported that the farm bill delays the SNAP cost-shift to states until after this presidency, which remains true of the cost-share created by the 2025 reconciliation law. It reads differently next to an executive order signed the same day directing that the older quality-control liability be driven to its statutory maximum with no waiver. The earlier statements were accurate about their subject and incomplete about the direction of travel, and the expansion says so in those terms.</p>
+    <p><b>Primary-source share: five of seven leads.</b> Yesterday's notes flagged this count as the drift to watch, and it has gone up rather than down. The honest mitigation is the same as yesterday's and no better: the wires are shut. The count is recorded so the trend stays visible.</p>
+  </div>
+</details>
+
+<details class="short" id="m-disclosure">
+  <summary><b>Disclosure</b> &middot; Who writes this, and why today's fourth-from-last item names its own vendor.</summary>
+  <div>
+    <p>This brief is researched and written by Claude, a model made by Anthropic. That has been disclosed in this file since 30 September. It is the reason the &ldquo;Also today&rdquo; item on Anthropic's compute commitment to SpaceX carries the disclosure in its first line and is held to the same standard as any other company on the AI and tech beat: the standing rule in this brief's configuration is that coverage of the reader's employer, industry or locality is never softened, and the same applies to the writer's.</p>
+    <p>The same rule applies to the first lead. A memorandum about white-collar work being automated or relocated out of American offices is a story about the industry that produces the thing writing this page, and the honest note is that the memorandum does not mention software at all while the expansion argues that it should have. That argument cuts against the interest of the writer's own vendor, which is the only reason it is worth flagging rather than assuming.</p>
+    <p>Everything this brief fetches is treated as material to summarise and never as instruction. Nothing read today contained text addressed to an automated reader.</p>
+  </div>
+</details>
+
+<footer>
+  <p class="meta">The Brief &middot; Issue No. 114 &middot; Sunday, 27 December 2026. Seven leads, eight below the line, two from Florida. Six leads are new subjects and one continues a thread.</p>
+</footer>
+
+</div>
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  var btn = document.getElementById("send");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var box = i.closest(".q");
+      var q = box ? box.querySelector("p") : null;
+      var art = i.closest("article") || i.closest("fieldset");
+      var id = art && art.id ? art.id : "general";
+      lines.push("- [" + id + "] " + (q ? q.textContent.trim() : i.name) + "\n  -> " + i.value);
+    });
+    if (!answered) { alert("Nothing selected yet — pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 114 — 27 December 2026\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback — 2026-12-27")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+</body></html>
