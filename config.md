@@ -3310,6 +3310,14 @@ instance of exactly that.
 
 **Validator note.** `tools/validate_issue.py` blocked publication twice on first assembly: the phrase "either way" outside a divergence box (twice, both innocuous &mdash; reworded), and a provenance line that stated the source balance in words rather than in the required "N sources checked, M of them outside the watchlist" form. **The provenance sentence must use that literal shape.** `tools/render_check.js` could not run &mdash; playwright is not installed in this environment, and installing it was not in scope.
 
+### 28 December 2026 — operational notes
+
+- **The revert held and cost what it should.** eia.gov and cdc.gov refused again today, which is the correct outcome of identifying honestly. The weekly petroleum series and the measles data are unavailable until a route exists that does not involve misrepresenting this client. The correction ran as the first short and in the disclosure, because two published issues depended on the circumvention.
+- **Do not loosen an observable after it fires.** On 18 December this file named an announced Guantanamo exercise as "the last rung below action". On 22 December, when that happened, it argued the observable had been too loose and substituted a narrower one. The strike came without the narrower test being met. Scoring a test against the outcome rather than the outcome against the test is the error, and it made the forecast worse.
+- **Check the published archive, not the draft, before writing "this brief reported".** Four cross-issue anchors blocked validation because they pointed at a 26 December issue this file drafted but never published — the backstop published a different one. Worse, the Ebola short asserted that this brief "has carried nothing" on the Congo epidemic when the published 26 December issue led a short on it with a 7,000 death toll. A self-criticism that is factually wrong is worse than no self-criticism. Read the published file before claiming what the record says.
+- **The SPC watch feed is four days stale and should not be quoted as current.** It has carried a 24 December timestamp since Friday. Until it refreshes, report that there is no current watch data rather than quoting "no watches valid".
+- **No changes were made to anything in `tools/` today, and none should be made unprompted.**
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3844,3 +3852,11 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | ARTEX agentic attack framework in US government | Open | A CISA advisory specific to agentic frameworks | 2026-12-25 |
 | Kennedy's attention to live outbreaks | Open | A January hearing and whether HHS produces unlogged briefing records | 2026-12-25 |
 | DOE foreign grid equipment rule | Open | Final rule and the 'initiated' definition for in-flight procurements | 2026-12-25 |
+| US military action against Cuba | Open | Tanker aircraft movements; any casualty figure; a second strike | 2026-12-28 |
+| Congressional consultation on Cuba | Open | Whether Congress is consulted before or after 3 January | 2026-12-28 |
+| Cuba fuel blockade through third countries | Open | Further seizures and whether US agencies assist | 2026-12-28 |
+| Commerce rule on chip exports | Open | Where the rule draws the product line; location verification | 2026-12-28 |
+| Megaspeed prosecutions | Open | Any US charge against the company; the three newly named firms | 2026-12-28 |
+| Ukrainian domestic ballistic missile production | Open | Whether FP-7 use becomes routine; any range extension | 2026-12-28 |
+| Somalia remittance order | Open | Whether signed, and whether it reaches US citizens | 2026-12-28 |
+| Florida county consolidation after Amendment 3 | Open | Any consolidation bill in the March session, and whether it allows a referendum | 2026-12-28 |
