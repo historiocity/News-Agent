@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brief &middot; Issue No. 116 &middot; Tuesday, 29 December 2026</title>
+<style>
+:root{
+  --bg:#fbfaf7; --fg:#1a1a18; --mut:#5d5c57; --rule:#ddd9d0;
+  --accent:#7a2f1d; --card:#fff; --tag:#efece4;
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#15161a; --fg:#e8e6e1; --mut:#a3a19a; --rule:#2e3036;
+         --accent:#e08a6b; --card:#1b1d22; --tag:#24262c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif;
+  padding:0 16px 64px;
+}
+.wrap{max-width:38rem;margin:0 auto}
+header{padding:28px 0 14px;border-bottom:3px double var(--rule)}
+.kicker{
+  font:600 11px/1.3 ui-sans-serif,system-ui,-apple-system,"Helvetica Neue",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px
+}
+h1{font-size:1.65rem;line-height:1.2;margin:0 0 6px;letter-spacing:-.01em}
+.dateline{font:600 13px/1.4 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 14px}
+.standfirst{margin:0 0 14px;color:var(--fg)}
+.prov{
+  font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);
+  background:var(--tag);border-radius:8px;padding:12px 14px;margin:0
+}
+.prov b{color:var(--fg)}
+nav{margin:22px 0 8px;padding:0 0 18px;border-bottom:1px solid var(--rule)}
+nav p{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--mut);margin:0 0 10px}
+nav ol{margin:0;padding-left:1.4em;font:15px/1.5 ui-sans-serif,system-ui,sans-serif}
+nav li{margin:0 0 7px}
+nav a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--rule)}
+nav a:hover{border-color:var(--accent)}
+article{padding:30px 0 10px;border-bottom:1px solid var(--rule)}
+article h2{font-size:1.3rem;line-height:1.25;margin:0 0 10px;letter-spacing:-.01em}
+.meta{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:6px}
+.meta span{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;background:var(--tag);color:var(--mut);
+  padding:3px 8px;border-radius:999px;white-space:nowrap
+}
+.meta .beat{background:var(--accent);color:#fff}
+.meta .under{background:#8a6d12;color:#fff}
+.meta .conf-p{box-shadow:inset 0 0 0 1px var(--rule)}
+article p{margin:0 0 14px}
+.div{
+  border-left:3px solid var(--accent);background:var(--card);
+  padding:12px 14px;margin:16px 0;border-radius:0 8px 8px 0
+}
+.div p{font-size:15.5px;margin:0 0 10px}
+.div p:last-child{margin:0}
+.div b.lbl{
+  display:block;font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:7px
+}
+details{margin:14px 0}
+details summary{
+  cursor:pointer;font:600 14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  color:var(--accent);padding:7px 0
+}
+details[open] summary{margin-bottom:6px}
+details.short{
+  border-bottom:1px solid var(--rule);margin:0;padding:14px 0
+}
+details.short summary{
+  color:var(--fg);font:17px/1.55 Georgia,"Times New Roman",serif
+}
+details.short summary b{
+  font:600 10.5px/1.5 ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--accent)
+}
+details.short > div{padding:6px 0 2px}
+details.short p{font-size:16px;margin:0 0 12px}
+p.sources{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+p.sources a{color:var(--mut)}
+a{color:var(--accent)}
+h2.section{
+  font-size:1.15rem;margin:34px 0 4px;padding-top:22px;
+  border-top:3px double var(--rule);letter-spacing:-.01em
+}
+p.secnote{font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin:0 0 6px}
+figure{margin:18px 0;padding:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+figure svg{width:100%;min-width:560px;height:auto;display:block;color:var(--fg)}
+figcaption{font:13px/1.6 ui-sans-serif,system-ui,sans-serif;color:var(--mut);margin-top:8px}
+fieldset{
+  border:1px solid var(--rule);border-radius:8px;margin:18px 0 4px;padding:12px 14px
+}
+legend{font:600 10.5px/1.4 ui-sans-serif,system-ui,sans-serif;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--mut);padding:0 6px}
+.q{margin:0 0 12px}
+.q:last-child{margin:0}
+.q p{font:600 14px/1.45 ui-sans-serif,system-ui,sans-serif;margin:0 0 6px}
+.q label{
+  display:inline-block;font:14px/1.5 ui-sans-serif,system-ui,sans-serif;
+  margin:0 14px 4px 0;color:var(--mut);cursor:pointer
+}
+.q input{margin-right:5px}
+#send{
+  display:block;width:100%;margin:30px 0 10px;padding:15px;
+  background:var(--accent);color:#fff;border:0;border-radius:8px;
+  font:600 16px/1.2 ui-sans-serif,system-ui,sans-serif;cursor:pointer
+}
+footer{margin-top:34px;padding-top:20px;border-top:3px double var(--rule);
+  font:14px/1.7 ui-sans-serif,system-ui,sans-serif;color:var(--mut)}
+footer h3{font:600 11px/1.3 ui-sans-serif,system-ui,sans-serif;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--fg);margin:20px 0 7px}
+footer p{margin:0 0 12px}
+footer a{color:var(--mut)}
+@media (max-width:420px){
+  body{padding:0 13px 56px;font-size:16.5px}
+  h1{font-size:1.45rem}
+  article h2{font-size:1.2rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">The Brief &middot; Issue No. 116</p>
+  <h1>Two states got the fast death-penalty clock in two days, and Treasury wrote the stablecoin rulebook with three weeks to spare</h1>
+  <p class="dateline">Tuesday, 29 December 2026 &middot; prepared from <code>config.md</code> and the last three issues</p>
+  <p class="standfirst">A quiet holiday Tuesday in the news and a loud one in the filing rooms. The Justice Department certified Texas under chapter 154 a day after Mississippi; Treasury finalised the GENIUS Act's state pathway; Iran answered an American offer of talks by naming the blockade as the price of showing up. The Federal Register itself published nothing today.</p>
+  <p class="prov"><b>Provenance.</b> <b>31 sources checked, 17 of them outside the watchlist</b>; 22 answered and 9 refused. Seven lead stories: <b>three new subjects</b> (the Iranian answer, the Federal Maritime Commission's port-fee investigation, a Chinese lab's account of its own penetration test) and <b>four continuations</b> (chapter 154, the GENIUS Act rulebook, Cuba, Hormuz). The document calls came first &mdash; the Federal Register's public-inspection list of <b>85 documents</b> filed for tomorrow, the White House presidential-actions index, Treasury's par yield curve, the Justice Department's chapter 154 docket &mdash; and then eight broad sweeps nothing on the watchlist pointed at. <b>The negative check:</b> the biggest story not on this brief's list is Tamil Nadu declaring a drought emergency across all thirty-eight districts, a state of 77.6 million people; it is not on the list because this brief's altitude bar requires a US channel and that story has none. It runs below the line anyway, because the bar is about what leads, not about what is mentioned.</p>
+</header>
+
+<nav>
+  <p>In this issue</p>
+  <ol>
+    <li><a href="#texas">Texas got the expedited habeas clock too, backdated twenty-seven years</a></li>
+    <li><a href="#genius">Three weeks before the ban bites, Treasury writes the rules for state stablecoin regimes</a></li>
+    <li><a href="#iran">Washington asked for talks and would not discuss the blockade; Tehran says that is not diplomacy</a></li>
+    <li><a href="#cuba">The Security Council met on Havana, and the War Powers clock runs out tomorrow</a></li>
+    <li><a href="#minimax">A lab says automated attacks beat its own defences, then sold the fix</a></li>
+    <li><a href="#pierpass">A $317 million fee at Los Angeles and Long Beach goes under investigation</a></li>
+    <li><a href="#hormuz">The Treasury Secretary said there are no mines; four days later CENTCOM destroyed another mine-layer</a></li>
+    <li><a href="#also">Also today (12)</a></li>
+    <li><a href="#florida">Florida &amp; Tampa Bay (4)</a></li>
+  </ol>
+</nav>
+<article id="texas">
+  <h2>Texas got the expedited habeas clock too, backdated twenty-seven years</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Primary source</span><span class="under">Underreported</span><span>Follow-up</span></p>
+
+  <p>The Justice Department filed a notice this morning certifying that <b>Texas</b> has a capital postconviction counsel mechanism satisfying chapter 154 of title 28 &mdash; and that it has had one continuously since <b>2 August 1999</b>. The certification's effective date is that 1999 date, not today's. It publishes in tomorrow's Federal Register as FR Doc. 2026-26545, docket OLP184, signed by the Assistant Attorney General for the Office of Legal Policy.</p>
+
+  <p>This brief led on Saturday with the same move for <a href="2026-12-27.html#habeas">Mississippi, backdated to July 2000</a>. Two states in two days is the story. Both rest on <b>AG Order No. 7381&ndash;2026, signed 21 December</b>, which delegated the Attorney General's chapter 154 power to the Office of Legal Policy. Eight days later the office has cleared the two largest backlogs on its desk.</p>
+
+  <p>What certification buys a state is procedural. Where chapter 154 applies, the federal habeas filing deadline for a prisoner under sentence of death shrinks from one year to <b>180 days</b> (28 U.S.C. 2263), the scope of federal review narrows (2264), the circumstances in which a federal court may stay an execution tighten (2262), and the federal courts themselves get deadlines to decide (2266). Texas carries out more executions than any other state, so the clock now attaches to the largest capital docket in the country.</p>
+
+  <p>Texas first asked in a letter of <b>11 March 2013</b>. Comment periods ran in November and December 2017 and then nothing happened for nine years, until the Texas Attorney General wrote again on <b>4 December 2026</b> to restate the request. The notice says that letter contained nothing not already public and was relied on only as evidence that Texas had not abandoned its request.</p>
+
+  <p>Four requests are still pending at the Office of Legal Policy: <b>Alabama, Florida, Ohio and Oklahoma</b>. Florida is this reader's state.</p>
+
+  <div class="div">
+    <b class="lbl">Where the sources disagree</b>
+    <p><b>The point in dispute is who gets to ask whether the mechanism works in practice, not whether it exists on paper.</b> This is a dispute about law, with a factual core: many commenters argued the Attorney General must deny certification where counsel are appointed late or represent badly, citing pre-2006 decisions such as <i>Spears v. Stewart</i> and <i>Tucker v. Catoe</i>. The notice rejects that, holding that the 2006 amendments moved only the <i>systemic</i> question to the Attorney General.</p>
+    <p><b>Why each side lands where it does.</b> The Department is reading its own jurisdiction, and reading it narrowly is the reading that lets it certify. The commenters are capital defence organisations whose evidence is case-specific because that is the evidence they have. Both are arguing from the same 2006 text, which says there are &ldquo;no requirements for certification&hellip;other than those expressly stated&rdquo; &mdash; language Congress added precisely because courts had been denying chapter 154 on grounds outside the statute.</p>
+    <p><b>What it means for you.</b> The statute supports the Department on who decides the systemic question. It does not end the practice fight, and the notice does not claim it does: chapter 154's benefits still apply in an individual case only if counsel was actually appointed under the certified mechanism, validly waived, retained, or the prisoner was not indigent (2261(b)(2)). So the argument about how Texas actually appoints and pays counsel moves into individual district court cases rather than disappearing. Two observables settle the rest: a petition for review in the <b>D.C. Circuit</b>, which reviews certifications de novo under 2265(c), and the first Texas case in which a district court applies the 180-day limit to a petitioner who relied on the one-year rule.</p>
+  </div>
+
+  <details>
+    <summary>Dig deeper &mdash; how a 1996 statute came to be administered by a December 2026 delegation order</summary>
+    <p>Chapter 154 came out of the <b>Powell Committee</b>, a 1989 proposal under Justice Lewis Powell to shorten repetitive capital litigation while filling a real gap: states were not reliably providing counsel for state postconviction review, the stage at which most ineffective-assistance claims must first be raised. Congress enacted it in the Antiterrorism and Effective Death Penalty Act of 1996 as a bargain &mdash; a state that funds competent postconviction counsel gets faster, narrower federal review of the sentences those lawyers litigate.</p>
+    <p>For its first decade the bargain was adjudicated by federal courts case by case, and they mostly found states had not held up their end. The Ninth Circuit rejected California's mechanism in <i>Ashmus</i> because its competency standards were not in a statute or a rule of the state's highest court; it accepted Arizona's in <i>Spears</i> but still declined to apply the expedited procedures because counsel had been appointed late. The 2005 PATRIOT reauthorisation, enacted in 2006, overrode both results: it moved the determination to the Attorney General, added the &ldquo;no other requirements&rdquo; clause, and made review de novo in the D.C. Circuit alone.</p>
+    <p>Even so, almost nothing happened for eighteen years. The implementing regulations date to 2013. Only Arizona had been certified, in April 2020, until <b>Tennessee</b> in July 2026. The Department has a proposal pending since March 2026 to amend the 2013 regulations, and an Office of Legal Counsel opinion of February 2026 reconsidering state appointment procedures &mdash; neither of which is final, so the 2013 rules governed today's decision.</p>
+    <p>The practical content of 180 days is easy to understate. Under the ordinary rule a prisoner has a year from the end of direct review, tolled while a state postconviction petition is pending. Under 2263 the period is 180 days, running from the conclusion of direct review and tolled the same way, with a single 30-day extension available for good cause. Texas's own scheme front-loads the work: the trial court must find indigency immediately after judgment and appoint counsel within 30 days, and counsel then has 180 days from appointment, or 45 days after the state's direct-appeal brief, whichever is later, to file in state court. The Department's answer to the timing objection is that in Texas the state petition is usually filed before the federal clock even starts, so the shorter federal window arrives after the heavy lifting is done. That is true of the ordinary case and says least about the cases that matter &mdash; the ones where appointment slipped, counsel withdrew, or the state petition was dismissed as untimely.</p>
+    <p>What to watch: whether Alabama, Florida, Ohio or Oklahoma follow in the next weeks; whether any organisation petitions the D.C. Circuit within the review window; and whether the Department finalises the March 2026 regulatory amendments, which would change the standard the next certification is measured against.</p>
+  </details>
+
+  <p class="sources">Sources: Justice Department, <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/545.txt">Certification of Texas Capital Counsel Mechanism</a>, FR Doc. 2026-26545, filed 29 December for publication 30 December (read in full); <a href="https://www.justice.gov/olp/pending-requests-final-decisions">Office of Legal Policy, Pending Requests &amp; Final Decisions</a>; <a href="https://www.federalregister.gov/documents/2026/12/28/2026-26349/certification-of-mississippi-capital-counsel-mechanism">Certification of Mississippi Capital Counsel Mechanism</a>, 28 December. No newsroom reached this run carried either certification.</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Should this brief open a standing watch on the four pending states &mdash; Alabama, Florida, Ohio, Oklahoma &mdash; and report each certification as it files?</p>
+      <label><input type="radio" name="q_tx_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_tx_1" value="florida"> Only Florida</label>
+      <label><input type="radio" name="q_tx_1" value="no"> No</label></div>
+    <div class="q"><p>Two certifications ran as leads in three days. Is that the right weight for a procedural change in capital cases, or too much?</p>
+      <label><input type="radio" name="q_tx_2" value="right"> Right weight</label>
+      <label><input type="radio" name="q_tx_2" value="less"> Too much</label>
+      <label><input type="radio" name="q_tx_2" value="more"> Should get more</label></div>
+    <div class="q"><p>This story was found in a filing list and carried by no newsroom. More finds of that kind?</p>
+      <label><input type="radio" name="q_tx_3" value="more"> More</label>
+      <label><input type="radio" name="q_tx_3" value="same"> Current balance is right</label></div>
+  </fieldset>
+</article>
+<article id="genius">
+  <h2>Three weeks before the ban bites, Treasury writes the rules for state stablecoin regimes</h2>
+  <p class="meta"><span class="beat">US financials</span><span class="conf-p">Primary source</span><span>Follow-up</span></p>
+
+  <p>Treasury filed its final rule this morning on when a state regulatory regime for payment stablecoins counts as &ldquo;substantially similar&rdquo; to the federal one under section 4(c) of the <b>GENIUS Act</b>. It publishes tomorrow as FR Doc. 2026-26548 and takes effect on publication &mdash; except for the part that matters most, a new 12 CFR part 1523, which is effective <b>18 January 2027</b>. That is the day the Act's section 3(a) prohibition on unpermitted stablecoin issuance starts to bite, eighteen months after enactment.</p>
+
+  <p>The rule does two things. It sorts the statutory standards into <b>uniform</b> requirements a state must match without deviation &mdash; the ban on paying yield to holders, anti-money-laundering and sanctions programmes, the prohibition on rehypothecating reserves, monthly reserve publication, the tying and deceptive-name bans, audits, the limits on non-financial public companies issuing &mdash; and <b>state-calibrated</b> ones a state may set itself, including additional reserve assets, redemption limits, capital, liquidity and risk management. Treasury also read substantial similarity against the whole statute rather than section 4(a) alone, so state regimes must be consistent with the transition, licensing, supervision, custody and insolvency provisions too.</p>
+
+  <p>And it grandfathers the issuers already trading. An entity that was <b>approved by a state stablecoin regulator and actually issuing before 1 December 2026</b> may keep issuing after 18 January without violating section 3(a) &mdash; but only in the ordinary course of its business as of that date, and in no event more than <b>200 per cent</b> of the new stablecoins it issued between 1 December 2025 and 30 November 2026. The shelter ends at the earliest of 18 January 2028, approval or final denial of its state's certification by the Stablecoin Certification Review Committee, loss of its state approval, or breach of the cap.</p>
+
+  <p>Treasury received about 61 comments on the principles and about 20 on the safe harbour question. The state route is capped by statute at <b>$10 billion</b> of consolidated outstanding issuance; above that an issuer must go federal.</p>
+
+  <div class="div">
+    <b class="lbl">Where the sources disagree</b>
+    <p><b>The point in dispute is whether a safe harbour was needed at all, which is a disagreement about what the statute already says.</b> One group of commenters argued the Act protects state-licensed issuers on its own terms until a certification is finally denied, so no relief was required; another argued that state licensing alone never establishes GENIUS-standard prudential supervision and that a blanket exemption during the administrative gap would hollow out the Act. Both read the same section 3 and 4(c).</p>
+    <p><b>Why each side lands where it does.</b> The first group is largely issuers and the states that license them, and its reading is the one under which nobody has to stop trading on 18 January. The second group is drawn from banking interests and from commenters focused on consumer protection, whose exposure is to an issuer that fails while nominally sheltered. The mundane explanation for the fight is calendar arithmetic rather than principle: Treasury only finalised its principles today, states cannot conform regimes to principles that did not exist, and the certification process then runs a year under section 4(c).</p>
+    <p><b>What it means for you.</b> Treasury did not adopt either reading. It granted relief, which answers the timing complaint, and conditioned it on a licence held before 1 December and a hard 200 per cent issuance cap, which answers the hollowing-out complaint. The legal question &mdash; whether an uncertified state-licensed issuer was ever exposed to section 3(a) &mdash; is left open and will be settled by an enforcement decision or a court, not by this rule. What to watch is narrower and nearer: <b>which states file certifications before 18 January</b>, and whether any sizeable state-licensed issuer is close enough to its 200 per cent ceiling that growth, not law, is what forces it to seek a federal charter.</p>
+  </div>
+
+  <details>
+    <summary>Dig deeper &mdash; the committee, the clock, and why the cap is the operative constraint</summary>
+    <p>The Stablecoin Certification Review Committee is small and political by design: the Secretary of the Treasury chairs it, with the Chair of the Federal Reserve &mdash; or the Vice Chair for Supervision, if the Chair delegates &mdash; and the Chair of the FDIC. It issued an interim final rule on <b>30 September 2026</b> setting out the forms and procedures for reviewing state certifications and asked for comment, which it has not yet acted on. So the body that decides whether a state regime qualifies is still finalising how it will be asked.</p>
+    <p>The sequencing problem that produced the safe harbour is worth stating plainly, because it recurs across this administration's financial rulemaking. The statute set a fixed outside date for its central prohibition. The agencies then took eighteen months to write the rules that tell the states what to build: Treasury's advance notice came in September 2025, its proposal in April 2026, the OCC's final rule on 23 October 2026, and these principles today. A state that wanted to be certified on day one would have had to guess what Treasury would require, and several commenters said plainly that their states were waiting for exactly this document before legislating. The safe harbour is the cost of that delay, paid for by issuers in the form of a growth cap.</p>
+    <p>The cap deserves attention because it is the part of the rule that will actually bind. Two hundred per cent of the prior year's <i>new</i> issuance is generous for a flat business and punitive for a growing one; an issuer that doubled in 2026 and expects to double again in 2027 runs out of shelter partway through the year even if its state's certification is still pending. The five factors Treasury listed for the &ldquo;ordinary course&rdquo; test point the same way &mdash; new issuance delivered to existing counterparties, supporting business lines the issuer already ran, or mandated by lawful order, all count in its favour; expansion into new customers and new uses does not.</p>
+    <p>Two other features are worth keeping. Treasury clarified that states may <i>exceed</i> the federal framework within boundaries, but that additional state requirements must not conflict with any part of the Act or other federal law &mdash; which is a preemption rule written as a similarity rule, and the place where a state consumer-protection statute will eventually be tested. And the rule carries a full severability clause, the standard signal that the drafters expect to be sued.</p>
+    <p>One comment in the file asked Treasury not to recognise any entity domiciled in the Commonwealth of the Northern Mariana Islands or on Tinian as a qualified issuer until identified supervisory, audit and reserve deficiencies are independently verified. Treasury did not address that request in the principles; it is a reminder that the state pathway includes territories, and that the weakest link in a fifty-plus-jurisdiction system is where the pressure will be applied.</p>
+  </details>
+
+  <p class="sources">Sources: Department of the Treasury, <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/548.txt">GENIUS Act Broad-Based Principles&hellip;and Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers</a>, FR Doc. 2026-26548, filed 29 December for publication 30 December, RIN 1505-AC90 and 1505-AC95 (read in full, including the final regulatory text at 12 CFR 1521 and 1523).</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Is the right cadence on the GENIUS Act rulebook &mdash; each final rule as it files, or one piece when the 18 January prohibition actually takes effect?</p>
+      <label><input type="radio" name="q_gn_1" value="each"> Each rule</label>
+      <label><input type="radio" name="q_gn_1" value="date"> Wait for 18 January</label></div>
+    <div class="q"><p>This story is built entirely from the rule text, with no market reaction in it. Is that the right way to cover a financial rulemaking for you?</p>
+      <label><input type="radio" name="q_gn_2" value="yes"> Yes, the document is the story</label>
+      <label><input type="radio" name="q_gn_2" value="market"> Add the market reaction</label></div>
+  </fieldset>
+</article>
+<article id="iran">
+  <h2>Washington asked for talks and would not discuss the blockade; Tehran says that is not diplomacy</h2>
+  <p class="meta"><span class="beat">Geopolitics</span><span class="conf-p">Independent corroboration</span><span>New subject</span></p>
+
+  <p>Iran's foreign ministry spokesman <b>Esmaeil Baghaei</b> said at his weekly press conference on Monday that there will be no negotiation with the United States unless sanctions are lifted and the American naval blockade of Iranian ports ends. He was answering an American offer of direct talks that, on his account, explicitly excluded both subjects. &ldquo;Is this negotiation? This is not diplomacy,&rdquo; he said.</p>
+
+  <p>The offer is now reasonably well established. A senior Iranian official told Reuters that Washington proposed direct talks earlier this month; Axios reported that Vice President <b>JD Vance</b> and Treasury Secretary <b>Scott Bessent</b> sent a written message urging contact &ldquo;within days&rdquo; to avoid escalation, dated 5 December and delivered around the 10th, and that it offered no upfront relief on sanctions or the blockade. The White House, the Vice President's office and the Treasury have not responded to requests for comment and have not denied it.</p>
+
+  <p>Iran's reply, as relayed by its own officials, is a list. Iranian state television cited a security official saying the US request arrived through Qatar, the United Arab Emirates and Iraq, and that Tehran answered that talks would begin, and the Strait of Hormuz would reopen, if <b>seven conditions</b> were met &mdash; among them an end to fighting on all fronts, the lifting of the blockade and of oil sanctions, and the release of frozen Iranian assets. Baghaei said Iran's written proposal stands and contains &ldquo;no irrational requests&rdquo;.</p>
+
+  <p>The blockade is the whole negotiation. The United States imposed it on Iranian ports in April, lifted it in June under a preliminary agreement, and reinstated it in July when that agreement collapsed; Iranian seaborne crude exports have gone from roughly 1.8 million barrels a day before the war to approximately nothing. An offer that puts the blockade off the agenda is an offer to discuss everything except the instrument that produced the leverage.</p>
+
+  <div class="div">
+    <b class="lbl">Where the sources disagree</b>
+    <p><b>The point in dispute is the form and the route: a letter from two named American principals, or a message.</b> This is a factual dispute with a small surface. Baghaei said Iran received &ldquo;a message from US officials three weeks ago, not a letter&rdquo;. Iranian state TV, the same day, cited a security official describing a letter carried through Qatar, the UAE and Iraq. Axios reported a letter from Vance and Bessent sent via intermediaries after Qatar declined to carry it.</p>
+    <p><b>Why the accounts split.</b> Reach for the mundane explanation first, and here there are two. Timing: a 5 December document delivered about the 10th is three weeks before Baghaei spoke, so &ldquo;three weeks ago&rdquo; and &ldquo;early December&rdquo; describe the same event. And a diplomatic note passed through three capitals genuinely can be characterised as a message by its recipient and a letter by the officials who drafted it. Interest explains the emphasis rather than the facts: conceding a letter from the Vice President concedes a channel Tehran publicly says does not exist, while the security official briefing state television is demonstrating that Washington came asking.</p>
+    <p><b>What it means for you.</b> Treat as established that a written American proposal for direct talks reached Tehran in the first half of December and that Iran has not accepted it; treat the courier list and the word &ldquo;letter&rdquo; as unsettled detail that changes nothing. What would resolve it is a named intermediary government confirming transmission, or the text. The consequential observable is not the paperwork but the agenda: <b>whether the United States ever puts blockade relief on the table</b>. Until it does, the two positions are not close, and the shipping campaign that fills the rest of this issue is the medium the argument is being conducted in.</p>
+  </div>
+
+  <details>
+    <summary>Dig deeper &mdash; why &ldquo;within days&rdquo; and why Tehran can say no</summary>
+    <p>The urgency in the American message is the tell. &ldquo;Within days&rdquo; is not how a government schedules a negotiation it expects to run for months; it is how a government behaves when it believes something is about to happen that talks would make harder to explain. The strikes on Cuba this week, justified in part by the security of American energy exports, sit in the same week as this exchange, and the administration has been publicly weighing how much further to take the Gulf campaign.</p>
+    <p>Tehran's ability to refuse rests on an unpleasant arithmetic. Its seaborne oil revenue is already near zero, so the marginal cost of continued blockade is small, while the cost of accepting talks framed as excluding the blockade is the public admission that the blockade is permanent. Meanwhile the attacks on commercial shipping impose costs on everyone who moves cargo through the Gulf, and those costs are the only pressure Iran still applies. A negotiation that begins with the blockade intact and the attacks suspended would disarm the one instrument it has.</p>
+    <p>The seven conditions are worth reading as a sequence rather than a wish list. An end to fighting on all fronts, lifting of the blockade, lifting of oil sanctions and release of frozen assets are the four that have been reported; they are ordered from the cheapest for Washington to the most expensive, and the asset release is the one that requires either a court or a statute. Nothing in the reported list addresses the nuclear programme or security guarantees, which are the two questions the United States says the talks would be about. That is the real gap: each side is proposing an agenda consisting of the other's concessions.</p>
+    <p>Two cautions. Everything here about the Iranian reply comes from Iranian officials speaking to Iranian outlets or to Reuters, and the American side of the exchange comes from a single reporting outlet's account of a document this brief has not read. And the phrase &ldquo;seven conditions&rdquo; has been reported with only four of them specified, so three are unaccounted for; do not treat the list as complete.</p>
+    <p>What to watch: any American statement that puts blockade relief, even conditionally, into the agenda; any third government confirming it carried the message; and whether the attack tempo in the Gulf changes in either direction, which is the only measurement either party is actually taking.</p>
+  </details>
+
+  <p class="sources">Sources: Reuters report of Baghaei's 28 December press conference, carried in full by <a href="https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/">gCaptain</a>; <a href="https://www.aljazeera.com/">Al Jazeera</a>'s live coverage of Iranian statements the same day. The Vance&ndash;Bessent document is Axios reporting, reached through search and not read in the original; the 1.8 million barrel figure is an IMF assessment cited in secondary accounts.</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This brief has not previously carried the Vance&ndash;Bessent approach, which broke on 27 December. Should it flag its own two-day lag when it picks a story up late?</p>
+      <label><input type="radio" name="q_ir_1" value="yes"> Yes, always</label>
+      <label><input type="radio" name="q_ir_1" value="no"> No, just run the story</label></div>
+    <div class="q"><p>Follow the diplomatic track as its own thread, separate from the shipping campaign?</p>
+      <label><input type="radio" name="q_ir_2" value="separate"> Separate thread</label>
+      <label><input type="radio" name="q_ir_2" value="together"> Keep them as one story</label></div>
+    <div class="q"><p>Is the Iran coverage in this brief at the right volume?</p>
+      <label><input type="radio" name="q_ir_3" value="right"> About right</label>
+      <label><input type="radio" name="q_ir_3" value="more"> More</label>
+      <label><input type="radio" name="q_ir_3" value="less"> Less</label></div>
+  </fieldset>
+</article>
+<article id="cuba">
+  <h2>The Security Council met on Havana, and the War Powers clock runs out tomorrow</h2>
+  <p class="meta"><span class="beat">US politics &amp; policy</span><span class="conf-p">Independent corroboration</span><span>Follow-up</span></p>
+
+  <p>The UN Security Council held an emergency session at 10am today on Monday's American strikes on Cuba, requested by Cuba with Russian and Chinese support. Secretary-General <b>Ant&oacute;nio Guterres</b> told it the strikes violated international law and said all concerned must step back from further military action. Russia, China and France were critical; the United States defended the operation, with National Security Adviser Mike Waltz saying the President was right to order it. Guterres has three days left in office: the General Assembly appointed <a href="2026-12-24.html#s-un">Catherine Pollard as caretaker Secretary-General from 1 January</a> after the Council failed, for the first time since 1961, to agree on a successor.</p>
+
+  <p>The administration has added an economic rationale since <a href="2026-12-28.html#cuba">this brief led on the strike yesterday</a>. Energy Secretary <b>Chris Wright</b> posted that &ldquo;the waters surrounding Cuba are critical to American energy security&rdquo;, and the White House circulated a graphic noting that 94 per cent of US liquefied natural gas exports leave from Gulf Coast terminals, that both maritime exits from the Gulf pass near Cuba, and that the United States supplied 59 per cent of the European Union's LNG imports in the first half of 2026. The President said Cuba had drones capable of reaching the United States &ldquo;in a matter of minutes&rdquo;. Cuba denies having any such programme and says its forces are at full combat readiness.</p>
+
+  <p>The procedural test this brief named yesterday has not been met. Section 1543 of the War Powers Resolution requires a written report to the Speaker and the President pro tempore within <b>48 hours</b> of forces being introduced into hostilities, setting out the circumstances, the authority relied on and the estimated scope and duration. No such report has been publicly confirmed as filed. The 48 hours from a predawn Monday strike expire tomorrow, <b>Wednesday 30 December</b>. Outgoing Republican Representative <b>Brian Fitzpatrick</b> has called the strike unauthorised; Senate Democrats say they will move a war powers resolution when the new Congress convenes.</p>
+
+  <div class="div">
+    <b class="lbl">Where the sources disagree</b>
+    <p><b>The point in dispute is whether the stated threat exists, and it is a dispute about facts that the administration alone can settle.</b> The operational justification given on Monday was a Cuban weapons programme involving drones and torpedoes, plus intelligence activity on the island. The energy justification &mdash; shipping lanes, LNG exits from the Gulf &mdash; arrived afterwards, in a Cabinet secretary's social media post and a White House graphic rather than in the announcement itself.</p>
+    <p><b>What each account rests on.</b> No evidence has been produced that Cuba was preparing to attack commercial shipping or American energy exports, and the administration has not published any. The two export statistics are, so far as can be checked, accurate: Gulf Coast terminals do dominate US LNG and the Straits of Florida and the Yucat&aacute;n Channel are the two ways out. Accuracy is not the issue with them &mdash; relevance is. A true statement about where tankers sail is not a statement about anyone's intention to stop them, and the sequence (strike first, geography after) is the pattern of a rationale assembled to fit rather than a threat assessment acted upon.</p>
+    <p><b>What it means for you.</b> Hold the drone-and-torpedo claim as asserted and unverified, and the energy figures as true and non-probative. The document that would resolve both is the one now due: a section 1543 report must state the authority relied on, and an Article II self-defence claim written down is a narrower thing than the same claim made at a press conference. If no report is filed by tomorrow, that is itself the finding, and it is the observable this brief will score against &mdash; not loosened after the fact, which is the mistake this file made on Guantanamo and recorded on 28 December.</p>
+  </div>
+
+  <p class="sources">Sources: <a href="https://www.cbc.ca/news/world/livestory/trump-us-cuba-strike-international-response-9.7476232">CBC's live coverage</a> of the Security Council session; <a href="https://www.aljazeera.com/">Al Jazeera</a> on the Council and on Cuban and third-country reaction; <a href="https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/">gCaptain</a> for Wright's statement and the White House graphic; <a href="https://www.factcheck.org/2026/12/did-trump-need-congressional-authorization-for-military-strike-on-cuba/">FactCheck.org</a> on the War Powers Resolution requirement; <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29">Wikipedia's current-events page</a> for the Nicosia protest. <a href="https://press.un.org/en">The UN press service</a> index was checked and carries no release on the session yet; its individual release pages returned a browser challenge to this client.</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Should this brief keep scoring its own named observables in public, including when the test is not met?</p>
+      <label><input type="radio" name="q_cu_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_cu_1" value="no"> No</label></div>
+    <div class="q"><p>Cuba has led two issues running. Keep it leading while it develops, or move to a daily short unless something structural changes?</p>
+      <label><input type="radio" name="q_cu_2" value="lead"> Keep leading</label>
+      <label><input type="radio" name="q_cu_2" value="short"> Move to a short</label></div>
+  </fieldset>
+</article>
+
+<article id="minimax">
+  <h2>A lab says automated attacks beat its own defences, then sold the fix</h2>
+  <p class="meta"><span class="beat">AI &amp; tech industry</span><span class="conf-p">Single-sourced</span><span>New subject</span></p>
+
+  <p>The Shanghai model developer <b>MiniMax</b> published an account of its own internal red-teaming this week saying that simulations of automated, AI-driven attacks produced numerous intrusions deep into its internal network, at a &ldquo;penetration speed far exceeding expectations&rdquo;. Conventional defences generated alerts throughout and did not stop them. After more than two weeks of remediation the company says it changed its security architecture and stood up a continuous round-the-clock self-inspection mechanism, and it argues that network isolation and identity verification are no longer adequate protection for critical systems on their own.</p>
+
+  <p>On 28 December it launched an enterprise cybersecurity product built on its own models and on that offensive and defensive work.</p>
+
+  <p>The technical claim is the interesting part and it is also the unverifiable part. What a company calls a simulated intrusion into its own network is defined entirely by the company, and &ldquo;penetration speed&rdquo; has no agreed measurement. But the direction of the claim is costly to make: a frontier developer saying its segmentation and identity controls were traversed faster than its people could respond is not flattering, and it is specific enough to be checked by anyone it sells to.</p>
+
+  <p>For this reader the relevance is not Chinese. The control set MiniMax says failed &mdash; network segmentation, identity verification, alert-driven response &mdash; is the same control set American banks, hospitals and federal agencies rely on, and three Dutch banks spent today with savings and municipal payment services switched off while they work out whether someone got in (<a href="#s-dutch">below</a>). The Dutch central bank warned last month that faster-developing AI will make attacks quicker and more damaging, and that systems will therefore be taken down pre-emptively more often. That is a supervisory forecast, and this is a vendor's account of what the forecast looks like from inside.</p>
+
+  <div class="div">
+    <b class="lbl">Where the sources disagree</b>
+    <p><b>The point in dispute is what kind of document this is: a safety disclosure or a product launch.</b> This is a disagreement about significance, not facts &mdash; both descriptions are accurate. The company admitted something damaging and specific, and it did so days before shipping a product that the admission makes the case for.</p>
+    <p><b>Why both readings are available.</b> The mundane explanation is sequencing. A company that red-teams itself hard, finds something, spends a fortnight fixing it and then productises the capability will announce in exactly this order, because that is the order the work happened in. The uncharitable explanation requires the finding to be exaggerated, and nothing in the account is implausible on its face to anyone who has watched automated tooling move through a flat internal network.</p>
+    <p><b>What it means for you.</b> Take the technical claim as a vendor's self-report, which is weak evidence, and the commercial motive as established, which does not make the self-report false. The useful posture is to treat it as a hypothesis with a cheap test: ask whether the same thing happens where you are, rather than whether MiniMax is telling the truth. What would settle it is an outside evaluator reproducing the result, or a customer willing to name the failure modes it found. One aggregator has linked the finding to a delay in open-sourcing the company's M4 model; the company has not made that link and it is not used here.</p>
+  </div>
+
+  <p class="sources">Sources: <a href="https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences">South China Morning Post</a>, reporting the company's own WeChat account, reached through its <a href="https://www.scmp.com/">front page</a> this run; corroborating trade coverage reached by search. The company statement itself was not read in the original. Dutch material: <a href="https://nos.nl/artikel/2645777-storing-bij-drie-banken-raakt-spaarders-en-gemeenten-vier-vragen-en-antwoorden">NOS</a> (translated; paraphrase throughout).</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Is a Chinese lab's self-report on its own security worth a lead slot in a brief centred on US exposure?</p>
+      <label><input type="radio" name="q_mm_1" value="yes"> Yes</label>
+      <label><input type="radio" name="q_mm_1" value="short"> Short item at most</label>
+      <label><input type="radio" name="q_mm_1" value="no"> Not at all</label></div>
+    <div class="q"><p>Open a thread on AI-assisted intrusion against the labs themselves, distinct from the existing thread on campaigns against third parties?</p>
+      <label><input type="radio" name="q_mm_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_mm_2" value="no"> No, keep one thread</label></div>
+  </fieldset>
+</article>
+<article id="pierpass">
+  <h2>A $317 million fee at Los Angeles and Long Beach goes under investigation</h2>
+  <p class="meta"><span class="beat">Trade &amp; the consumer channel</span><span class="conf-p">Single-sourced</span><span class="under">Underreported</span><span>New subject</span></p>
+
+  <p>The Federal Maritime Commission has opened an investigation into the terminal access fees and truck congestion policies set by the container terminal operators at the ports of <b>Los Angeles and Long Beach</b>, asking whether the arrangement still complies with federal shipping law. The target is the West Coast Marine Terminal Operators Agreement and the programme its members run through <b>PierPass</b>.</p>
+
+  <p>Specifically, the Commission is revisiting a change it cleared itself. The original OffPeak programme, launched in 2005, paid for night and Saturday gates at the twelve container terminals by charging a Traffic Mitigation Fee on daytime container moves &mdash; so moving a box at night was free and moving it at midday cost money. <b>PierPass 2.0</b>, introduced in November 2018 after operators complained about congestion at shift changes, scrapped that: it charges a flat fee across all operating hours and runs a truck appointment system instead. The Commission says the data indicate the appointment system has been less effective than free off-peak access at moving demand off the peak, and has contributed to more congestion, longer truck turn times and higher transport costs.</p>
+
+  <p>The numbers are large and public. The fee stands at <b>$40.63 per twenty-foot equivalent unit</b> and $81.26 for larger containers, after a 4.77 per cent increase in August 2026. PierPass's 2025 financial report shows <b>$316.8 million</b> of fee revenue, of which $306.4 million was distributed to the member terminal operators; a cost analysis PierPass commissioned put the incremental cost of providing off-peak service at about $345 million.</p>
+
+  <p>This lands on the reader as a price. The mitigation fee is paid at the terminal and passed down to the cargo owner, which is to say to whoever buys the goods in the box. A regulator asking whether a third of a billion dollars a year still buys the congestion relief it was imposed to buy is asking about the landed cost of imports through the country's busiest container complex.</p>
+
+  <p>On sourcing: the investigation is reported by one maritime trade outlet, describing a Federal Register notice published today. The Federal Register returns <b>no documents at all published on 29 December</b> and no PierPass document in its archive, and the Commission's own site carried nothing when checked this afternoon. PierPass's site confirms the structure but not the case. The fee, the revenue and the programme history stand up; the opening of the investigation rests on a single account until a docket number appears.</p>
+
+  <p class="sources">Sources: <a href="https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/">gCaptain</a>, 29 December; <a href="https://www.pierpass.org/">PierPASS</a> and the West Coast MTO Agreement's own description of the OffPeak programme; <a href="https://www.fmc.gov/">Federal Maritime Commission</a> home page, checked this run with no notice posted; Federal Register API, which returned zero documents published 29 December and no PierPass match.</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>This ran as a lead on one trade outlet's account because the underlying notice could not be reached. Right call, or should a single-sourced story stay below the line?</p>
+      <label><input type="radio" name="q_pp_1" value="lead"> Right call</label>
+      <label><input type="radio" name="q_pp_1" value="short"> Should have been a short</label></div>
+    <div class="q"><p>Track port and terminal fees as a standing thread, given they end up in import prices?</p>
+      <label><input type="radio" name="q_pp_2" value="yes"> Yes</label>
+      <label><input type="radio" name="q_pp_2" value="no"> No</label></div>
+  </fieldset>
+</article>
+
+<article id="hormuz">
+  <h2>The Treasury Secretary said there are no mines; four days later CENTCOM destroyed another mine-layer</h2>
+  <p class="meta"><span class="beat">Geopolitics &amp; energy</span><span class="conf-p">Independent corroboration</span><span>Follow-up</span></p>
+
+  <p>US Central Command says that on <b>28 December</b> a military aircraft destroyed an uncrewed surface vessel with precision munitions in the Strait of Hormuz, after the Islamic Revolutionary Guard Corps launched it from Iran's central coast; the drone was suspected of attempting to lay mines. It is the latest of several such strikes in recent weeks.</p>
+
+  <p>On Christmas Eve the Treasury Secretary, <b>Scott Bessent</b>, had written that the IRGC leadership &ldquo;is lying when it claims that oil tankers are hitting mines in the Strait of Hormuz&rdquo;, that Operation Epic Fury sank the entire Iranian navy, and that the Iranian armada now consists of local fishing boats.</p>
+
+  <p>The measurements, which matter more than either statement, got worse over the holiday. The Joint Maritime Information Center's Sunday advisory added six attacks, taking confirmed vessel-related maritime security incidents since <b>1 March to 251</b>. The International Maritime Organization's separate tally, as of 26 December, stands at <b>184 incidents and 32 seafarer deaths</b> since the crisis began. Two seafarers were killed and three injured aboard the Nicaragua-flagged tanker <b>Al Tarf</b>, struck in the Gulf of Oman on Christmas Eve; India had reported thirteen Indian crew aboard. Attacks continued on Christmas Day and on 26 December, and a tug and the cargo ship <i>Fei Jing</i> were hit separately.</p>
+
+  <p>Traffic remains far below pre-war levels. JMIC recorded <b>105 US-facilitated transits between 24 and 26 December</b>, about 35 a day, while roughly <b>149 commercial vessels sat stationary at anchorages east of the strait</b> on Sunday. The queue is the better number: it counts owners who have brought a ship to the door and declined to go through.</p>
+
+  <div class="div">
+    <b class="lbl">Where the sources disagree</b>
+    <p><b>The point in dispute is narrower than it looks, and it is about characterisation.</b> Bessent's claim is about <i>successful</i> mine strikes on merchant hulls. CENTCOM's operations are about <i>attempts</i> to lay mines. Those are different propositions and both are supported: JMIC says Iranian claims that tankers struck mines remain uncorroborated by any official or national authority, CENTCOM maintains the recognised shipping routes have been cleared, and CENTCOM also keeps announcing that it has destroyed mine-laying drones.</p>
+    <p><b>Why it reads as a contradiction.</b> Because of the rhetoric rather than the substance. &ldquo;The only mines in Iran are the underground ones&rdquo; is a claim about capability, not about confirmed hull damage, and a Treasury Secretary writing for a general audience four days before his own military shoots down a mine-layer invites the comparison. The vantage differs too: Bessent is rebutting Iranian information operations, CENTCOM is reporting interdictions, and neither is adjudicating the forensic question of what holed a particular ship.</p>
+    <p><b>What it means for you.</b> Believe that mine-laying attempts are a continuing, officially reported fact and that a confirmed mine strike on a merchant hull is not. The practical difference for anyone pricing Gulf freight is small &mdash; 251 incidents and 149 ships waiting do not become less expensive because the weapon was a projectile rather than a mine. What would settle the forensic question is a national authority or classification society attributing a specific hull breach to a mine. What would change the economics is a war-risk premium quoted for a named passage, which this brief has now been unable to obtain for more than three months.</p>
+  </div>
+
+  <details>
+    <summary>Dig deeper &mdash; which number to trust, and why the two official tallies differ</summary>
+    <p>Three counts are in circulation and they are not interchangeable. JMIC's 251 is <i>confirmed vessel-related maritime security incidents since 1 March</i> across the Gulf, the Strait and the Gulf of Oman. The IMO's 184 counts <i>confirmed maritime incidents since the outbreak of the Middle East crisis</i>, a different start date and a different inclusion rule, and adds 32 seafarer fatalities. The gap between 251 and 184 is definitional, not a discrepancy, and anyone reporting a single running total is mixing them. This brief's standing rule on bases applies: never pool a daily figure with a weekly one, and never pool two tallies with different start dates.</p>
+    <p>The transit figure needs the same care. One hundred and five transits over three days is a daily series averaging 35, and it cannot be compared with the weekly averages this file has used in past months. It also measures only US-facilitated movements, which is a subset chosen by whoever asked for escort, so it understates total traffic and overstates the share under protection.</p>
+    <p>The anchorage count is the one with the least interpretation in it. A ship stationary east of the strait has already been brought to the entrance by an owner who intended to transit and then decided not to. One hundred and forty-nine of those is a market judgment expressed in hulls, and it is consistent with everything else: owners are declining to enter rather than being turned back, which is the finding this brief first recorded in September and which has not changed since. It is also why escorting warships move the count less than underwriters do.</p>
+    <p>On the missing premium: the Joint War Committee was shown in September to publish dated decisions and to be reachable through trade press, and the International Group of P&amp;I clubs' 2027 reinsurance circular was found on 27 December in full text &mdash; but P&amp;I is third-party liability cover, not the hull war risk that spikes when a strait becomes dangerous, and the circular omits the per-gross-ton rate table it refers to. A quoted hull war-risk rate for a named Gulf passage remains the single most valuable outstanding item on this thread.</p>
+  </details>
+
+  <p class="sources">Sources: <a href="https://gcaptain.com/u-s-destroys-another-iranian-mine-laying-drone-days-after-trump-administration-dismisses-hormuz-mine-threat/">gCaptain</a>, carrying CENTCOM's 28 December statement and Bessent's 24 December posts; <a href="https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/">gCaptain</a> on the JMIC and IMO tallies, the <i>Al Tarf</i> and the transit and anchorage counts. UKMTO's incident-report page returned 404 to this client, so no advisory number is cited.</p>
+
+  <fieldset>
+    <legend>Tune the next issue</legend>
+    <div class="q"><p>Three months of failing to obtain a war-risk premium for a named passage. Keep chasing it and keep reporting the failure?</p>
+      <label><input type="radio" name="q_hz_1" value="yes"> Yes, keep chasing</label>
+      <label><input type="radio" name="q_hz_1" value="drop"> Drop it</label></div>
+    <div class="q"><p>Is the anchorage queue the right headline measurement for this thread, instead of the transit count?</p>
+      <label><input type="radio" name="q_hz_2" value="queue"> Yes, lead with the queue</label>
+      <label><input type="radio" name="q_hz_2" value="transits"> Keep the transit count</label>
+      <label><input type="radio" name="q_hz_2" value="both"> Both, always</label></div>
+  </fieldset>
+</article>
+<h2 class="section" id="also">Also today</h2>
+<p class="secnote">Everything else found in this run that is worth knowing and did not clear the lead bar. Each expands; each says at the end why it sits below the line. Nothing here is a link to be followed elsewhere &mdash; the substance is in the page.</p>
+
+<details class="short" id="s-curve">
+  <summary><b>Macro &amp; markets</b> &middot; The twenty-year Treasury yield closed above the thirty-year on every one of December's nineteen sessions, and the front end finished the month at its high.</summary>
+  <div>
+    <p>Treasury's par yield curve for <b>28 December</b>, the most recent published, puts the twenty-year at <b>5.47 per cent</b> and the thirty-year at <b>5.44</b>. That inversion at the very long end has held on all nineteen December sessions and on 120 of the year's 247 sessions. Over December the three-month bill rose from 4.32 to <b>4.50</b>, its high for the month, while the ten-year ended at 5.04, a touch below where it began.</p>
+    <figure>
+<svg viewBox="0 0 700 272" role="img" aria-label="Treasury 20-year constant maturity par yield, 2026">
+<title>Treasury 20-year constant maturity par yield, 2026</title>
+<line x1="46.0" y1="191.2" x2="686.0" y2="191.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="194.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">4.75</text>
+<line x1="46.0" y1="150.5" x2="686.0" y2="150.5" stroke="currentColor" stroke-width="1.1" stroke-dasharray="5 4"/>
+<text x="41.0" y="153.5" font-size="10" fill="currentColor" opacity="0.95" text-anchor="end">5.00</text>
+<line x1="46.0" y1="109.7" x2="686.0" y2="109.7" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="112.7" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.25</text>
+<line x1="46.0" y1="68.9" x2="686.0" y2="68.9" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="71.9" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.50</text>
+<line x1="46.0" y1="28.2" x2="686.0" y2="28.2" stroke="#9aa0a6" stroke-width="0.5" opacity="0.45"/>
+<text x="41.0" y="31.2" font-size="10" fill="currentColor" opacity="0.6" text-anchor="end">5.75</text>
+<line x1="46.0" y1="232.0" x2="686.0" y2="232.0" stroke="currentColor" stroke-width="0.8" opacity="0.6"/>
+<line x1="46.0" y1="232.0" x2="46.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="46.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jan</text>
+<line x1="98.0" y1="232.0" x2="98.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="98.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Feb</text>
+<line x1="147.5" y1="232.0" x2="147.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="147.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Mar</text>
+<line x1="204.7" y1="232.0" x2="204.7" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="204.7" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Apr</text>
+<line x1="261.9" y1="232.0" x2="261.9" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="261.9" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">May</text>
+<line x1="314.0" y1="232.0" x2="314.0" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="314.0" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jun</text>
+<line x1="368.6" y1="232.0" x2="368.6" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="368.6" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Jul</text>
+<line x1="425.8" y1="232.0" x2="425.8" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="425.8" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Aug</text>
+<line x1="480.5" y1="232.0" x2="480.5" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="480.5" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Sep</text>
+<line x1="535.1" y1="232.0" x2="535.1" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="535.1" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Oct</text>
+<line x1="589.7" y1="232.0" x2="589.7" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="589.7" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Nov</text>
+<line x1="639.2" y1="232.0" x2="639.2" y2="236.0" stroke="currentColor" stroke-width="0.6" opacity="0.5"/>
+<text x="639.2" y="248.0" font-size="10" fill="currentColor" opacity="0.6" text-anchor="middle">Dec</text>
+<path d="M46.0 181.4 L48.6 184.7 L51.2 183.1 L53.8 189.6 L56.4 184.7 L59.0 189.6 L61.6 186.3 L64.2 188.0 L66.8 194.5 L69.4 192.9 L72.0 184.7 L74.6 171.7 L77.2 179.8 L79.8 184.7 L82.4 186.3 L85.0 191.2 L87.6 184.7 L90.2 181.4 L92.8 183.1 L95.4 179.8 L98.0 174.9 L100.6 174.9 L103.2 173.3 L105.8 184.7 L108.4 183.1 L111.0 184.7 L113.6 194.5 L116.2 189.6 L118.8 202.6 L121.4 209.2 L124.0 210.8 L126.7 207.5 L129.3 209.2 L131.9 205.9 L134.5 210.8 L137.1 210.8 L139.7 210.8 L142.3 215.7 L144.9 220.6 L147.5 209.2 L150.1 207.5 L152.7 204.3 L155.3 197.8 L157.9 192.9 L160.5 199.4 L163.1 192.9 L165.7 179.8 L168.3 173.3 L170.9 168.4 L173.5 178.2 L176.1 181.4 L178.7 176.6 L181.3 179.8 L183.9 155.4 L186.5 161.9 L189.1 158.6 L191.7 166.8 L194.3 157.0 L196.9 152.1 L199.5 163.5 L202.1 170.0 L204.7 165.1 L207.3 170.0 L209.9 165.1 L212.5 168.4 L215.1 166.8 L217.7 171.7 L220.3 170.0 L222.9 168.4 L225.5 170.0 L228.1 176.6 L230.7 171.7 L233.3 166.8 L235.9 174.9 L238.5 174.9 L241.1 171.7 L243.7 171.7 L246.3 166.8 L248.9 170.0 L251.5 163.5 L254.1 163.5 L256.7 155.4 L259.3 155.4 L261.9 157.0 L264.5 148.8 L267.1 153.7 L269.7 163.5 L272.3 157.0 L274.9 161.9 L277.5 155.4 L280.1 147.2 L282.7 145.6 L285.3 148.8 L288.0 127.6 L290.6 127.6 L293.2 119.5 L295.8 134.2 L298.4 135.8 L301.0 140.7 L303.6 145.6 L306.2 148.8 L308.8 153.7 L311.4 153.7 L314.0 152.1 L316.6 155.4 L319.2 150.5 L321.8 153.7 L324.4 145.6 L327.0 142.3 L329.6 147.2 L332.2 143.9 L334.8 157.0 L337.4 153.7 L340.0 155.4 L342.6 163.5 L345.2 158.6 L347.8 165.1 L350.4 155.4 L353.0 157.0 L355.6 171.7 L358.2 171.7 L360.8 171.7 L363.4 173.3 L366.0 161.9 L368.6 155.4 L371.2 152.1 L373.8 152.1 L376.4 142.3 L379.0 139.0 L381.6 140.7 L384.2 137.4 L386.8 132.5 L389.4 135.8 L392.0 139.0 L394.6 135.8 L397.2 139.0 L399.8 130.9 L402.4 127.6 L405.0 122.7 L407.6 117.8 L410.2 121.1 L412.8 126.0 L415.4 132.5 L418.0 116.2 L420.6 114.6 L423.2 104.8 L425.8 113.0 L428.4 121.1 L431.0 121.1 L433.6 114.6 L436.2 117.8 L438.8 109.7 L441.4 109.7 L444.0 111.3 L446.7 117.8 L449.3 109.7 L451.9 101.5 L454.5 104.8 L457.1 122.7 L459.7 117.8 L462.3 109.7 L464.9 116.2 L467.5 124.4 L470.1 122.7 L472.7 121.1 L475.3 116.2 L477.9 111.3 L480.5 106.4 L483.1 106.4 L485.7 109.7 L488.3 109.7 L490.9 108.1 L493.5 104.8 L496.1 86.9 L498.7 88.5 L501.3 90.1 L503.9 85.2 L506.5 86.9 L509.1 98.3 L511.7 88.5 L514.3 96.6 L516.9 96.6 L519.5 77.1 L522.1 64.0 L524.7 62.4 L527.3 52.6 L529.9 46.1 L532.5 39.6 L535.1 46.1 L537.7 41.2 L540.3 36.3 L542.9 39.6 L545.5 34.7 L548.1 46.1 L550.7 44.5 L553.3 52.6 L555.9 57.5 L558.5 72.2 L561.1 73.8 L563.7 64.0 L566.3 73.8 L568.9 73.8 L571.5 98.3 L574.1 90.1 L576.7 93.4 L579.3 95.0 L581.9 83.6 L584.5 93.4 L587.1 95.0 L589.7 99.9 L592.3 93.4 L594.9 101.5 L597.5 106.4 L600.1 103.2 L602.7 103.2 L605.3 86.9 L608.0 72.2 L610.6 65.7 L613.2 67.3 L615.8 68.9 L618.4 78.7 L621.0 80.3 L623.6 95.0 L626.2 96.6 L628.8 96.6 L631.4 104.8 L634.0 91.8 L636.6 93.4 L639.2 75.4 L641.8 75.4 L644.4 73.8 L647.0 82.0 L649.6 83.6 L652.2 82.0 L654.8 93.4 L657.4 93.4 L660.0 101.5 L662.6 104.8 L665.2 106.4 L667.8 96.6 L670.4 83.6 L673.0 83.6 L675.6 78.7 L678.2 78.7 L680.8 77.1 L683.4 75.4 L686.0 73.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<circle cx="264.5" cy="148.8" r="3.1" fill="currentColor"/>
+<text x="264.5" y="142.3" font-size="10.5" fill="currentColor" text-anchor="middle">4 May &#183; 5.01</text>
+<circle cx="545.5" cy="34.7" r="3.1" fill="currentColor"/>
+<text x="545.5" y="24.7" font-size="10.5" fill="currentColor" text-anchor="middle">7 Oct &#183; 5.71 high</text>
+<circle cx="686.0" cy="73.8" r="3.1" fill="currentColor"/>
+<text x="42.0" y="12.0" font-size="10" fill="currentColor" opacity="0.6">per cent</text>
+</svg>
+      <figcaption>Twenty-year par yield, Treasury's own daily series, 2 January to 28 December 2026. Line at 5.00 per cent.</figcaption>
+    </figure>
+    <p>The hump has two candidate causes and a quiet week settles neither: a twenty-year trading cheap because few buyers want that tenor, or a thirty-year held down by investors who must own duration. A persistent inversion between twenty and thirty years is not a recession signal and not a Fed signal; it is a statement about the shape of issuance and who absorbs it.</p>
+    <p><b>Below the line because</b> nothing moved today: the 29 December print publishes after the close, there is no auction or data release attached, and this brief's settled rule is that a quiet long end gets a measurement, not a story.</p>
+    <p class="sources">Source: <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202612">Treasury Daily Par Yield Curve Rates</a>, December 2026 and the 2026 annual CSV; chart drawn from the issuer's series, not a vendor quote.</p>
+  </div>
+</details>
+
+<details class="short" id="s-occ">
+  <summary><b>US financials</b> &middot; The Comptroller of the Currency has turned its bank appeals process into a regulation, with an Appeals Board to decide cases and the Ombudsman moved aside to police retaliation.</summary>
+  <div>
+    <p>The OCC filed a final rule today, publishing tomorrow, that replaces the guidance under which banks have appealed material supervisory determinations since <b>OCC Bulletin 2013-15</b> with a binding regulation at 12 CFR part 4. Two changes carry the weight. An <b>Appeals Board</b> now decides appealed matters, where the Ombudsman previously did. And the Ombudsman is recast as a neutral facilitator of appeals and as the guard against retaliation and agency misconduct &mdash; which is an admission, written into the structure, that a bank deciding whether to contest an examiner's finding is weighing the risk of what happens next.</p>
+    <p>The appeals process dates to 1993 under Comptroller Eugene Ludwig and became a statutory requirement in the Riegle Community Development and Regulatory Improvement Act of 1994. Codifying it matters because guidance can be withdrawn by the agency that wrote it and a regulation cannot, without notice and comment. The rule takes effect 60 days after publication, so late February 2027.</p>
+    <p><b>Below the line because</b> it is process rather than outcome: it changes who hears a bank's appeal and what protections attend it, and the consequences show up only in the disposition of individual supervisory disputes, which are not public.</p>
+    <p class="sources">Source: Office of the Comptroller of the Currency, <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/516.txt">Bank Appeals Process</a>, final rule, FR Doc. 2026-26516, Docket ID OCC-2026-0001, RIN 1557-AF48, filed 29 December.</p>
+  </div>
+</details>
+
+<details class="short" id="s-trump-accounts">
+  <summary><b>US politics &amp; policy</b> &middot; The IRS finalised the mechanics of the $1,000 Trump Accounts contribution, setting the time and manner of the election that triggers it.</summary>
+  <div>
+    <p>Final regulations filed today implement section 6434 of the Internal Revenue Code, added by the 2025 reconciliation act, under which the Treasury makes a one-time <b>$1,000</b> contribution to the Trump account of an eligible child once an election is made for that child. The regulations set out when and how the election is made and what a processed election does. They are effective 60 days after publication; the applicability dates sit in the regulation itself at 26 CFR 301.6434-1(f).</p>
+    <p>The programme has been described by the administration in terms of a very large number of eligible children, and the brief has been tracking that estimate. What the regulation settles is the narrow and unglamorous part that determines whether the money moves: who may elect, by what instrument, and what happens once the IRS processes it. The accounts themselves are created under a separate code section, 530A.</p>
+    <p><b>Below the line because</b> it is the plumbing of an enacted programme rather than a change in who gets what. The consequential questions &mdash; take-up, whether the election reaches families who do not file, and what the accounts are invested in &mdash; are answered by data this brief does not yet have.</p>
+    <p class="sources">Source: Internal Revenue Service, <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/575.txt">Trump Accounts Contribution Pilot Program</a>, final regulations, TD 10062, RIN 1545-BS00, filed 29 December.</p>
+  </div>
+</details>
+
+<details class="short" id="s-fiscal">
+  <summary><b>US politics &amp; policy</b> &middot; The IRS wants charities that act as fiscal sponsors to disclose the projects they host on the Form 990, and has set a hearing for March.</summary>
+  <div>
+    <p>A notice of proposed rulemaking filed today would require public charities serving as fiscal sponsors to report their sponsorship activities on their annual information returns. Fiscal sponsorship is the arrangement by which a project without its own tax exemption operates under the exemption of a host charity, which receives the money and takes legal responsibility for it. It is how a great deal of advocacy, disaster relief and start-up philanthropy is actually conducted, and at present the Form 990 does not separately identify it.</p>
+    <p>Comments are due 60 days after publication and a telephonic public hearing is set for <b>Thursday 18 March 2027</b> at 10am Eastern, to be cancelled if no one asks to speak. The rule would affect both the sponsors and the organisations and individuals running sponsored projects.</p>
+    <p><b>Below the line because</b> it is a proposal, not a rule, and its effect is informational: it makes an existing and lawful structure visible on a public return. Whether visibility becomes consequence depends on what is done with the disclosure, which is a question for whoever reads the 990s.</p>
+    <p class="sources">Source: Internal Revenue Service, <a href="https://www.federalregister.gov/public-inspection/raw_text/202/626/568.txt">Form 990 Fiscal Sponsorship Reporting</a>, proposed rule, CC-00352613-26, RIN 1545-BS21, filed 29 December.</p>
+  </div>
+</details>
+
+<details class="short" id="s-dutch">
+  <summary><b>Europe &amp; banking</b> &middot; Three Dutch banks switched off online services today, including the one almost every Dutch municipality uses to pay benefits, and none of them will say what happened.</summary>
+  <div>
+    <p><b>BNG</b>, the bank used by nearly all Dutch municipalities for benefit payments, says it is dealing with a &ldquo;security incident&rdquo; and is investigating whether someone got in digitally. Two savings banks, <b>NIBC</b> and <b>Ayvens</b>, say only that they have seen &ldquo;elevated cyber activity&rdquo;; both blocked access to their savings platforms, which also stopped transfers. Each has around 300,000 Dutch savings customers. NIBC restored access this afternoon but cannot open new savings accounts. The Dutch national cyber security centre confirms several banks have had disruptions since 28 December and says it is not clear whether the incidents are connected. ABN Amro, Rabobank and ING are unaffected.</p>
+    <p>The consequence landed on people with the least slack. Municipalities route most payments through BNG, and the Kredietbank Limburg, which runs debt assistance for 25 municipalities, had to find an &ldquo;alternative route&rdquo; to push through the daily living allowances due yesterday and today. Housing corporations could not pay some suppliers or moving allowances. The Dutch central bank warned last month that rapidly improving artificial intelligence is making attacks faster and more damaging, and that systems will consequently be taken offline pre-emptively more often.</p>
+    <p><b>Below the line because</b> the US consequence is second-order: no American institution is involved, and the supervisory lesson &mdash; that pre-emptive shutdown is becoming a normal control &mdash; is a forecast rather than an event. It is also unattributed, which is why no actor is named here.</p>
+    <p class="sources">Sources: <a href="https://nos.nl/artikel/2645777-storing-bij-drie-banken-raakt-spaarders-en-gemeenten-vier-vragen-en-antwoorden">NOS</a> (Dutch; paraphrased, not quoted) and <a href="https://www.handelsblatt.com/">Handelsblatt</a>'s front page. De Nederlandsche Bank's own site returned 403 to this client, so its warning is cited as reported by NOS.</p>
+  </div>
+</details>
+
+<details class="short" id="s-anthracite">
+  <summary><b>Trade</b> &middot; The section 232 anthracite coal proclamation is still not filed, sixteen days after it was signed and thirteen days before it takes effect.</summary>
+  <div>
+    <p>The proclamation adjusting imports of anthracite coal appears on the White House presidential-actions index and has an effective date of <b>11 January</b>. It has still not appeared in the Federal Register. Today's public-inspection list of 85 documents filed for tomorrow's edition does not contain it, and the word does not occur in the list at all. This brief has now recorded its absence on every run since 26 December.</p>
+    <p>Why it matters is mechanical. Customs officers assess duties against published legal authority, and importers price cargo against the same. A tariff that takes effect on 11 January and exists only as a web page on 29 December gives everyone in the chain under two weeks to read the operative text, including the annexes that define which tariff lines are covered. The Federal Register itself published <b>no documents at all today</b>, which is unusual for a Tuesday and means the queue has one fewer day to clear.</p>
+    <p><b>Below the line because</b> it is a negative: nothing happened, again. It stays in the issue because an unpublished tariff thirteen days from effect is a reportable fact, and because recording the absence daily is what makes the eventual filing date checkable.</p>
+    <p class="sources">Sources: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/">White House presidential actions index</a>; Federal Register public-inspection list for 30 December (85 documents, read in full) and the Federal Register API, which returns zero documents published 29 December.</p>
+  </div>
+</details>
+
+<details class="short" id="s-lng">
+  <summary><b>Energy</b> &middot; Russian LNG carriers are running the Arctic in midwinter and racing the clock to land cargoes in Europe before the EU import ban closes.</summary>
+  <div>
+    <p>Maritime trade reporting this week describes a Russian LNG tanker sent on a midwinter crossing of the Northern Sea Route &mdash; a passage normally avoided at this time of year &mdash; and a wider rush by the Yamal fleet to deliver into European terminals before the EU's import prohibition takes effect. Some of those vessels are reported to face insurance disruption, which is the constraint that actually stops a ship.</p>
+    <p>The commercial logic is plain enough. A cargo that lands before the ban is revenue; a cargo that does not is a stranded asset looking for an Asian buyer at a discount, after a voyage several times longer. The risk calculus that follows &mdash; ice, winter weather, and cover that may not hold &mdash; is being made by owners whose alternative is a worthless cargo, which is the same structure of incentive that produces casualties in every sanctions-driven reroute.</p>
+    <p><b>Below the line because</b> it is one trade outlet's account of vessel movements, with no named ship, no cargo confirmation and no insurer statement in what was read, and because the EU deadline is already a tracked thread. If a casualty or an insurance refusal is confirmed, it leads.</p>
+    <p class="sources">Sources: <a href="https://gcaptain.com/russia-sends-lng-tanker-on-risky-midwinter-arctic-crossing-as-eu-import-ban-looms/">gCaptain</a> and its companion items on the Yamal fleet, read this run. Neither the vessel's position nor the insurance claim was independently verified.</p>
+  </div>
+</details>
+
+<details class="short" id="s-syria">
+  <summary><b>Energy</b> &middot; Iraq has moved a second oil cargo to market through Syria, testing a route that bypasses Hormuz entirely.</summary>
+  <div>
+    <p>Baghdad has shipped a second cargo of crude through Syria, according to maritime trade reporting, developing a workaround to the Strait of Hormuz, through which the overwhelming majority of Iraqi exports normally pass. A second cargo is more interesting than a first: one is a demonstration, two is the beginning of a pattern, and the pattern is what a buyer needs before it will contract against the route.</p>
+    <p>The strategic content is that Iraq is the country with the most to lose from the Gulf campaign and the fewest ways out of it. Its southern terminals have been among the targets of recent attacks, and its revenue is almost entirely hydrocarbon. A functioning Mediterranean outlet, even a small one, changes Baghdad's exposure to a closure and changes its incentives in the argument between Washington and Tehran being conducted on its territory and in its waters.</p>
+    <p><b>Below the line because</b> volumes, buyers, tariffs and the condition of the pipeline infrastructure are all unreported in what was read, and a route is not a capacity. Without a barrel figure this is a signal, not a supply change.</p>
+    <p class="sources">Source: <a href="https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/">gCaptain</a>, read this run. No Iraqi or Syrian official source was reached.</p>
+  </div>
+</details>
+
+<details class="short" id="s-haiti">
+  <summary><b>World</b> &middot; Ivory Coast is sending 750 soldiers to Haiti, its first military deployment outside Africa, to join the UN force fighting the gangs.</summary>
+  <div>
+    <p>The Ivorian government is deploying <b>750 military personnel</b> to Haiti to join the United Nations Gang Suppression Force. It is the country's first deployment of troops beyond the African continent. The force is the successor arrangement to the Kenyan-led mission that struggled for two years with money, numbers and mandate, and the United States was the principal advocate for putting it on a UN footing.</p>
+    <p>The American channel is money and precedent. Washington pushed for the force, is expected to be among its largest funders, and has an obvious interest in whether a west African contributor can field a contingent that holds together in Port-au-Prince where better-resourced missions have not. If it works it becomes the template for staffing a mission the United States wants to exist and does not want to garrison. If it does not, the bill and the blame arrive together.</p>
+    <p><b>Below the line because</b> a deployment announcement is not a deployment: no dates, no units, no rules of engagement and no logistics arrangements are in the account read, and this brief's altitude bar treats an announced intention as weaker than a movement of troops.</p>
+    <p class="sources">Source: UPI, as summarised on <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29">Wikipedia's current-events page for 29 December</a>; UPI's own site returned 403 to this client, so the original was not read.</p>
+  </div>
+</details>
+
+<details class="short" id="s-ferc">
+  <summary><b>Energy &amp; grid</b> &middot; FERC opened environmental scoping on two more gas expansions today, including a new LNG export project at Port Arthur.</summary>
+  <div>
+    <p>Among today's filings the Federal Energy Regulatory Commission noticed environmental scoping for <b>Port Arthur LNG North</b> and a public scoping session, and a separate scoping period for <b>Vector Pipeline's 2028 Westbound Expansion</b>. Both are at the earliest stage of review, which is where the public record on a pipeline or terminal is actually made: scoping determines which effects the environmental document will examine, and an issue not raised at scoping is much harder to litigate later.</p>
+    <p>Read them alongside the Florida Gas Transmission Phase IX expansion this brief reported on 27 December &mdash; 508 million cubic feet a day, with an environmental assessment due in May 2027. The pattern across three weeks of filings is a build-out being noticed at a steady clip, and the shippers behind it are generally not named in the notices. That omission is the thing to hold: without a precedent-agreement list, nobody outside the proceeding can say how much of this capacity is for export, how much for power generation, and how much for load that did not exist two years ago.</p>
+    <p><b>Below the line because</b> scoping notices are the start of multi-year proceedings with no decision attached, and because the question that makes them interesting &mdash; who contracted the capacity &mdash; is not answered in them.</p>
+    <p class="sources">Source: Federal Register public-inspection list for 30 December, FR Docs. 2026-26567 (Port Arthur LNG North) and 2026-26563 (Vector 2028 Westbound), read as titles in the <a href="https://www.federalregister.gov/api/v1/public-inspection-documents/current.json">85-document list</a>; the notices themselves were not opened.</p>
+  </div>
+</details>
+
+<details class="short" id="s-carriers">
+  <summary><b>Trade</b> &middot; Chinese shipyards took 94 per cent of the world's car-carrier orders this year, on the back of Chinese vehicle exports.</summary>
+  <div>
+    <p>Record orders for specialised vehicle carriers have gone overwhelmingly to Chinese yards, which captured about <b>94 per cent</b> of global orders for the type. Car carriers are the physical precondition of a vehicle export business: a manufacturer that cannot charter deck space cannot sell abroad, and the ships take years to build.</p>
+    <p>For a reader watching American trade instruments, the number is a measure of how little the existing ones touch. Section 301 port fees on Chinese-built and Chinese-operated vessels are aimed at the cost of using such ships in American trade; they do not affect who builds the ships that carry Chinese cars to Europe, Latin America and the Gulf. A 94 per cent share of a growing orderbook is a position in a specialised segment that will be difficult to contest for a decade, because the yards, the design experience and the serial production are all in one place.</p>
+    <p><b>Below the line because</b> it is an orderbook statistic from one outlet with no underlying registry cited, and because the consequence is structural and slow rather than something that changes this quarter.</p>
+    <p class="sources">Source: <a href="https://www.scmp.com/">South China Morning Post</a> front page, 29 December, read this run; the underlying orderbook data was not obtained.</p>
+  </div>
+</details>
+
+<details class="short" id="s-tamil">
+  <summary><b>World</b> &middot; Tamil Nadu declared a drought emergency across all thirty-eight districts and committed about $641 million in relief &mdash; the biggest story today that this brief's own bar keeps off the front.</summary>
+  <div>
+    <p>The government of Tamil Nadu, a state of <b>77.6 million people</b>, declared a state of emergency across all 38 districts because of widespread drought and allocated <b>Rs 6,000 crore</b>, about $640.7 million, for relief. In the same country and on the same day, at least 23 people were killed by avalanches and a rockslide in Jammu and Kashmir after a record 75-hour continuous snowfall. Both sit inside the 2026&ndash;2027 El Ni&ntilde;o event that this brief has been tracking through Florida's winter.</p>
+    <p>This is the answer to the negative check, and it is worth stating plainly what the answer costs. A drought emergency over a population a quarter the size of the United States is unambiguously a bigger event than most of what leads this issue. It does not lead here because <code>config.md</code>'s altitude bar requires a channel to this reader &mdash; a price, a rate, a policy their government must answer &mdash; and Tamil Nadu's water has none that is visible today. If US rice or textile sourcing moves, or if federal disaster assistance is requested, the channel opens and so does the slot.</p>
+    <p><b>Below the line because</b> the bar is about what leads, not about what is mentioned, and reporting the gap honestly is better than either padding the front with it or pretending it did not happen.</p>
+    <p class="sources">Sources: India Today, as summarised on <a href="https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29">Wikipedia's current-events page for 29 December</a>; <a href="https://www.indiatoday.in/">India Today</a>'s front page was fetched this run and did not carry either item above the fold.</p>
+  </div>
+</details>
+<h2 class="section" id="florida">Florida &amp; Tampa Bay</h2>
+<p class="secnote">Judged against this county and this state, not against Washington. Four items cleared that bar today.</p>
+
+<details class="short" id="fl-mandalay">
+  <summary><b>Pinellas</b> &middot; The state closed on 30 acres at the north tip of Clearwater Beach for $20.5 million today &mdash; the first major coastal acquisition in Pinellas County.</summary>
+  <div>
+    <p>Florida completed the purchase of roughly <b>30 acres at Mandalay Point</b>, at the northern end of Clearwater Beach, for <b>$20.5 million</b> through Florida Forever. The transaction closed today, more than a month after the Governor and Cabinet unanimously approved it. The land sits across Dunedin Pass from Caladesi Island State Park, carries about six-tenths of a mile of shoreline with frontage on both the Gulf and Clearwater Harbor, and extends a chain of protected barrier islands running nearly 18 miles with Honeymoon Island and Anclote Key.</p>
+    <p>The property was marketed as a 42-acre estate, first listed in February 2024 at $37.5 million, cut to $27.5 million and then returned to the original asking price in October 2025; the state bought the smaller conservation footprint and took the parcel containing the 1987 house, classified as non-conservation land, to make the rest work. The Florida Natural Areas Inventory flagged dunes, coastal grassland and coastal strand &mdash; habitats that have become scarce as the shoreline developed &mdash; plus loggerhead and green turtle nesting potential.</p>
+    <p><b>Below the line because</b> the decision was made in November and today is the closing; the money, the acreage and the conservation case were all settled before this issue. It belongs in the issue because the closing is the irreversible step, and because this is the first acquisition of its kind in the county.</p>
+    <p class="sources">Source: <a href="https://stpetecatalyst.com/florida-acquires-clearwater-beach-land-for-20-5-million/">St Pete Catalyst</a>, 29 December, citing the Cabinet approval, the FDEP conservation proposal and the Florida Natural Areas Inventory assessment.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-firefee">
+  <summary><b>St. Petersburg</b> &middot; The city has hired a consultant to design a fire protection fee, against a projected $33 million hole next budget year and $54 million the year after.</summary>
+  <div>
+    <p>St. Petersburg has selected <b>Raftelis Financial Consultants</b> to work out what property owners might pay for fire protection under a special assessment, per a memorandum from the city's chief financial officer. The charge could appear on tax bills from <b>November 2027</b>. City administrators project a <b>$33 million</b> reduction in annual revenue in the budget year beginning October 2027, growing to about <b>$54 million</b> the following year &mdash; estimates made before voters approved Amendment 3 on 3 November, which raises the homestead exemption for non-school taxes to $150,000 in 2027 and $250,000 in 2028 and cuts the annual assessment cap on businesses, rentals and second homes from 10 per cent to 5.</p>
+    <p>The arithmetic that makes the fee attractive is that police and fire are about 55 per cent of the city's $437.3 million general fund: $185.8 million for police and $55.1 million for Fire Rescue this year. A special assessment is charged by benefit received rather than taxable value, so it is not reduced by a homestead exemption. That is precisely why it is being considered, and precisely why it shifts cost onto properties the amendment was written to relieve.</p>
+    <p><b>Below the line because</b> the consultant selection and the 10 December collection-method vote are steps in a process this brief has already covered, and no rate exists yet. When Raftelis produces a number, that is a lead.</p>
+    <p class="sources">Source: <a href="https://stpetecatalyst.com/facing-a-tax-shortfall-st-pete-eyes-a-firefighting-fee/">St Pete Catalyst</a>, reporting the CFO memorandum in the 10 December council agenda. Read alongside this brief's 27 December note that Pinellas County withdrew its own fire assessment on 15 December and turned to $175 million in cuts.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-career">
+  <summary><b>Florida</b> &middot; For-profit career schools would have to post &ldquo;institutional transparency statements&rdquo; on intellectual pluralism and foreign influence, or lose their licence to operate.</summary>
+  <div>
+    <p>The Florida Commission for Independent Education is drafting a rule requiring private, for-profit postsecondary schools to publish website policies on free inquiry, &ldquo;intellectual pluralism&rdquo;, tuition transparency, academic standards, admissions and foreign influence. Non-compliance would put a school's state licence at risk. The rule follows an <b>3 August</b> letter from the US Education Secretary and letters in mid-August from the Florida Education Commissioner asking the state's higher education bodies to write transparency statements by <b>31 December</b>, with a warning that a mandate would follow if for-profit schools did not volunteer.</p>
+    <p>The association representing the sector &mdash; schools teaching pet grooming, cosmetology, nursing and welding, many of them run by one or two people &mdash; calls the rule duplicative and says it &ldquo;smacks of a big-government overreach&rdquo;. The rule would also bar lowering grades or disciplining students over permissible political or ideological views, and require schools to identify any ideological, philosophical or religious commitments students must observe. It would not apply to Florida's independent colleges and universities, which are not state-licensed; they were asked to comply voluntarily.</p>
+    <p><b>Below the line because</b> it is mid-rulemaking with no adopted text and no effective date, and because the immediate consequence falls on a small sector. The 31 December deadline for voluntary statements is two days away, which is what to watch.</p>
+    <p class="sources">Source: <a href="https://floridaphoenix.com/2026/12/29/department-of-education-transparency-talk-trickles-to-career-schools/">Florida Phoenix</a>, 29 December.</p>
+  </div>
+</details>
+
+<details class="short" id="fl-habeas">
+  <summary><b>Florida</b> &middot; Florida is one of four states with a chapter 154 request still pending at the Justice Department, after Texas and Mississippi were certified in two days.</summary>
+  <div>
+    <p>The Office of Legal Policy's public docket lists eight states as having made requests: Alabama, Arizona, Florida, Mississippi, Ohio, Oklahoma, Tennessee and Texas. Arizona was certified in 2020, Tennessee in July 2026, <a href="2026-12-27.html#habeas">Mississippi on 28 December</a> and <a href="#texas">Texas today</a>. That leaves <b>Alabama, Florida, Ohio and Oklahoma</b>.</p>
+    <p>If Florida is certified, the federal habeas filing window for people under sentence of death in this state contracts from a year to 180 days, federal review narrows, and the circumstances in which a federal judge may stay an execution tighten &mdash; and, on the pattern of the last two days, it would be backdated to whenever the Department finds Florida's mechanism first qualified, which could be decades ago. Florida has one of the largest death rows in the country and an active execution schedule, so the procedural change would bind immediately rather than prospectively.</p>
+    <p><b>Below the line because</b> nothing has happened: Florida's request is pending, as it has been for years, and a pending request is not an event. It is here because the delegation order of 21 December plainly changed the tempo, and a reader in this state should know the queue exists before the notice appears.</p>
+    <p class="sources">Source: <a href="https://www.justice.gov/olp/pending-requests-final-decisions">Justice Department, Office of Legal Policy</a>, pending requests and final decisions, read this run. No filing for Florida appears in today's public-inspection list.</p>
+  </div>
+</details>
+
+<fieldset>
+  <legend>Tune the next issue</legend>
+  <div class="q"><p>The &ldquo;Also today&rdquo; tier is the ranking you can audit. Did the right things sit below the line today?</p>
+    <label><input type="radio" name="fb-also" value="right"> Yes, about right</label>
+    <label><input type="radio" name="fb-also" value="promote"> Some of these should have led</label>
+    <label><input type="radio" name="fb-also" value="drop"> Some should have been dropped</label></div>
+</fieldset>
+
+<button id="send">Send my feedback &rarr;</button>
+<p class="sources">Opens a prefilled GitHub issue in a new tab. Nothing is submitted from this page.</p>
+<footer id="footer">
+  <h3 id="f-sources">Sources checked this run &mdash; 31, of which 17 outside the watchlist</h3>
+  <p><b>Pointed at by an active thread (14):</b> Federal Register (public-inspection list and API) &middot; White House presidential actions &middot; US Treasury (par yield curve and the GENIUS Act rule) &middot; Justice Department, Office of Legal Policy &middot; gCaptain &middot; Federal Maritime Commission &middot; Supreme Court &middot; UN press service &middot; St Pete Catalyst &middot; Florida Phoenix &middot; Tampa Bay Times &middot; UKMTO &middot; NRC &middot; NHTSA.</p>
+  <p><b>Not pointed at by any thread (17):</b> Wikipedia current events &middot; Al Jazeera &middot; South China Morning Post &middot; Handelsblatt &middot; Le Monde &middot; NOS &middot; Euronews &middot; CBC &middot; FactCheck.org &middot; India Today &middot; PierPASS &middot; AP &middot; NPR &middot; The Hill &middot; UPI &middot; Utility Dive &middot; De Nederlandsche Bank. Classified by whether a thread in <code>config.md</code> sent this brief to the source, not by whether the source is familiar.</p>
+  <p><b>Non-English checked (4):</b> Handelsblatt, Le Monde, NOS, South China Morning Post. Everything taken from a non-English source in this issue is paraphrase, never quotation. NOS supplied the Dutch banking detail; Handelsblatt's front page corroborated it and carried a separate report of a cyber attack on the German federal environment ministry that could not be stood up this run and is therefore not reported above.</p>
+  <p><b>Fetched and not used:</b> <code>lemonde.fr</code> and <code>euronews.com</code> both answered with front pages carrying no headlines this parser could extract, so neither contributed anything to this issue; <code>tampabay.com</code> answered and is subscriber-gated past its headline list, so it contributed nothing; <code>supremecourt.gov</code> answered and its orders index carried nothing new; <code>press.un.org</code> answered at the index but had no release on today's Security Council session, and its individual release pages return a browser challenge to this client.</p>
+  <p><b>Refused this brief (9):</b> AP (403) &middot; NPR (403) &middot; The Hill (403) &middot; UPI (403) &middot; Utility Dive (403) &middot; NRC (403) &middot; NHTSA (403) &middot; De Nederlandsche Bank (403) &middot; UKMTO incident reports (404). None of these refusals was circumvented. The client identifier this brief sends is its own and was not changed, per the correction published on 28 December.</p>
+
+  <h3 id="f-notes">Notes on this issue</h3>
+  <p><b>The Federal Register published no issue today.</b> Its API returns zero documents with a publication date of 29 December, against 135 on 28 December, and the site's own browse interface is gated to automated clients so it cannot confirm or contradict that. Today's filings, including both lead documents, carry a publication date of 30 December. This is recorded rather than explained: this brief does not know why, and a missing edition matters because the anthracite proclamation has now had one fewer day to appear.</p>
+  <p><b>The White House index produced nothing new.</b> Every item on the presidential-actions page has already been carried, and the one that looked unfamiliar &mdash; the 23 December memorandum on pro-science, pro-farmer agricultural practices &mdash; turned out to be the pesticide-review document this brief led on from a different angle on 27 December. Its section 2 is still worth a line: it directs the Agriculture Secretary and OMB to pursue legislation restoring Environmental Quality Incentives Program funding to the levels that applied immediately before the Farm, Food, and National Security Act he signed the same day.</p>
+  <p><b>A two-day lag, named.</b> The Vance&ndash;Bessent approach to Tehran broke on 27 December and this series did not carry it. Today's issue picks it up on the strength of Iran's public refusal, which is the movement; the lag is disclosed in the story rather than smoothed over.</p>
+  <p><b>Primary-source share:</b> three of seven leads rest on a document read in full (Texas, the GENIUS Act rule, and the Treasury series behind the curve short); two rest on one trade outlet each; two on multiple newsrooms. Three consecutive runs above half would be the drift section 2 warns about, and this run is below it.</p>
+
+  <h3 id="f-dormant">Dormant threads</h3>
+  <p>No wake trigger in three weeks; kept on the watchlist and picked up the moment a source check touches one. <b>Gulf states &amp; Article 51</b> &mdash; no Article 51 letter or collective-defence invocation since the thread opened. <b>Autonomous weapons regulation</b> &mdash; no CCW or domestic instrument moved. <b>Indonesia free-meals programme (MBG)</b> &mdash; no casualty or budget revision reported. <b>Anak Krakatau</b> &mdash; no alert-level change. <b>Nepal&ndash;Tibet glacial flood &amp; Loss and Damage</b> &mdash; no fund disbursement. <b>EU&ndash;Greenland partnership</b> &mdash; no new instrument. <b>Nobel economics 2026 &amp; the New Keynesian inheritance</b> &mdash; nothing since the lectures.</p>
+
+  <h3 id="f-owed">Owed</h3>
+  <p>A hull war-risk premium quoted for a named Gulf or Red Sea passage, outstanding since September. The Rubio determination behind the Somali removals, owed since 18 December. A docket number for the Federal Maritime Commission's PierPass investigation. The Federal Register citation for the anthracite proclamation.</p>
+
+  <h3 id="f-disclosure">How this issue was made</h3>
+  <p>Produced on a schedule with no one awake to ask. Configuration and watchlist came from <code>config.md</code> in this repository; the last three issues were read before gathering. Every request this brief made is logged, and the source counts above are taken from that log rather than from memory. Figures are drawn from the issuing body's own series. Anything described as unconfirmed is unconfirmed. Where this brief got something wrong, it says so in the story rather than in the footer.</p>
+</footer>
+
+</div>
+<script>
+(function () {
+  var OWNER = "historiocity", REPO = "News-Agent";
+  var btn = document.getElementById("send");
+  if (!btn) return;
+  btn.addEventListener("click", function () {
+    var lines = [], answered = 0;
+    document.querySelectorAll('input[type="radio"]:checked').forEach(function (i) {
+      answered++;
+      var box = i.closest(".q");
+      var q = box ? box.querySelector("p") : null;
+      var art = i.closest("article") || i.closest("fieldset");
+      var id = art && art.id ? art.id : "general";
+      lines.push("- [" + id + "] " + (q ? q.textContent.trim() : i.name) + "\n  -> " + i.value);
+    });
+    if (!answered) { alert("Nothing selected yet - pick at least one answer, then send."); return; }
+    var body = "Feedback on Issue No. 116 - 29 December 2026\n\n" + lines.join("\n")
+      + "\n\n---\n_Anything still here that shouldn't be, or missing that should:_\n\n";
+    window.open("https://github.com/" + OWNER + "/" + REPO + "/issues/new?labels=brief-feedback"
+      + "&title=" + encodeURIComponent("Brief feedback - 2026-12-29")
+      + "&body=" + encodeURIComponent(body), "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
