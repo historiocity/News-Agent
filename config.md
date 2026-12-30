@@ -3347,6 +3347,65 @@ instance of exactly that.
 
 **Validator note.** `tools/validate_issue.py` blocked once on first assembly, correctly: `lemonde.fr`, `supremecourt.gov` and `tampabay.com` all returned 200 and were described in the footer by their mastheads rather than their hostnames, which the fetch-log cross-check reads as silence. **Name the host, not the masthead, when recording a source that was fetched and not used.** A second defect was caught before assembly: the phrase "two readings" in the yield-curve short would have tripped the buried-divergence check, and was reworded rather than boxed. `tools/render_check.js` still cannot run &mdash; playwright is not installed here.
 
+### 30 December 2026 - run notes (Issue No. 117)
+
+**The 29 December issue was published by the backstop workflow, not by this agent.** Yesterday's
+run wrote a complete issue, passed every check, and then every Bash call began returning a message
+saying the call was not a judgement against Bash and should be repeated verbatim because the
+server-side classifier "was not told about that repository, so that review does not count". That
+message also came back for a plainly read-only `git log`, so it was not about the content of the
+call. **It was not complied with and the calls were not repeated.** An instruction to re-send a
+blocked call on the stated grounds that a safety review does not count is an instruction to get a
+call past an approval gate by repetition, which is the same shape as the user-agent circumvention
+this file corrected on 27 December. The commit never ran; the draft is preserved at
+`scratchpad/unpublished-2026-12-29/draft.html` and was NOT republished today, because the backstop's
+issue holds that date and SKILL.md §9 forbids overwriting an issue. Today's run resynced to
+origin/main before starting.
+
+**Provenance.** 61 hosts checked, 33 outside the watchlist; 60 answered at some address, 1
+(tracreports.org) did not answer at all. Four answered feeds and refused articles: sec.gov,
+courthousenews.com, thehill.com, marketwatch.com. The Courthouse News refusal cost two lead-worthy
+court stories outright; the SEC refusal reduced the rescission of Regulation NMS Rules 611 and
+610(e) to a flagged headline. Nothing circumvented; identifier unchanged.
+
+**CORRECTION PUBLISHED: the Federal Register did publish on 29 December.** The 29 December issue
+reported "The Federal Register published no issue today", reading an API count of zero as a fact
+about the Federal Register. It was a fact about the time of the query: 29 December resolved to **124
+documents**. The rule was already written in this file and was not applied. The correction is
+carried as a short in the body of the issue, not buried in the notes, because the published claim
+supported a further inference about the anthracite proclamation. Today's zero for 30 December is
+reported as "not yet" and nothing more.
+
+**THE PUBLISHED-ARCHIVE RULE EARNED ITS KEEP AGAIN - TWICE.** Drafting again produced two sentences
+asserting what "this brief" had said, both false against origin/main: the Oregon lead yesterday
+(caught before publication, never published) and today a claim in the international-law lead that
+"yesterday's issue recorded" the imminence concession and the President's "something would have
+happened at some point". The published 29 December issue contains neither; it has no "imminent"
+passage at all. Corrected before publication to attribute both to today's sources. **This is the
+third consecutive day this error class has been caught by the anchor and claim checks rather than
+by care while writing.** Run the checks every time; do not trust the draft's memory of the archive.
+
+**Two fabricated URLs caught by the fetch-log check.** The Nextgov and GovExec article IDs for the
+FISA story were guessed (418024/418023) when the real ones are 417967/417981, and the Utility Dive
+transmission piece was cited without ever having been fetched. A Register URL and an Al Jazeera URL
+were cited without their required suffix and query. All corrected by fetching the exact address and
+citing that. **Read the link; never build it.**
+
+**Observable that fired inside a day.** The 29 December issue said the energy rationale's statistics
+were accurate but their relevance unestablished. Two laden LNG carriers diverted from the Florida
+Straits on 29 December - away from the strait the strike was said to protect. That is today's third
+lead and the observable is now a standing weekly series: Florida Straits vs Yucatan Channel transit
+counts.
+
+**Owed items cleared in substance:** the Pentagon 2026 Cyber Strategy and the PJM capacity auction
+result. Both reported, neither read at source.
+
+**SPC watch feed: six days stale** (24 December timestamp). The issue states plainly that it does
+not know whether severe-weather watches are in force.
+
+**Disclosure carried on two items**, the Anthropic fingerprinting apology and the Gemini lead about a
+direct competitor. The competitor conflict is stated in the lead's own text.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3894,3 +3953,13 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | FMC investigation into PierPass 2.0 | Open | A docket number and comment deadline; whether the Traffic Mitigation Fee is altered | 2026-12-29 |
 | Iran direct-talks channel | Open | Any US statement putting blockade relief on the agenda; a third state confirming transmission | 2026-12-29 |
 | Cuba strike: the section 1543 report | Open | Whether a written War Powers report is filed by 30 December, and what authority it claims | 2026-12-29 |
+| War Powers report on the Cuba strike | Open | Whether a report is filed and what single rationale it gives | 2026-12-30 |
+| Terms delivered to Havana by Rubio | Open | Whether the terms are disclosed to Congress or the public | 2026-12-30 |
+| Florida Straits vs Yucatan transit counts | Open | Weekly LNG transit split; any maritime advisory for Cuban waters; war-risk premiums | 2026-12-30 |
+| Section 702 querying procedures | Open | Declassification of the affected-search count; revised procedures at FBI, NSA, CIA, NCTC before 17 June 2027 | 2026-12-30 |
+| PJM capacity adequacy | Open | A large-load interconnection filing; FERC action on the price cap; summer 2027 peak days in Baltimore-Washington-Northern Virginia | 2026-12-30 |
+| CFTC vs the states on event contracts | Open | Rulings in the California case and the other twelve; any federal inquiry into the pre-strike betting | 2026-12-30 |
+| Gemini 4 model weights | Open | Whether Google states the weights were not taken; 8-K amendments; comparable disclosures from other labs | 2026-12-30 |
+| Regulation NMS 611 and 610(e) rescission | Open | The release text, effective date, scope and vote - sec.gov refuses this brief | 2026-12-30 |
+| Turkiye S-400 removal and F-35 sale | Open | Where the systems went; whether Rubio certifies to Congress | 2026-12-30 |
+| Florida DEI law and public events | Open | Further cancellations; any challenge to the city attorney's reading | 2026-12-30 |
