@@ -3406,6 +3406,57 @@ not know whether severe-weather watches are in force.
 **Disclosure carried on two items**, the Anthropic fingerprinting apology and the Gemini lead about a
 direct competitor. The competitor conflict is stated in the lead's own text.
 
+### 31 December 2026 - run notes (Issue No. 118)
+
+**Both of yesterday's observables fired inside a day, and both resolved against the case being
+tested.** (1) The war powers notification was filed and rests on the President's "responsibility to
+protect Americans" - an Article II claim - not on self-defence or imminence, and not on either of
+the two later rationales (energy chokepoint, Iranian supply). The lead's reasoning was that a
+written report has to pick one; it picked none of the three. (2) The observable on the shipping
+rationale was "any maritime security advisory for Cuban waters". What arrived was stronger: a
+29 December NCAGS message to the shipping industry assessing the threat to merchant shipping from
+US-Cuba tensions as LOW, with no specific threats identified. **The honest qualification is stated
+in the lead: a post-strike "low" is compatible with the strike having worked, and this brief cannot
+prove the absence of a pre-strike advisory.**
+
+**Owed item cleared after thirteen days.** The Somalia determination, trailed here since 18
+December, was signed 30 December and is read in full as today's third lead. It is broader than a
+remittance ban: a total prohibition on any payment or transfer to Somalia from or through the US or
+by any US person, contracts signed beforehand included, with humanitarian and commercial transfers
+licensable rather than exempt. Recorded that the order's welfare-fraud and cash-courier assertions
+are made without citation and are reported as the order's claims, not as facts.
+
+**Provenance.** 66 hosts checked, 39 outside the watchlist; 63 answered. Refused outright:
+apnews.com, ferc.gov (403), thefloridabar.org (000). Feed-but-not-article: courthousenews.com
+(second day), thehill.com, floridaphoenix.com, scmp.com. The Hill's 403 is why the war powers lead
+rests on an Australian paper carrying AP. **New working addresses: wmnf.org (full articles, supplied
+two Florida items) and floridaphoenix.com (feed only).** Add both to the rotation.
+
+**THREE FABRICATED URLS CAUGHT BY THE FETCH-LOG CHECK, AGAIN.** The SMH war-powers article id was
+invented (p5nalc for the real p61pj6); The Hill was cited before noticing it 403'd; and the gCaptain
+diversion piece was cited without being fetched today. Yesterday it was two. **The pattern is now
+four consecutive days of invented or unverified URLs reaching the draft and being caught only by the
+check.** The check is not optional and the draft's memory of an address is worthless. Read the link;
+never build it.
+
+**One cross-issue anchor caught: 2026-12-30.html#s-hormuz does not exist** - that short was in the
+never-published 29 December draft, not in any published issue. Repointed to 2026-12-29.html#hormuz
+after verifying. Note for the validator's benefit: it extracts ids only from article/details/h2
+elements, so a link to an id on a <footer> or <h3> in an older issue blocks even though it resolves
+in a browser. That is why 2026-12-29.html#footer was dropped yesterday.
+
+**Disclosure carried on three items** - the cryptography lead (Anthropic/OpenAI/Google joint
+statement used as corroboration, inference named), the governors' framework (would regulate
+Anthropic directly; all five principles set out including the adverse ones), and a report of hacking
+attempts at Anthropic carried on a headline alone because omitting a story about this brief's own
+maker is the worse failure.
+
+**SPC watch feed: seven days stale.** Correction repeated for the fourth consecutive issue.
+
+**Federal Register:** 30 December resolved to 85 documents, confirming yesterday's correction for the
+second time. 31 December returns 0 at 04:00 ET, reported as "not yet". A Treasury/IRS rule on the
+Trump Accounts Contribution Pilot Program published 30 December is flagged and unread - owed.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -3963,3 +4014,13 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | Regulation NMS 611 and 610(e) rescission | Open | The release text, effective date, scope and vote - sec.gov refuses this brief | 2026-12-30 |
 | Turkiye S-400 removal and F-35 sale | Open | Where the systems went; whether Rubio certifies to Congress | 2026-12-30 |
 | Florida DEI law and public events | Open | Further cancellations; any challenge to the city attorney's reading | 2026-12-30 |
+| Cuba war powers: the Article II theory | Open | Whether "limited, measured" is used to argue the 60-day clock never started; any resolution after 3 January and its co-sponsors | 2026-12-31 |
+| Terms delivered to Havana, and the Raulito channel | Open | Disclosure of the terms; whether State names the interlocutors; the channel dates to February 2026 | 2026-12-31 |
+| NCAGS threat assessment for Cuban waters | Open | Any change from LOW; whether a pre-strike advisory surfaces; drone-boat imagery | 2026-12-31 |
+| Somalia payment prohibition | Open | OFAC general licences and scope; any legal challenge; whether remittance operators suspend the corridor; Treasury's definition of "indirectly" | 2026-12-31 |
+| DOJ v. California and the ten-state programme | Open | Whether the court reaches the state-remedies provisions; rulings in the other nine states; any circuit split | 2026-12-31 |
+| Post-quantum migration after the AI discoveries | Open | CISA and NIST follow-up guidance and whether it sets deadlines; any emergency directive; additions to the list of four | 2026-12-31 |
+| Chinese vehicle ban through 2042 | Open | Commerce action on extension; whether cancelled US EV models are reinstated; Chinese retaliation against GM | 2026-12-31 |
+| Copper tariff 15% then 30% | Open | Exemptions; effect on grid and data-centre project costs; LME and SHFE prices | 2026-12-31 |
+| Trump Accounts Contribution Pilot Program | Open | Read the 30 December Treasury/IRS rule and report what it does | 2026-12-31 |
+| Florida advanced air mobility (HB 83) | Open | Whether HB 83 advances in the 2027 session; vertiport funding awards | 2026-12-31 |
