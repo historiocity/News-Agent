@@ -3457,6 +3457,59 @@ maker is the worse failure.
 second time. 31 December returns 0 at 04:00 ET, reported as "not yet". A Treasury/IRS rule on the
 Trump Accounts Contribution Pilot Program published 30 December is flagged and unread - owed.
 
+### 1 January 2027 - run notes (Issue No. 119)
+
+**The week's central question was answered from inside the government.** A CIA assessment is
+reported to have found Cuban-made drones could not reach the US mainland (CNN first, confirmed to
+Reuters and CBS, two officials). The agency's response threatened the leaker and did not contradict
+the finding - that non-denial is the load-bearing fact and the lead says so. With it, all four
+elements of the stated case have now been qualified or contradicted from inside: no imminent attack
+(officials to Congress, 30 Dec), no specific shipping threat (Navy NCAGS, 31 Dec), no self-defence
+claim (war powers letter, 31 Dec), no assessed reach (CIA, 1 Jan). **Recorded explicitly in the
+issue that this file predicted none of it** - what it did was set observables narrow enough that
+each answer was unambiguous. Do not let a run of confirmations turn into a habit of assuming the
+next one.
+
+**Four primary documents read in full** - the most in any issue this week: the Communist Control Act
+memorandum (31 Dec), both automobile proclamations (31 Dec), and the AGOA proclamation (30 Dec).
+whitehouse.gov has answered every day this week and is the most productive address in the rotation.
+Prefer it over wire copy where an action exists as a document.
+
+**Provenance.** 62 hosts, 38 outside the watchlist, 61 answered; reuters.com did not resolve.
+Article-level refusals: courthousenews.com (403, third consecutive day - cost an Arctic drilling
+ruling and the Fox-Roku order, both carried as flagged headlines), ft.com (403), marketwatch.com
+(401 - which is why the bond lead offers no cause for the 15bp move). aa.com.tr and theguardian.com
+served 200 with no usable text.
+
+**ONE FABRICATED URL AGAIN, plus two stale ones.** The Anadolu article id was invented (4177394 for
+the real 4177748), and two WMNF URLs were cited from yesterday's fetch log rather than today's. All
+three caught by the fetch-log check and corrected by fetching the real addresses. **Five consecutive
+days.** The check catches it every time and the habit has not changed; the only reliable fix is to
+take every URL from the log rather than from the draft.
+
+**The bond lead is built entirely from the Treasury CSV read directly** - the 249-session ranking
+and the 2s10s comparison are computed here and reproducible from that file. Where no commentary can
+be read, computing from primary data and saying no cause is offered is better than quoting a
+headline. Keep doing that.
+
+**Correction carried in the body** of the Iran lead: yesterday's "unnamed officials" characterisation
+understated the sourcing (three outlets), and the oil move was 5.7% not 4.5%.
+
+**Observable graded down honestly.** The Iran observable resolved in a day, with a denial that came
+with "I wouldn't tell you I was going to be doing it". A denial accompanied by a declaration that
+denials carry no information is not a resolution, and the lead grades it that way rather than
+claiming a hit.
+
+**SPC watch feed: eight days stale**, on a day a tornado hit Los Angeles. Correction repeated for the
+fifth consecutive issue. This is now the longest-running unresolved data failure in the file.
+
+**Federal Register: today's zero is REAL** - 1 January is a federal holiday. 31 Dec published 74.
+The full rule is now stated in the issue: a zero before ~06:00 ET means "not yet", except on a
+federal holiday, when it means nothing is published.
+
+**New Florida sources earning their place:** wmnf.org supplied the substantive local lead (new state
+laws taking effect) and two more items. floridaphoenix.com still feed-only.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -4024,3 +4077,13 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | Copper tariff 15% then 30% | Open | Exemptions; effect on grid and data-centre project costs; LME and SHFE prices | 2026-12-31 |
 | Trump Accounts Contribution Pilot Program | Open | Read the 30 December Treasury/IRS rule and report what it does | 2026-12-31 |
 | Florida advanced air mobility (HB 83) | Open | Whether HB 83 advances in the 2027 session; vertiport funding awards | 2026-12-31 |
+| CIA assessment on Cuban drone reach | Open | Whether the "numerous intelligence products" reach the new Congress; any leak investigation; any member's account of them | 2027-01-01 |
+| Communist Control Act enforcement | Open | Any DOJ determination, guidance or threshold; the first subpoena or charge; any constitutional challenge; substantiation of the memorandum's Section 1 assertions | 2027-01-01 |
+| Mar-a-Lago drone-target claim | Open | Substantiation or retraction; any Israeli statement | 2027-01-01 |
+| Canadian automobile tariff at 35% | Open | The Commerce Federal Register notice that starts the one-week clock; Canadian retaliation; vehicle prices | 2027-01-01 |
+| Tariff relief for investment pledges | Open | Published criteria for a "credible commitment"; the first company-specific duty adjustment; whether the model spreads to other sectors | 2027-01-01 |
+| Ten-year Treasury above 5% | Open | Whether the 31 Dec jump holds through the first three January sessions; the 2s10s spread; mortgage rates; the next refunding announcement | 2027-01-01 |
+| European state and banking cyber wave | Open | France's Monday crisis meeting; CSE and BNG restoration on 4 and 5 January; any cross-border attribution; any technical report substantiating the AI claim | 2027-01-01 |
+| AGOA removal of South Africa and Rwanda | Open | Trade data for the first half of 2027; any further eligibility notices; whether the 28 October letter is published | 2027-01-01 |
+| State benefits systems: attack plus H.R. 1 rebuild | Open | Whether any federal adjustment to the H.R. 1 timetable follows; Maryland's restoration; further state emergency declarations | 2027-01-01 |
+| Florida laws effective 1 January 2027 | Open | The League of Women Voters suit on HB 991; Citizens flood insurance take-up; Amendment 3 on autumn 2027 bills | 2027-01-01 |
