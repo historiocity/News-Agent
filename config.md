@@ -3510,6 +3510,60 @@ federal holiday, when it means nothing is published.
 **New Florida sources earning their place:** wmnf.org supplied the substantive local lead (new state
 laws taking effect) and two more items. floridaphoenix.com still feed-only.
 
+### 2 January 2027 - run notes (Issue No. 120)
+
+**Yesterday's judgment was right and the cost of being right is a war.** The 1 January issue
+declined to treat "nothing imminent" as informative, because it came with "I wouldn't tell you I was
+going to be doing it", and told readers to watch force movements instead of statements. The strikes
+began about 31 hours later. Recorded without satisfaction, and the scorecard says so in those words.
+**The generalisable rule: a denial accompanied by a declaration that denials carry no information is
+not evidence of anything, in either direction. Do not score such a resolution as a forecast hit.**
+
+**The Cuba thread reached a settled reading and the issue says so.** A declassified letter to both
+parties' intelligence committee leaders (seen by the BBC, not by this brief) dates a Cuban unmanned
+programme to 2019 and UUV production to 2024, names China/Russia/Iran/Nicaragua partnerships, and
+supplies a motive for urgency in early 2026 (the Maduro capture). It does NOT contradict the
+reported CIA assessment that Cuban-made drones could not reach the mainland. **Both can be true: a
+real programme, smaller and shorter-ranged than the public case implied.** That is the conclusion
+carried, and the test derived from the whole week is stated for reuse: does the stated threat match
+the stated capability, and does the government assert the match itself?
+
+**THE EIGHT-DAY SPC FAILURE IS OVER.** The feed refreshed at 23:02 UTC on 1 January and now reads
+current. Carried as its own short, not a line in the hazards paragraph, because the correction ran
+in six consecutive published issues and the resolution owes readers the same prominence as the
+error. Note for the file: what fixed it is unknown; no notice was published; do not infer a cause.
+Keep checking the timestamp on every reading rather than assuming it stays current.
+
+**Correction carried in the body:** the Kashmir avalanche toll is 72 (47 in one village, 10 missing),
+not the "more than 30 dead / around 60 feared" range carried on 1 January. The avalanche struck
+27 December and news took four days to reach the outside world.
+
+**Provenance.** 62 hosts, 37 outside the watchlist, 61 answered. apnews.com refused for a third day,
+which matters because AP holds the unpublished Cuba war powers notification. marketwatch.com refused
+its article for a second day, so the markets lead quotes no overnight figures at all. Recorded
+explicitly that home.treasury.gov's 404 for the 2027 series is CORRECT (no 2027 session yet) and must
+not be counted as a refusal.
+
+**A NOTE THE ISSUE CARRIES AND THE FILE SHOULD KEEP: almost everything in the first three leads came
+through wire services carried by papers in Singapore, Australia and Britain**, because the primary
+actors publish nothing this brief can read - defense.gov, southcom.mil and state.gov refuse it, and
+there is no working address for CENTCOM, ODNI or CIA releases. Those addresses are now the highest
+priority on the wanted list.
+
+**SIXTH CONSECUTIVE DAY OF A FABRICATED URL.** The Hindu article id was invented again
+(article71883033 for the real ...030). Caught by the fetch-log check, as on each of the previous five
+days. The check works; the habit does not change. **Standing instruction, restated: take every URL
+from the fetch log or the feed, never from the draft, and re-fetch anything cited from an earlier
+run so the citation is live-verified.** Four links cited from earlier runs were re-fetched today for
+that reason.
+
+**One discrepancy recorded and unresolved:** Mike Waltz is described in today's sourcing as White
+House press secretary, and this file reported him as US ambassador to the UN on 31 December. The
+issue records the discrepancy rather than resolving or hiding it. Resolve it tomorrow.
+
+**Federal Register:** Saturday zero is real. Monday 4 January already queryable with 46 documents,
+which is how the rule was confirmed rather than assumed.
+
 ## Watchlist
 
 Empty at first run. Populates from reader feedback and from threads that recur on
@@ -4087,3 +4141,13 @@ Retire a thread because it is finished or stopped mattering — never to make ro
 | AGOA removal of South Africa and Rwanda | Open | Trade data for the first half of 2027; any further eligibility notices; whether the 28 October letter is published | 2027-01-01 |
 | State benefits systems: attack plus H.R. 1 rebuild | Open | Whether any federal adjustment to the H.R. 1 timetable follows; Maryland's restoration; further state emergency declarations | 2027-01-01 |
 | Florida laws effective 1 January 2027 | Open | The League of Women Voters suit on HB 991; Citizens flood insurance take-up; Amendment 3 on autumn 2027 bills | 2027-01-01 |
+| Iran war reopened: authorisation | Open | Whether a war powers notification is filed and its rationale; whether any Republican co-sponsors a resolution; the 12 and 14 January hearings | 2027-01-02 |
+| Iran: the chemical warhead claim | Open | Whether declassified material is checkable by outside specialists; whether Himes maintains he has seen nothing after briefing; whether the claim appears in the notification | 2027-01-02 |
+| Iran campaign scope | Open | Whether Pickaxe Mountain is struck; confirmed leadership casualties; whether the campaign runs past days; Mojtaba Khamenei's status | 2027-01-02 |
+| Gulf states struck in retaliation | Open | Whether any of the six distances itself or restricts US base access; verification of interception claims; whether energy infrastructure is hit | 2027-01-02 |
+| Gulf civil aviation closures | Open | Extensions to the Iraqi and Saudi closures; UAE closure status; war-risk overflight insurance; any outright route suspension | 2027-01-02 |
+| Cuba: the declassified intelligence letter | Open | Publication of the full letter; any member's assessment after reading it; imagery tests of Cuba's 30 aerial and 50 naval drone counts | 2027-01-02 |
+| Mike Waltz's office | Open | Resolve whether he is UN ambassador or White House press secretary; this file has reported both within three days | 2027-01-02 |
+| DRC humanitarian pause and Ebola | Open | Whether the one-month pause holds; Ebola case and death counts in North Kivu; Rwandan troop presence | 2027-01-02 |
+| SPC watch feed currency | Open | Whether the feed stays current after eight days frozen; check the timestamp on every reading | 2027-01-02 |
+| Primary-source addresses for the war | Open | Working addresses for CENTCOM, ODNI, CIA and NSA releases; apnews.com; these are now the highest-priority gap in the file | 2027-01-02 |
